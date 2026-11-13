@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="400" viewBox="0 0 900 400">
+<title>Figure 12.2 — SATCOM payload v2 (master §9.3, specified): byte map of the 26-byte mobile-originated low-battery alert and of the mobile-terminated acknowledgement</title>
+<rect x="0" y="0" width="900" height="400" fill="#ffffff"/>
+<defs></defs>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#1f3a5f"><tspan x="30.0" y="40.0" font-weight="bold">MO ALERT (msg_type 0x01) — 26 bytes  ≤ 340 B MO limit</tspan></text>
+<rect x="30.0" y="55.0" width="32.3" height="54.0" rx="0" fill="#e8eef7" stroke="#1f3a5f" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#1b1f24"><tspan x="46.2" y="78.0" font-weight="bold">type</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="46.2" y="96.0" font-weight="normal">1 B</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#6b7280"><tspan x="30.0" y="124.0" font-weight="normal">0</tspan></text>
+<rect x="62.3" y="55.0" width="64.6" height="54.0" rx="0" fill="#e8eef7" stroke="#1f3a5f" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="94.6" y="78.0" font-weight="bold">vehicle_id</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="94.6" y="96.0" font-weight="normal">2 B</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#6b7280"><tspan x="62.3" y="124.0" font-weight="normal">1</tspan></text>
+<rect x="126.9" y="55.0" width="129.2" height="54.0" rx="0" fill="#e8eef7" stroke="#1f3a5f" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="191.5" y="78.0" font-weight="bold">seq</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="191.5" y="96.0" font-weight="normal">4 B</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#6b7280"><tspan x="126.9" y="124.0" font-weight="normal">3</tspan></text>
+<rect x="256.2" y="55.0" width="129.2" height="54.0" rx="0" fill="#e8eef7" stroke="#1f3a5f" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="320.8" y="78.0" font-weight="bold">timestamp</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="320.8" y="96.0" font-weight="normal">4 B</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#6b7280"><tspan x="256.2" y="124.0" font-weight="normal">7</tspan></text>
+<rect x="385.4" y="55.0" width="129.2" height="54.0" rx="0" fill="#e8eef7" stroke="#1f3a5f" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="450.0" y="78.0" font-weight="bold">latitude</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="450.0" y="96.0" font-weight="normal">4 B</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#6b7280"><tspan x="385.4" y="124.0" font-weight="normal">11</tspan></text>
+<rect x="514.6" y="55.0" width="129.2" height="54.0" rx="0" fill="#e8eef7" stroke="#1f3a5f" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="579.2" y="78.0" font-weight="bold">longitude</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="579.2" y="96.0" font-weight="normal">4 B</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#6b7280"><tspan x="514.6" y="124.0" font-weight="normal">15</tspan></text>
+<rect x="643.8" y="55.0" width="32.3" height="54.0" rx="0" fill="#e8eef7" stroke="#1f3a5f" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#1b1f24"><tspan x="660.0" y="78.0" font-weight="bold">fix_q</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="660.0" y="96.0" font-weight="normal">1 B</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#6b7280"><tspan x="643.8" y="124.0" font-weight="normal">19</tspan></text>
+<rect x="676.2" y="55.0" width="32.3" height="54.0" rx="0" fill="#e8eef7" stroke="#1f3a5f" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#1b1f24"><tspan x="692.3" y="78.0" font-weight="bold">soc</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="692.3" y="96.0" font-weight="normal">1 B</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#6b7280"><tspan x="676.2" y="124.0" font-weight="normal">20</tspan></text>
+<rect x="708.5" y="55.0" width="64.6" height="54.0" rx="0" fill="#e8eef7" stroke="#1f3a5f" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="740.8" y="78.0" font-weight="bold">dock_id</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="740.8" y="96.0" font-weight="normal">2 B</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#6b7280"><tspan x="708.5" y="124.0" font-weight="normal">21</tspan></text>
+<rect x="773.1" y="55.0" width="32.3" height="54.0" rx="0" fill="#e8eef7" stroke="#1f3a5f" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#1b1f24"><tspan x="789.2" y="78.0" font-weight="bold">att</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="789.2" y="96.0" font-weight="normal">1 B</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#6b7280"><tspan x="773.1" y="124.0" font-weight="normal">23</tspan></text>
+<rect x="805.4" y="55.0" width="64.6" height="54.0" rx="0" fill="#fdecea" stroke="#1f3a5f" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="837.7" y="78.0" font-weight="bold">crc16</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="837.7" y="96.0" font-weight="normal">2 B</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#6b7280"><tspan x="805.4" y="124.0" font-weight="normal">24</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#6b7280"><tspan x="870.0" y="124.0" font-weight="normal">26</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#2e7d32"><tspan x="30.0" y="170.0" font-weight="bold">MT ACKNOWLEDGEMENT (type 0x81) — ≤ 270 B MT limit</tspan></text>
+<rect x="30.0" y="185.0" width="42.0" height="60.0" rx="0" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#1b1f24"><tspan x="51.0" y="210.0" font-weight="bold">type 0x81</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="51.0" y="238.0" font-weight="normal">1 B</tspan></text>
+<rect x="72.0" y="185.0" width="84.0" height="60.0" rx="0" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#1b1f24"><tspan x="114.0" y="210.0" font-weight="bold">vehicle_id</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="114.0" y="238.0" font-weight="normal">2 B</tspan></text>
+<rect x="156.0" y="185.0" width="168.0" height="60.0" rx="0" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#1b1f24"><tspan x="240.0" y="210.0" font-weight="bold">seq (echo)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="240.0" y="238.0" font-weight="normal">4 B</tspan></text>
+<rect x="324.0" y="185.0" width="42.0" height="60.0" rx="0" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#1b1f24"><tspan x="345.0" y="210.0" font-weight="bold">disp.</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="345.0" y="238.0" font-weight="normal">1 B</tspan></text>
+<rect x="366.0" y="185.0" width="84.0" height="60.0" rx="0" fill="#fff4e5" stroke="#2e7d32" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#1b1f24"><tspan x="408.0" y="210.0" font-weight="bold">subst. dock_id</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#1b1f24"><tspan x="408.0" y="223.0" font-weight="bold">(0x01 only)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="408.0" y="238.0" font-weight="normal">2 B</tspan></text>
+<rect x="450.0" y="185.0" width="84.0" height="60.0" rx="0" fill="#fdecea" stroke="#2e7d32" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#1b1f24"><tspan x="492.0" y="210.0" font-weight="bold">CRC</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="492.0" y="238.0" font-weight="normal">2 B</tspan></text>
+<rect x="534.0" y="185.0" width="336.0" height="60.0" rx="0" fill="#f5f5f5" stroke="#2e7d32" stroke-width="1.2" stroke-dasharray="5,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#1b1f24"><tspan x="702.0" y="210.0" font-weight="bold">HMAC (truncated, length TBD)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="702.0" y="238.0" font-weight="normal">? B</tspan></text>
+<rect x="30.0" y="270.0" width="840.0" height="80.2" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="285.5" font-weight="normal">Field widths from master Table 9.1 (→ Table 12.2). Encoding of latitude/longitude (&#x27;signed fixed-point degrees&#x27;), fix_quality</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="299.1" font-weight="normal">  packing, CRC-16</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="312.8" font-weight="normal">polynomial, byte order and HMAC length are NOT specified → TBD (MH-EVR-15). v2 is incompatible with the implemented 8-byte v1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="326.4" font-weight="normal">  payload</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="340.1" font-weight="normal">(Fig. 10.8); the backend must not silently merge the two formats: route by length / version and reject unknown formats.</tspan></text>
+</svg>

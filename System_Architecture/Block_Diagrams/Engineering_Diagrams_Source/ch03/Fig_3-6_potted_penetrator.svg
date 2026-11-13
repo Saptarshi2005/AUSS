@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="400" viewBox="0 0 900 400">
+<title>Figure 3.6 — Cross-section of a potted cable penetrator (hollow anodised-aluminium bolt, face-seal O-ring, epoxy plug)</title>
+<rect x="0" y="0" width="900" height="400" fill="#ffffff"/>
+<defs></defs>
+<rect x="330.0" y="40.0" width="120.0" height="300.0" rx="0" fill="#b0bec5" stroke="#1b1f24" stroke-width="1.6"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1b1f24"><tspan x="390.0" y="34.0" font-weight="bold">aluminium end-cap (tapped M10 × 1.5 port)</tspan></text>
+<rect x="200.0" y="150.0" width="400.0" height="80.0" rx="0" fill="#cfd8dc" stroke="#1b1f24" stroke-width="1.6"/>
+<rect x="170.0" y="135.0" width="40.0" height="110.0" rx="0" fill="#90a4ae" stroke="#1b1f24" stroke-width="1.6"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="190.0" y="128.0" font-weight="normal">hex head</tspan></text>
+<rect x="210.0" y="170.0" width="390.0" height="40.0" rx="0" fill="#ffe082" stroke="#1b1f24" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="400.0" y="132.0" font-weight="normal">potting epoxy plug: bonds to bore + conductor insulation</tspan></text>
+<polyline points="120.0,180.0 800.0,180.0" fill="none" stroke="#c62828" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="120.0,190.0 800.0,190.0" fill="none" stroke="#212121" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="120.0,200.0 800.0,200.0" fill="none" stroke="#1565c0" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="600.0" y="172.0" width="200.0" height="36.0" rx="0" fill="#424242" stroke="#1b1f24" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="700.0" y="228.0" font-weight="normal">cable outer jacket</tspan></text>
+<rect x="60.0" y="172.0" width="110.0" height="36.0" rx="0" fill="#424242" stroke="#1b1f24" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="115.0" y="228.0" font-weight="normal">inside hull</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#6b7280"><tspan x="400.0" y="262.0" font-weight="normal">jacket stripped inside the bolt bore → individual insulated wires</tspan></text>
+<ellipse cx="213.0" cy="145.0" rx="6" ry="10" fill="#ef6c00" stroke="#1b1f24" stroke-width="1.2"/>
+<ellipse cx="213.0" cy="235.0" rx="6" ry="10" fill="#ef6c00" stroke="#1b1f24" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#c25e00"><tspan x="150.0" y="300.0" font-weight="normal">face-seal O-ring on spot-face (mechanical seal)</tspan></text>
+<polyline points="210.0,290.0 213.0,250.0" fill="none" stroke="#c25e00" stroke-width="1" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="470.0" y="290.0" width="400.0" height="66.6" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="478.0" y="305.5" font-weight="normal">Potting: Loctite E-30CL or 3M DP420 (master) — VERIFY</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="478.0" y="319.1" font-weight="normal">immersion suitability; Blue Robotics guide uses</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="478.0" y="332.8" font-weight="normal">WetLink Thixotropic 80A (SAT-EVR-05).</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="478.0" y="346.4" font-weight="normal">Proof-test every penetrator to 150 m (1.5×).</tspan></text>
+</svg>

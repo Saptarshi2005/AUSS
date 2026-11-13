@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="470" viewBox="0 0 900 470">
+<title>Figure 3.3 — Radial O-ring gland geometry for the 120 mm end-cap: dual 3.53 mm CS glands, extrusion gap and lead-in chamfer</title>
+<rect x="0" y="0" width="900" height="470" fill="#ffffff"/>
+<defs><marker id="m_arrow_1f3a5f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3a5f"/></marker></defs>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="450.0" y="24.0" font-weight="bold">RADIAL (PISTON) SEAL — SECTION THROUGH TUBE WALL AND END-CAP PLUG (not to scale)</tspan></text>
+<rect x="60.0" y="80.0" width="780.0" height="50.0" rx="0" fill="#cfd8dc" stroke="#1b1f24" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1b1f24"><tspan x="450.0" y="110.0" font-weight="bold">pressure-hull tube wall · bore ID 120.00 mm</tspan></text>
+<path d="M60,130 L60,130 L90,130" fill="none" stroke="#1b1f24" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M60,130 L80,150" fill="none" stroke="#b42318" stroke-width="1.6" stroke-linejoin="round" />
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#b42318"><tspan x="70.0" y="175.0" font-weight="normal">15–20° × ~3 mm</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#b42318"><tspan x="70.0" y="189.0" font-weight="normal">lead-in chamfer</tspan></text>
+<rect x="130.0" y="136.0" width="710.0" height="160.0" rx="0" fill="#eceff1" stroke="#1b1f24" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1b1f24"><tspan x="480.0" y="280.0" font-weight="bold">end-cap plug · OD 119.90 mm  →  diametral clearance 0.10 mm (extrusion gap)</tspan></text>
+<rect x="300.0" y="136.0" width="95.0" height="57.0" rx="0" fill="#ffffff" stroke="#1b1f24" stroke-width="1.4"/>
+<ellipse cx="347.0" cy="160.0" rx="40" ry="26" fill="#ef6c00" stroke="#1b1f24" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#ffffff"><tspan x="347.0" y="165.0" font-weight="bold">NBR 70</tspan></text>
+<rect x="560.0" y="136.0" width="95.0" height="57.0" rx="0" fill="#ffffff" stroke="#1b1f24" stroke-width="1.4"/>
+<ellipse cx="607.0" cy="160.0" rx="40" ry="26" fill="#ef6c00" stroke="#1b1f24" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#ffffff"><tspan x="607.0" y="165.0" font-weight="bold">NBR 70</tspan></text>
+<polyline points="300.0,214.0 395.0,214.0" fill="none" stroke="#1f3a5f" stroke-width="1" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)" marker-start="url(#m_arrow_1f3a5f)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1f3a5f"><tspan x="347.5" y="209.0" font-weight="normal">width 4.75 mm</tspan></text>
+<polyline points="410.0,136.0 410.0,193.0" fill="none" stroke="#1f3a5f" stroke-width="1" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)" marker-start="url(#m_arrow_1f3a5f)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1f3a5f"><tspan x="416.0" y="168.5" font-weight="normal">depth 2.83 mm</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#6b7280"><tspan x="660.0" y="225.0" font-weight="normal">groove root Ø 114.24 mm</tspan></text>
+<polyline points="130.0,133.0 300.0,133.0" fill="none" stroke="#b42318" stroke-width="1" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#b42318"><tspan x="215.0" y="76.0" font-weight="normal">0.05 mm radial gap</tspan></text>
+<rect x="60.0" y="320.0" width="780.0" height="93.9" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="68.0" y="335.5" font-weight="normal">Cross-section CS = 3.53 mm, Buna-N/Nitrile 70 Shore A (or Viton)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="68.0" y="349.1" font-weight="normal">Squeeze target 20 %: 3.53 × 0.20 = 0.70 mm; gland depth = 3.53 − 0.70 = 2.83 mm  (Eq. 3.5–3.6)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="68.0" y="362.8" font-weight="normal">As-machined check (BOM audit): radial gap 2.88 mm → squeeze 18.4 % (15–25 % OK); gland fill ≈ 72 %</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="68.0" y="376.4" font-weight="normal">Fillets: 0.5 mm at groove bottom corners, 0.2 mm break-edge at top corners</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="68.0" y="390.1" font-weight="normal">Pressure drives the O-ring to the low-pressure side wall; excessive clearance → extrusion failure</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="68.0" y="403.7" font-weight="normal">O-ring ID: select standard size giving 2–5 % stretch on the 114.24 mm root (≈108.8–112.0 mm) — VERIFY</tspan></text>
+</svg>

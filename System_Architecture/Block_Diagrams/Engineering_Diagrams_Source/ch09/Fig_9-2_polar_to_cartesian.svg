@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="380" viewBox="0 0 900 380">
+<title>Figure 9.2 — Acoustic image to point-cloud geometry: range r and azimuth θ in the FLS fan, Cartesian conversion and the missing elevation angle</title>
+<rect x="0" y="0" width="900" height="380" fill="#ffffff"/>
+<defs></defs>
+<path d="M120,320 L663.7846722219899,66.42904295558034 A600,600 0 0 1 663.7846722219899,573.5709570444196 Z" fill="#e3f2fd" stroke="#1565c0" stroke-width="1" stroke-linejoin="round" />
+<clipPath id="cp"><rect x="0" y="0" width="900" height="345"/></clipPath>
+<rect x="90.0" y="305.0" width="30.0" height="30.0" rx="0" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="105.0" y="354.0" font-weight="normal">sonar_link</tspan></text>
+<polyline points="120.0,320.0 491.7,241.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<circle cx="491.7" cy="241.0" r="5" fill="#b42318" stroke="#b42318" stroke-width="0.5"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="305.8" y="272.5" font-weight="bold">r = c·t / 2</tspan></text>
+<polyline points="120.0,320.0 540.0,320.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="4,3" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M240,320 A120,120 0 0 0 237.37771208805668,295.0505971018689" fill="none" stroke="#1b1f24" stroke-width="1.2" stroke-linejoin="round" />
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#1b1f24"><tspan x="250.0" y="312.0" font-weight="bold">θ</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#b42318"><tspan x="501.7" y="233.0" font-weight="normal">bright CFAR return (r, θ)</tspan></text>
+<rect x="560.0" y="40.0" width="310.0" height="112.1" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#1b1f24"><tspan x="568.0" y="56.0" font-weight="normal">X = r · cos θ   (Eq. 9.2)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#1b1f24"><tspan x="568.0" y="70.3" font-weight="normal">Y = r · sin θ   (Eq. 9.3)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#1b1f24"><tspan x="568.0" y="84.6" font-weight="normal">Z := EKF absolute depth (assigned)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#1b1f24"><tspan x="568.0" y="98.9" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#1b1f24"><tspan x="568.0" y="113.2" font-weight="normal">Elevation φ is not measured by a 2D FLS:</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#1b1f24"><tspan x="568.0" y="127.5" font-weight="normal">obstacle may be anywhere in the vertical</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#1b1f24"><tspan x="568.0" y="141.8" font-weight="normal">beam — projection assumption, not data.</tspan></text>
+</svg>

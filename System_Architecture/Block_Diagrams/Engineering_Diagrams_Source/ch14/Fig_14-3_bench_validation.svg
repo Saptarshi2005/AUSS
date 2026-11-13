@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="560" viewBox="0 0 900 560">
+<title>Figure 14.3 — Bench and hardware-in-the-loop validation arrangements documented in the source handbooks (propellers removed for every powered bench test)</title>
+<rect x="0" y="0" width="900" height="560" fill="#ffffff"/>
+<defs></defs>
+<rect x="20.0" y="20.0" width="420.0" height="240.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="230.0" y="36.5" font-weight="bold">A · Autopilot bench (ArduSub HB T1–T5)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="34.0" y="72.0" font-weight="normal">▪ Topside PC (QGC 5.x) ─USB─ Pixhawk 6C (USB power only)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="34.0" y="108.0" font-weight="normal">▪ Sensors connected one at a time: Bar30 → PMW3901 → Ping2</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="34.0" y="144.0" font-weight="normal">▪ +5 V checked at pin 1 of I2C / TELEM2 / TELEM3</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="34.0" y="180.0" font-weight="normal">▪ Motors tab: one ESC at a time, props removed / in water</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="34.0" y="216.0" font-weight="normal">▪ Tether path: Pi 4 BlueOS ─ Fathom-X pair ─ topside PC</tspan></text>
+<rect x="460.0" y="20.0" width="420.0" height="240.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="670.0" y="36.5" font-weight="bold">B · SATCOM bench (SATCOM HB tests 1–6)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="474.0" y="72.0" font-weight="normal">▪ Teensy 4.1 + RockBLOCK on bench supply; antenna outdoors</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="474.0" y="108.0" font-weight="normal">▪ AT → OK; AT&amp;K0 → OK at 19 200 Bd</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="474.0" y="144.0" font-weight="normal">▪ Full SBD session: +SBDIX MO 0–2; webhook received</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="474.0" y="180.0" font-weight="normal">▪ Backend: form + JSON posts, curl simulator, dashboard</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="474.0" y="216.0" font-weight="normal">▪ Driver stages with actuators on bench supply (pins 4/5)</tspan></text>
+<rect x="20.0" y="280.0" width="420.0" height="240.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="230.0" y="296.5" font-weight="bold">C · ROS 2 / MAVROS bench (BNO HB Ch. 10)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="34.0" y="332.0" font-weight="normal">▪ Jetson: bno08x_driver → /imu/data; EKF loads</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="34.0" y="368.0" font-weight="normal">▪ Bridge node with ros2 topic pub -r 10 /cmd_vel</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="34.0" y="404.0" font-weight="normal">▪ MAVLink-side sign check (SET_POSITION_TARGET_LOCAL_NED)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="34.0" y="440.0" font-weight="normal">▪ GUIDED entry check (NAV-EVR-20)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="34.0" y="476.0" font-weight="normal">▪ Kill the bridge; record time to motor stop</tspan></text>
+<rect x="460.0" y="280.0" width="420.0" height="240.0" rx="4" fill="#f5f5f5" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="670.0" y="296.5" font-weight="bold">D · Desk checks already reported (not hardware)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="474.0" y="332.0" font-weight="normal">▪ 8-byte layout static_asserts (arm-none-eabi-g++ 13.2)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="474.0" y="368.0" font-weight="normal">▪ Recommended FSM vs scripted modem model on a PC</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="474.0" y="404.0" font-weight="normal">▪ FastAPI TestClient: source servers fail (EVR-17/18)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="474.0" y="440.0" font-weight="normal">▪ Bridge nodes vs mocked MAVROS / ArduSub dispatch</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="474.0" y="476.0" font-weight="normal">▪ These are logic checks — no test evidence on AUSS</tspan></text>
+</svg>

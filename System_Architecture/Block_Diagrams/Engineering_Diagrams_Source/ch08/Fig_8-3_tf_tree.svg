@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="380" viewBox="0 0 900 380">
+<title>Figure 8.3 — ROS 2 TF transformation tree (REP-105): documented transforms solid; map → odom has no documented publisher</title>
+<rect x="0" y="0" width="900" height="380" fill="#ffffff"/>
+<defs><marker id="m_arrow_b42318" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b42318"/></marker><marker id="m_arrow_1f3a5f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3a5f"/></marker></defs>
+<rect x="365.0" y="30.0" width="170.0" height="40.0" rx="4" fill="#f5f5f5" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="450.0" y="53.0" font-weight="bold">map</tspan></text>
+<rect x="365.0" y="120.0" width="170.0" height="40.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="450.0" y="143.0" font-weight="bold">odom</tspan></text>
+<rect x="365.0" y="210.0" width="170.0" height="40.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="450.0" y="233.0" font-weight="bold">base_link</tspan></text>
+<rect x="115.0" y="300.0" width="170.0" height="40.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="200.0" y="323.0" font-weight="bold">imu_link</tspan></text>
+<rect x="365.0" y="300.0" width="170.0" height="40.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="450.0" y="323.0" font-weight="bold">optical_flow_link</tspan></text>
+<rect x="615.0" y="300.0" width="170.0" height="40.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="700.0" y="323.0" font-weight="bold">sonar_link</tspan></text>
+<polyline points="450.0,70.0 450.0,120.0" fill="none" stroke="#b42318" stroke-width="1.6" stroke-dasharray="6,4" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_b42318)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#b42318"><tspan x="460.0" y="100.0" font-weight="normal">NO documented publisher (NAV-EVR-02)</tspan></text>
+<polyline points="450.0,160.0 450.0,210.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="460.0" y="190.0" font-weight="normal">ekf_node (publish_tf: true), dynamic</tspan></text>
+<polyline points="450.0,250.0 450.0,275.0 200.0,275.0 200.0,300.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="1" text-anchor="start" fill="#1b1f24"><tspan x="200.0" y="292.0" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#6b7280"><tspan x="200.0" y="358.0" font-weight="normal">static 0 0 0 0 0 0</tspan></text>
+<polyline points="450.0,250.0 450.0,275.0 450.0,275.0 450.0,300.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="1" text-anchor="start" fill="#1b1f24"><tspan x="450.0" y="292.0" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#6b7280"><tspan x="450.0" y="358.0" font-weight="normal">static z = −0.1 m</tspan></text>
+<polyline points="450.0,250.0 450.0,275.0 700.0,275.0 700.0,300.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="1" text-anchor="start" fill="#1b1f24"><tspan x="700.0" y="292.0" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#6b7280"><tspan x="700.0" y="358.0" font-weight="normal">static 0.4 0 0.15 (master)</tspan></text>
+<rect x="30.0" y="20.0" width="270.0" height="64.0" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="35.0" font-weight="normal">Legacy positional</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="48.0" font-weight="normal">  static_transform_publisher</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="61.0" font-weight="normal">args = x y z YAW PITCH ROLL (NAV-EVR-05);</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="74.0" font-weight="normal">use --roll/--pitch/--yaw flags.</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#b42318"><tspan x="700.0" y="250.0" font-weight="normal">note: master sonar z = 0.15 &#x27;down&#x27; given as +0.15</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#b42318"><tspan x="700.0" y="264.0" font-weight="normal">(REP-103 z up → check sign, VERIFY)</tspan></text>
+</svg>

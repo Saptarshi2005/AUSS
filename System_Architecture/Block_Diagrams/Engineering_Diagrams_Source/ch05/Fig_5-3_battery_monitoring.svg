@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="500" viewBox="0 0 900 500">
+<title>Figure 5.3 — Battery management and battery-monitoring arrangement: PM02 V3 analog sensing to the Pixhawk and BMS / INA228 state-of-charge path to the Teensy</title>
+<rect x="0" y="0" width="900" height="500" fill="#ffffff"/>
+<defs><marker id="m_arrow_8b0000" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b0000"/></marker><marker id="m_arrow_455a64" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#455a64"/></marker><marker id="m_arrow_2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker><marker id="m_arrow_6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="40.0" y="60.0" width="150.0" height="90.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="115.0" y="88.8" font-weight="bold">BT1 4S pack</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.817671809256662" text-anchor="middle" fill="#1b1f24"><tspan x="115.0" y="104.0" font-weight="normal">4S10P Li-ion (BOM rec.)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="115.0" y="116.8" font-weight="normal">or 4S LiPo (ArduSub)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="115.0" y="129.7" font-weight="normal">TBD — MH-EVR-07</tspan></text>
+<rect x="240.0" y="60.0" width="150.0" height="90.0" rx="4" fill="#f5f5f5" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="315.0" y="88.8" font-weight="bold">4S protection BMS</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="315.0" y="104.0" font-weight="normal">≥ 60 A cont. (BOM)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.817671809256662" text-anchor="middle" fill="#1b1f24"><tspan x="315.0" y="116.8" font-weight="normal">OVP 4.25 V · UVP ~2.8 V</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="315.0" y="129.7" font-weight="normal">model TBD</tspan></text>
+<rect x="440.0" y="60.0" width="150.0" height="90.0" rx="4" fill="#f5f5f5" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="515.0" y="95.2" font-weight="bold">Shunt 0.5 mΩ</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.817671809256662" text-anchor="middle" fill="#1b1f24"><tspan x="515.0" y="110.4" font-weight="normal">4-terminal, 75 mV/150 A</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="515.0" y="123.2" font-weight="normal">(BOM item 53)</tspan></text>
+<rect x="640.0" y="60.0" width="220.0" height="90.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="750.0" y="101.6" font-weight="bold">SW1 → F1 → PM02 V3 → PDB</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="750.0" y="116.8" font-weight="normal">main current path (Fig. 5.1)</tspan></text>
+<polyline points="190.0,105.0 240.0,105.0" fill="none" stroke="#8b0000" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_8b0000)"/>
+<polyline points="390.0,105.0 440.0,105.0" fill="none" stroke="#8b0000" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_8b0000)"/>
+<polyline points="590.0,105.0 640.0,105.0" fill="none" stroke="#8b0000" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_8b0000)"/>
+<rect x="440.0" y="220.0" width="150.0" height="80.0" rx="4" fill="#f5f5f5" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="515.0" y="250.2" font-weight="bold">INA228 (I²C)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="515.0" y="265.4" font-weight="normal">20-bit, coulomb count</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="515.0" y="278.2" font-weight="normal">Teensy bus &amp; addr TBD</tspan></text>
+<polyline points="470.0,150.0 470.0,220.0" fill="none" stroke="#455a64" stroke-width="1.3" stroke-dasharray="4,3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_455a64)"/>
+<rect x="427.0" y="179.1" width="86.0" height="16.0" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1b1f24"><tspan x="470.0" y="190.0" font-weight="normal">Kelvin sense</tspan></text>
+<polyline points="560.0,150.0 560.0,220.0" fill="none" stroke="#455a64" stroke-width="1.3" stroke-dasharray="4,3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_455a64)"/>
+<rect x="640.0" y="220.0" width="220.0" height="80.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="750.0" y="250.2" font-weight="bold">PM02 V3 → POWER1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="750.0" y="265.4" font-weight="normal">pins 3 CUR / 4 VOLT (analog)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="750.0" y="278.2" font-weight="normal">→ ArduSub BATT monitor</tspan></text>
+<rect x="640.0" y="350.0" width="220.0" height="80.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="750.0" y="380.2" font-weight="bold">Pixhawk 6C / ArduSub</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="750.0" y="395.4" font-weight="normal">battery V/I → MAVLink</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="750.0" y="408.2" font-weight="normal">→ QGC / dashboard</tspan></text>
+<polyline points="750.0,300.0 750.0,350.0" fill="none" stroke="#455a64" stroke-width="1.3" stroke-dasharray="4,3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_455a64)"/>
+<rect x="330.0" y="350.0" width="260.0" height="80.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="460.0" y="380.2" font-weight="bold">Teensy 4.1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="460.0" y="395.4" font-weight="normal">SOC% for 20 % latching trigger</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="460.0" y="408.2" font-weight="normal">(master §4.7, SAT FSM)</tspan></text>
+<polyline points="515.0,300.0 515.0,350.0" fill="none" stroke="#2e7d32" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_2e7d32)"/>
+<rect x="557.0" y="319.1" width="99.4" height="16.0" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="560.0" y="330.0" font-weight="normal">I²C (pins TBD)</tspan></text>
+<polyline points="315.0,150.0 315.0,390.0 330.0,390.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_6b7280)"/>
+<rect x="57.0" y="229.1" width="166.1" height="30.1" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="60.0" y="240.0" font-weight="normal">master: custom BMS → SOC</tspan><tspan x="60.0" y="254.0" font-weight="normal">over I²C — interface TBD</tspan></text>
+<rect x="40.0" y="450.0" width="820.0" height="39.3" rx="3" fill="#ffffff" stroke="#b42318" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="48.0" y="465.5" font-weight="normal">Two independent monitors exist: ArduSub (PM02, analog) and Teensy (BMS/INA228, I²C). Their agreement, SOC algorithm and the</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="48.0" y="479.1" font-weight="normal">source used for the 20 % trigger are not specified — MH-EVR-08. Calibrate PM02 per §5.4 before setting MOT_BAT_CURR_MAX.</tspan></text>
+</svg>

@@ -1,0 +1,36 @@
+\documentclass[tikz,border=2pt]{standalone}
+\input{auss_style.tex}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[pwr, minimum width=1.7cm, minimum height=1.0cm] (bt) at (0,0) {\textbf{BT1: 4S pack}\\14.8 V nom.\\16.8 V full\\(chem.\ TBD)};
+\node[pwr, minimum width=1.0cm] (sw) at (1.75,0) {SW1};
+\node[pwr, minimum width=1.0cm] (f1) at (2.95,0) {F1\\(sized per\\Sec.\ IV-E)};
+\node[pwr, minimum width=1.5cm] (pm) at (4.55,0) {PM02 V3\\60 A cont.\\120 A $<$60 s};
+\node[pwr, minimum width=1.25cm, minimum height=1.0cm] (pdb) at (6.25,0) {PDB\\star ground\\(PGND)};
+\draw[pline] (bt) -- (sw); \draw[pline] (sw) -- (f1); \draw[pline] (f1) -- (pm); \draw[pline] (pm) -- (pdb);
+% ESCs
+\node[blk, minimum width=2.1cm] (esc) at (6.75,1.6) {6$\times$ Basic ESC $\rightarrow$ 6$\times$ T200\\24 A each, 16 V full thr.};
+\draw[pline] (pdb.north) -- (pdb.north|-esc.south);
+\node[proc, minimum width=1.5cm] (px) at (3.5,1.6) {Pixhawk 6C\\POWER1};
+\draw[doc] (pm.north) -- ++(0,0.35) -| node[lab,pos=0.25,above]{5.2 V, V/I sense} (px.south);
+\draw[doc] (px) -- node[lab,above]{PWM} (esc);
+% AUX branches documented
+\node[pwr, minimum width=1.5cm] (u2) at (8.1,0.75) {U2 buck\\5 V, $\ge$3 A};
+\node[proc, minimum width=1.2cm] (pi) at (9.6,0.75) {Pi 4\\BlueOS};
+\node[pwr, minimum width=1.5cm] (f2) at (8.1,-0.35) {F2 1 A};
+\node[proc, minimum width=1.2cm] (fx) at (9.6,-0.35) {Fathom-X\\7--28 V};
+\draw[pline] (pdb.east) -- ++(0.25,0) |- (u2.west); \draw[pline] (pdb.east) -- ++(0.25,0) |- (f2.west);
+\draw[doc] (u2) -- (pi); \draw[doc] (f2) -- (fx);
+% TBD branches
+\node[tbd, minimum width=1.9cm] (jb) at (8.95,-1.9) {Jetson branch\\9--20 V (MH-EVR-23)};
+\node[tbd, minimum width=2.1cm] (lr) at (6.2,-1.9) {5 V logic rail (TBD)\\Teensy + RockBLOCK\\$\ge$450 mA, 470 $\mu$F + bead};
+\node[tbd, minimum width=1.9cm] (va) at (3.45,-1.9) {F3 $\rightarrow$ $V_{ACT}$\\MOSFET Q1/Q2\\pump MP1, valve L1};
+\node[tbd, minimum width=1.75cm] (bms) at (0.9,-1.9) {BMS / INA228\\SOC $\rightarrow$ Teensy\\(MH-EVR-08)};
+\draw[und] (pdb.south) -- ++(0,-0.45) -| (jb.north);
+\draw[und] (pdb.south) -- ++(0,-0.45) -| (lr.north);
+\draw[und] (pdb.south) -- ++(0,-0.45) -| (va.north);
+\draw[und] (bt.south) -- (bt.south|-bms.north);
+\node[font=\tiny, align=left, anchor=north west] at (-0.85,-2.65) {Solid: documented by the ArduSub handbook [S2]. Dashed: branch required by the architecture, feed point / rating TBD (MH-EVR-12).\\
+Thruster theoretical maximum 6$\times$24 A = 144 A $>$ PM02 rating; propulsion current is capped in firmware by MOT\_BAT\_CURR\_MAX (e.g.\ 55 A).};
+\end{tikzpicture}
+\end{document}

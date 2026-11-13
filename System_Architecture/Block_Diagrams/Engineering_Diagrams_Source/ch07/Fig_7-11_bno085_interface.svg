@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="410" viewBox="0 0 900 410">
+<title>Figure 7.11 — BNO085 integration interface to the Jetson Orin Nano (electrical bus, pins, address and supply NOT specified in source — no pin-level schematic drawn)</title>
+<rect x="0" y="0" width="900" height="410" fill="#ffffff"/>
+<defs></defs>
+<rect x="60.0" y="90.0" width="220.0" height="150.0" rx="4" fill="#f5f5f5" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1f3a5f"><tspan x="170.0" y="141.3" font-weight="bold">BNO085 AHRS</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="170.0" y="157.1" font-weight="normal">on-chip sensor fusion</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="170.0" y="170.6" font-weight="normal">quaternion · gyro · accel</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="170.0" y="184.0" font-weight="normal">I²C or SPI (source)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="170.0" y="197.4" font-weight="normal">mounting frame: imu_link</tspan></text>
+<rect x="620.0" y="90.0" width="220.0" height="150.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1f3a5f"><tspan x="730.0" y="141.3" font-weight="bold">Jetson Orin Nano</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="730.0" y="157.1" font-weight="normal">40-pin header / carrier</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="730.0" y="170.6" font-weight="normal">I²C or SPI controller</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="730.0" y="184.0" font-weight="normal">bno08x_driver (ROS 2)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="730.0" y="197.4" font-weight="normal">→ /imu/data</tspan></text>
+<polyline points="280.0,110.0 620.0,110.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="407.9" y="95.0" width="84.1" height="13.8" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#b42318"><tspan x="450.0" y="104.0" font-weight="normal">SUPPLY  — TBD</tspan></text>
+<polyline points="280.0,136.0 620.0,136.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="416.5" y="121.0" width="67.0" height="13.8" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#b42318"><tspan x="450.0" y="130.0" font-weight="normal">GND  — TBD</tspan></text>
+<polyline points="280.0,162.0 620.0,162.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="299.6" y="147.0" width="300.7" height="13.8" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#b42318"><tspan x="450.0" y="156.0" font-weight="normal">TBD — ELECTRICAL CONNECTION NOT SPECIFIED IN SOURCE</tspan></text>
+<polyline points="280.0,188.0 620.0,188.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="399.4" y="173.0" width="101.2" height="13.8" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#b42318"><tspan x="450.0" y="182.0" font-weight="normal">INT / RST  — TBD</tspan></text>
+<polyline points="280.0,214.0 620.0,214.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="376.6" y="199.0" width="146.8" height="13.8" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#b42318"><tspan x="450.0" y="208.0" font-weight="normal">ADDRESS / PULL-UPS — TBD</tspan></text>
+<rect x="60.0" y="270.0" width="780.0" height="93.9" rx="3" fill="#ffffff" stroke="#b42318" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="68.0" y="285.5" font-weight="normal">Source (BNO085 handbook §1.6 / App. C): only &#x27;I2C/SPI&#x27; is stated. Bus, pin mapping to the Jetson header, supply voltage,</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="68.0" y="299.1" font-weight="normal">  I²C address,</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="68.0" y="312.8" font-weight="normal">interrupt/reset pins and pull-ups must be specified from the selected breakout and carrier documentation before wiring</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="68.0" y="326.4" font-weight="normal">  (MH-EVR-27).</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="68.0" y="340.1" font-weight="normal">Driver note (NAV-EVR-03): bno08x_driver 0.1.0 lists Humble; I²C implemented, SPI/UART not confirmed → prefer I²C unless</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="68.0" y="353.7" font-weight="normal">  verified.</tspan></text>
+</svg>

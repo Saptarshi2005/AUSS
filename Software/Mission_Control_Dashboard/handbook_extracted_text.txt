@@ -1,0 +1,2194 @@
+MASTER ENGINEERING REFERENCE HANDBOOK
+
+Autonomous Underwater Surveillance Submarine (AUSS)
+
+Table of Contents
+
+Chapter 1 – Applied Physics & Hydrodynamics
+
+1.1 Archimedes’ Principle & Stability
+
+1.2 Fluid Drag & Propulsion
+
+1.3 Sonar Physics
+
+Chapter 2 – Mechanical Design & Pressure Hulls
+
+2.1 Pressure Hull Sizing & Mathematics
+
+2.2 Radial Sealing & O-Ring Gland Design
+
+2.3 Securing the End-Caps
+
+2.4 Variable Ballast System (Smart Buoyancy)
+
+2.5 Waterproof Electrical Connectors (Penetrators)
+
+2.6 Radome Design for RF-Transparent Housings
+
+Chapter 3 – Hardware Architecture & Electronics Matrix
+
+3.1 Subsystem Component Matrix
+
+3.2 Custom 4-Layer PCB Stack-up
+
+3.3 High-Current Routing & IPC-2221 Standards
+
+3.4 Domain Isolation & Star Grounding
+
+3.5 Power Conditioning & Active Transient Protection
+
+3.6 Signal Integrity & Conformal Coating
+
+3.7 PCB Routing Execution Strategy
+
+Chapter 4 – Embedded Systems & Flight Control
+
+4.1 Master/Slave Dual-Processor Architecture
+
+4.2 micro-ROS Client-Agent Integration
+
+4.3 Vehicle Kinematics & Mixing Matrix
+
+4.4 Discrete-Time PID Control Theory
+
+4.5 Sensor Ingestion (IMU & DVL)
+
+4.6 Underwater PID Tuning Methodology
+
+4.7 Low-Battery Failsafe State Machine
+
+Chapter 5 – Navigation & Sensor Fusion
+
+5.1 Extended Kalman Filter (EKF) Mathematics
+
+5.2 ROS2 robot_localization Configuration
+
+5.3 Surface GNSS Fix & EKF Drift Correction
+
+Chapter 6 – SLAM & Artificial Intelligence Pipeline
+
+6.1 Sonar Array Configuration
+
+6.2 Transforming Acoustic Images to Point Clouds
+
+6.3 Building the Voxel Map with OctoMap
+
+6.4 C++ TensorRT Inference Pipeline
+
+6.5 Threat Classification (YOLOv8)
+
+Chapter 7 – Communication & Power
+
+7.1 Bi-Modal Communication Systems
+
+7.2 Acoustic Modem Data Framing & Bit-Packing
+
+7.3 Autonomous Docking & Wireless Power Transfer (WPT)
+
+7.4 SATCOM Uplink & Surfacing Mast (Topology B)
+
+Chapter 8 – Testing, Simulation & Roadmap
+
+8.1 Gazebo SITL (Software-In-The-Loop) Simulation
+
+8.2 The AUSS Engineering Development Roadmap
+
+8.3 Literature Review & Patent Strategy
+
+8.4 SATCOM & Failsafe Validation Protocol
+
+Chapter 9 – Command, Control & Cloud Backend
+
+9.1 Command & Control Architecture
+
+9.2 The Ground Path & Ingestion Endpoint
+
+9.3 Message Schema & the Acknowledgement Contract
+
+9.4 Telemetry Ingestion & Persistence
+
+9.5 Operator Console & Mission Replay
+
+9.6 Security & Key Management
+
+Appendix A: Bill of Materials
+
+Appendix B: Engineering Standards
+
+Appendix C: Extended Kalman Filter (EKF) Complete Matrices
+
+List of Figures
+
+Figure 1.1 – Free Body Diagram of the AUSS indicating Center of Buoyancy (CB) and Center of Gravity (CG)
+
+Figure 1.2 – CFD Analysis highlighting the AUSS fairing streamline and Drag Coefficient (C_D)
+
+Figure 2.1 – Mass Properties and Dummy Water Body in SolidWorks
+
+Figure 2.2 – O-Ring Extrusion Mechanics and Gland Geometry
+
+Figure 2.3 – Flange and Tie-Rod Structural Assembly
+
+Figure 2.4 – Hydraulic Bladder System Diagram for the Variable Ballast System
+
+Figure 2.5 – Cross-Section of a Potted Cable Penetrator
+
+Figure 2.6 – Cross-Section of the SATCOM Radome and Potted Feedline Penetrator
+
+Figure 3.1 – Logical Diagram of Star Grounding and Domain Isolation
+
+Figure 3.2 – Power Conditioning and Active Transient Protection Flowchart
+
+Figure 4.1 – VectorNav VN-100 IMU Hardware
+
+Figure 4.2 – Water Linked DVL A50 Sensor
+
+Figure 4.3 – Low-Battery Failsafe State Machine (Placeholder)
+
+Figure 5.1 – DVL Acoustic Beam Projection and Sensor Fusion
+
+Figure 5.2 – Position Covariance Collapse on Surface GNSS Fix (Placeholder)
+
+Figure 6.1 – OctoMap 3D Voxel Grid Visualization in RViz
+
+Figure 7.1 – LCC-LCC Resonant Compensation Network Circuit Topology for Underwater WPT
+
+Figure 7.2 – Topology B Surfacing Mast in the Surfaced Attitude (Placeholder)
+
+Figure 7.3 – SATCOM Message Sequence from Failsafe Trigger to Dive Release (Placeholder)
+
+Figure 8.1 – Gazebo SITL Simulation Environment featuring the AUSS URDF Model
+
+Figure 9.1 – End-to-End Command and Control Data Path (Placeholder)
+
+Figure 9.2 – Acknowledgement Contract Sequence (Placeholder)
+
+List of Tables
+
+Table 1.1 – Standard Acoustic Target Strengths (TS) for Submerged Objects and Threats (Placeholder)
+
+Table 3.1 – AUSS Subsystem Component Matrix
+
+Table 3.2 – 4-Layer FR4 PCB Stack-Up Architecture
+
+Table 4.1 – Low-Battery Failsafe State Transitions
+
+Table 7.1 – SATCOM Uplink Budget & Message Constraints
+
+Table 8.1 – Staged Validation of the Low-Battery Failsafe
+
+Table 9.1 – Mobile-Originated Low-Battery Alert Schema
+
+Table A.1 – Consolidated Bill of Materials (BOM)
+
+Abbreviations
+
+ACK: Acknowledgement (application-level, per §9.3)
+
+AUSS: Autonomous Underwater Surveillance Submarine
+
+BLDC: Brushless DC Motor
+
+BMS: Battery Management System
+
+C2: Command and Control
+
+CFAR: Constant False Alarm Rate
+
+DVL: Doppler Velocity Log
+
+EKF: Extended Kalman Filter
+
+ESC: Electronic Speed Controller
+
+FLS: Forward-Looking Sonar
+
+GNSS: Global Navigation Satellite System
+
+GRP: Glass-Reinforced Plastic (E-glass/epoxy laminate)
+
+HDOP: Horizontal Dilution of Precision
+
+HMAC: Hash-Based Message Authentication Code
+
+IMU: Inertial Measurement Unit
+
+MO: Mobile-Originated (vehicle to ground)
+
+MT: Mobile-Terminated (ground to vehicle)
+
+PID: Proportional-Integral-Derivative
+
+SATCOM: Satellite Communications
+
+SBD: Short Burst Data
+
+SLAM: Simultaneous Localization and Mapping
+
+SOC: State of Charge
+
+TLS: Transport Layer Security
+
+USO: Unidentified Submerged Object
+
+VBE: Variable Buoyancy Engine
+
+WPT: Wireless Power Transfer
+
+Chapter 1 – Applied Physics & Hydrodynamics
+
+1.1 Archimedes' Principle & Stability
+
+1.2 Fluid Drag & Propulsion
+
+1.3 Sonar Physics
+
+Chapter 2 – Mechanical Design & Pressure Hulls
+
+2.1 Pressure Hull Sizing & Mathematics
+
+2.2 Radial Sealing & O-Ring Gland Design
+
+2.3 Securing the End-Caps
+
+2.4 Variable Ballast System (Smart Buoyancy)
+
+2.5 Waterproof Electrical Connectors (Penetrators)
+
+Chapter 3 – Hardware Architecture & Electronics Matrix
+
+3.1 Subsystem Component Matrix
+
+3.2 Custom 4-Layer PCB Stack-up
+
+3.3 High-Current Routing & IPC-2221 Standards
+
+3.4 Domain Isolation & Star Grounding
+
+3.5 Power Conditioning & Transient Protection
+
+3.6 Signal Integrity & Conformal Coating
+
+Chapter 4 – Embedded Systems & Flight Control
+
+4.1 Master/Slave Dual-Processor Architecture
+
+4.2 micro-ROS Client-Agent Integration
+
+4.3 Vehicle Kinematics & Mixing Matrix
+
+4.4 Discrete-Time PID Control Theory
+
+4.5 Sensor Ingestion (IMU & DVL)
+
+4.6 Underwater PID Tuning Methodology
+
+Chapter 5 – Navigation & Sensor Fusion
+
+5.1 Extended Kalman Filter (EKF) Mathematics
+
+5.2 ROS2 robot_localization Configuration
+
+Chapter 6 – SLAM & Artificial Intelligence Pipeline
+
+6.1 Sonar Array Configuration
+
+6.2 Transforming Acoustic Images to Point Clouds
+
+6.3 Building the Voxel Map with OctoMap
+
+6.4 C++ TensorRT Inference Pipeline
+
+6.5 Threat Classification (YOLOv8)
+
+Chapter 7 – Communication & Power
+
+7.1 Bi-Modal Communication Systems
+
+7.2 Acoustic Modem Data Framing & Bit-Packing
+
+7.3 Autonomous Docking & Wireless Power Transfer (WPT)
+
+Chapter 8 – Testing, Simulation & Roadmap
+
+8.1 Gazebo SITL (Software-In-The-Loop) Simulation
+
+8.2 The AUSS Engineering Development Roadmap
+
+8.3 Literature Review & Patent Strategy
+
+We have compiled this master handbook. It integrates your foundational requirements for multi-sensor AI threat detection and autonomous docking with the physical, mathematical, and electronic realities of deep-water deployment. Welcome to the AUSS Master Engineering Guide. 
+
+Chapter 1 – Applied Physics & Hydrodynamics
+
+Operating underwater means fighting hydrostatic pressure, fluid drag, and acoustic attenuation. 
+
+1.1 Archimedes' Principle & Stability
+
+The AUSS must maintain strictly neutral buoyancy to hover silently during surveillance without wasting thruster power. The buoyant force () must perfectly equal the vehicle's weight (): 
+
+Where  (seawater), and  is the displaced volume. 
+
+Hydrodynamic Stability (Metacentric Height)
+
+For the AUSS to remain upright passively, the Center of Buoyancy () must be structurally higher than the Center of Gravity (). 
+
+Engineering Note: Mount heavy lithium battery packs and brass ballast at the absolute bottom of the frame. Mount syntactic foam (which provides buoyancy without compressing under pressure) at the top of the frame to maximize the metacentric height. 
+
+Effect of the SATCOM Mast on Stability: The surfacing mast and radome assembly specified in §7.4 mount at the highest point of the fairing, placing their mass above the Center of Buoyancy and therefore reducing BG. The assembly is light — a compact transceiver, a patch antenna and a GRP shell — but it acts on the longest available moment arm, so it cannot be ignored during the trim calculation of §2.1.4. Compensate by adding the corresponding ballast mass low in the frame rather than by shortening the mast: mast height is set by the wave-clearance requirement of §7.4 and is not a free variable.
+
+Figure 1.1 — Free Body Diagram of the AUSS indicating Center of Buoyancy (CB) and Center of Gravity (CG)
+
+1.2 Fluid Drag & Propulsion
+
+To maximize the >18-hour endurance target, it is critical to minimize hydrodynamic drag. The fluid drag force () is calculated as: 
+
+Because drag () scales with the square of the velocity (), the AUSS must have a streamlined, torpedo-like outer fairing. This fairing should be constructed from flooded fiberglass or carbon fiber, even if the internal electronics are housed within blunt cylindrical pressure vessels. One component is exempt from this rule: the SATCOM radome of §2.6 must be a dry, sealed, RF-transparent housing and may not be built from carbon fiber. Note also that the surfacing mast of §7.4 is a fixed external structure and therefore contributes parasitic drag on every submerged transit, not only during a surfacing event; include its frontal area in the CFD model of Figure 1.2 rather than treating it as an appendage to be added later. 
+
+Figure 1.2 — CFD Analysis highlighting the AUSS fairing streamline and Drag Coefficient (C_D)
+
+1.3 Sonar Physics
+
+Electromagnetic waves (RF/optical) are rapidly absorbed by water; therefore, the AUSS relies on the propagation of mechanical pressure waves (sound). The Active Sonar Equation determines whether the AUSS can detect a submerged threat (e.g., an enemy diver): 
+
+Where: 
+
+ (Source Level): Acoustic power of the sonar ping. 
+
+ (Transmission Loss): Signal loss due to spherical spreading and chemical absorption by seawater. 
+
+ (Target Strength): How well a diver or mine reflects the ping. 
+
+ (Noise Level): Ambient ocean noise. 
+
+ (Directivity Index): The focus of the sonar beam. 
+
+Why RF Attenuation Dictates the Communications Architecture: The same physics that forces the AUSS onto acoustics for sensing also forces it onto acoustics for communication. Seawater is a conductor, and its skin depth at the L-band frequencies used by satellite constellations is on the order of millimetres — an antenna even a hand-span below the waterline is effectively shielded. No amount of transmit power closes this link from depth. This is the root justification for the bi-modal architecture of §7.1 and for the decision to satisfy the satellite uplink by physically raising the antenna into air (Topology B, §7.4) rather than by attempting to transmit through the water column.
+
+To successfully detect a threat, the Signal-to-Noise Ratio () must exceed the hardware's Detection Threshold (). 
+
+[Insert Table 1.1: Standard Acoustic Target Strengths () for Submerged Objects and Threats]
+
+Chapter 2 – Mechanical Design & Pressure Hulls
+
+The ocean will exploit any mechanical weakness. Tackling the mechanical subsystems simultaneously is how you close the loop on the AUSS's physical architecture; if any of these fail, the submarine either floods, sinks, or blows apart on the deck. 
+
+2.1 Pressure Hull Sizing & Mathematics
+
+At a depth of 50 meters, the external pressure is roughly 500 kPa (~5 Atmospheres) higher than the internal pressure. A cylinder is the mathematically optimal shape for this environment. 
+
+Material Selection: Use Aluminum 6061-T6 or 7075-T6, which possesses an excellent strength-to-weight ratio. You MUST hard-anodize the aluminum to prevent galvanic corrosion in saltwater. 
+
+To design the pressure hull and calculate buoyancy for the AUSS, you cannot rely on guesswork. In marine engineering, if the Center of Gravity (CG) and Center of Buoyancy (CB) are misaligned by even a few millimeters, the dual-thrust vectored propulsion will constantly fight to keep the sub level, draining the battery and failing the 18-hour endurance target. 
+
+2.1.1 Sizing the Hull Dimensions
+
+Before opening SolidWorks, you must calculate the minimum dimensions of the main cylindrical pressure hull required to house the Jetson Nano, Teensy, and power systems. 
+
+Internal Diameter (ID): The Jetson Orin Nano carrier board is 100 mm wide. To allow clearance for a sliding internal rack and wiring, the ID should be a minimum of 120 mm. 
+
+Internal Length (): Based on the footprint of the Jetson, Teensy 4.1, ESCs, and a substantial Lithium-Ion battery pack, assume a starting length of 400 mm. 
+
+Wall Thickness (): You must design against both material yield (hoop stress) and catastrophic buckling. 
+
+The Hoop Stress () acting to crush a thin-walled cylinder is: 
+
+Where  is external pressure,  is the internal radius, and  is wall thickness. 
+
+If the AUSS dives to 100 meters, external pressure () is roughly 1 MPa. Using Aluminum 6061-T6 (Yield Strength ) with a strict defense-grade Safety Factor of 3, the allowable stress is 92 MPa. 
+
+Crucial Engineering Correction: While 0.65 mm survives hoop stress, it will instantly buckle under external pressure. External pressure vessels fail by instability (buckling) long before they yield. For a 120 mm ID aluminum tube at 100 meters, industry standard dictates a minimum wall thickness of 5 mm to prevent buckling and provide enough material depth to machine the O-ring grooves. 
+
+Outer Diameter (OD): . 
+
+2.1.2 The Physics of Displacement & Buoyancy
+
+For neutral buoyancy, the total mass of the submarine () must exactly equal the mass of the water it displaces. 
+
+First, calculate the volume of the main cylindrical hull: 
+
+Next, calculate the Buoyant Force () according to Archimedes' principle: 
+
+Assuming seawater density () is : 
+
+This equates to 5.44 kg of displaced water. Therefore, the bare hull provides 5.44 kg of flotation. If the internal electronics and the aluminum hull itself weigh less than 5.44 kg, the sub will float; if they weigh more, it will sink. 
+
+2.1.3 The SolidWorks Workflow
+
+The AUSS is not just a cylinder; it has external thrusters, fairings, sonar arrays, and camera domes. Calculating the exact displaced volume of these complex organic shapes by hand is impossible, so you must use the "Dummy Water Body" technique in SolidWorks: 
+
+Assign Accurate Materials to the Assembly: Assign a precise material to every single part (e.g., Aluminum 6061 to the hull, FR4 to the PCBs, Copper to the wires, and Polyurethane to the thruster propellers). If you skip parts, your Center of Gravity (CG) calculation will be fatally flawed. 
+
+Calculate Mass and Center of Gravity (CG): Navigate to Evaluate > Mass Properties to output the total mass of the AUSS in kilograms and the exact X, Y, and Z coordinates of the CG. 
+
+Create the 'Displaced Water' Dummy Body: Create a new Part within the assembly. Use the Intersect tool (or Surface Knit) to select the entire exterior outer skin of the AUSS to create a solid body that represents the exact volume of water the AUSS displaces. 
+
+Calculate Center of Buoyancy (CB) and Displacement: Open the dummy water body part, create a custom material called "Seawater", and set its density exactly to . Navigate to Evaluate > Mass Properties. The mass output here is your total required vehicle mass for neutral buoyancy, and the X, Y, Z coordinates are your Center of Buoyancy (CB). 
+
+2.1.4 Trimming the Submarine
+
+Once you have your CG and CB coordinates, you must evaluate the stability matrix. 
+
+Mass Trimming: Subtract your AUSS Assembly Mass from the Displaced Water Mass. If the result is positive, the sub is too light, and the difference is the exact amount of Brass or Lead ballast you must add. If the result is negative, the sub will sink, and you must add Syntactic Foam to the exterior to increase displacement without adding significant mass. 
+
+Pitch and Roll Stability: As established in hydrodynamics, the CB must be above the CG (). If the CG is higher than the CB on the Z-axis, the AUSS will immediately flip upside down when placed in the water. Fix this in CAD by moving heavy components (batteries) to the bottom of the hull, and buoyant foam to the top. 
+
+Figure 2.1 — Mass Properties and Dummy Water Body in SolidWorks
+
+2.2 Radial Sealing & O-Ring Gland Design
+
+To protect the lithium-polymer battery-based power system and ensure the AUSS can achieve its target of greater than 18 hours of continuous operational endurance, mechanical sealing must be flawless. A single drop of saltwater hitting the power distribution board will cause a catastrophic short circuit and abort the mission. 
+
+Glues and epoxies will fail. The AUSS must use mechanical Buna-N (Nitrile) or Viton O-rings. Professional marine engineering relies on the Parker Hannifin O-Ring Standards for radial static seals. 
+
+2.2.1 The Physics of a Radial O-Ring Seal
+
+A radial seal (also known as a piston seal) consists of a cylindrical end-cap sliding inside a main cylindrical tube, where the O-ring sits in a machined groove (the gland) on the end-cap. O-rings seal through mechanical deformation, as rubber is volumetrically incompressible and behaves like a highly viscous fluid. 
+
+Initial Squeeze: When inserting the end-cap into the hull, the O-ring is physically compressed (squeezed) between the floor of the groove and the inner wall of the tube. This forces the rubber to push back against the aluminum, creating the initial low-pressure seal. 
+
+Pressure Activation: As the AUSS dives deeper, external hydrostatic pressure enters the tiny gap between the end-cap and the hull, pushing the O-ring to the back wall of the groove and flattening it tighter against the metal surfaces. The deeper the AUSS dives, the tighter the seal becomes. 
+
+The Extrusion Danger: If the diametral clearance (the gap between the end-cap and the tube) is too large, high-pressure water will physically force the rubber through the gap, shredding the O-ring. This extrusion is the primary cause of deep-water robotic failures. 
+
+2.2.2 The Mathematics of the Gland
+
+Do not guess groove dimensions; you must calculate them based on your chosen O-ring Cross-Section (CS). For a 120 mm Internal Diameter (ID) pressure hull, a standard metric 3.53 mm CS O-ring (Buna-N / Nitrile, 70 Durometer) is ideal. 
+
+Target Squeeze: For a static radial seal, between 15% and 25% compression is required. Targeting ~20%: 
+
+Gland Depth: This is the depth of the groove cut into the end-cap. 
+
+Gland Width: The groove must be wider than the O-ring to give the rubber room to expand when squeezed, otherwise it will overfill and bind. For a 3.53 mm CS, standard gland width is 4.75 mm. 
+
+Clearance Gap: The maximum allowable diametral clearance between the end-cap and the inner tube wall should be 0.10 mm. 
+
+Tube ID: 120.00 mm 
+
+End-Cap OD: 119.90 mm 
+
+2.2.3 SolidWorks CAD Workflow
+
+Translate these mathematical limits into the SolidWorks assembly to ensure the CNC machinist receives a valid part file: 
+
+Model the End-Cap Clearances: Extrude the main cylindrical plug to an Outer Diameter (OD) of exactly 119.90 mm. 
+
+Revolve Cut the Gland: On a plane bisecting the end-cap, sketch a rectangle on the outer edge dimensioned to 4.75 mm (Gland Width) and a depth of 2.83 mm (Gland Depth). Use the Revolve Cut feature to sweep this rectangle 360 degrees. Repeat this step to create a dual O-ring setup for redundancy. 
+
+Fillet the Internal Edges: Apply a 0.5 mm fillet to the two internal bottom corners of the groove. A CNC lathe cannot cut a perfectly sharp 90-degree internal corner, and a sharp corner will slice the O-ring under pressure. Apply a 0.2 mm break edge fillet to the top outside corners of the groove so they are not razor-sharp. 
+
+The Lead-In Chamfer: Select the inner circular edge of the main cylindrical pressure hull (the female tube) where the end-cap will be inserted, and apply a 15-degree to 20-degree chamfer at a length of roughly 3 mm. Without this, the sharp 90-degree edge will act like a guillotine and shear the O-ring during insertion. 
+
+2.2.4 Assembly & Implementation Notes
+
+When assembling the AUSS hull, never insert dry rubber into dry aluminum. The friction will cause the O-ring to twist and spiral inside the groove, creating microscopic leak paths. Always coat the O-rings and the inside of the aluminum tube with a thin film of dielectric silicone grease (like Molykote 111 or Parker O-Lube) before insertion. 
+
+Figure 2.2 — O-Ring Extrusion Mechanics and Gland Geometry
+
+2.3 Securing the End-Caps
+
+When the AUSS is diving, fasteners are technically not needed to hold the end-caps in place. At 50 meters, the external hydrostatic pressure exerts hundreds of kilograms of inward force, locking the caps tightly into the tube. 
+
+The danger occurs on the surface. If the Jetson Nano generates excessive heat, or the Li-Ion batteries off-gas, the internal air pressure will rise. Without fasteners, this internal pressure will blow the end-caps off like a cannonball. 
+
+The Solution: Flanges and Tie-Rods Do not drill screws radially through the thin wall of the main pressure tube—this creates stress concentrations that lead to buckling. Instead, machine a flange (a lip that extends past the outer diameter of the tube) onto both end-caps. Run 3 to 4 stainless steel (316L grade) threaded rods along the outside of the hull, bolting the front and rear end-caps together. This physically clamps the tube between the two caps, making it impossible for them to slide outward under internal pressure. 
+
+Figure 2.3 — Flange and Tie-Rod Structural Assembly
+
+2.4 Variable Ballast System (Smart Buoyancy)
+
+To utilize smart buoyancy controls effectively, the AUSS base state must be strictly neutrally buoyant. The system allows the AUSS to hover, hold depth, and maneuver through congested underwater environments like harbor basins without relying on static brass weights. You must build a Variable Buoyancy Engine (VBE). 
+
+The Physics: To change your buoyancy without dropping physical weights, you must change your displaced volume (). 
+
+By increasing  while mass remains constant, the buoyant force () increases, causing the submarine to rise. 
+
+Engineering Implementation: The most reliable method for a defense-grade AUV is a Hydraulic Bladder System. 
+
+Mount a rigid reservoir tank filled with mineral oil inside the pressure hull. 
+
+Mount a flexible rubber bladder on the outside of the pressure hull (hidden under the hydrodynamic fairing). 
+
+Use a high-pressure bidirectional micro-gear pump to move oil. 
+
+To Rise: Pump oil from the internal tank into the external bladder, expanding the bladder, increasing the submarine's total volume, and creating positive buoyancy. 
+
+To Sink: Open a solenoid valve. The external ocean pressure crushes the flexible bladder, forcing the oil back into the internal tank, which decreases the submarine's volume and causes it to sink. 
+
+Figure 2.4 — Hydraulic Bladder System Diagram for the Variable Buoyancy Engine
+
+2.5 Waterproof Electrical Connectors (Penetrators)
+
+You must route power and PWM signals from your internal Teensy and ESCs to the external BLDC thrusters. You cannot simply drill a hole, pass a wire, and cover it in silicone; high-pressure water will wick through the microscopic gaps between the copper wire strands and flood the hull. 
+
+The Solution: Potted Cable Penetrators Professional marine robotics utilize hollow, anodized aluminum bolts as penetrators. 
+
+The Mechanical Seal: The penetrator bolt threads directly into a tapped hole in the aluminum end-cap, sealing against the flat face using a standard face-seal O-ring. 
+
+The Chemical Seal: The thruster cable passes through the hollow center of the bolt. You must carefully strip away the outer rubber jacket of the cable specifically where it sits inside the bolt to expose the inner insulated wires. 
+
+Injection: Inject a low-viscosity, marine-grade potting epoxy (such as Loctite E-30CL or 3M DP420) into the back of the bolt using a syringe. 
+
+The Physics of the Plug: The epoxy cures and bonds on a molecular level to both the inner aluminum wall of the bolt and the insulation of the individual wires, creating a solid, impermeable plastic plug that easily withstands 100+ meters of hydrostatic pressure. 
+
+Figure 2.5 — Cross-Section of a Potted Cable Penetrator
+
+Application to the SATCOM Feedline: The satellite communications module described in §7.4 requires four additional low-voltage conductors (TX, RX, VCC, GND) to route from the Teensy UART header, through the pressure hull, to the antenna assembly described in §2.6. This connection reuses the identical potted-bolt method described above: a smaller-diameter anodized aluminum bolt sized for the 4-conductor cable jacket, potted with the same Loctite E-30CL epoxy, added as a second penetrator location on the aft end-cap. This is an additional instance of the existing design, not a new sealing method.
+
+2.6 Radome Design for RF-Transparent Housings
+
+The SATCOM transceiver described in §7.4 requires an antenna with an unobstructed view of the sky when the AUSS surfaces. Unlike the general hydrodynamic fairing specified in §1.2 — which may be flooded fiberglass or carbon fiber, since it is not a sealed pressure boundary — the housing enclosing the SATCOM antenna must satisfy two constraints the fairing does not. First, it must remain a dry, air-filled, pressure-rated enclosure: direct contact between the antenna element and conductive seawater will attenuate the signal regardless of housing material. Second, its shell material must be RF-transparent. Carbon fiber and the hard-anodized aluminum specified for the pressure hull in §2.1 are both electrically conductive and will shield the antenna; neither may be used for the radome. This is the sole exception to the fairing material rule in §1.2.
+
+Material Selection: Use hand-laid E-glass/epoxy laminate (GRP), the same class of material already permitted for the fairing in §1.2, rather than cast acrylic. Acrylic (PMMA) is used elsewhere in marine engineering for viewports, but its long-term creep behavior under sustained submerged pressure requires scheduled requalification under ASME PVHO practice. GRP does not exhibit this creep mode and is the more defensible choice for a permanently mounted, non-inspectable housing.
+
+Preliminary Wall-Thickness Sizing: Treat the radome as an independently-sealed pressure housing, internal radius r ≈ 22.5 mm (sized for a compact SBD transceiver and patch-antenna module with clearance). Reapplying the hoop stress relation of §2.1.1 at the AUSS’s 100-meter design depth ( ≈ 1 MPa, per §2.1.1) and a conservative marine-grade GRP design allowable of  ≈ 70 MPa — a design figure well below coupon ultimate strength, consistent with standard knockdown factors for saltwater immersion, fatigue, and manufacturing defects in hand-laid marine laminate — the minimum theoretical wall thickness is:
+
+Crucial Engineering Correction: As in §2.1.1, this hoop-stress result governs yield only. Thin shells fail by buckling instability long before they yield, and composite laminates are more buckling-critical than aluminum because their elastic modulus is roughly one-third as high. Do not hand-lay this component to the 0.32 mm theoretical minimum. Specify a minimum wall thickness of 6 mm, or — preferably, given the small size and low production volume — procure a pre-qualified, commercially pressure-tested GRP antenna housing rather than a custom layup. Whichever route is chosen, pressure-test the completed radome to 1.5× the AUSS’s rated depth before flight qualification, following the same dry-pressure-test protocol specified for the main hull in §8.2.
+
+Mount the radome at the highest point of the fairing, above the surfacing mast assembly detailed in §7.4, with the potted SATCOM feedline penetrator (§2.5) routed through the nearest practical point on the aft end-cap.
+
+Figure 2.6 — Cross-Section of the SATCOM Radome and Potted Feedline Penetrator
+
+Chapter 3 – Hardware Architecture & Electronics Matrix
+
+Integrating high-current, switching-noise heavy Electronic Speed Controllers (ESCs) alongside sensitive 3.3V/1.8V high-speed digital lines (Jetson Nano/Orin Nano and Teensy 4.1) on a single board is one of the most challenging tasks in embedded power electronics. If motor switching noise or back-EMF transients bleed into the Jetson's supply rail, the high-level compute will brown out, wiping out your ROS2 nodes and YOLOv8 inference mid-mission. 
+
+3.1 Subsystem Component Matrix
+
+To achieve real-time YOLOv8 execution and stable flight control, you must use a Master/Slave dual-processor architecture. 
+
+Table 3.1: AUSS Subsystem Component Matrix
+
+Subsystem
+
+Recommended Component
+
+Purpose
+
+Interface / Specs
+
+High-Level Compute (Master)
+
+NVIDIA Jetson Orin Nano
+
+Runs ROS2. Processes Sonar, executes YOLOv8 threat detection, handles path planning.
+
+Gigabit Ethernet, USB 3.2, PCIe. Draws 7W-15W.
+
+Low-Level Compute (Slave)
+
+Teensy 4.1
+
+High-speed PID flight control. Reads IMU/Pressure, outputs PWM to thrusters.
+
+600 MHz ARM Cortex-M7 with Hardware FPU. UART to Jetson.
+
+Velocity Tracking
+
+Water Linked DVL A50
+
+Doppler Velocity Log. Bounces acoustics off the seabed to determine precise XYZ velocity.
+
+Ethernet / TCP. 300m depth rating.
+
+Inertial Navigation
+
+VectorNav VN-100
+
+Industrial grade 9-axis IMU with onboard Extended Kalman Filter.
+
+RS-422 / Serial.
+
+Propulsion
+
+Blue Robotics T200
+
+Brushless DC motors (BLDC) fully potted in epoxy. Water-lubricated bearings.
+
+PWM via Electronic Speed Controllers (ESCs).
+
+Pressure / Depth
+
+Keller 7LD or Bar30
+
+High-resolution piezoresistive pressure sensor for depth holding.
+
+I2C (Keep wire strictly under 15 cm).
+
+SATCOM Uplink
+
+Iridium 9603 SBD transceiver + L-band patch antenna
+
+Surface-only satellite link. Transmits the low-battery alert and receives the command acknowledgement that gates docking (§4.7, §7.4).
+
+3.3 V UART, 5 V supply. 1.5 A peak burst. Housed in the radome (§2.6).
+
+Critical Design Rule: High-current BLDC motors generate massive Electromagnetic Interference (EMI). Keep your ESCs and motor wires physically isolated from your delicate I2C and Serial data lines. 
+
+3.2 Custom 4-Layer PCB Stack-up
+
+A 2-layer board is completely unacceptable for this application—it lacks a dedicated ground plane, creating massive loop areas that radiate Electromagnetic Interference (EMI). Your motherboard should be a 4-layer FR4 board with 2 oz copper weight (70 µm thickness) on the outer layers to handle high thruster currents. 
+
+Table 3.2: 4-Layer FR4 PCB Stack-Up Architecture
+
+Layer
+
+Type
+
+Copper Weight
+
+Function & Design Rules
+
+Layer 1 (Top)
+
+Signal & Low-Power
+
+2 oz (70 μm)
+
+High-speed differential pairs (USB, Ethernet), I2C, SPI, UART, and component placement for Jetson/Teensy headers.
+
+Layer 2 (Inner 1)
+
+Solid Ground Plane
+
+1 oz (35 μm)
+
+100% Unbroken Reference Ground (GND). Never route signal traces on this layer. Serves as the low-impedance return path and shield against EMI.
+
+Layer 3 (Inner 2)
+
+Power Planes
+
+1 oz (35 μm)
+
+Split power planes: VBAT (14.8V–22.2V), +5V System Rail, +3.3V Rail.
+
+Layer 4 (Bottom)
+
+High-Current Power
+
+2 oz (70 μm)
+
+Wide copper polygon pours for high-current ESC battery feeds and BLDC phase outputs.
+
+3.3 High-Current Routing & IPC-2221 Standards
+
+Your thrusters can draw 15A to 30A continuous per motor, with peak transients exceeding 40A during rapid directional shifts. To calculate the required trace width for a given current () and allowable temperature rise (), apply the IPC-2221 design equation: 
+
+Where: 
+
+ = Current in Amperes
+
+ = Constant (0.048 for outer layers, 0.024 for inner layers)
+
+ = Temperature rise above ambient ()
+
+ = Cross-sectional area of the trace in 
+
+Practical Engineering Rules for ESC Power Rails:
+
+Never use standard traces for ESCs: Use Polygon Pours spanning several millimeters to centimeters in width on 2 oz copper. 
+
+Via Stitching: When transitioning high-current power from Layer 4 to Layer 3, a single standard 0.3 mm via can safely carry only ~1.5A to 2A. You must place Stitching Via Arrays (grids of 8 to 12 parallel vias) at every high-current connection point to prevent local thermal hotspots. 
+
+Solder Mask Opening: Remove the solder mask over the high-current copper pours on the top/bottom layers. During assembly, solder can be flooded onto these exposed copper paths to artificially increase thickness and lower overall resistance. 
+
+3.4 Domain Isolation & Star Grounding
+
+The most common failure in custom marine robotics PCBs is Ground Bounce caused by motor switching noise (). To protect the Teensy and Jetson, you must adhere to strict domain isolation rules: 
+
+Plaintext
+
+              +----------VS Diodes                      |  | - IMU, DVL, Depth Sensors   |---------------+  +-----------------------------+
+
+Figure 3.1 — Logical Diagram of Star Grounding and Domain Isolation
+
+Optocoupler / Galvanic Isolation: Do not wire the Teensy's PWM control outputs directly to the ESC signal inputs. Use high-speed digital isolators (e.g., Texas Instruments ISO77x series or 6N137 optocouplers). This completely decouples the low-voltage logic grounds from the high-voltage motor switching noise. 
+
+Net Tie Connection: Keep PGND (Power Ground) and DGND (Digital Ground) strictly physically separated across the board. Join them at only one single physical point (a Star Ground) right at the battery input terminal using a  resistor or a 2-pad Net Tie component in EDA software. 
+
+3.5 Power Conditioning & Active Transient Protection
+
+Raw battery power from Li-Po / Li-Ion packs is unstable—spikes occur every time a motor accelerates or brakes (regenerative braking). 
+
+[Raw V_BAT] ---> [TVS Diode] ---> [Ideal Diode / PFET] ---> [LC Pi-Filter] ---> [Buck Regulator] ---> [+5V Clean]
+
+Transient Voltage Suppressor (TVS): Place a heavy-duty unidirectional TVS Diode (e.g., SMBJ28A or SMCJ30A) across the main battery entry pads to clamp inductive voltage spikes above 28V. 
+
+Reverse Polarity Protection: Use an Ideal Diode Controller (e.g., Texas Instruments LM74700-Q1 driving an N-channel MOSFET) instead of a standard Schottky diode. It provides zero-drop reverse battery protection without generating extreme heat under high current. 
+
+Buck Regulators for Logic: Use high-efficiency Synchronous Buck Converters (e.g., TI TPS54560 or LM2596S) to step down VBAT to a rock-solid +5V rail. Place an LC Pi-Filter (,  low-ESR ceramic) before and after the regulator to smooth out high-frequency noise ripple. 
+
+SATCOM Burst Current: The Iridium transceiver is the only load on the board that draws a large, brief, uncorrelated current pulse — roughly 1.5 A at 5 V for under a second while a burst is transmitted, against a quiescent draw of a few tens of milliamps. Sized naively, this pulse sags the shared +5 V rail and can reset the Teensy at the precise moment the vehicle is executing the low-battery failsafe of §4.7. Fit a dedicated bulk reservoir capacitor of at least 470 µF low-ESR at the transceiver supply pins and feed it through its own ferrite bead, so the pulse is drawn from local charge rather than from the regulator. Do not share this rail with the DVL.
+
+Figure 3.2 — Power Conditioning and Active Transient Protection Flowchart
+
+3.6 Signal Integrity & Conformal Coating
+
+I2C Pull-Up Resistors: The I2C bus used by your depth sensor (Bar30/Keller) and voltage/current monitors is notoriously sensitive to noise. Place  to  pull-up resistors close to the Teensy/MCU. Keep total I2C trace length under 15 cm. 
+
+Differential Pair Routing: The USB 2.0/3.0 and Ethernet interfaces between the Jetson Nano and Teensy 4.1 / DVL must be routed as controlled impedance differential pairs ( differential impedance for USB,  for Ethernet). Keep trace lengths strictly matched within 0.125 mm of each other. 
+
+IMU Placement Zone: Place the 9-axis IMU (VectorNav / BNO055) at the physical center of the PCB, away from high-current power traces, buck regulator inductors, and ESCs to avoid magnetic distortion. 
+
+SATCOM Feedline Routing: The four-conductor SATCOM cable (§2.5) enters on the aft end-cap and terminates at a UART header. Treat it as a quiet digital net: route it on Layer 1 over the unbroken Layer 2 ground plane of §3.2, keep it on the opposite side of the star-ground boundary of §3.4 from the ESC power pours, and never run it parallel to a motor phase lead. The transceiver itself sits in the radome, not on the motherboard, so no RF trace crosses the PCB — only the serial pair and its supply.
+
+Marine Conformal Coating (Humidity Defense): Even inside a sealed aluminum pressure hull with radial O-rings, temperature fluctuations causes moisture condensation on cold metal surfaces. 
+
+Acrylic Coating (MG Chemicals 422B): After soldering and testing the PCB, apply a double layer of hydrophobic acrylic conformal coating over the entire board. 
+
+Keep-Out Zones: Mask off headers, connectors (USB, Ethernet, JTAG), and pressure/gas sensors with kapton tape before spraying. 
+
+3.7 PCB Routing Execution Strategy
+
+To execute this architecture successfully, follow this strict layout sequence:
+
+Schematic Setup & Domain Isolation (Phase 1): Define clear net classes (PWR_HIGH, PWR_LOW, DIGITAL, ISOLATED). Separate grounds into PGND and DGND with a  Net Tie at the battery input. Insert digital isolators between Teensy PWM outputs and ESC signal lines. 
+
+Layer Stack-up & Board Outline Definition (Phase 2): Configure a 4-layer stack-up in your EDA software (KiCad / Altium) with Layer 2 as an unbroken GND plane. Define board outline dimensions to fit the internal mounting rack of your 120 mm ID pressure hull. 
+
+Component Placement Strategy (Phase 3): Place high-current ESC terminals and power filtering on one end of the board. Place Jetson, Teensy, and delicate sensors on the opposite end. Keep buck regulators and inductors isolated from signal lines. 
+
+Power Pour Routing & Via Stitching (Phase 4): Pour 2 oz copper polygons for VBAT and ESC power on Layers 3 and 4. Place stitching via arrays ( or  grids) at all high-current layer transitions. 
+
+High-Speed Signal Routing & Design Rule Check (DRC) (Phase 5): Route differential pairs for USB/Ethernet on Layer 1 over the solid Layer 2 ground plane. Run a strict Design Rule Check (DRC) checking trace clearance, current density, and impedance matching. 
+
+Chapter 4 – Embedded Systems & Flight Control
+
+In professional marine robotics, the high-level intelligence (NVIDIA Jetson) and the low-level flight control (Teensy 4.1) speak two different computational languages. The Jetson operates in a high-overhead, decentralized DDS (Data Distribution Service) network via ROS2. The Teensy, bound by strict memory and real-time limits, cannot run a full DDS node. 
+
+4.1 Master/Slave Dual-Processor Architecture
+
+To bridge this gap without writing a custom, error-prone serial parser from scratch, the industry standard is micro-ROS. micro-ROS utilizes the XRCE-DDS (eXtremely Resource Constrained Environments) protocol. It establishes a Client-Agent architecture: the Teensy acts as a lightweight Client, and the Jetson runs an Agent that translates the Teensy's telemetry into standard ROS2 topics that your YOLOv8 and SLAM nodes can read. 
+
+4.2 micro-ROS Client-Agent Integration
+
+4.2.1 The Computer Science of micro-ROS
+
+Before configuring the system, you must understand how memory is managed. In standard ROS2 (C++ or Python), messages are dynamically allocated on the heap. In embedded systems like the Teensy 4.1, dynamic memory allocation (malloc/new) causes heap fragmentation over time. If the AUSS is submerged for an 18-hour mission, heap fragmentation will eventually cause a hard fault, shutting down the thrusters. 
+
+The micro-ROS Solution: micro-ROS is designed around static memory allocation. You pre-allocate memory buffers at compile time for your publishers, subscribers, and executors. This guarantees deterministic behavior and zero heap fragmentation, which is a mandatory requirement for defence-grade flight controllers. 
+
+4.2.2 Hardware Interface Selection
+
+You have two primary ways to physically connect the Jetson Nano to the Teensy 4.1: 
+
+USB Serial (Virtual COM Port): Easiest to set up, with speeds up to 480 Mbps. Vulnerability: Susceptible to Electromagnetic Interference (EMI) from the BLDC motor ESCs. 
+
+Native Ethernet (Recommended for AUSS): The Teensy 4.1 has an onboard PHY for 10/100 Ethernet. Advantage: Ethernet uses differential signaling with magnetic isolation, making it highly resilient to motor noise. 
+
+Engineering Note: For initial bench testing, use the USB Serial method to establish the first connection. Once validated, switch the transport layer to UDP over Ethernet for in-water deployment. 
+
+4.2.3 Configuring the Jetson Nano (The Agent)
+
+The Jetson Nano acts as the bridge, running the micro_ros_agent. Assume Ubuntu 22.04 and ROS2 Humble are installed. 
+
+1. Install micro-ROS Build Dependencies:
+
+Bash
+
+sudo apt update
+
+sudo apt install python3-rosdep python3-colcon-common-extensions
+
+source /opt/ros/humble/setup.bash
+
+2. Create Workspace and Clone Repository:
+
+Bash
+
+mkdir -p ~/microros_ws/src
+
+cd ~/microros_ws/src
+
+git clone -b humble https://github.com/micro-ROS/micro_ros_setup.git
+
+3. Build and Source the Setup Tools:
+
+Bash
+
+cd ~/microros_ws
+
+rosdep update && rosdep install --from-paths src --ignore-src -y
+
+colcon build
+
+source install/local_setup.bash
+
+4. Build the Agent:
+
+Bash
+
+ros2 run micro_ros_setup create_agent_ws.sh
+
+ros2 run micro_ros_setup build_agent.sh
+
+source install/local_setup.bash
+
+5. Run the Agent (Serial Example):
+
+Bash
+
+ros2 run micro_ros_agent micro_ros_agent serial --dev /dev/ttyACM0 -b 115200
+
+4.2.4 Configuring the Teensy 4.1 (The Client)
+
+Do not use the standard Arduino IDE; use PlatformIO (an extension in VS Code) for proper dependency management and compilation flags. 
+
+PlatformIO Setup (platformio.ini):
+
+Ini, TOML
+
+[env:teensy41]
+
+platform = teensy
+
+board = teensy41
+
+framework = arduino
+
+upload_protocol = teensy-cli
+
+build_flags = 
+
+    -D UCLIENT_PROFILE_UDP=0
+
+    -D UCLIENT_PROFILE_TCP=0
+
+    -D UCLIENT_PROFILE_SERIAL=1
+
+lib_deps =
+
+    https://github.com/micro-ROS/micro_ros_platformio
+
+Embedded C++ Architecture: The code must execute deterministically: initialize transport, register nodes/publishers/subscribers, spin the executor for commands, and publish telemetry. 
+
+C++
+
+#include <Arduino.h>
+
+#include <micro_ros_platformio.h>
+
+#include <rcl/rcl.h>
+
+#include <rcl/error_handling.h>
+
+#include <rclc/rclc.h>
+
+#include <rclc/executor.h>
+
+#include <geometry_msgs/msg/twist.h> // For receiving thrust/velocity commands
+
+#include <sensor_msgs/msg/imu.h>     // For sending IMU data
+
+rcl_publisher_t imu_publisher;
+
+rcl_subscription_t cmd_subscriber;
+
+geometry_msgs__msg__Twist msg_cmd;
+
+sensor_msgs__msg__Imu msg_imu;
+
+rclc_executor_t executor;
+
+rclc_support_t support;
+
+rcl_allocator_t allocator;
+
+rcl_node_t node;
+
+// Callback function: Triggered when Jetson sends a velocity command
+
+void cmd_vel_callback(const void * msgin) {
+
+  const geometry_msgs__msg__Twist * msg = (const geometry_msgs__msg__Twist *)msgin;
+
+  // TODO: Convert msg->linear.x and msg->angular.z into PID setpoints 
+
+  // and output PWM to the BLDC thruster ESCs.
+
+}
+
+void setup() {
+
+  Serial.begin(115200);
+
+  
+
+  // 1. Initialize micro-ROS transport over USB Serial
+
+  set_microros_serial_transports(Serial);
+
+  delay(2000);
+
+  // 2. Initialize memory allocator
+
+  allocator = rcl_get_default_allocator();
+
+  // 3. Initialize support and node
+
+  rclc_support_init(&support, 0, NULL, &allocator);
+
+  rclc_node_init_default(&node, "auss_teensy_flight_controller", "", &support);
+
+  // 4. Initialize Subscriber (Listening for velocity commands)
+
+  rclc_subscription_init_default(
+
+    &cmd_subscriber,
+
+    &node,
+
+    ROSIDL_GET_MSG_TYPE_SUPPORT(geometry_msgs, msg, Twist),
+
+    "cmd_vel"
+
+  );
+
+  // 5. Initialize Publisher (Sending IMU data)
+
+  rclc_publisher_init_default(
+
+    &imu_publisher,
+
+    &node,
+
+    ROSIDL_GET_MSG_TYPE_SUPPORT(sensor_msgs, msg, Imu),
+
+    "auss/imu"
+
+  );
+
+  // 6. Initialize Executor (Handles callbacks)
+
+  // 1 handle for the subscriber
+
+  rclc_executor_init(&executor, &support.context, 1, &allocator);
+
+  rclc_executor_add_subscription(&executor, &cmd_subscriber, &msg_cmd, &cmd_vel_callback, ON_NEW_DATA);
+
+}
+
+void loop() {
+
+  // Spin the executor to process incoming messages from Jetson
+
+  rclc_executor_spin_some(&executor, RCL_MS_TO_NS(10));
+
+  
+
+  // TODO: Read VectorNav IMU hardware here
+
+  // msg_imu.linear_acceleration.x = read_accel_x();
+
+  
+
+  // Publish telemetry back to the Jetson
+
+  rcl_publish(&imu_publisher, &msg_imu, NULL);
+
+  
+
+  // Enforce a strict control loop frequency (e.g., 100 Hz)
+
+  delay(10);
+
+}
+
+4.3 Vehicle Kinematics & Mixing Matrix
+
+Translating abstract mathematical intentions from the Jetson Nano into physical thrust is handled by the Teensy 4.1. The Jetson evaluates threats and outputs a standard ROS2 geometry_msgs/Twist message on the /cmd_vel topic. 
+
+A ROS2 Twist message represents velocity in 3D space. For a hover-capable submarine, the critical axes are: 
+
+Linear X (): Surge (Forward / Backward velocity in m/s). 
+
+Linear Z (): Heave (Dive / Rise velocity in m/s). 
+
+Angular Z (): Yaw (Heading rotation in rad/s). 
+
+The Mixing Matrix
+
+The AUSS utilizes a dual-thrust vector propulsion system. Let  be the physical distance (in meters) between the left and right thrusters. The required thrust effort for each motor is calculated as: 
+
+Key Insight: If the Jetson commands pure forward motion (), both thrusters spin equally. If it commands a pivot in place (), the right thruster pushes forward while the left pulls backward, executing a zero-radius turn (crucial for congested harbor environments). 
+
+4.4 Discrete-Time PID Control Theory
+
+A microcontroller cannot compute continuous calculus; you must discretize the PID equation. The loop runs at a fixed frequency (e.g., 100 Hz, so ). 
+
+Error Calculation: The difference between the Setpoint and Actual state. 
+
+Proportional Term: Corrects current error. 
+
+Integral Term: Corrects accumulated past error. You must implement "Integral Anti-Windup" to prevent runaway accumulation. 
+
+Derivative Term: Predicts future error by analyzing the rate of change. 
+
+Output Effort:
+
+ESC PWM Generation Protocol
+
+Marine ESCs (like the Blue Robotics T200) expect a standard Radio Control (RC) PWM signal: 
+
+Frequency: 50 Hz to 400 Hz. 
+
+Pulse Width:
+
+: Neutral (Motor Stopped). 
+
+: Maximum Reverse. 
+
+: Maximum Forward. 
+
+Deadband:  to  to prevent jitter. 
+
+The PID output () is a normalized float between -1.0 and 1.0, which must be mathematically mapped to the  range. 
+
+Implementation: The Embedded C++ Execution Loop
+
+C++
+
+#define ESC_LEFT_PIN 2
+
+#define ESC_RIGHT_PIN 3
+
+#define PWM_FREQ 400
+
+#define PWM_RES 12 // 12-bit resolution (0-4095)
+
+struct PID {
+
+  float Kp, Ki, Kd;
+
+  float integral, prev_error;
+
+  float max_integral;
+
+};
+
+PID yaw_pid = {1.2, 0.05, 0.1, 0.0, 0.0, 50.0};
+
+PID surge_pid = {2.0, 0.1, 0.2, 0.0, 0.0, 50.0};
+
+float target_surge = 0.0; // vx
+
+float target_yaw_rate = 0.0; // wz
+
+void cmd_vel_callback(const void * msgin) {
+
+  const geometry_msgs__msg__Twist * msg = (const geometry_msgs__msg__Twist *)msgin;
+
+  target_surge = msg->linear.x;
+
+  target_yaw_rate = msg->angular.z;
+
+}
+
+float compute_pid(PID &p, float target, float actual, float dt) {
+
+  float error = target - actual;
+
+  p.integral += error * dt;
+
+  
+
+  // Anti-windup
+
+  if(p.integral > p.max_integral) p.integral = p.max_integral;
+
+  if(p.integral < -p.max_integral) p.integral = -p.max_integral;
+
+  
+
+  float derivative = (error - p.prev_error) / dt;
+
+  p.prev_error = error;
+
+  
+
+  float output = (p.Kp * error) + (p.Ki * p.integral) + (p.Kd * derivative);
+
+  
+
+  // Clamp output between -1.0 and 1.0
+
+  if(output > 1.0) output = 1.0;
+
+  if(output < -1.0) output = -1.0;
+
+  
+
+  return output;
+
+}
+
+void update_thrusters(float surge_effort, float yaw_effort) {
+
+  // Kinematic Mixing
+
+  float left_effort = surge_effort - yaw_effort;
+
+  float right_effort = surge_effort + yaw_effort;
+
+  
+
+  // Clamp mixed outputs
+
+  left_effort = constrain(left_effort, -1.0, 1.0);
+
+  right_effort = constrain(right_effort, -1.0, 1.0);
+
+  
+
+  // Map -1.0 to 1.0 ---> 1100us to 1900us
+
+  int pwm_left_us = 1500 + (left_effort * 400);
+
+  int pwm_right_us = 1500 + (right_effort * 400);
+
+  
+
+  // Convert microseconds to 12-bit PWM duty cycle at 400Hz
+
+  // 1 period at 400Hz = 2500 microseconds. Max value = 4095.
+
+  int duty_left = (pwm_left_us * 4095) / 2500;
+
+  int duty_right = (pwm_right_us * 4095) / 2500;
+
+  
+
+  analogWrite(ESC_LEFT_PIN, duty_left);
+
+  analogWrite(ESC_RIGHT_PIN, duty_right);
+
+}
+
+ESC Arming Sequence Warning: Marine ESCs have a strict safety arming sequence to prevent unexpected spin-ups. In the setup() function, broadcast exactly  (Neutral) to all thrusters for 3 full seconds before entering the main loop. 
+
+4.5 Sensor Ingestion (IMU & DVL)
+
+To achieve precision for GPS-denied navigation, you must rely on defense/industrial-grade sensors. 
+
+4.5.1 VectorNav VN-100 IMU (UART Integration)
+
+The VN-100 is an industrial 9-axis IMU with an onboard Extended Kalman Filter (EKF), which relieves the Teensy of complex quaternion math. Wire it to Serial1 on the Teensy at a baud rate of 115200. The sensor outputs NMEA-style ASCII strings; the $VNYMR register outputs Yaw, Pitch, Roll, Mag, Accel, and Gyro data. 
+
+Figure 4.1 — VectorNav VN-100 IMU Hardware
+
+C++
+
+#include <Arduino.h>
+
+float actual_yaw = 0.0;
+
+float actual_yaw_rate = 0.0; // From GyroZ
+
+void setup_imu() {
+
+  Serial1.begin(115200); // Connect VN-100 TX/RX to Teensy RX1/TX1
+
+}
+
+void read_vectornav() {
+
+  if (Serial1.available()) {
+
+    String sentence = Serial1.readStringUntil('\n');
+
+    
+
+    // Check if it's the Yaw/Pitch/Roll/Mag/Accel/Gyro packet
+
+    if (sentence.startsWith("$VNYMR")) {
+
+      char buf[128];
+
+      sentence.toCharArray(buf, 128);
+
+      
+
+      // Parse the comma-separated string
+
+      char* token = strtok(buf, ",");
+
+      int index = 0;
+
+      
+
+      while (token != NULL) {
+
+        if (index == 1) actual_yaw = atof(token);          // Yaw (degrees)
+
+        if (index == 12) actual_yaw_rate = atof(token);    // GyroZ (deg/s)
+
+        
+
+        token = strtok(NULL, ",");
+
+        index++;
+
+      }
+
+    }
+
+  }
+
+}
+
+4.5.2 Water Linked DVL A50 (Ethernet Integration)
+
+The DVL A50 bounces acoustic beams off the seafloor to measure absolute velocity (). It communicates via TCP/IP over Ethernet. Using the Teensy 4.1's built-in Ethernet PHY and a MagJack, connect directly to the DVL, which streams JSON packets as a TCP server (typically IP 192.168.2.95, Port 16171). 
+
+Figure 4.2 — Water Linked DVL A50 Sensor
+
+C++
+
+#include <NativeEthernet.h>
+
+#include <ArduinoJson.h> // Use the ArduinoJson library
+
+byte mac[] = {0xDE, 0xAD, 0xBE, 0xEF, 0xFE, 0xED};
+
+IPAddress dvl_ip(192, 168, 2, 95);
+
+EthernetClient dvl_client;
+
+float actual_surge = 0.0; // Vx (m/s)
+
+void setup_dvl() {
+
+  Ethernet.begin(mac);
+
+  if (dvl_client.connect(dvl_ip, 16171)) {
+
+    Serial.println("Connected to DVL A50");
+
+  }
+
+}
+
+void read_dvl() {
+
+  if (dvl_client.available()) {
+
+    String json_data = dvl_client.readStringUntil('\n');
+
+    
+
+    // Parse the JSON payload
+
+    StaticJsonDocument<512> doc;
+
+    DeserializationError error = deserializeJson(doc, json_data);
+
+    
+
+    if (!error) {
+
+      // Extract Vx (Surge velocity)
+
+      actual_surge = doc["vx"]; 
+
+      
+
+      // Check data validity (DVL loses lock if too high above seabed)
+
+      bool valid = doc["velocity_valid"];
+
+      if (!valid) actual_surge = 0.0; // Failsafe
+
+    }
+
+  }
+
+}
+
+4.6 Underwater PID Tuning Methodology
+
+Tuning an underwater vehicle requires accounting for two unique fluid dynamics phenomena: 
+
+Added Mass (Hydrodynamic Mass): When the AUSS accelerates, it moves its own mass plus the mass of the surrounding water (). The sub behaves as if it is much heavier during acceleration, requiring a higher  gain. 
+
+Viscous Damping: Water is highly viscous; drag stops the submarine rapidly. This high natural damping means very little  (Derivative gain) is needed. 
+
+The Tethered Pool Tuning Protocol: Never tune a submarine in open water, and never tune it untethered. 
+
+Isolate the Axis (Zero the Gains): Set all , , and  values to 0.0 for all axes. Begin by tuning Yaw Rate while the submarine is hovering stationary in a test pool. 
+
+Find the Restoring Force ( Tuning): Increase the Proportional gain () in small increments and command a target yaw rate. Increase  until the submarine snaps to the target rate but oscillates slightly, then back the  down by 20%. 
+
+Dampen the Overshoot ( Tuning): If the submarine overshoots the target yaw before settling, slowly increase the Derivative gain (). If  is too high, the thrusters will sound like they are grinding or chattering. 
+
+Eliminate Steady-State Error ( Tuning): Introduce an artificial disturbance (e.g., push water against the side of the sub with a paddle to simulate ocean currents). Slowly increase the Integral gain () to accumulate the lingering error and spool up the thrusters until the sub returns perfectly to the target heading. 
+
+Cross-Axis Verification (Dynamic Testing): Lock the tuned Yaw gains, repeat the process for Surge (), and then command simultaneous Surge and Yaw to verify the dual-thrust mixing. 
+
+4.7 Low-Battery Failsafe State Machine
+
+Every subsystem discussed so far assumes the AUSS has power. This section defines what happens when it does not. The low-battery failsafe is the single most safety-critical behaviour in the vehicle: it is the only sequence that can override an active surveillance mission, and it is the sequence that determines whether a depleted AUSS is recovered or lost. It runs on the Teensy 4.1, not on the Jetson, for the reason given in §4.1 — the Jetson is the component most likely to be shut down or browned out as the pack collapses, and a failsafe that depends on the failing subsystem is not a failsafe.
+
+The Trigger: The custom Li-Ion Battery Management System reports pack state of charge to the Teensy over I2C. When state of charge falls to 20%, the Teensy latches the failsafe. The threshold is latching and non-recoverable: transient recovery above 20% — which is expected, since terminal voltage rises as soon as the thrusters unload — must not cancel the sequence. A vehicle that repeatedly enters and exits the failsafe will exhaust the remaining charge oscillating between behaviours.
+
+The Approved Sequence: On trigger, the AUSS executes the following four steps strictly in order. This ordering is the canonical low-battery behaviour of the AUSS and is normative wherever it appears elsewhere in this handbook:
+
+1. Surface. Abandon the current mission trajectory, blow the variable ballast system (§2.4), and ascend to the surface under positive buoyancy, using the thrusters only for attitude control. Ballast ascent rather than thrust ascent is mandatory here — thrust is the one resource the vehicle has already run out of.
+
+2. Transmit the SATCOM alert. Once the radome and mast are clear of the water (§7.4), transmit the low-battery alert to naval command over the satellite uplink. The payload is the mobile-originated message defined in §9.3 and carries the vehicle's GNSS-corrected position (§5.3), state of charge, and the identity of the dock it intends to transit to.
+
+3. Receive the transmission acknowledgement. Hold on the surface until the command backend returns an application-level acknowledgement, per the acknowledgement contract of §9.3. The vehicle does not move while awaiting acknowledgement.
+
+4. Begin autonomous docking. Only on receipt of the acknowledgement does the AUSS submerge and transit to the seabed dock, executing the wireless power transfer approach of §7.3.
+
+Why the Acknowledgement Gates the Dive: It is tempting to treat step 3 as optional and dive as soon as the alert has been handed to the modem. Do not. Once the AUSS submerges it is, by the physics of §1.3, uncontactable except by short-range acoustics; if the alert never reached command, the vehicle disappears from the operator picture at exactly the moment its remaining endurance is measured in minutes. Waiting on the surface for a positive acknowledgement is what converts a low-battery event from a potential loss into a logged, tracked recovery. The surface hold is also what makes the position in the alert trustworthy: it is a real GNSS fix (§5.3), not a dead-reckoned estimate.
+
+The Acknowledgement Timeout: The vehicle cannot wait indefinitely. Satellite passes are not instantaneous, the ground path of §9.2 is store-and-forward, and sea state may repeatedly submerge the antenna. Allow up to six transmit attempts spaced 120 seconds apart, giving a bounded surface hold of twelve minutes. If no acknowledgement has arrived when the window expires, the AUSS logs the failure, sets the ACK_TIMEOUT flag in the next acoustic frame (§7.2.2), and proceeds to docking regardless. This is a degraded path, not an alternative to the approved sequence: remaining surfaced below 20% guarantees the loss of the vehicle, whereas an unacknowledged transit to a known dock at least ends with the AUSS on a charger. The twelve-minute budget must be validated against the pack reserve during the trials of §8.4.
+
+Table 4.1: Low-Battery Failsafe State Transitions
+
+State
+
+Entry Condition
+
+Action
+
+Exit Condition
+
+NOMINAL
+
+Power-on default.
+
+Normal mission execution under Jetson trajectory commands.
+
+BMS reports state of charge at or below 20%.
+
+LOW_BATT_ASCENT
+
+Failsafe latched.
+
+Mission abandoned. Ballast blown, positive-buoyancy ascent, attitude hold only.
+
+Depth sensor reads surface and mast clearance confirmed.
+
+SATCOM_TX
+
+Vehicle surfaced.
+
+Assemble and transmit the mobile-originated low-battery alert (§9.3).
+
+Modem reports the burst handed to the constellation.
+
+AWAIT_ACK
+
+Alert transmitted.
+
+Station-keep on the surface. No transit. Retry transmission every 120 s.
+
+Application-level acknowledgement received, or six attempts exhausted.
+
+DOCK_TRANSIT
+
+Acknowledgement received, or ACK_TIMEOUT.
+
+Submerge and transit to the seabed dock; hand over to the WPT approach of §7.3.
+
+Dock alignment achieved and charging current detected.
+
+CHARGING
+
+Coupled to dock.
+
+Accept wireless power transfer. Report status acoustically.
+
+Pack recovered above the mission-release threshold set by the operator.
+
+[Insert Figure 4.3: Low-Battery Failsafe State Machine, showing the acknowledgement gate between AWAIT_ACK and DOCK_TRANSIT and the bounded ACK_TIMEOUT bypass]
+
+Implementation Note: Implement this as an explicit enumerated state variable on the Teensy, evaluated once per control cycle at the same 100 Hz rate as the PID loops of §4.4, and never as a set of nested conditionals scattered through the main loop. The state must be published to the Jetson as a micro-ROS topic (§4.2) so the mission planner can see that it has lost trajectory authority, and it must be included in the acoustic telemetry frame of §7.2.2 so that a surface asset within acoustic range can observe the failsafe even if the satellite path has failed.
+
+// Failsafe state, evaluated at 100 Hz on the Teensy 4.1.
+
+typedef enum {
+
+    ST_NOMINAL = 0,
+
+    ST_LOW_BATT_ASCENT,
+
+    ST_SATCOM_TX,
+
+    ST_AWAIT_ACK,
+
+    ST_DOCK_TRANSIT,
+
+    ST_CHARGING
+
+} FailsafeState;
+
+#define BATT_FAILSAFE_PCT   20
+
+#define ACK_RETRY_INTERVAL  120000UL   // ms between transmit attempts
+
+#define ACK_MAX_ATTEMPTS    6          // bounded 12-minute surface hold
+
+Chapter 5 – Navigation & Sensor Fusion
+
+The AUSS operates in a GPS-denied environment. It must utilize Dead Reckoning fused with SLAM. In marine robotics, raw sensor data is noisy, contradictory, and drifts over time. If the Jetson Nano relies solely on the IMU for position, the mathematical drift will cause the AUSS to think it is kilometers away from its actual location within minutes. 
+
+To achieve the highly accurate autonomous navigation required in GPS-denied underwater environments, you must mathematically fuse the telemetry from the Teensy 4.1. The industry standard for this in ROS2 is the robot_localization package, which implements an Extended Kalman Filter (EKF). 
+
+5.1 Extended Kalman Filter (EKF) Mathematics
+
+Integrating accelerometer data to find position causes rapid, compounding mathematical drift. The AUSS solves this using an EKF running on the Jetson Nano (via the robot_localization ROS2 node). 
+
+Prediction Step: The IMU provides high-frequency updates on orientation (roll, pitch, yaw) and acceleration. 
+
+Update Step: The DVL measures the Doppler shift of sound bouncing off the seabed to provide highly accurate, drift-free velocity (). The Pressure sensor provides absolute depth (). 
+
+The EKF fuses these matrices to maintain a highly accurate state vector, ensuring the average position error remains . 
+
+Figure 5.1 — DVL Acoustic Beam Projection and Sensor Fusion Coordinate Frame
+
+5.1.1 The Mathematics of the State Vector
+
+The robot_localization EKF maintains a 15-dimensional state vector () representing the submarine's exact kinematic state at any given millisecond: 
+
+The filter operates in two continuous phases: 
+
+Prediction: It uses the last known velocity and acceleration to predict where the AUSS should be right now. 
+
+Update: It ingests real sensor measurements, compares them against the prediction, and updates the state based on the Covariance (a matrix defining how much we "trust" each sensor). 
+
+5.2 ROS2 robot_localization Configuration
+
+5.2.1 Preparing the ROS2 Topics (The Inputs)
+
+Before configuring the YAML file, the Jetson Nano must receive the sensor data in standard ROS2 message types. The micro-ROS agent must publish the following topics: 
+
+/auss/imu (sensor_msgs/msg/Imu): Provides Roll, Pitch, Yaw, and angular velocities (Gyro). 
+
+/auss/dvl_odom (nav_msgs/msg/Odometry): The DVL outputs . You must package these velocities into an Odometry message on the Teensy before sending them to the Jetson. 
+
+/auss/depth_odom (nav_msgs/msg/Odometry or PoseWithCovarianceStamped): The Bar30 pressure sensor provides absolute Z depth. 
+
+Engineering Rule: For underwater robotics, never fuse linear acceleration () from the IMU into the EKF if you have a DVL. Thruster vibrations will cause the accelerometer to inject catastrophic double-integration drift into your position. Rely purely on the DVL for linear velocity. 
+
+5.2.2 The ekf.yaml Configuration
+
+The brain of the robot_localization node is its parameter file. This YAML file contains Boolean matrices that dictate exactly which variables from which sensors are allowed into the EKF calculation. 
+
+The matrix order is always: [x, y, z, roll, pitch, yaw, vx, vy, vz, vroll, vpitch, vyaw, ax, ay, az]. 
+
+Create a file named ekf.yaml on your Jetson Nano in your ROS2 workspace config directory: 
+
+YAML
+
+ekf_filter_node:
+
+  ros__parameters:
+
+    frequency: 50.0  # Run the EKF at 50 Hz
+
+    sensor_timeout: 0.1
+
+    two_d_mode: false  # AUSS operates in 3D space
+
+    transform_time_offset: 0.0
+
+    transform_timeout: 0.0
+
+    print_diagnostics: true
+
+    debug: false
+
+    # Coordinate Frames (REP-105 Standard)
+
+    map_frame: map
+
+    odom_frame: odom
+
+    base_link_frame: base_link
+
+    world_frame: odom
+
+    # 1. IMU Configuration (Provides Orientation and Angular Velocity)
+
+    imu0: auss/imu
+
+    imu0_config: [false, false, false,
+
+                  true,  true,  true,   # Fuse Roll, Pitch, Yaw
+
+                  false, false, false,
+
+                  true,  true,  true,   # Fuse Angular Velocities (Gyro)
+
+                  false, false, false]  # IGNORE Linear Acceleration (prevents drift)
+
+    imu0_nodelay: false
+
+    imu0_differential: false
+
+    imu0_relative: false
+
+    # 2. DVL Configuration (Provides Linear Velocity)
+
+    odom0: auss/dvl_odom
+
+    odom0_config: [false, false, false,
+
+                   false, false, false,
+
+                   true,  true,  true,  # Fuse Vx, Vy, Vz (Surge, Sway, Heave)
+
+                   false, false, false,
+
+                   false, false, false]
+
+    odom0_differential: false
+
+    odom0_relative: false
+
+    # 3. Depth Sensor Configuration (Provides Absolute Z Position)
+
+    odom1: auss/depth_odom
+
+    odom1_config: [false, false, true,  # Fuse absolute Z position only
+
+                   false, false, false,
+
+                   false, false, false,
+
+                   false, false, false,
+
+                   false, false, false]
+
+    odom1_differential: false
+
+    odom1_relative: false
+
+    # Process Noise Covariance (How much we trust our mathematical predictions vs reality)
+
+    # Tune these diagonals down if the EKF is too jumpy.
+
+    process_noise_covariance: [0.05, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+
+                               0.0, 0.05, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+
+                               0.0, 0.0, 0.06, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+
+                               # ... (remaining 15x15 matrix omitted for brevity, use defaults)
+
+                              ]
+
+5.2.3 Execution and Validation
+
+With the configuration written, you must compile and launch the node on the Jetson Nano to establish your hybrid navigation loop. 
+
+1. Install the Package: Ensure the robot_localization package is installed on the Jetson Nano. 
+
+Bash
+
+sudo apt update
+
+sudo apt install ros-humble-robot-localization
+
+2. Launch the EKF Node: Launch the node, passing your custom ekf.yaml file as the parameter argument. 
+
+Bash
+
+ros2 run robot_localization ekf_node --ros-args --params-file ./ekf.yaml
+
+3. Verify the Filtered Output: Open a new terminal and echo the output topic. The EKF publishes the fused, drift-free state to a new topic called /odometry/filtered. 
+
+Bash
+
+ros2 topic echo /odometry/filtered
+
+5.2.4 How this Integrates with AI
+
+When your YOLOv8 model running on the Jetson's GPU detects a threat (e.g., an enemy diver), the AI pipeline immediately references the /odometry/filtered topic. Because the EKF has mathematically fused the DVL and IMU, the Jetson knows the AUSS's exact global coordinates. It calculates the geographic position of the diver, generates an instantaneous autonomous rerouting trajectory, and broadcasts the coordinates to naval command over whichever link is available — acoustically while submerged, and over the satellite uplink on the next surfacing event, per the bi-modal architecture of §7.1. 
+
+5.3 Surface GNSS Fix & EKF Drift Correction
+
+The filter configured in §5.2 is a dead-reckoning filter. It fuses DVL velocity with IMU attitude to produce a position estimate that is smooth, locally accurate, and slowly and irreversibly wrong. There is no absolute position reference anywhere in the submerged sensor suite, so the covariance of the position states grows without bound for the whole duration of a dive. Over an eighteen-hour mission this is the dominant error source in the vehicle — larger than DVL bottom-lock noise and larger than IMU bias instability.
+
+The Opportunity: The low-battery failsafe of §4.7 brings the AUSS to the surface with its radome in air. That is exactly the condition under which a GNSS receiver works. Since the radome of §2.6 is already a dry, RF-transparent, sky-facing enclosure, a GNSS patch antenna co-locates in it at negligible cost — no additional penetrator, no additional pressure boundary, and the four conductors of §2.5 already carry a spare UART. Every surfacing event should therefore be treated as a navigation event as well as a communications event.
+
+Why This Matters Beyond Navigation: The position transmitted in step 2 of the failsafe sequence is the position naval command will use to find the vehicle if the docking transit fails. A dead-reckoned position after a long dive may be off by hundreds of metres; a GNSS fix is good to a few metres. Acquire the fix before assembling the alert payload of §9.3, not after — the ordering is what makes the alert worth transmitting.
+
+Filter Integration: Do not overwrite the filter state directly. Feed the fix in as a proper measurement so the filter can weight it against its own covariance:
+
+Transform the fix. Run navsat_transform_node from the same robot_localization package already configured in §5.2. It converts the raw NavSatFix into an odometry message in the vehicle's world frame, which is the form the EKF expects.
+
+Add it as a second odometry input. Extend the ekf.yaml of §5.2.2 with an additional odom source consuming that output, with only the X and Y position elements set true in its configuration matrix. Take position from GNSS and nothing else — its velocity and heading estimates are far worse than the DVL and IMU already provide.
+
+Gate on fix quality. Reject any fix reporting fewer than six satellites or a horizontal dilution of precision above 5. A vehicle wallowing at the surface in sea state 3 will produce intermittent, multipath-corrupted fixes, and a bad fix admitted into the filter is worse than no fix at all.
+
+Expected Behaviour: On the first accepted fix the position covariance collapses sharply and the filtered track will visibly jump to the corrected position. This is correct and expected — it is the accumulated drift of the entire dive being discharged at once. Log the magnitude of that jump on every surfacing: it is the only direct empirical measurement of dead-reckoning drift the AUSS can make, and it is the number that should drive DVL and IMU tuning across the trials programme of §8.4.
+
+[Insert Figure 5.2: Position covariance growth across a submerged transit and its collapse on the first accepted surface GNSS fix]
+
+Chapter 6 – SLAM & Artificial Intelligence Pipeline
+
+The AUSS's primary novelty is performing AI threat detection in-situ rather than post-mission. To achieve real-time environmental mapping and threat classification, the submarine fuses raw acoustic data with high-speed GPU inference. 
+
+6.1 Sonar Array Configuration
+
+The AUSS relies on a dual-sonar configuration to perceive its environment:
+
+Forward-Looking Sonar (FLS): Acts as an acoustic video camera, updating at 10-15 Hz. It is crucial for detecting moving divers and obstacles in real-time. 
+
+Side-Scan Sonar (SSS): Creates high-resolution topographical maps of the seafloor for identifying static mines. 
+
+6.2 Transforming Acoustic Images to Point Clouds
+
+6.2.1 The Physics of FLS SLAM Mapping
+
+A Forward-Looking Sonar (FLS) is not a LiDAR. An optical LiDAR shoots a laser and gets a precise 3D point. An FLS shoots a wide horizontal acoustic "fan" and receives echoes based on the time-of-flight () of the sound wave: 
+
+Where  is range, and  is the speed of sound in seawater (). 
+
+The fundamental challenge in Sonar SLAM is that an FLS acoustic image is 2D. It gives you Range () and Azimuth (), but it lacks Elevation angle (). The sonar knows an obstacle is 10 meters ahead and 5 degrees to the left, but it doesn't know if it's floating near the surface or resting on the seabed. 
+
+The Engineering Solution: You must project the 2D sonar returns onto a 3D plane at the exact depth the submarine is currently operating. Because the EKF provides the AUSS's exact absolute depth (), we can mathematically assign that  value to the sonar's 2D acoustic returns to create 3D spatial points. 
+
+6.2.2 Point Cloud Generation
+
+Before ROS2 can map the harbor, you must convert the raw sonar image pixels into a sensor_msgs/msg/PointCloud2. 
+
+Thresholding (CFAR): You cannot convert every pixel of a sonar image into a 3D point, or you will map the noise. You must apply a Constant False Alarm Rate (CFAR) algorithm in OpenCV (running on the Jetson Nano) to isolate only the brightest acoustic returns (rocks, harbor walls, mines). 
+
+Polar to Cartesian Conversion: For every bright pixel, take its range () and angle () and convert it to  coordinates relative to the sonar head: 
+
+These  coordinates are then packaged into a ROS2 PointCloud2 message. 
+
+6.2.3 The ROS2 TF2 Transform Tree
+
+SLAM requires strict spatial awareness managed by the ROS2 tf2 (Transform) library. You must establish a rigid "tree" of coordinate frames so the Jetson Nano knows exactly where the sonar ping originated in global space: 
+
+map (Global Origin): The fixed latitude/longitude of the harbor basin. 
+
+odom (Local Origin): Where the AUSS started its mission. 
+
+base_link (The Submarine): The physical center of the AUSS. 
+
+sonar_link (The Hardware): The physical location of the FLS head on the submarine. 
+
+The EKF dynamically publishes the transform between odom  base_link at 50 Hz. You must write a static transform publisher that tells ROS2 exactly where the sonar is mounted relative to the center of the sub. 
+
+Bash
+
+# Example static transform: Sonar is 0.4m forward (X), 0m left (Y), 0.15m down (Z)
+
+ros2 run tf2_ros static_transform_publisher 0.4 0 0.15 0 0 0 base_link sonar_link
+
+6.3 Building the Voxel Map with OctoMap
+
+With the point clouds generating and the TF2 tree linked, you will use OctoMap, the industry standard for 3D mapping in ROS2. OctoMap divides the underwater world into a 3D grid of cubes called Voxels. 
+
+When your PointCloud2 data is fed into the octomap_server node, it performs Raycasting: 
+
+It draws a mathematical line from the sonar_link to the detected point. 
+
+It marks every voxel along that line as "Free" (empty water). 
+
+It marks the voxel at the end of the line as "Occupied" (a harbor wall or obstacle). 
+
+The SLAM Feedback Loop: As the AUSS patrols the harbor, the Jetson Nano continuously updates this OctoMap. If the YOLOv8 model detects an anomaly (like a diver), it references the OctoMap to ensure its autonomous escape trajectory does not route the submarine directly into a concrete harbor pylon. 
+
+Figure 6.1 — OctoMap 3D Voxel Grid Visualization in RViz
+
+6.4 C++ TensorRT Inference Pipeline
+
+Running a Python script using standard PyTorch on the Jetson Nano will severely bottleneck your system. To process Forward-Looking Sonar (FLS) in real-time without thermal throttling, you must write a C++ TensorRT Pipeline utilizing direct CUDA memory management. 
+
+6.4.1 The Physics of Memory (Host vs. Device)
+
+The Jetson Nano shares its RAM between the CPU (Host) and the GPU (Device). By using standard Python, you constantly copy image matrices back and forth between the CPU and GPU, wasting clock cycles. In C++, you can allocate Zero-Copy Memory, allowing the GPU to read the sonar image directly from the CPU's memory address space. 
+
+6.4.2 Pipeline Execution Steps
+
+1. Pre-process the Sonar Frame (OpenCV): Capture the raw acoustic image from the FLS via Ethernet. Use OpenCV to apply a median filter (e.g., Lee or Kuan filter) to smooth and remove acoustic speckle noise while preserving edges. Resize the image to the exact input dimensions of your YOLOv8 model (e.g., 640x640) and normalize the pixel values to a 32-bit float matrix between 0.0 and 1.0. 
+
+2. Allocate GPU Buffers (CUDA C++): Create an execution context for your compiled .engine file. You must allocate physical memory pointers for both the Input (the sonar image) and the Output (the bounding box predictions). 
+
+C++
+
+void* buffers[2];
+
+cudaMalloc(&buffers[inputIndex], input_size_bytes);
+
+cudaMalloc(&buffers[outputIndex], output_size_bytes);
+
+3. Asynchronous Inference (TensorRT): Copy the pre-processed OpenCV image into the input buffer. Queue the execution on the GPU using a CUDA stream. This is asynchronous, meaning the Jetson's CPU can go handle ROS2 navigation tasks while the GPU crunches the neural network. 
+
+C++
+
+cudaMemcpyAsync(buffers[inputIndex], image_data, input_size, cudaMemcpyHostToDevice, stream);
+
+context->enqueueV2(buffers, stream, nullptr);
+
+cudaMemcpyAsync(output_data, buffers[outputIndex], output_size, cudaMemcpyDeviceToHost, stream);
+
+4. Non-Maximum Suppression (NMS): YOLOv8 will output thousands of overlapping bounding boxes. You must run an NMS algorithm on the CPU to filter out the low-confidence boxes, leaving only the single highest-confidence box around the identified target. 
+
+6.5 Threat Classification (YOLOv8)
+
+You cannot run raw PyTorch on an embedded device. You must compile the YOLOv8 model into an NVIDIA TensorRT Engine using FP16 (16-bit floating point) quantization, which allows the Jetson's GPU to process the FLS feed at 30+ frames per second. 
+
+Once the bounding box is isolated via the NMS algorithm, the Convolutional Neural Network (CNN) classifies the target as a Diver, Mine, or Unidentified Submerged Object (USO). This process triggers the >95% accuracy threshold required for defense-grade applications. 
+
+Chapter 7 – Communication & Power
+
+7.1 Bi-Modal Communication Systems
+
+The AUSS specifies a dual-mode communication system to ensure resilient data transmission during both submerged operations and surface breaches. 
+
+Submerged (Acoustic Modem): Uses sound to send low-bandwidth telemetry and near-real-time threat alerts (e.g., "Diver Detected at Lat/Lon") over long distances. 
+
+Surfaced (Satellite Uplink): The AUSS breaches the surface and raises its mast-mounted antenna clear of the water to reach the satellite constellation directly. This is the canonical SATCOM architecture of the AUSS — Topology B, the surfacing mast — and it is specified in full in §7.4. Earlier concept work considered a tethered surface buoy and a towed float; both were rejected for the reasons set out in §7.4 and appear nowhere in this design. 
+
+Division of Labour Between the Two Modes: The two links are not redundant and must not be treated as interchangeable. The acoustic modem is always available but carries a few hundred bits per second and reaches only a local asset; it is the channel for continuous, low-rate threat telemetry while the vehicle is doing its job. The satellite uplink is high-integrity and globally reachable but requires the vehicle to abandon its depth and expose itself; it is the channel for events that justify that cost. In the current design there is exactly one such event — the low-battery failsafe of §4.7 — and any future proposal to add another must be assessed against the same test: does this message justify surfacing?
+
+7.2 Acoustic Modem Data Framing & Bit-Packing
+
+7.2.1 The Physics of the Acoustic Channel
+
+The speed of sound in water is 1500 m/s (compared to 300,000,000 m/s for RF in air). Because of multipath reflections (sound bouncing off the surface and seafloor) and frequency-dependent absorption, acoustic modems operate at incredibly low frequencies (e.g., 10 kHz - 30 kHz). 
+
+According to the Shannon-Hartley theorem, this low frequency severely restricts bandwidth. You can expect a maximum data rate of 100 to 500 bits per second (bps). 
+
+7.2.2 ECE Implementation: Bit-Packing in C
+
+You cannot send JSON, XML, or standard ROS2 strings over an acoustic modem. A standard string like "Threat: Diver, Lat: 22.98, Lon: 88.43" is massive (38 bytes = 304 bits). At 100 bps, that single message takes 3 seconds to transmit, effectively blocking all other telemetry. 
+
+You must compress the data using C Struct Bit-Fields: 
+
+C
+
+// A highly compressed 8-byte (64-bit) telemetry payload
+
+typedef struct __attribute__((packed)) {
+
+    // 2 bits: 00=Clear, 01=Diver, 10=Mine, 11=USO
+
+    uint8_t threat_type : 2; 
+
+    
+
+    // 6 bits: Battery percentage (0-63), enough to trigger the 20% low-battery failsafe of §4.7 
+
+    uint8_t battery_lvl : 6; 
+
+    
+
+    // 10 bits: Depth in meters (0 to 1023 meters)
+
+    uint16_t depth : 10;     
+
+    
+
+    // 23 bits each: Latitude and Longitude scaled to integers
+
+    // Example: (Lat + 90) * 10000. Gives 10-meter precision.
+
+    uint32_t lat_scaled : 23; 
+
+    uint32_t lon_scaled : 23; 
+
+} AcousticPayload;
+
+By bit-packing, you compress the entire state of the AUSS (Threat classification, battery level driving the §4.7 failsafe, depth, and GPS coordinates) into exactly 8 bytes. The acoustic modem can transmit this in less than 0.1 seconds, allowing near-real-time threat alerts to reach naval command without packet loss. 
+
+7.3 Autonomous Docking & Wireless Power Transfer (WPT)
+
+Autonomous docking is the terminal step of the low-battery failsafe, not its first. When the custom Li-Ion Battery Management System reports a 20% state of charge, the AUSS surfaces, transmits the SATCOM alert and waits for the command acknowledgement before it reroutes to the seabed dock; the full sequence and its timeout behaviour are defined once, authoritatively, in §4.7 and are not repeated here. This section covers only what happens after the vehicle has been released to transit — the physics and power electronics of the dock itself. 
+
+7.3.1 Magnetic Induction (WPT)
+
+The docking power system is based on Faraday's Law. High-frequency AC (e.g., 85 kHz) is pumped through a primary coil in the dock, which induces a voltage in a secondary coil mounted on the AUSS. 
+
+7.3.2 Implementation: The LCC-LCC Network
+
+You must use an LCC-LCC resonant compensation network. This specific electrical topology ensures that even if the AUSS fails to align perfectly with the dock (due to ocean currents), the power transfer efficiency remains high (often >85% in seawater). 
+
+Figure 7.1 — LCC-LCC Resonant Compensation Network Circuit Topology for Underwater WPT
+
+7.4 SATCOM Uplink & Surfacing Mast (Topology B)
+
+This section is the canonical specification of the AUSS satellite communications architecture. Chapter 2 sizes its pressure boundary, Chapter 3 supplies it, Chapter 4 commands it and Chapter 9 receives from it; all of those chapters refer here for the architecture itself.
+
+7.4.1 Topology Selection
+
+Getting an antenna into air from a submerged vehicle admits three approaches, and the choice between them shapes the mechanical design of the whole aft section. They were evaluated as follows.
+
+Topology A — Tethered Surface Buoy. A buoyant antenna package is released on a cable and floats to the surface while the vehicle remains at depth. This preserves depth-keeping during transmission, which is its sole advantage. Against it: the tether is a snag hazard in exactly the congested harbour environments the AUSS is designed for, it requires a winch and a dynamic cable gland through the pressure boundary, and a fouled tether is unrecoverable and immobilises the vehicle. Rejected.
+
+Topology B — Surfacing Mast. (SELECTED) The vehicle ascends bodily to the surface and a short fixed mast holds the radome clear of the water while it transmits. No moving parts, no dynamic seals, no deployable structure and no tether. The vehicle must give up its depth to communicate, which is acceptable because the one message that justifies transmission — the §4.7 low-battery alert — is also a message after which the vehicle is going to the dock anyway.
+
+Topology C — Expendable Message Capsule. A one-shot floating transmitter is ejected. Genuinely useful as a black-box last resort, but it is a single-use device and cannot receive the acknowledgement that §4.7 requires. Rejected as the primary uplink; may be revisited as an independent emergency beacon.
+
+Design Consequence: Topology B is selected. Its defining property, and the reason it simplifies the rest of the vehicle, is that the mast is fixed rather than telescoping. A telescoping mast would introduce a sliding seal across the pressure boundary — the single highest-risk mechanical component that could be added to this design, and one that fails wet. A fixed mast is a passive structure that is simply always there: it costs a small permanent drag penalty on every transit (§1.2) and a small metacentric penalty (§1.1), both of which are paid once at design time and never again in service.
+
+7.4.2 Mast Geometry & Wave Clearance
+
+Mast height is set by one requirement: the antenna must stay in air long enough to complete a transmission. A surfaced AUSS sits low, and the significant wave height, not the calm waterline, governs. Size the mast so the base of the radome sits at least 300 mm above the nominal surfaced waterline, which keeps the antenna dry through the sea state 3 conditions (significant wave height up to roughly 1.25 m) in which the vehicle is rated to operate. Do not attempt to specify a mast that guarantees clearance in all sea states; the correct response to heavy weather is the retry logic of §4.7, not more aluminium.
+
+Structural Sizing: The mast is loaded by wave slam at the surface and by hydrodynamic drag at transit speed, and the surface case dominates. Treat it as a cantilever built into the fairing frame and check it against a slam pressure of 50 kPa applied over the projected area of the radome. Fabricate from the same hard-anodized aluminium as the pressure hull (§2.1) — the mast carries no RF and has no reason to be a composite. Isolate it from the GRP radome with a nylon collar to avoid a galvanic couple at the interface.
+
+Waterline Detection: The vehicle must know when the antenna is actually clear of the water, and it cannot infer this from the depth sensor alone — the Bar30 of §3.1 reads approximately zero gauge pressure whether the mast is in air or under a passing wave crest. Fit a simple conductivity probe at the base of the radome and require a continuous dry reading of two seconds before the modem is keyed. This prevents the transceiver from burning a transmit attempt, and the associated 1.5 A burst (§3.5), into a wave.
+
+[Insert Figure 7.2: Topology B surfacing mast in the surfaced attitude, showing radome clearance above the nominal waterline, mast attachment to the fairing frame, and the feedline route to the aft end-cap penetrator]
+
+7.4.3 Transceiver Selection & Link Budget
+
+The uplink requirement is undemanding in bandwidth and demanding in reliability: a payload of a few tens of bytes must get through, from an antenna a few hundred millimetres above a moving sea surface, on the first or second attempt. This favours a low-rate store-and-forward service with a low elevation mask over any high-throughput option.
+
+Selected Device: An Iridium 9603 Short Burst Data transceiver with an L-band patch antenna. The constellation is polar-orbiting and cross-linked, so coverage is genuinely global with no ground-station dependency, and the service is bidirectional — which is not a convenience but a hard requirement, since §4.7 gates the dive on a received acknowledgement and a transmit-only link could not satisfy it. The module is small enough to sit inside the radome envelope sized in §2.6.
+
+Table 7.1: SATCOM Uplink Budget & Message Constraints
+
+Parameter
+
+Value
+
+Engineering Consequence
+
+Service
+
+Iridium Short Burst Data (SBD)
+
+Store-and-forward. Delivery is not instantaneous; §4.7 must tolerate latency.
+
+Frequency band
+
+L-band, 1616–1626.5 MHz
+
+Sets the RF-transparency requirement on the radome material (§2.6).
+
+Max mobile-originated payload
+
+340 bytes
+
+Ample for the alert schema of §9.3. No compression needed, unlike acoustics (§7.2.2).
+
+Max mobile-terminated payload
+
+270 bytes
+
+Sets the size ceiling on the acknowledgement message.
+
+Typical transmit burst
+
+< 20 s in clear sky view
+
+Drives the two-second dry-reading requirement before keying (§7.4.2).
+
+Peak supply current
+
+~1.5 A at 5 V
+
+Requires the local bulk reservoir specified in §3.5.
+
+Quiescent current
+
+~50 mA
+
+Negligible against the pack, so the modem may remain powered throughout the mission.
+
+Minimum elevation mask
+
+~8 degrees
+
+Tolerates the vehicle rolling at the surface; no antenna pointing required.
+
+Typical end-to-end latency
+
+20 s to several minutes
+
+The reason the §4.7 acknowledgement window is 12 minutes, not 60 seconds.
+
+7.4.4 Transmission & Acknowledgement Handling
+
+The modem is driven over a 3.3 V UART from the Teensy using the standard AT command set, on the four-conductor feedline potted through the aft end-cap in §2.5. Two points in this exchange are routinely got wrong and are called out here because §4.7 depends on both.
+
+Delivery Confirmation Is Not Acknowledgement: A successful session returns a mobile-originated status indicating the burst was accepted by the constellation. This confirms only that the message left the vehicle. It says nothing about whether the ground segment of §9.2 processed it or whether any human or system at naval command is aware of it. The acknowledgement that releases the AUSS to dive is an application-level mobile-terminated message originated by the command backend, defined in the acknowledgement contract of §9.3. Treating the modem status as the acknowledgement would defeat the entire purpose of the surface hold.
+
+Poll for the Return Message in the Same Session: An SBD session transmits any queued mobile-originated message and collects any waiting mobile-terminated message in a single exchange. Always read the mobile-terminated queue depth returned by the session and, if it is non-zero, retrieve the message before releasing the modem. Do not close the session and open a new one to check for the acknowledgement — that doubles the transmit-burst energy cost at precisely the moment the vehicle can least afford it.
+
+[Insert Figure 7.3: SATCOM message sequence from failsafe trigger to dive release, distinguishing the constellation-level delivery status from the application-level acknowledgement]
+
+Failure Modes to Handle Explicitly: Three conditions must not be allowed to hang the state machine. A modem that does not respond to AT commands within five seconds is treated as failed hardware, not as a poor signal, and the vehicle proceeds directly to ACK_TIMEOUT. A session that returns a signal-quality reading of zero should back off and retry on the next 120-second interval rather than retrying immediately, since the vehicle is almost certainly in a wave trough. A malformed acknowledgement — one that parses but fails the schema check of §9.3 — is discarded and does not count as a received acknowledgement, because accepting a corrupted release command is worse than waiting out the timeout.
+
+Chapter 8 – Testing, Simulation & Roadmap
+
+8.1 Gazebo SITL (Software-In-The-Loop) Simulation
+
+Building a physical submarine without simulating the control loops first guarantees a crash. Gazebo is the industry standard for simulating ROS2 robots, but standard Gazebo does not understand water. You must utilize UUV Simulator (or the newer Project DAVE framework), which adds hydrodynamic physics plugins to the Gazebo engine. 
+
+8.1.1 The Physics Plugins
+
+To simulate the AUSS accurately, you must write a URDF (Unified Robot Description Format) XML file that includes these three specific mathematical plugins: 
+
+The Buoyancy Plugin: Calculates Archimedes' principle. You must input the exact displaced volume calculated from SolidWorks. If your mass exceeds your displacement volume in the URDF, the simulated AUSS will sink to the bottom of the Gazebo world. 
+
+The Hydrodynamics Plugin (Fossen's Equations): Water resistance is not linear. You must configure the plugin with your Linear Damping matrices (friction at low speeds) and Quadratic Damping matrices (drag at high speeds, scaling with ). This allows you to tune your PID gains accurately in simulation. 
+
+The Sensor Plugins: You must attach simulated versions of the DVL, IMU, and FLS to your URDF. The Gazebo FLS plugin will cast acoustic rays against the simulated harbor walls and output a synthetic 2D image, which you can feed directly into your YOLOv8 TensorRT pipeline. 
+
+The SATCOM and Failsafe Stubs: Gazebo has no notion of a satellite constellation, so the §4.7 failsafe cannot be exercised without two additions. First, add a surface-detection plugin that publishes the conductivity-probe state of §7.4.2 when the modelled mast position rises above the water plane — without it the state machine will never leave LOW_BATT_ASCENT. Second, stub the SBD link as a ROS2 service with a configurable delay and failure rate. Being able to inject a 400-second acknowledgement latency, or no acknowledgement at all, is the only practical way to test the ACK_TIMEOUT path before going to sea; that branch is the one that will otherwise be exercised for the first time on a real vehicle at 20% charge.
+
+8.1.2 The SITL Execution
+
+"Software-In-The-Loop" means you run the exact same ROS2 C++ nodes on your computer that will eventually run on the Jetson Nano. 
+
+Launch the Gazebo simulation. 
+
+Launch your ROS2 Navigation, EKF, and YOLOv8 nodes. 
+
+Your ROS2 nodes connect to the simulated AUSS in Gazebo just as if it were the real Teensy 4.1 hardware. 
+
+Spawn a simulated diver in Gazebo, verify that the YOLOv8 node detects it, and watch the AUV dynamically alter its trajectory to intercept or avoid it. 
+
+Figure 8.1 — Gazebo SITL Simulation Environment featuring the AUSS URDF Model
+
+8.2 The AUSS Engineering Development Roadmap
+
+Do not attempt to build the entire submarine at once. Follow this strict engineering sequence: 
+
+Physics & Requirements (Months 1-2): Calculate required displacement, battery capacity, and power budget. Finalize the mathematical model for the vectored thruster layout. 
+
+CAD & CFD Simulation (Months 3-4): Design the pressure hull and fairing in SolidWorks. Run Finite Element Analysis (FEA) on the end-caps. Run OpenFOAM (CFD) to calculate the exact drag coefficient (). 
+
+Software Simulation (ROS2) (Months 5-6): Build a URDF model of the AUSS. Load it into the Gazebo Simulator. Tune your PID loops and EKF navigation algorithms in a simulated ocean environment before touching physical hardware. 
+
+Electronics Integration (Dry) (Months 7-8): Design and order your 4-layer PCBs. Wire the Jetson to the Teensy. Validate the YOLOv8 TensorRT engine using recorded sonar datasets on a dry bench. 
+
+Mechanical Assembly & Wet Testing (Months 9-10): Machine the hull. Lubricate and seat the O-rings. Perform a "dry" pressure test (no electronics inside) at depth. Pressure-test the SATCOM radome (§2.6) and its feedline penetrator (§2.5) to 1.5× rated depth as separate articles under the same protocol before either is fitted to the vehicle. Once validated, integrate the electronics and perform tethered pool tests for PID tuning. 
+
+Autonomous Sea Trials (Months 11-12): Untether the AUSS. Validate the autonomous waypoint navigation, real-time diver detection, and the complete 20% low-battery failsafe of §4.7 end to end — surface, transmit, acknowledge, then dock — per the staged protocol of §8.4. 
+
+8.3 Literature Review & Patent Strategy
+
+Do not base your literature review on outdated papers. As an R&D team, we recommend these foundational and recent breakthroughs: 
+
+AI & Sonar (2025): "AquaYOLO: Enhancing YOLOv8 for Accurate Underwater Object Detection for Sonar Images" (MDPI). Introduces Context-Aware Feature Selection to handle low-resolution sonar data. Highly relevant to your YOLOv8 integration. 
+
+Navigation (2026): "Autonomous Underwater Vehicle Navigation via Sensors Maximum-Ratio Combining..." (IEEE). Details using an EKF to combine DVL, IMU, and acoustic buoy data. 
+
+Docking (2025): "An Energy-Sharing Wireless Power Transfer System for Autonomous Underwater Vehicles" (IEEE). Explains the LCC-LCC WPT compensation networks for seawater environments. 
+
+Satellite Links for Marine Autonomy (2025): Survey work on Iridium Short Burst Data as a command-and-control bearer for unmanned surface and underwater vehicles. Relevant to the latency and acknowledgement-integrity assumptions built into §4.7 and §9.3; read it specifically for reported end-to-end delivery distributions, which is the evidence base for the twelve-minute acknowledgement window.
+
+Patent Strategy: You cannot patent "using YOLOv8 on an AUV." You can patent the unique systems integration—specifically, how the AUSS uses a TensorRT-optimized CNN classification to dynamically alter the hybrid SLAM trajectory and autonomously trigger an LCC-compensated magnetic docking sequence. The stronger claim, and the one least likely to be anticipated by prior art, is the acknowledgement-gated recovery sequence of §4.7: a depleted autonomous underwater vehicle that surfaces to obtain both a satellite uplink and a GNSS position fix, withholds its docking transit until a command authority has positively acknowledged its position, and falls back to an energy-bounded autonomous transit only on timeout. That couples navigation, communications and energy management into one behaviour, which is exactly the kind of integration a systems claim can defend. 
+
+8.4 SATCOM & Failsafe Validation Protocol
+
+The failsafe of §4.7 has an awkward property: the conditions that trigger it are the conditions under which you least want to be discovering bugs. It must therefore be validated in stages, each of which removes one class of failure before the next stage admits new risk. Do not skip to the sea trial because the bench test passed — the bench cannot produce a wave.
+
+Table 8.1: Staged Validation of the Low-Battery Failsafe
+
+Stage
+
+Environment
+
+What Is Being Proven
+
+Pass Criterion
+
+1. Bench
+
+Dry bench, modem on a window sill, simulated BMS input.
+
+AT command handling, session logic, mobile-terminated retrieval, schema validation (§7.4.4).
+
+Alert reaches the backend of §9.2 and a valid acknowledgement returns and is parsed.
+
+2. SITL
+
+Gazebo with the stubs of §8.1.1.
+
+State machine ordering, retry timing, and the ACK_TIMEOUT branch.
+
+All six states traverse in order; timeout path proceeds to dock at the twelfth minute.
+
+3. Dockside
+
+Vehicle in the water, tethered, mast in air.
+
+Real antenna in its real radome, conductivity probe, burst current against the real power rail (§3.5).
+
+No Teensy reset during transmit burst; probe suppresses keying when mast is wetted.
+
+4. Surface trial
+
+Open water, surfaced, sea state 2–3, tethered recovery available.
+
+Wave clearance of §7.4.2 and the real distribution of transmit attempts needed.
+
+Acknowledgement obtained within six attempts in at least 19 of 20 runs.
+
+5. Full sequence
+
+Open water, untethered, pack discharged to a real 20%.
+
+The complete §4.7 sequence including GNSS fix (§5.3) and docking transit.
+
+Vehicle surfaces, alerts, is acknowledged, docks and charges without operator intervention.
+
+Instrument the Energy Budget: Throughout stages 3 to 5, log pack state of charge at every state transition. The question the trials must answer is not only whether the sequence completes but what it costs: the ascent, the surface hold and the transit are all drawn from the same 20% reserve. If stage 5 shows the vehicle arriving at the dock below 5%, the trigger threshold is too low for the mission profile and must be raised — that is a legitimate finding, and it is far better found here than in service.
+
+Chapter 9 – Command, Control & Cloud Backend
+
+Every chapter to this point has described the vehicle. This one describes the other end of the link. It exists because of a decision made in §4.7: the AUSS will not dive to its dock until something on shore has acknowledged its alert. That single gating condition promotes the ground segment from a convenience into a flight-critical subsystem — if the backend is down, a depleted vehicle sits on the surface for twelve minutes and then transits unacknowledged. The backend is therefore specified here to the same standard as the hardware.
+
+9.1 Command & Control Architecture
+
+The path from vehicle to operator crosses four domains, none of which the AUSS controls once the burst leaves the antenna. Understanding where the vehicle’s responsibility ends is what makes the acknowledgement contract of §9.3 necessary.
+
+Vehicle segment. The Teensy assembles the alert and drives the transceiver of §7.4. Responsibility ends when the constellation accepts the burst.
+
+Space segment. The Iridium constellation store-and-forwards the message to a ground gateway. Opaque to the AUSS; contributes most of the latency budgeted in §4.7.
+
+Ground segment. The gateway delivers the mobile-originated message to the ingestion endpoint of §9.2 and accepts mobile-terminated messages for return delivery.
+
+Cloud and operator segment. Ingestion, persistence, alerting and the console of §9.5. This is the only segment the programme builds and the only one in which the acknowledgement can be originated.
+
+[Insert Figure 9.1: End-to-end command and control data path from the AUSS transceiver through the constellation and ground gateway to the cloud backend and operator console]
+
+9.2 The Ground Path & Ingestion Endpoint
+
+The Iridium gateway delivers mobile-originated messages by one of two mechanisms, and the choice matters more than it first appears. Delivery by email attachment is the default and is straightforward to set up; it is also unsuitable here, because mail delivery latency is unbounded and the §4.7 window is twelve minutes. Configure the account for direct HTTP POST delivery to a dedicated ingestion endpoint instead, and treat the email route as an archival copy only.
+
+Endpoint Requirements: The endpoint must accept the gateway’s POST, validate it, persist the raw payload before doing anything else, and return its HTTP acknowledgement quickly. Persist first and parse afterwards: a parsing bug must never be able to lose a message that was successfully delivered. The endpoint must also be idempotent on the message sequence number, since the gateway will retry on any response it does not receive cleanly, and a duplicate alert must not generate a duplicate acknowledgement.
+
+Availability: Because a backend outage directly degrades vehicle behaviour, the ingestion endpoint and the acknowledgement service are the two components that justify redundant deployment across availability zones. The console of §9.5, by contrast, can be down for an hour without a vehicle noticing. Spend the reliability budget accordingly.
+
+9.3 Message Schema & the Acknowledgement Contract
+
+Two message types cross the satellite link. Both are small enough to sit inside the payload limits of Table 7.1 with room to spare, so unlike the acoustic frames of §7.2.2 there is no need for bit-packing here — a fixed binary struct with explicit field widths is clearer and less error-prone, and the bandwidth saved by packing would buy nothing.
+
+Table 9.1: Mobile-Originated Low-Battery Alert Schema
+
+Field
+
+Width
+
+Description
+
+msg_type
+
+1 byte
+
+Message discriminator. 0x01 = low-battery alert.
+
+vehicle_id
+
+2 bytes
+
+Hull number. Distinguishes vehicles sharing one backend.
+
+seq
+
+4 bytes
+
+Monotonic sequence number. The idempotency key of §9.2 and the value the acknowledgement must echo.
+
+timestamp
+
+4 bytes
+
+Unix epoch seconds, taken from the GNSS fix of §5.3.
+
+latitude
+
+4 bytes
+
+Signed fixed-point degrees from the surface GNSS fix, not from the dead-reckoned EKF estimate.
+
+longitude
+
+4 bytes
+
+As above.
+
+fix_quality
+
+1 byte
+
+Satellite count and HDOP, so the operator can judge how much to trust the position.
+
+soc_pct
+
+1 byte
+
+Pack state of charge at the moment of trigger.
+
+dock_id
+
+2 bytes
+
+Identifier of the dock the vehicle intends to transit to.
+
+attempt
+
+1 byte
+
+Which of the six §4.7 transmit attempts this is.
+
+crc16
+
+2 bytes
+
+Integrity check over all preceding fields.
+
+The Acknowledgement Contract: The mobile-terminated reply is what releases the vehicle to dive, so its semantics must be exact. It carries the message type 0x81, the echoed vehicle_id and seq of the alert being acknowledged, a one-byte disposition code, and its own CRC. The AUSS accepts it only if all of the following hold: the CRC validates, the vehicle_id matches, and the echoed seq matches the alert currently outstanding. An acknowledgement echoing a stale sequence number is discarded — it refers to a previous event and must not release the vehicle from the current one.
+
+Disposition Codes: The disposition byte lets command do more than say “received”. Code 0x00 means acknowledged, proceed to the dock named in the alert. Code 0x01 means acknowledged but redirected, and is followed by a substitute dock_id — the case where command knows the intended dock is occupied or unserviceable. Code 0x02 means acknowledged, hold on the surface for recovery, which suppresses the dive entirely and is the correct response when a surface asset is already en route. All three satisfy step 3 of §4.7; only 0x00 and 0x01 lead to step 4.
+
+Originating the Acknowledgement: The acknowledgement must be generated automatically by the backend on successful ingestion and validation, never by a human clicking a button. A human is not reliably available inside the twelve-minute window, and a design that depends on one converts every unattended night watch into an ACK_TIMEOUT. Notify the operator in parallel; do not put them in the loop.
+
+[Insert Figure 9.2: Acknowledgement contract sequence, showing sequence-number echo, disposition codes, and the discard paths for stale and malformed acknowledgements]
+
+9.4 Telemetry Ingestion & Persistence
+
+The satellite path carries only failsafe events, which are rare. The bulk of the vehicle’s data — the sonar logs, the YOLOv8 detections of §6.5, the filtered odometry of §5.2 — never crosses it and is offloaded over Ethernet when the AUSS is docked. The backend therefore ingests on two very different cadences, and conflating them is the most common architectural mistake here.
+
+Event stream (satellite, rare, critical). Tens of bytes, minutes of latency, every message flight-critical. Store in a durable transactional store with the sequence number as primary key. Never sample, never expire.
+
+Bulk offload (Ethernet at dock, periodic, large). Gigabytes per mission. Stream into object storage keyed by mission identifier, with a time-series index over the odometry and detection records for replay. This is where retention policy applies.
+
+Reconciliation: On offload, the vehicle’s onboard log of the failsafe event is reconciled against the alert the backend received over satellite. Any divergence — an alert the vehicle logged as sent but the backend never received, or a mismatch in the recorded position — is a link-integrity defect and must be raised against the §8.4 validation record rather than silently overwritten. Over a trials programme this reconciliation is the primary evidence that the satellite path is behaving as Table 7.1 assumes.
+
+9.5 Operator Console & Mission Replay
+
+The console has one job during a failsafe event: make it immediately obvious that a vehicle is on the surface, where it is, and how much charge it has left. Everything else the console does is post-mission analysis and can be as elaborate as the programme wants.
+
+Live state. Vehicle position from the most recent alert, plotted with its fix-quality uncertainty rather than as a bare point, alongside state of charge, the current §4.7 state, and the acknowledgement status with a visible countdown of the remaining attempts.
+
+Alerting. An inbound low-battery alert must page the duty operator through a channel independent of the console itself. The operator does not need to act inside the twelve-minute window — §9.3 handles that automatically — but they do need to know a vehicle has left its mission.
+
+Mission replay. Reconstruct the dive from the bulk offload of §9.4: the filtered track, the OctoMap voxel grid of §6.3, and the detection events, with the drift jump of §5.3 marked at the surfacing point. This is the view that turns each failsafe event into tuning data.
+
+9.6 Security & Key Management
+
+The acknowledgement message is a command that changes vehicle behaviour, which makes the downlink an attack surface and not merely a data feed. An adversary who can inject a valid-looking acknowledgement can release a depleted AUSS to dive on a dock of their choosing; an adversary who can read the uplink learns where the vehicle is.
+
+Authenticate the acknowledgement. Append a truncated HMAC over the acknowledgement fields, keyed on a per-vehicle secret provisioned at build time. The CRC of §9.3 detects corruption; it does not detect forgery, and the two must not be confused. The sequence-number echo already prevents naive replay, and the HMAC closes the injection path.
+
+Encrypt the payload. Both message types carry vehicle position and should be encrypted at the application layer before handing to the modem. Do not rely on the constellation for confidentiality.
+
+Protect the ground path. Mutual TLS between the gateway and the ingestion endpoint of §9.2, with the endpoint rejecting any POST not presenting the expected client certificate. Encrypt the telemetry store of §9.4 at rest.
+
+Manage the keys. Per-vehicle secrets, rotated at each scheduled maintenance interval, held in a managed key service and never committed to the firmware repository. A single shared fleet key means one recovered vehicle compromises every vehicle.
+
+Closing the Loop: With Chapter 9 specified, the SATCOM upgrade is complete as a system rather than as a feature: §1.3 establishes why the vehicle must surface, §2.5 and §2.6 build the pressure boundary that lets it, §3.1 and §3.5 supply it, §4.7 commands the sequence, §5.3 makes the transmitted position trustworthy, §7.4 specifies the link, §8.4 proves it, and this chapter receives it and answers.
+
+Conclusion of the Master Handbook
+
+You now possess the complete, multidisciplinary engineering blueprint required to design, program, and build the Autonomous Underwater Surveillance Submarine (AUSS). You have transitioned from a conceptual college paper to a defense-grade architecture featuring dual-processor segregation, extended Kalman filtering, TensorRT AI acceleration, hydrodynamic stability, and resilient acoustic networking. 
+
+Trust the mathematics, validate every subsystem in isolation, and execute the roadmap. The R&D board officially signs off on your architecture. Good luck, Engineer. 
+

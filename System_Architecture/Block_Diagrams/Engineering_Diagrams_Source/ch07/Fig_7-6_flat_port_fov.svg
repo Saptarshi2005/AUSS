@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="400" viewBox="0 0 900 400">
+<title>Figure 7.6 — Narrowing of the PMW3901 field of view behind a flat port in water (Snell&#x27;s law, n ≈ 1.333)</title>
+<rect x="0" y="0" width="900" height="400" fill="#ffffff"/>
+<defs></defs>
+<rect x="40.0" y="40.0" width="360.0" height="90.0" rx="0" fill="#ffffff" stroke="#1b1f24" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#6b7280"><tspan x="50.0" y="58.0" font-weight="normal">air (inside enclosure)</tspan></text>
+<rect x="40.0" y="130.0" width="360.0" height="10.0" rx="0" fill="#cfe8ff" stroke="#1b1f24" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="end" fill="#1b1f24"><tspan x="390.0" y="156.0" font-weight="normal">flat acrylic port</tspan></text>
+<rect x="40.0" y="140.0" width="360.0" height="220.0" rx="0" fill="#e3f2fd" stroke="none" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1565c0"><tspan x="50.0" y="352.0" font-weight="normal">water, n ≈ 1.333</tspan></text>
+<rect x="200.0" y="70.0" width="40.0" height="24.0" rx="0" fill="#fff4e5" stroke="#c25e00" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="middle" fill="#1b1f24"><tspan x="220.0" y="86.0" font-weight="normal">PMW3901</tspan></text>
+<polyline points="220.0,94.0 202.3,140.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="4,3" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="202.3,140.0 143.7,350.0" fill="none" stroke="#1565c0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="202.3,140.0 121.7,350.0" fill="none" stroke="#6b7280" stroke-width="1" stroke-dasharray="2,3" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="220.0,94.0 237.7,140.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="4,3" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="237.7,140.0 296.3,350.0" fill="none" stroke="#1565c0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="237.7,140.0 318.3,350.0" fill="none" stroke="#6b7280" stroke-width="1" stroke-dasharray="2,3" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="250.0" y="120.0" font-weight="normal">θa = 21°</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1565c0"><tspan x="260.0" y="250.0" font-weight="normal">θw ≈ 15.6°</tspan></text>
+<rect x="440.0" y="50.0" width="420.0" height="175.8" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="448.0" y="65.5" font-weight="normal">n_air sin θ_air = n_water sin θ_water   (Eq. 7.5)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="448.0" y="79.2" font-weight="normal">FOV in air 42° → half-angle 21°</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="448.0" y="92.8" font-weight="normal">θ_w = asin(sin 21° / 1.333) = 15.6° → FOV ≈ 31°</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="448.0" y="106.5" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="448.0" y="120.1" font-weight="normal">Seabed footprint at height H:</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="448.0" y="133.8" font-weight="normal">  air 2H tan 21° = 0.768 H; water 2H tan 15.6° = 0.558 H</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="448.0" y="147.4" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="448.0" y="161.1" font-weight="normal">Each pixel subtends ≈ 1/n of its in-air angle →</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="448.0" y="174.7" font-weight="normal">sensor over-reports angular rate by ≈ n (1.33).</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="448.0" y="188.4" font-weight="normal">Paraxial start: FLOW_FXSCALER = FLOW_FYSCALER ≈ −250</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="448.0" y="202.0" font-weight="normal">(0.1 % steps → ×0.75) — calibrate in the tank.</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="448.0" y="215.7" font-weight="normal">Port thickness: no angle change, but focus shift.</tspan></text>
+</svg>

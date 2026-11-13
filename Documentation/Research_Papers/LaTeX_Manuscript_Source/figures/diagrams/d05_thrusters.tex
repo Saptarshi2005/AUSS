@@ -1,0 +1,48 @@
+\documentclass[tikz,border=2pt]{standalone}
+\input{auss_style.tex}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+% top view schematic (not to scale)
+\draw[navy!60, dashed, fill=navy!3, rounded corners=12pt] (-1.25,-2.0) rectangle (1.25,2.0);
+\draw[fill=slate!15, line width=0.6pt] (-0.42,-1.45) rectangle (0.42,1.45);
+\node[font=\tiny, text=slate] at (0,0.0) {pressure\\hull};
+% body axes (FRD as used by ArduSub)
+\draw[->, line width=0.7pt] (0,0.55) -- (0,1.2) node[above, font=\tiny]{$x_b$ (fwd)};
+\draw[->, line width=0.7pt] (0,0.55) -- (0.6,0.55) node[right, font=\tiny]{$y_b$ (stbd)};
+\node[font=\tiny] at (-0.22,0.4) {$\otimes z_b$};
+% horizontal thrusters at 45 deg
+\foreach \n/\x/\y/\a in {1/0.95/1.45/45, 2/-0.95/1.45/135, 3/0.95/-1.45/135, 4/-0.95/-1.45/45}{
+  \begin{scope}[shift={(\x,\y)}, rotate=\a]
+   \draw[fill=black!70] (-0.28,-0.11) rectangle (0.28,0.11);
+   \draw[->, brick, line width=0.7pt] (0,0) -- (0.62,0);
+  \end{scope}
+  \node[circle, draw, fill=white, inner sep=0.6pt, font=\tiny\bfseries] at (\x+0.32*\x/abs \x, \y+0.32*\y/abs \y) {\n};
+}
+% vertical thrusters
+\foreach \n/\x in {5/-0.95, 6/0.95}{
+  \draw[fill=black!70] (\x,0) circle (0.18);
+  \node[circle, draw, fill=white, inner sep=0.6pt, font=\tiny\bfseries] at (\x+0.38*\x/abs \x,0) {\n};
+}
+\node[font=\tiny, brick] at (0,-2.25) {arrows: positive-command thrust line (schematic)};
+\node[font=\tiny] at (0,2.25) {TOP VIEW -- Vectored frame, FRAME\_CONFIG = 1};
+% lever-arm annotation
+\draw[|<->|, line width=0.3pt] (1.45,-1.45) -- node[right, font=\tiny]{$2\ell_x$} (1.45,1.45);
+\draw[|<->|, line width=0.3pt] (-0.95,-1.85) -- node[below, font=\tiny]{$2\ell_y$} (0.95,-1.85);
+% factor table
+\node[anchor=north, font=\tiny] at (0.1,-2.45) {%
+\renewcommand{\arraystretch}{1.12}\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{c|rrrrrr|c}
+\textbf{M} & roll & pitch & yaw & thr. & fwd & lat & out\\\hline
+1 & 0 & 0 & $+1$ & 0 & $-1$ & $+1$ & S1\\
+2 & 0 & 0 & $-1$ & 0 & $-1$ & $-1$ & S2\\
+3 & 0 & 0 & $-1$ & 0 & $+1$ & $+1$ & S3\\
+4 & 0 & 0 & $+1$ & 0 & $+1$ & $-1$ & S4\\
+5 & $+1$ & 0 & 0 & $-1$ & 0 & 0 & S5\\
+6 & $-1$ & 0 & 0 & $-1$ & 0 & 0 & S6\\\hline
+\multicolumn{8}{l}{AP\_Motors6DOF factors, SUB\_FRAME\_VECTORED}\\
+\multicolumn{8}{l}{pitch column $\equiv 0$ $\Rightarrow$ pitch passively stabilised by $\overline{BG}$}\\
+\multicolumn{8}{l}{rank$(\mathbf{M})=5$; horizontal null vector $(1,1,1,1)$}\\
+\multicolumn{8}{l}{handedness / directions: VERIFY (MH-EVR-35)}
+\end{tabular}};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,32 @@
+\documentclass[tikz,border=2pt]{standalone}
+\input{auss_style.tex}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[proc, minimum width=3.9cm, minimum height=2.0cm, align=left, text width=3.7cm, font=\tiny] (px) at (0,0) {{\scriptsize\textbf{Pixhawk 6C}} (STM32H743)\\[1pt]
+\textit{owns:} EKF3 attitude/depth, Depth Hold, SURFTRAK, POSHOLD (exp.), AP\_Motors6DOF mixing, ESC PWM, ArduSub failsafes, PM02 battery monitor\\[1pt]
+\textit{not:} mission planning, AI, SATCOM};
+\node[proc, minimum width=3.9cm, minimum height=2.0cm, align=left, text width=3.7cm, font=\tiny] (pi) at (5.4,0) {{\scriptsize\textbf{Raspberry Pi 4}} (BlueOS)\\[1pt]
+\textit{owns:} MAVLink routing USB$\leftrightarrow$Ethernet, web UI, autopilot firmware updates\\[1pt]
+\textit{not:} control loops};
+\node[proc, minimum width=3.9cm, minimum height=2.0cm, align=left, text width=3.7cm, font=\tiny] (jet) at (5.4,-3.1) {{\scriptsize\textbf{Jetson Orin Nano}} (Ubuntu 22.04 + ROS\,2)\\[1pt]
+\textit{owns:} BNO085 driver, robot\_localization EKF, Nav2, MAVROS bridge, sonar CFAR$\rightarrow$OctoMap, TensorRT YOLOv8, micro-ROS agent, NVMe logging\\[1pt]
+\textit{not:} thruster PWM};
+\node[proc, minimum width=3.9cm, minimum height=2.0cm, align=left, text width=3.7cm, font=\tiny] (tn) at (0,-3.1) {{\scriptsize\textbf{Teensy 4.1}} (i.MX RT1062, 600 MHz)\\[1pt]
+\textit{owns:} surfacing / low-battery FSM, SBD AT handshake, payload packing, VBE pump / valve drivers, micro-ROS client (static memory)\\[1pt]
+\textit{not:} thruster PWM (superseded)};
+\draw[docb, line width=0.8pt] (px) -- node[lab,above]{USB 2.0}node[lab,below]{MAVLink (SERIAL0)} (pi);
+\draw[docb, line width=0.8pt] (jet) -- node[lab,above]{micro-ROS}node[lab,below]{XRCE-DDS} (tn);
+\draw[undb, line width=0.8pt] (px.south east) ++(-0.2,0) -- node[lab,sloped,pos=0.5]{MAVROS fcu\_url TBD} ($(jet.north west)+(0.2,0)$);
+\draw[undb, line width=0.8pt] ($(pi.south)+(0.9,0)$) -- node[lab,right]{Eth, network TBD} ($(jet.north)+(0.9,0)$);
+\draw[und, line width=0.8pt] ($(tn.north)+(-0.8,0)$) -- node[lab,right, align=left]{neutral-thrust /\\mode command TBD} ($(px.south)+(-0.8,0)$);
+\node[comm, minimum width=1.6cm] (rb) at (-0.9,-5.0) {RockBLOCK 9603\\Serial2, 19\,200 8N1};
+\node[blk, draw=brick, fill=brick!5, minimum width=1.6cm] (vbe) at (1.05,-5.0) {VBE drivers\\pins 4 / 5};
+\draw[docb] (rb.north) -- (rb.north|-tn.south); \draw[doc] (vbe.north|-tn.south) -- (vbe.north);
+\node[comm, minimum width=1.6cm] (fx) at (6.2,1.7) {Fathom-X $\rightarrow$ tether};
+\draw[docb] (fx.south) -- (fx.south|-pi.north);
+\node[sens, minimum width=3.3cm] (s1) at (0,1.7) {Bar30 (I$^2$C 2) $\cdot$ PMW3901 (TELEM2)\\Ping2 (TELEM3) $\cdot$ ESC1--6 (I/O PWM)};
+\draw[doc] (s1) -- (px);
+\node[tbd, minimum width=1.6cm] (s2) at (5.4,-5.0) {BNO085, FLS / SSS, camera};
+\draw[und] (s2) -- (jet);
+\end{tikzpicture}
+\end{document}

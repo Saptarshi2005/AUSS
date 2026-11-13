@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="310" viewBox="0 0 900 310">
+<title>Figure 6.6 — Discrete-time PID control loop with integral anti-windup and output clamping (100 Hz, Δt = 0.01 s)</title>
+<rect x="0" y="0" width="900" height="310" fill="#ffffff"/>
+<defs><marker id="m_arrow_1f3a5f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3a5f"/></marker></defs>
+<circle cx="120.0" cy="140.0" r="16" fill="#ffffff" stroke="#1b1f24" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1b1f24"><tspan x="120.0" y="145.0" font-weight="bold">Σ</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#1b1f24"><tspan x="100.0" y="128.0" font-weight="normal">+</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#1b1f24"><tspan x="124.0" y="170.0" font-weight="normal">−</tspan></text>
+<polyline points="30.0,140.0 104.0,140.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<rect x="30.3" y="121.1" width="59.4" height="16.0" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1b1f24"><tspan x="60.0" y="132.0" font-weight="normal">setpoint</tspan></text>
+<polyline points="136.0,140.0 200.0,140.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<rect x="155.0" y="121.1" width="26.0" height="16.0" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1b1f24"><tspan x="168.0" y="132.0" font-weight="normal">e_k</tspan></text>
+<rect x="240.0" y="60.0" width="200.0" height="50.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="340.0" y="81.5" font-weight="bold">P</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="340.0" y="96.1" font-weight="normal">K_p · e_k</tspan></text>
+<polyline points="200.0,140.0 220.0,140.0 220.0,85.0 240.0,85.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<polyline points="440.0,85.0 470.0,85.0 470.0,140.0 486.0,140.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="240.0" y="140.0" width="200.0" height="50.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="340.0" y="161.5" font-weight="bold">I</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.885535900104058" text-anchor="middle" fill="#1b1f24"><tspan x="340.0" y="176.1" font-weight="normal">I_{k−1} + K_i e_k Δt  (clamped)</tspan></text>
+<polyline points="200.0,140.0 220.0,140.0 220.0,165.0 240.0,165.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<polyline points="440.0,165.0 470.0,165.0 470.0,140.0 486.0,140.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="240.0" y="220.0" width="200.0" height="50.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="340.0" y="241.5" font-weight="bold">D</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="340.0" y="256.1" font-weight="normal">K_d (e_k − e_{k−1}) / Δt</tspan></text>
+<polyline points="200.0,140.0 220.0,140.0 220.0,245.0 240.0,245.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<polyline points="440.0,245.0 470.0,245.0 470.0,140.0 486.0,140.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<circle cx="500.0" cy="140.0" r="14" fill="#ffffff" stroke="#1b1f24" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1b1f24"><tspan x="500.0" y="145.0" font-weight="bold">Σ</tspan></text>
+<rect x="540.0" y="115.0" width="120.0" height="50.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="600.0" y="136.5" font-weight="bold">clamp</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="600.0" y="151.1" font-weight="normal">U_k ∈ [−1, 1]</tspan></text>
+<polyline points="514.0,140.0 540.0,140.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<rect x="700.0" y="115.0" width="160.0" height="50.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="780.0" y="136.5" font-weight="bold">actuator / plant</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="780.0" y="151.1" font-weight="normal">thrust → vehicle</tspan></text>
+<polyline points="660.0,140.0 700.0,140.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<rect x="667.0" y="121.1" width="26.0" height="16.0" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1b1f24"><tspan x="680.0" y="132.0" font-weight="normal">U_k</tspan></text>
+<polyline points="860.0,140.0 880.0,140.0 880.0,280.0 120.0,280.0 120.0,156.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#6b7280"><tspan x="500.0" y="296.0" font-weight="normal">measured state (sensor feedback)</tspan></text>
+</svg>

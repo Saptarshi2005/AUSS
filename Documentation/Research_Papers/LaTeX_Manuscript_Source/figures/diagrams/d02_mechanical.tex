@@ -1,0 +1,74 @@
+\documentclass[tikz,border=2pt]{standalone}
+\input{auss_style.tex}
+\begin{document}
+\begin{tikzpicture}[x=1.3cm,y=1.3cm, font=\tiny]
+% scale: 1 cm drawing = 80 mm vehicle (hull 400 mm -> 5 cm)
+% flooded fairing
+\draw[navy!60, line width=0.5pt, dashed, fill=navy!3] (-0.9,0) .. controls (-0.9,0.95) and (0.2,1.25) .. (1.2,1.25) -- (5.8,1.25) .. controls (6.9,1.25) and (7.4,0.6) .. (7.5,0) .. controls (7.4,-0.6) and (6.9,-1.25) .. (5.8,-1.25) -- (1.2,-1.25) .. controls (0.2,-1.25) and (-0.9,-0.95) .. cycle;
+\node[navy!70, anchor=south west] at (0.15,1.27) {flooded GRP fairing (non-pressure)};
+% syntactic foam (top) and ballast (bottom)
+\fill[amber!25] (1.2,0.95) rectangle (5.9,1.2); \node at (3.55,1.08) {syntactic foam ($\ge$150 m rating)};
+% pressure hull
+\draw[line width=0.9pt, fill=slate!12] (1.0,-0.8125) rectangle (6.0,0.8125);
+\draw[line width=0.4pt, fill=white] (1.0,-0.75) rectangle (6.0,0.75);
+% end caps with flanges
+\foreach \x/\s in {1.0/-1,6.0/1}{
+  \fill[slate!45] (\x,-0.95) rectangle ++(0.22*\s,1.9);
+  \fill[slate!45] (\x,-0.75) rectangle ++(-0.25*\s,1.5);
+}
+% tie rods
+\draw[slate, line width=0.5pt] (0.85,0.9) -- (6.15,0.9); \draw[slate, line width=0.5pt] (0.85,-0.9) -- (6.15,-0.9);
+\node[slate, anchor=north] at (3.5,-0.92) {316L tie-rods (PTFE-isolated)};
+% internal layout
+\fill[brick!25] (1.3,-0.72) rectangle (3.3,-0.35); \node at (2.3,-0.535) {4S pack (low, lowers G)};
+\fill[navy!15] (1.3,0.0) rectangle (2.55,0.65); \node at (1.93,0.33) {Pixhawk 6C\\Pi 4, PDB};
+\fill[navy!15] (2.65,0.0) rectangle (4.15,0.65); \node at (3.4,0.33) {Jetson\\Orin Nano};
+\fill[navy!15] (4.25,0.0) rectangle (5.0,0.65); \node at (4.63,0.33) {Teensy\\ESCs};
+\fill[amber!35] (5.1,-0.72) rectangle (5.85,0.6); \node at (5.47,0.0) {VBE\\oil\\res.};
+% bladder (external, under fairing)
+\draw[amber!80!black, fill=amber!30] (6.55,-0.55) ellipse (0.38 and 0.22); \node at (6.55,-0.55) {bladder};
+\draw[amber!80!black, line width=0.5pt] (5.85,-0.5) -- (6.17,-0.52);
+% mast + radome
+\fill[slate!45] (5.2,1.25) rectangle (5.4,3.0);
+\draw[leaf!60!black, fill=leaf!12, line width=0.6pt] (4.95,3.0) rectangle (5.65,3.55);
+\draw[leaf!60!black, fill=leaf!12] (4.95,3.55) arc (180:0:0.35 and 0.18);
+\node[anchor=west] at (5.75,3.35) {GRP radome: RockBLOCK 9603,};
+\node[anchor=west] at (5.75,3.13) {GNSS patch, conductivity probe};
+\node[anchor=west] at (5.48,2.2) {fixed mast, Al 6061};
+\node[anchor=west] at (5.48,2.0) {$\approx$25 mm OD; radome base};
+\node[anchor=west] at (5.48,1.8) {$\ge$300 mm above waterline};
+% thrusters
+\foreach \x in {0.35,6.75}{ \draw[fill=black!70] (\x-0.18,0.95) rectangle (\x+0.18,1.15); \draw[fill=black!70] (\x-0.18,-1.15) rectangle (\x+0.18,-0.95);}
+\draw[fill=black!70] (3.35,1.28) rectangle (3.75,1.48); \node[anchor=west] at (3.8,1.4) {M5/M6 vertical};
+\node[anchor=north] at (0.35,-1.17) {M1/M2 (45$^\circ$)}; \node[anchor=north] at (6.75,-1.17) {M3/M4 (45$^\circ$)};
+% sensors
+\draw[leaf!60!black, fill=leaf!25] (-0.15,-0.12) rectangle (0.12,0.12); \node[anchor=south] at (-0.02,0.13) {FLS};
+\draw[leaf!60!black, fill=leaf!25] (0.6,-0.8125) rectangle (0.82,-0.6); \node[anchor=north] at (0.71,-0.83) {Bar30};
+\draw[leaf!60!black, fill=leaf!25] (1.45,-1.0) rectangle (1.75,-0.82); \draw[leaf!60!black, dashed] (1.6,-1.0) -- (1.4,-1.6) (1.6,-1.0) -- (1.8,-1.6); \node[anchor=east] at (1.7,-1.72) {Ping2 (25$^\circ$ beam)};
+\draw[amber!80!black, fill=amber!25] (2.85,-1.0) rectangle (3.15,-0.82); \draw[amber!80!black, dashed] (3.0,-1.0) -- (2.82,-1.6) (3.0,-1.0) -- (3.18,-1.6); \node[anchor=west] at (2.6,-1.72) {PMW3901 behind flat port (exp.)};
+% CB / CG markers
+\draw (4.3,-0.12) circle (0.06); \fill (4.3,-0.12) -- ++(0.06,0) arc (0:90:0.06) -- cycle; \node[anchor=west] at (4.37,-0.1) {$B$};
+\draw (4.3,-0.5) circle (0.06); \fill (4.3,-0.5) -- ++(-0.06,0) arc (180:270:0.06) -- cycle; \node[anchor=west] at (4.37,-0.52) {$G$};
+\draw[<->, line width=0.4pt] (4.17,-0.12) -- node[left]{$\overline{BG}$} (4.17,-0.5);
+% waterline (surfaced)
+\draw[blue!60, line width=0.4pt, decorate, decoration={snake, amplitude=0.4pt, segment length=4pt}] (4.3,1.62) -- (7.6,1.62);
+\node[blue!60!black, anchor=west] at (6.3,1.45) {surfaced WL};
+% dimensions
+\draw[|<->|, line width=0.3pt] (1.0,-2.05) -- node[fill=white]{internal length 400 mm} (6.0,-2.05);
+\draw[|<->|, line width=0.3pt] (-0.55,-0.8125) -- node[fill=white, rotate=90]{OD 130} (-0.55,0.8125);
+% inset: O-ring gland
+\begin{scope}[shift={(-0.95,2.3)}]
+\draw[line width=0.4pt, fill=white] (0,-0.45) rectangle (4.45,1.35);
+\node[anchor=north west, font=\tiny\bfseries] at (0.03,1.33) {Radial gland on end-cap (mm)};
+\fill[slate!30] (0.2,0.82) rectangle (2.4,0.98); \node[anchor=west] at (2.45,0.9) {tube bore 120.00};
+\fill[slate!55] (0.2,-0.35) rectangle (2.4,0.76); \node[anchor=west] at (2.45,0.62) {plug OD 119.90};
+\fill[white] (0.75,0.76) rectangle (1.55,0.10);
+\draw[fill=black!75] (1.15,0.42) circle (0.28);
+\draw[<->] (0.75,-0.05) -- (1.55,-0.05); \node[anchor=north, fill=slate!55, inner sep=0.5pt] at (1.15,-0.07) {4.75};
+\draw[<->] (1.75,0.10) -- (1.75,0.76); \node[anchor=west] at (2.45,0.35) {depth 2.83 (gap 2.88)};
+\node[anchor=west] at (2.45,0.12) {CS 3.53, NBR 70};
+\node[anchor=west] at (2.45,-0.11) {squeeze 18.4\%};
+\node[anchor=west] at (2.45,-0.32) {fill 71.5\%};
+\end{scope}
+\end{tikzpicture}
+\end{document}

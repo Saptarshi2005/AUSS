@@ -1,0 +1,528 @@
+{
+ "P_gauge_100m_MPa": 1.005181625,
+ "P_gauge_150m_MPa": 1.5077724375,
+ "P_gauge_5m_kPa": 50.25908125,
+ "dP_per_m_fresh_mbar": 98.06649999999999,
+ "dP_per_m_sea_mbar": 100.420096,
+ "bar30_res_mm_fresh": 2.0394324259558565,
+ "specgrav_error_pct": 2.400000000000002,
+ "air_1m_mbar": 0.1176798,
+ "hoop_thin_MPa": 12.564770312500002,
+ "tmin_yield_SF3_mm": 0.6521739130434783,
+ "lame_hoop_inner_MPa": -13.590055569999992,
+ "lame_hoop_outer_MPa": -12.584873944999991,
+ "lame_axial_MPa": -6.795027784999996,
+ "vonmises_inner_MPa": 11.769333362462202,
+ "SF_yield_design": 23.450775970055407,
+ "SF_yield_proof": 15.633850646703603,
+ "Pcr_long_MPa": 9.896981259117943,
+ "Pcr_WT_MPa": 17.647301372230856,
+ "Py_thin_MPa": 22.08,
+ "SF_buckle_WT_design": 17.556331048362384,
+ "SF_buckle_WT_proof": 11.704220698908259,
+ "SF_buckle_long_design": 9.845963170206124,
+ "Pcr_long_065_kPa": 24.181367931037766,
+ "Pcr_WT_065_kPa": 117.05288211702259,
+ "tmin_SF3_design_mm": 2.431438127090301,
+ "tmin_SF3_long_mm": 3.334448160535117,
+ "u_outer_um": -11.55958868749999,
+ "dV_over_V_hull_per_100m": -0.00038921099367779355,
+ "drho_over_rho_water_per_100m": 0.00042956479700854706,
+ "net_buoyancy_change_hull_100m_N": 0.0021536027214732094,
+ "endcap_tmin_SF3_ss_mm": 7.008375420498444,
+ "endcap_tmin_SF3_cl_mm": 5.431380627087772,
+ "endcap_axial_force_kN": 11.368336351044421,
+ "endcap_axial_force_kgf": 1159.2476891746337,
+ "tierod_force_per_bar_N": 1130.9733552923253,
+ "tierod_stress_per_bar_4xM6_MPa": 14.066832777267727,
+ "oring_radial_gap_mm": 2.8800000000000026,
+ "oring_squeeze_pct": 18.413597733710972,
+ "oring_fill_pct": 71.54070156636881,
+ "oring_ID_stretch2_mm": 112.0,
+ "oring_ID_stretch5_mm": 108.8,
+ "extrusion_radial_clearance_mm": 0.04999999999999716,
+ "V_hull_out_L": 5.309291584566751,
+ "V_hull_in_L": 4.523893421169302,
+ "FB_hull_N": 53.36802342573632,
+ "FB_hull_kg": 5.44202387418092,
+ "tube_mass_kg": 2.1205750411731144,
+ "T200_Tfwd_N": 51.4849125,
+ "T200_Trev_N": 40.20726499999999,
+ "T200_ideal_power_W": 121.13914524968176,
+ "T200_overall_eff_fullthrottle": 0.31061319294790196,
+ "T200_gpw_full": 13.461538461538462,
+ "surge_thrust_allfwd_N": 145.6213230301842,
+ "surge_thrust_allrev_N": 113.72331893785811,
+ "surge_thrust_mixed_N": 129.67232098402113,
+ "heave_thrust_N": 102.969825,
+ "thrusters_theoretical_max_A": 144,
+ "Re_0p5mps_L0p6": 300000.0,
+ "Re_1p5mps_L0p8": 1200000.0000000002,
+ "P_hotel_core_W": 49.64,
+ "P_hotel_full_W": 75.89,
+ "loads": [
+  {
+   "name": "Pixhawk 6C + port loads",
+   "W": 14.8,
+   "basis": "<=1.0 A at VBAT (upper bound) [Tab.5.1]",
+   "group": "autopilot"
+  },
+  {
+   "name": "Raspberry Pi 4 (BlueOS)",
+   "W": 16.28,
+   "basis": "~1.1 A at VBAT, 85% buck (upper bound)",
+   "group": "autopilot"
+  },
+  {
+   "name": "Fathom-X (vehicle)",
+   "W": 2.5,
+   "basis": "<=2.5 W",
+   "group": "autopilot"
+  },
+  {
+   "name": "Ping2 sonar",
+   "W": 0.5,
+   "basis": "100 mA typ at 5 V",
+   "group": "autopilot"
+  },
+  {
+   "name": "Bar30 + PMW3901",
+   "W": 0.06,
+   "basis": "1.25 mA + 10 mA at 5 V",
+   "group": "autopilot"
+  },
+  {
+   "name": "Jetson Orin Nano (15 W mode avg)",
+   "W": 12.0,
+   "basis": "BOM estimate [Tab.5.2]",
+   "group": "compute"
+  },
+  {
+   "name": "Teensy 4.1 + isolators",
+   "W": 0.6,
+   "basis": "estimate",
+   "group": "compute"
+  },
+  {
+   "name": "GNSS + BME280 + INA228s",
+   "W": 0.15,
+   "basis": "estimate",
+   "group": "compute"
+  },
+  {
+   "name": "Ethernet switch",
+   "W": 1.5,
+   "basis": "estimate",
+   "group": "compute"
+  },
+  {
+   "name": "RockBLOCK 9603 quiescent",
+   "W": 0.25,
+   "basis": "~50 mA at 5 V",
+   "group": "comms"
+  },
+  {
+   "name": "VBE pump/valve (duty-cycled)",
+   "W": 1.0,
+   "basis": "placeholder",
+   "group": "comms"
+  },
+  {
+   "name": "Forward-looking sonar",
+   "W": 5.0,
+   "basis": "vendor max (model TBD)",
+   "group": "payload"
+  },
+  {
+   "name": "Side-scan sonar",
+   "W": 10.0,
+   "basis": "vendor max (model TBD)",
+   "group": "payload"
+  },
+  {
+   "name": "Acoustic modem",
+   "W": 1.0,
+   "basis": "placeholder",
+   "group": "payload"
+  },
+  {
+   "name": "Camera",
+   "W": 1.25,
+   "basis": "vendor 5 V 250 mA",
+   "group": "payload"
+  },
+  {
+   "name": "2 x lights at 30% PWM",
+   "W": 9.0,
+   "basis": "vendor 15 W each",
+   "group": "payload"
+  }
+ ],
+ "E_pack_nom_Wh": 504.0,
+ "E_pack_usable_Wh": 403.20000000000005,
+ "E_reserve20_Wh": 100.80000000000001,
+ "t_core_noprop_h": 8.122481869460113,
+ "t_full_noprop_h": 5.312952958229016,
+ "E_for_18h_full_Wh_nominal": 1707.5249999999999,
+ "E_for_18h_full_plus20W_Wh_nominal": 2157.5249999999996,
+ "Pprop_v0.5_cda0.02_mom_W": 3.6415221062660907,
+ "Pprop_v0.5_cda0.02_ce_W": 27.451336911500274,
+ "t_full_v0.5_cda0.02_mom_h": 5.069687959212752,
+ "t_full_v0.5_cda0.02_ce_h": 3.901633286835582,
+ "Pprop_v0.5_cda0.04_mom_W": 10.29977990072589,
+ "Pprop_v0.5_cda0.04_ce_W": 54.90267382300055,
+ "t_full_v0.5_cda0.04_mom_h": 4.678048841340692,
+ "t_full_v0.5_cda0.04_ce_h": 3.0827414733155742,
+ "Pprop_v1.0_cda0.02_mom_W": 29.132176850128726,
+ "Pprop_v1.0_cda0.02_ce_W": 109.8053476460011,
+ "t_full_v1.0_cda0.02_mom_h": 3.8391891321714287,
+ "t_full_v1.0_cda0.02_ce_h": 2.1712983395181085,
+ "Pprop_v1.0_cda0.04_mom_W": 82.39823920580712,
+ "Pprop_v1.0_cda0.04_ce_W": 219.6106952920022,
+ "t_full_v1.0_cda0.04_mom_h": 2.5472517858749915,
+ "t_full_v1.0_cda0.04_ce_h": 1.3644637945828642,
+ "P_avail_prop_W": 804.11,
+ "T_per_thruster_currentlimited_N": 33.09841691555708,
+ "F_surge_currentlimited_N": 93.61646019011978,
+ "vmax_currentlimited_cda0.01": 4.273947400069397,
+ "vmax_currentlimited_cda0.02": 3.022137189023685,
+ "vmax_currentlimited_cda0.04": 2.1369737000346984,
+ "vmax_currentlimited_cda0.1": 1.3515408383974181,
+ "I_hotel_A": 5.1277027027027025,
+ "F1_min_continuous_A": 60.127702702702706,
+ "F1_min_rating_derate0p8_A": 75.15962837837837,
+ "dV_10AWG_1m_loop_55A_V": 0.180235,
+ "ipc_25A_2oz_mm": 12.730007827341339,
+ "ipc_50A_2oz_mm": 33.11634953462151,
+ "F2_FathomX_I_at_7V_A": 0.35714285714285715,
+ "endurance_ref_h": 3.0827414733155742,
+ "sensitivity": {
+  "E": [
+   2.4661931786524596,
+   3.699289767978689
+  ],
+  "Ph": [
+   3.487446590190413,
+   2.7621986625129082
+  ],
+  "cda": [
+   3.901633286835582,
+   2.1712983395181085
+  ],
+  "vv": [
+   4.215149837923647,
+   1.3644637945828642
+  ]
+ },
+ "dB_per_L_N": 10.05181625,
+ "dp_pump_5m_bar": 0.5025908125,
+ "dp_pump_100m_bar": 10.05181625,
+ "Phyd_100m_200mlmin_W": 3.350605416666667,
+ "Ehyd_100m_0p8L_J": 804.1453,
+ "Ehyd_5m_0p8L_J": 40.20726500000001,
+ "dB_emerge_N": 7.036271375,
+ "t_fill_emerge_Q50_s": 840.0000000000001,
+ "t_fill_emerge_Q100_s": 420.00000000000006,
+ "t_fill_emerge_Q200_s": 210.00000000000003,
+ "t_fill_emerge_Q350_s": 120.0,
+ "Q_needed_emerge_in_120s_mLmin": 350.0,
+ "ascent": {
+  "z5_Q50_cda0.02": {
+   "t_s": 57.819999999997066,
+   "dB_N": 0.4843300129791426
+  },
+  "z5_Q50_cda0.08": {
+   "t_s": 72.69000000000028,
+   "dB_N": 0.6088887693436952
+  },
+  "z5_Q100_cda0.02": {
+   "t_s": 45.88999999999944,
+   "dB_N": 0.7687964128541678
+  },
+  "z5_Q100_cda0.08": {
+   "t_s": 57.68999999999709,
+   "dB_N": 0.9664821324374524
+  },
+  "z5_Q200_cda0.02": {
+   "t_s": 36.42000000000132,
+   "dB_N": 1.2202904927500777
+  },
+  "z5_Q200_cda0.08": {
+   "t_s": 45.78999999999946,
+   "dB_N": 1.53424222029167
+  },
+  "z50_Q50_cda0.02": {
+   "t_s": 202.20999999996107,
+   "dB_N": 1.6938148032609726
+  },
+  "z50_Q50_cda0.08": {
+   "t_s": 307.03999999986576,
+   "dB_N": 2.5719247178343863
+  },
+  "z50_Q100_cda0.02": {
+   "t_s": 160.48999999999901,
+   "dB_N": 2.6886933166048825
+  },
+  "z50_Q100_cda0.08": {
+   "t_s": 243.68999999992334,
+   "dB_N": 4.082545169939006
+  },
+  "z50_Q200_cda0.02": {
+   "t_s": 127.38000000002826,
+   "dB_N": 4.2680011797508035
+  },
+  "z50_Q200_cda0.08": {
+   "t_s": 193.41999999996906,
+   "dB_N": 6.4807409969187235
+  },
+  "z100_Q50_cda0.02": {
+   "t_s": 312.3999999998609,
+   "dB_N": 2.616822830417745
+  },
+  "z100_Q50_cda0.08": {
+   "t_s": 483.71999999970507,
+   "dB_N": 4.051887130376891
+  },
+  "z100_Q100_cda0.02": {
+   "t_s": 247.94999999991947,
+   "dB_N": 4.153913065314046
+  },
+  "z100_Q100_cda0.08": {
+   "t_s": 383.9299999997958,
+   "dB_N": 6.431989688107002
+  },
+  "z100_Q200_cda0.02": {
+   "t_s": 196.799999999966,
+   "dB_N": 6.593991460002121
+  },
+  "z100_Q200_cda0.08": {
+   "t_s": 308.7799999998642,
+   "dB_N": 8.041453
+  },
+  "mass_sens_z5_Q100": {
+   "20": 45.78999999999946,
+   "40": 50.34999999999855,
+   "80": 57.819999999997066
+  },
+  "heavy_z5_Q50_cda0.08": 280.2799999998901
+ },
+ "c_medwin_25C_35psu": 1534.43625,
+ "c_medwin_28C_fresh": 1504.1620800000003,
+ "c_scale_error_1500_pct": 2.295749999999998,
+ "alpha_FG_10kHz_dBkm": 0.6605615082116968,
+ "alpha_FG_25kHz_dBkm": 3.136477295757179,
+ "alpha_FG_115kHz_dBkm": 44.9250573186477,
+ "alpha_FG_750kHz_dBkm": 236.62707542799444,
+ "alpha_FG_1200kHz_dBkm": 407.6541572631861,
+ "alpha_thorp_25kHz": 6.10480510125598,
+ "rmax_table": {
+  "115kHz_FOM80": 69.71842359211796,
+  "115kHz_FOM100": 147.46103730518652,
+  "750kHz_FOM80": 36.74655623278116,
+  "750kHz_FOM100": 60.61928809644048,
+  "1200kHz_FOM80": 27.497434987174934,
+  "1200kHz_FOM100": 42.670993354966775
+ },
+ "range_res_cm_B30kHz": 2.5,
+ "tof_100m_ms": 133.33333333333334,
+ "rf_loss_1621MHz_sigma3_dBpm": 534.6590050711701,
+ "rf_loss_1621MHz_sigma4_dBpm": 702.9722925993085,
+ "rf_loss_1621MHz_sigma5_dBpm": 864.3516964256003,
+ "rf_depth_100dB_sigma4_cm": 14.225311730315893,
+ "cfar_alpha_N16_pfa0.001": 8.638824416951874,
+ "cfar_alpha_N16_pfa0.0001": 12.452470560622764,
+ "cfar_alpha_N32_pfa0.001": 7.710008344055026,
+ "cfar_alpha_N32_pfa0.0001": 10.672685829226367,
+ "flow_half_angle_water_deg": 15.595440500937817,
+ "flow_fov_water_deg": 31.190881001875635,
+ "flow_footprint_air_perH": 0.7677280700708315,
+ "flow_footprint_water_perH": 0.5582384736918514,
+ "flow_scale_paraxial": 0.7501875468867217,
+ "ping2_footprint_radius_perH": 0.22169466264293988,
+ "payload_decodes": {
+  "FD0578B544EEE551": {
+   "threat": 1,
+   "battery": 63,
+   "depth": 5,
+   "lat": 22.572599999999994,
+   "lon": 88.3639
+  },
+  "490578B544EEE551": {
+   "threat": 1,
+   "battery": 18,
+   "depth": 5,
+   "lat": 22.572599999999994,
+   "lon": 88.3639
+  },
+  "45C22A8F3B000000": {
+   "threat": 1,
+   "battery": 17,
+   "depth": 706,
+   "lat": 7.581800000000001,
+   "lon": -180.0
+  }
+ },
+ "payload_reencode_match": {
+  "FD0578B544EEE551": true,
+  "490578B544EEE551": true,
+  "45C22A8F3B000000": true
+ },
+ "mc_roundtrip_N": 100000,
+ "mc_roundtrip_int_ok": 100000,
+ "mc_max_lat_err_deg": 4.9999297452529845e-05,
+ "mc_max_lon_err_deg": 4.9997310711091814e-05,
+ "lat_res_m": 11.119492664455873,
+ "lon_res_m_22p57N": 10.26786525571351,
+ "battery_truncation_examples": {
+  "100": 36,
+  "85": 21,
+  "80": 16,
+  "64": 0,
+  "63": 63
+ },
+ "bits_needed": {
+  "threat": 2,
+  "battery": 7,
+  "depth": 10,
+  "lat": 21,
+  "lon": 22
+ },
+ "bits_needed_total": 62,
+ "sbd_checksum_example": null,
+ "sbd_checksum_490578B544EEE551": "03E3",
+ "t_acoustic_64bit_64bps_s": 1.0,
+ "t_acoustic_64bit_100bps_s": 0.64,
+ "t_acoustic_64bit_500bps_s": 0.128,
+ "string_38B_100bps_s": 3.04,
+ "mo_utilisation_v1_pct": 2.3529411764705883,
+ "mo_utilisation_v2_pct": 7.647058823529412,
+ "typemask_2019": 2019,
+ "typemask_1479": 1479,
+ "p_min_95pct_N5": 0.4507197283469412,
+ "p_min_95pct_N6": 0.39303776899708276,
+ "surface_hold_energy_full_Wh": 15.178,
+ "surface_hold_energy_core_Wh": 9.928,
+ "surface_hold_frac_reserve_full_pct": 15.05753968253968,
+ "sbd_session_energy_J": 135.0,
+ "thrust_hold_power_mom_W": 13.93296391057313,
+ "thrust_hold_power_ce_W": 53.3,
+ "thrust_hold_12min_Wh_range": [
+  2.786592782114626,
+  10.66
+ ],
+ "mix_rank": 5,
+ "mix_pitch_column_norm": 0.0,
+ "mix_horizontal_nullspace": [
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "mix_horizontal_singular_values": [
+  2.0,
+  2.0,
+  2.0
+ ],
+ "mix_columns_orthogonal": true,
+ "dead_reckoning": {
+  "eps0.01_psi1.0": {
+   "rms_600m": 12.319014576832918,
+   "cep_600m": 9.800824173025529,
+   "rms_300m": 6.2325720411272565
+  },
+  "eps0.023_psi3.0": {
+   "rms_600m": 34.42161200723264,
+   "cep_600m": 26.446883790281404,
+   "rms_300m": 17.232934593212736
+  },
+  "eps0.05_psi3.0": {
+   "rms_600m": 43.638487268769026,
+   "cep_600m": 36.054939865574894,
+   "rms_300m": 21.843757624886862
+  },
+  "eps0.05_psi5.0": {
+   "rms_600m": 60.34180668394397,
+   "cep_600m": 47.87896982468587,
+   "rms_300m": 30.183906225590906
+  }
+ },
+ "rw_only_sigma_600s_m": 1.0,
+ "pwm_deadband_fraction": 0.0625,
+ "pid_metrics": {
+  "antiwindup": {
+   "overshoot_pct": 14.8150437995786,
+   "settling_s": 15.9,
+   "ess_m": -1.6960832738277531e-10
+  },
+  "no_antiwindup": {
+   "overshoot_pct": 32.72517811200572,
+   "settling_s": 24.7,
+   "ess_m": -7.853806494040327e-10
+  },
+  "PD_only": {
+   "overshoot_pct": -3.265957350304323,
+   "settling_s": NaN,
+   "ess_m": 0.16329786751521613
+  }
+ },
+ "pid_ess_PD_analytical_m": 0.16329786751515885,
+ "ge_table": {
+  "p0.4_lam0.0": 0.953344,
+  "p0.4_lam0.5": 0.803392,
+  "p0.4_lam0.8": 0.6045510860799999,
+  "p0.4_lam0.9": 0.5107763814400001,
+  "p0.5_lam0.0": 0.984375,
+  "p0.5_lam0.5": 0.88134765625,
+  "p0.5_lam0.8": 0.7047549999999999,
+  "p0.5_lam0.9": 0.6131095312500001,
+  "p0.6_lam0.0": 0.995904,
+  "p0.6_lam0.5": 0.932772,
+  "p0.6_lam0.8": 0.78890723328,
+  "p0.6_lam0.9": 0.7064383910399998
+ },
+ "ge_pmin95_lam0.5": 0.648,
+ "ge_pmin95_lam0.8": 0.8700000000000001,
+ "thermal_air_path": {
+  "hext100_hint3": {
+   "R_air": 2.2104853207207684,
+   "R_ext": 0.061213439650728965,
+   "dT_air_76W": 172.41369163904287
+  },
+  "hext100_hint10": {
+   "R_air": 0.6631455962162306,
+   "R_ext": 0.061213439650728965,
+   "dT_air_76W": 54.98607994639346
+  },
+  "hext500_hint3": {
+   "R_air": 2.2104853207207684,
+   "R_ext": 0.012242687930145794,
+   "dT_air_76W": 168.6973012909678
+  },
+  "hext500_hint10": {
+   "R_air": 0.6631455962162306,
+   "R_ext": 0.012242687930145794,
+   "dT_air_76W": 51.2696895983184
+  }
+ },
+ "R_wall_KpW": 0.00019070647581890607,
+ "thermal_cond_hext100": {
+  "R_pad": 0.02083333333333333,
+  "R_plate": 0.7485029940119761,
+  "dT_jetson_12W": 9.968885681662288,
+  "dT_jetson_25W": 20.76851183679643
+ },
+ "thermal_cond_hext500": {
+  "R_pad": 0.02083333333333333,
+  "R_plate": 0.7485029940119761,
+  "dT_jetson_12W": 9.38123666101529,
+  "dT_jetson_25W": 19.544243043781854
+ },
+ "p_int_rise_dT10_kPa": 3.3984571524400473,
+ "tierod_force_dT10_N": 38.43564488512322,
+ "p_int_rise_dT20_kPa": 6.796914304880095,
+ "tierod_force_dT20_N": 76.87128977024643,
+ "p_int_rise_dT30_kPa": 10.195371457320142,
+ "tierod_force_dT30_N": 115.30693465536966,
+ "crc16_undetected": 1.52587890625e-05,
+ "hmac32_forgery": 2.3283064365386963e-10
+}

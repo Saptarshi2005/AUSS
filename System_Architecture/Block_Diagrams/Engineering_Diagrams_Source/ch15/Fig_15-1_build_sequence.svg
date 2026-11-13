@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="645" viewBox="0 0 900 645">
+<title>Figure 15.1 — AUSS build sequence: the master development roadmap phases mapped to the physical build procedures of Chapter 15 and their hold points</title>
+<rect x="0" y="0" width="900" height="645" fill="#ffffff"/>
+<defs><marker id="m_arrow_1f3a5f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3a5f"/></marker></defs>
+<rect x="40.0" y="20.0" width="640.0" height="72.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1f3a5f"><tspan x="360.0" y="52.7" font-weight="bold">Phase 1 · Physics &amp; requirements</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="360.0" y="68.6" font-weight="normal">months 1–2 · displacement, battery capacity, power budget, thruster layout</tspan></text>
+<rect x="700.0" y="20.0" width="160.0" height="72.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1f3a5f"><tspan x="780.0" y="52.0" font-weight="bold">Procedure</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="780.0" y="66.1" font-weight="normal">§2, §5</tspan></text>
+<polyline points="360.0,92.0 360.0,112.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<rect x="40.0" y="112.0" width="640.0" height="72.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1f3a5f"><tspan x="360.0" y="144.7" font-weight="bold">Phase 2 · CAD &amp; CFD</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="360.0" y="160.6" font-weight="normal">months 3–4 · SolidWorks hull &amp; fairing, FEA end-caps, OpenFOAM C_D, mass properties</tspan></text>
+<rect x="700.0" y="112.0" width="160.0" height="72.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1f3a5f"><tspan x="780.0" y="144.1" font-weight="bold">Procedure</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="780.0" y="158.1" font-weight="normal">§3</tspan></text>
+<polyline points="360.0,184.0 360.0,204.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<rect x="40.0" y="204.0" width="640.0" height="72.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1f3a5f"><tspan x="360.0" y="236.7" font-weight="bold">Phase 3 · Software simulation</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="360.0" y="252.6" font-weight="normal">months 5–6 · URDF in Gazebo; tune PID / EKF in SITL</tspan></text>
+<rect x="700.0" y="204.0" width="160.0" height="72.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1f3a5f"><tspan x="780.0" y="236.1" font-weight="bold">Procedure</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="780.0" y="250.1" font-weight="normal">§14.2</tspan></text>
+<polyline points="360.0,276.0 360.0,296.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<rect x="40.0" y="296.0" width="640.0" height="72.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1f3a5f"><tspan x="360.0" y="328.7" font-weight="bold">Phase 4 · Electronics integration (dry)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="360.0" y="344.6" font-weight="normal">months 7–8 · PCB, harnesses, Pixhawk / Pi / Jetson / Teensy bench; YOLOv8 on recorded data</tspan></text>
+<rect x="700.0" y="296.0" width="160.0" height="72.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1f3a5f"><tspan x="780.0" y="328.0" font-weight="bold">Procedure</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="780.0" y="342.1" font-weight="normal">§15.4–15.7</tspan></text>
+<polyline points="360.0,368.0 360.0,388.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<rect x="40.0" y="388.0" width="640.0" height="72.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1f3a5f"><tspan x="360.0" y="420.7" font-weight="bold">Phase 5 · Mechanical assembly &amp; wet test</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.161290322580646" text-anchor="middle" fill="#1b1f24"><tspan x="360.0" y="436.6" font-weight="normal">months 9–10 · machine hull; dry pressure test; radome + penetrator proof tests; tethered pool tuning</tspan></text>
+<rect x="700.0" y="388.0" width="160.0" height="72.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1f3a5f"><tspan x="780.0" y="420.0" font-weight="bold">Procedure</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="780.0" y="434.1" font-weight="normal">§15.2–15.3, §15.8</tspan></text>
+<polyline points="360.0,460.0 360.0,480.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<rect x="40.0" y="480.0" width="640.0" height="72.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1f3a5f"><tspan x="360.0" y="512.7" font-weight="bold">Phase 6 · Autonomous trials</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="360.0" y="528.6" font-weight="normal">months 11–12 · untethered; waypoint nav; diver detection; complete 20 % failsafe (§14.6)</tspan></text>
+<rect x="700.0" y="480.0" width="160.0" height="72.0" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1f3a5f"><tspan x="780.0" y="512.0" font-weight="bold">Procedure</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="780.0" y="526.1" font-weight="normal">§15.9</tspan></text>
+<rect x="40.0" y="570.0" width="820.0" height="64.0" rx="4" fill="#fdecea" stroke="#b42318" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#b42318"><tspan x="52.0" y="590.0" font-weight="bold">HOLD POINTS: no electronics in a hull that has not passed its proof test · no wet test without a closed</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#b42318"><tspan x="52.0" y="606.0" font-weight="bold">pre-power checklist · no untethered trial while any Critical register item is open · no SATCOM purchase</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#b42318"><tspan x="52.0" y="622.0" font-weight="bold">before DoT / institutional clearance (BOM Rev A purchase blocker).</tspan></text>
+</svg>

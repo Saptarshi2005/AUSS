@@ -1,0 +1,912 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{balance}
+\graphicspath{{../figures/graphs/}{../figures/diagrams/}}
+\newcommand{\pend}[1]{\textcolor{red!70!black}{\textbf{[EXPERIMENTAL DATA REQUIRED: #1]}}}
+\newcommand{\st}[1]{\textsc{#1}}
+\renewcommand{\arraystretch}{1.08}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\hyphenation{Ardu-Sub Pix-hawk Rock-BLOCK Orin Teensy robot-localization}
+
+\begin{document}
+
+\title{AUSS: Architecture, Quantitative Engineering Analysis, and Validation Framework of a COTS-Based Autonomous Underwater Surveillance Submarine with Vectored Propulsion, Variable-Buoyancy Surfacing, and Iridium SBD Telemetry}
+
+\author{Saptarshi~Majumder%
+\thanks{S.~Majumder is with the Department of Electronics and Communication Engineering, JIS College of Engineering, Kalyani, West Bengal, India, and is the Ambassador of the AICTE IDEA Lab JISCE (e-mail: majumdersaptarshi2005@gmail.com).}%
+\thanks{This work documents the AUSS final-year engineering development project at the stage of its consolidated Rev.~8.0 architecture. Analytical and computational results are produced by scripts released with the manuscript; no hardware measurement is reported.}}
+
+\markboth{Manuscript prepared for submission, November 2026}{Majumder: AUSS---Architecture, Engineering Analysis and Validation Framework}
+
+\maketitle
+
+\begin{abstract}
+Harbour and coastal surveillance needs underwater vehicles that can hover, perceive acoustically and report critical events beyond acoustic range. Low-cost hover-capable platforms are mostly tethered remotely operated vehicles, whereas long-range platforms that report by satellite, such as gliders, lack thrust-vectored station keeping and onboard perception. This paper presents the engineering development of AUSS, an autonomous underwater surveillance submarine that is moving from a consolidated design into fabrication. AUSS combines a Pixhawk~6C/ArduSub autopilot driving six T200 thrusters in a vectored frame, an NVIDIA Jetson Orin Nano running ROS\,2 navigation and sonar perception, and a Teensy~4.1 failsafe controller that operates a hydraulic variable-buoyancy engine (VBE) and a mast-mounted Iridium short-burst-data (SBD) modem. The four processors have separate, non-overlapping responsibilities so that the safety-critical surfacing logic does not depend on the most failure-prone computer. A unified analytical model covering hydrostatics, thick-wall stress and shell buckling, vectored thrust mixing, propulsive power, the energy budget, VBE ascent dynamics, acoustic transmission loss, estimator observability and SBD delivery probability is evaluated with the Rev.~8.0 parameters. The 5-mm Al~6061-T6 hull has a buckling safety factor of 17.6 at 100~m, whereas the 0.65-mm yield-only wall would collapse below 0.12~MPa. The vectored mixer has rank five, so pitch relies on metacentric restoring moment. Hotel loads of 49.6--75.9~W limit endurance to 5.3--8.1~h on a 403-Wh usable pack, against an 18-h requirement that needs about 1.7~kWh. At 50--200~mL/min the VBE needs 3.5--14~min to lift the radome clear of the water, which is longer than the 120-s ascent timeout in the firmware. Velocity-only dead reckoning accumulates 12--60~m RMS error over 600~m. Delivering 19 of 20 alerts within six sessions requires a per-session success probability of at least 0.39. A $10^5$-case round-trip test of the 8-byte telemetry codec was executed, and a 62-bit field reallocation that removes battery-field truncation is identified. No hardware experiment has yet been performed; a staged validation programme with explicit pass criteria is defined.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Autonomous underwater vehicle, ArduSub, pressure hull, thrust allocation, variable buoyancy, Iridium short burst data, extended Kalman filter, forward-looking sonar, ROS\,2, systems integration, verification and validation.
+\end{IEEEkeywords}
+
+\section{Introduction}
+\IEEEPARstart{P}{orts}, harbour basins and coastal installations are monitored mostly from the surface, while the threats that matter underwater---swimmer divers, limpet or moored mines and unidentified submerged objects---are acoustically small and visually obscured. Autonomous underwater vehicles (AUVs) have changed survey practice in marine geoscience \cite{wynn2014} and the design and control problems of such robots are well catalogued \cite{yuh2000,sahoo2019}. A surveillance AUV, however, has to satisfy three requirements at the same time, and each one pulls the design in a different direction. It must hover and manoeuvre slowly among pylons and moorings, which favours multi-thruster, ROV-like vehicles \cite{ribas2012,carreras2018}. It must perceive in turbid water, which forces acoustic sensing and onboard processing \cite{valdenegro2016,hurtos2015}. And it must tell a shore operator when something important happens, although radio cannot penetrate seawater \cite{alshammaa2004} and acoustic links are short and slow \cite{stojanovic2009,akyildiz2005}. Surveillance networks have so far addressed the third requirement with cooperative acoustic infrastructure \cite{ferri2017}; underwater gliders address it by surfacing and using satellite telemetry, but they do not hover \cite{webb2001,eriksen2001,sherman2001}.
+
+AUSS (Autonomous Underwater Surveillance Submarine) is an engineering development project at JIS College of Engineering that sets out to meet all three requirements with commercial off-the-shelf (COTS) hardware and open software. Its architecture has been consolidated in the Rev.~8.0 Master Engineering Reference Handbook \cite{auss_merh}, and the project is now beginning fabrication, assembly and integration. The Rev.~8.0 configuration combines a Pixhawk~6C running ArduSub with six Blue Robotics T200 thrusters in the vectored frame, a Raspberry~Pi~4 with BlueOS on the development tether, an NVIDIA Jetson Orin Nano for ROS\,2 navigation and sonar inference, and a Teensy~4.1 that owns surfacing, the hydraulic VBE and an Iridium 9603 SBD modem in a radome on a fixed mast.
+
+\textit{Problem statement.} Integrating these subsystems raises coupled questions that a component list cannot answer. How much pressure margin does the hull have, and which failure mode governs it? Which degrees of freedom can the vectored frame actually command? What endurance is physically available? Can the VBE raise the antenna quickly enough for the firmware timing to hold? How fast does horizontal position error grow without a Doppler velocity log (DVL)? How reliable must one satellite session be for the failsafe to work? Each question crosses discipline boundaries, and the answers determine whether the project's requirements can be met.
+
+\textit{Objectives and contributions.} This paper documents AUSS as an engineering-development and system-integration contribution. Its specific contributions are as follows.
+\begin{enumerate}
+\item A four-processor architecture with explicit failure-domain separation and a traceable allocation of every function to one controller, including the links that are still unspecified (Section~III).
+\item A unified analytical model spanning hydrostatics, pressure-hull mechanics, hydrodynamics and thrust allocation, control, power, navigation, acoustics, telemetry and buoyancy control, evaluated with Rev.~8.0 parameters (Sections~IV--VII).
+\item Quantitative design findings that the handbook does not state: buckling-governed hull sizing and hull--seawater compressibility matching, the rank deficiency of the vectored mixer in pitch, an endurance gap of roughly a factor of three, a conflict between VBE fill time and the ascent timeout, dead-reckoning drift bounds, and a minimum per-session SBD success probability (Section~VIII).
+\item Executed verification of the 8-byte telemetry codec and a 62-bit field reallocation that removes battery-value truncation without lengthening the message (Section~VII).
+\item A staged experimental methodology linked to the project's engineering validation register, with pass criteria and explicit placeholders for data that do not yet exist (Section~IX).
+\end{enumerate}
+
+Throughout the paper, \emph{analytical} denotes closed-form evaluation, \emph{computational} denotes executed numerical simulation or Monte-Carlo evaluation under stated assumptions, and \emph{documented desk check} denotes software logic checks reported in \cite{auss_merh}. None of these is a hardware measurement.
+
+\section{Related Work and Research Gap}
+\subsection{Hover-capable AUVs and ROV-derived platforms}
+Girona~500 showed that a reconfigurable thruster set and modular payload bays can carry one vehicle from survey to intervention \cite{ribas2012}, and Sparus~II showed that a torpedo-shaped AUV can also hover for seabed inspection \cite{carreras2018}. Both are research vehicles with custom architectures. A more accessible route converts market-ready ROVs into AUVs \cite{willners2021}. The BlueROV2 in particular has become a reference platform with open simulation benchmarks for control \cite{vonbenzon2022}. Such conversions inherit the six-thruster vectored geometry and the ArduSub firmware running on Pixhawk-class autopilot hardware, a lineage that goes back to the PIXHAWK micro-aerial-vehicle architecture \cite{meier2012}. However, they also inherit a design that assumes a tether for communication and supervision. Such conversions add autonomy mainly by moving the mission computer on board; they rarely revisit buoyancy management, satellite reporting or what happens when the companion computer fails. The general surveys \cite{yuh2000,sahoo2019} identify energy, navigation and communication as the persistent bottlenecks of small AUVs, and these bottlenecks are amplified when a vehicle meant for tethered piloting is asked to operate alone. For AUSS this means that adopting ROV hardware solves the control problem but leaves the energy, navigation and reporting problems to be engineered and quantified separately.
+
+\subsection{Buoyancy control and satellite reporting}
+Gliders change displacement with a buoyancy engine and report on surfacing; Slocum, Seaglider and Spray established this long-endurance pattern \cite{webb2001,eriksen2001,sherman2001}. Variable-buoyancy systems have also been developed for large AUVs \cite{tangirala2007} and for deep-ocean landers \cite{worall2007}. In these platforms buoyancy control is a propulsion or trim mechanism. AUSS uses it differently: a VBE delivers a thrust-free ascent and holds the antenna above the waves during a satellite session, while six thrusters provide hover control at depth. This hybrid creates timing and energy couplings that do not arise in a pure glider. The VBE must lift a mast against waves within a bounded time while the failsafe controller is supervising a falling state of charge, and the gliders' long surface intervals offer no precedent for these constraints.
+
+\subsection{Navigation without an absolute reference}
+Paull et al. classify AUV localization into inertial/dead-reckoning, acoustic-beacon and geophysical methods, and show that DVL-aided inertial navigation dominates high-performance practice \cite{paull2014}. Kalman filtering \cite{kalman1960} in its extended form underlies both the ArduPilot EKF3 and the ROS package \texttt{robot\_localization} \cite{moore2016}. AUSS replaced the DVL with an optical-flow sensor because the DVL could not be procured. That decision moves the vehicle into a regime that is rarely analysed: image-motion velocity scaled by acoustic range and degraded by flat-port refraction \cite{treibitz2012}. The review in \cite{paull2014} stresses that without an absolute reference the position covariance of any dead-reckoning filter is unbounded. This makes the quantification of drift, rather than its avoidance, the relevant engineering task for a DVL-less vehicle.
+
+\subsection{Acoustic perception and communication}
+Forward-looking sonar (FLS) produces two-dimensional range--azimuth images. Convolutional networks classify objects in them \cite{valdenegro2016}, and registration and mosaicing remain difficult at low visibility \cite{hurtos2015}. Detection rests on the sonar equation and on frequency-dependent absorption \cite{urick1983,francois1982,medwin1975}; detection thresholds commonly rely on constant-false-alarm-rate (CFAR) processing \cite{rohling1983}; and 3-D occupancy is commonly represented with OctoMap \cite{hornung2013}. Acoustic communication is limited by multipath, Doppler and distance-dependent bandwidth \cite{stojanovic2009,akyildiz2005}. Electromagnetic links fail within centimetres at L-band \cite{alshammaa2004}.
+
+\subsection{Software infrastructure}
+ROS\,2 provides the real-time-capable middleware \cite{macenski2022}, Nav2 provides planning and control \cite{macenski2020}, and UUV~Simulator and DAVE add hydrodynamics to Gazebo \cite{manhaes2016,zhang2022dave}. Control-allocation theory gives the formal basis for mapping wrench demands to redundant thrusters \cite{johansen2013,fossen2011}.
+
+\begin{table*}[!t]
+\caption{Positioning of AUSS Relative to Representative Platform Classes (Qualitative, From the Cited Sources)}
+\label{tab:compare}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{2.6cm}L{2.5cm}L{2.0cm}L{2.5cm}L{2.2cm}L{2.4cm}L{2.0cm}}
+\toprule
+Platform class & Propulsion / hover & Buoyancy control & Navigation basis & Onboard perception & Beyond-acoustic reporting & Status \\
+\midrule
+Girona 500 \cite{ribas2012} & Reconfigurable thrusters; hover & Fixed trim & Research navigation suite & Payload-dependent & Not a design driver & Field-proven research AUV\\
+Sparus II \cite{carreras2018} & Torpedo body, hovering & Fixed trim & DVL-aided & Inspection payloads & Not a design driver & Field-proven\\
+ROV$\rightarrow$AUV conversion \cite{willners2021,vonbenzon2022} & 6-thruster vectored (BlueROV2) & Fixed trim & Retro-fitted sensors & Camera-centric & Tether / acoustic & Demonstrated\\
+Gliders \cite{webb2001,eriksen2001,sherman2001} & Buoyancy-driven gliding; no hover & Buoyancy engine & Dead reckoning + surface fix & Oceanographic sensors & Satellite on surfacing & Operational\\
+Surveillance networks \cite{ferri2017} & Heterogeneous nodes & -- & Cooperative & Multistatic sonar & Acoustic network + gateways & Experimental campaigns\\
+\textbf{AUSS (this work)} & 6$\times$T200 vectored, ArduSub & Hydraulic VBE (ascent + surface hold) & BNO085 + experimental optical flow + depth; surface GNSS & FLS/SSS + GPU YOLOv8 & Iridium SBD on fixed mast & Architecture consolidated; entering fabrication\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Research gap}
+Table~\ref{tab:compare} summarises the comparison. Hover-capable COTS vehicles assume a tether, and satellite-reporting vehicles do not hover or classify onboard. We found no published account that integrates and quantitatively analyses all of the following on one COTS-based vehicle: (i) six-thruster vectored hover control on an open autopilot; (ii) VBE-driven surfacing with a mast-mounted Iridium SBD modem for event reporting; (iii) GPU sonar classification onboard; and (iv) a validation register that ties each design assumption to a test. Equally scarce are quantitative cross-domain constraints for such a vehicle, for example whether pump flow can meet a firmware timeout, or what per-session satellite reliability a failsafe requires. AUSS targets this gap. Its contribution lies in the engineering of the combination and in the analysis of its constraints; we do not claim superiority of any individual component.
+
+\section{AUSS System Architecture and Engineering Development}
+\subsection{Mission and engineering targets}
+AUSS is specified as a harbour and coastal surveillance vehicle that performs threat classification \emph{in situ} instead of after the mission. Table~\ref{tab:config} lists the Rev.~8.0 configuration with the verification status carried by the handbook \cite{auss_merh}. The handbook targets are strictly neutral buoyancy, a 100-m design depth with a 150-m proof test (conditional on team confirmation), endurance above 18~h, classification accuracy above 95\,\% at 30+ frames/s, and Iridium SBD reporting through a surfacing mast. The accuracy and frame-rate figures are requirement targets, not measured results. The original $<$1-m average position-error target assumed a DVL and is not supported by the selected sensors; Section~V-D quantifies why.
+
+\begin{table}[!t]
+\caption{Rev.~8.0 Selected Configuration and Verification Status \cite{auss_merh}}
+\label{tab:config}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{1.45cm}L{2.75cm}L{2.95cm}}
+\toprule
+Subsystem & Selected item (key specification) & Status / open item\\
+\midrule
+Autopilot & Pixhawk 6C, STM32H743, ArduSub 4.7.x & CONFIRMED\\
+Tether comp. & Raspberry Pi 4 + BlueOS; Fathom-X ($\le$80 Mb/s) & CONFIRMED\\
+High-level compute & Jetson Orin Nano 8 GB, ROS\,2 (Humble assumed) & Model CONFIRMED; supply TBD (MH-EVR-23)\\
+SATCOM/ VBE ctrl. & Teensy 4.1, 600 MHz, 3.3-V I/O \cite{pjrc_teensy41} & CONFIRMED\\
+SATCOM modem & RockBLOCK 9603: MO $\le$340 B, MT $\le$270 B, 5 V $\le$450 mA & CONFIRMED; DoT permission (MH-EVR-33)\\
+Propulsion & 6$\times$T200 + Basic ESC, vectored, 1100--1900 $\mu$s & CONFIRMED; ESC variant VERIFY\\
+Depth & Bar30 (MS5837-30BA), 0--30 bar, I$^2$C 0x76 & CONFIRMED\\
+AHRS (ROS\,2) & BNO085, on-chip fusion & Interface TBD (MH-EVR-27)\\
+Horiz. velocity & PMW3901 UART optical flow, CX-OF 19\,200 Bd & EXPERIMENTAL\\
+Altitude & Ping2, 115 kHz, 25$^\circ$, 0.3--100 m \cite{bluerobotics_ping2} & RECOMMENDED\\
+Power & 4S bus (16.8 V max), PM02 V3 60 A cont. & CONDITIONAL (MH-EVR-07)\\
+VBE & Pump + NC valve + reservoir + bladder & Architecture CONFIRMED; pump TBD\\
+Sonar / camera & FLS + SSS; USB camera & VERIFY (MH-EVR-31/32)\\
+\midrule
+\multicolumn{3}{l}{\textit{Superseded (record only):} VN-100, DVL A50, BNO055, 2-thruster drive,}\\
+\multicolumn{3}{l}{Teensy thruster PWM, Swarm M138, SATCOM topologies A and C.}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{d01_architecture.pdf}
+\caption{Overall AUSS architecture (Rev.~8.0). Vehicle processors, sensing, propulsion, power and VBE (left); ground segment with the four data paths A--D (right). Solid links are documented; dashed links are required by the architecture but not yet specified and are tracked as register items. Redrawn from \cite{auss_merh}.}
+\label{fig:arch}
+\end{figure*}
+
+\subsection{Distributed processor architecture and failure domains}
+Fig.~\ref{fig:arch} shows the system and Fig.~\ref{fig:ctrl} the controller responsibilities. Allocating functions to processors is the central integration decision. The Pixhawk runs ArduSub's deterministic attitude, depth and mixing loops and its failsafes. The Raspberry~Pi only routes MAVLink between USB and the tether. The Jetson hosts the computationally heavy and non-deterministic stack: \texttt{robot\_localization}, Nav2, the MAVROS bridge, CFAR-to-OctoMap mapping and TensorRT inference. The Teensy hosts the low-battery and surfacing finite-state machines (FSMs), the SBD job and the VBE drivers, using micro-ROS with statically allocated buffers. The handbook places the failsafe on the Teensy deliberately: as the pack collapses, the Jetson is the component most likely to brown out, and a failsafe that depends on a failing subsystem is not a failsafe \cite{auss_merh}. This gives three failure domains, each able to reach a safe state on its own: deterministic control, best-effort autonomy, and safety supervision.
+
+The architecture also exposes its own unresolved interfaces. The MAVROS link between the Jetson and the Pixhawk (MH-EVR-03), the Teensy-to-Pixhawk path needed to command neutral thrust during surface lock (MH-EVR-02), and the single Bar30 serving three consumers (MH-EVR-06) are drawn dashed rather than improvised. The handbook register lists 77 open items: 12 Critical, 31 High, 28 Medium and 6 Low. These range from an SBD firmware path that writes raw bytes instead of AT commands (SAT-EVR-01) to an ArduSub \texttt{type\_mask} that silently discards setpoints (NAV-EVR-18) \cite{auss_merh}. We treat this register as part of the engineering result: it bounds what can be claimed now.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{d04_controllers.pdf}
+\caption{Controller allocation and communication interfaces. Each processor owns a disjoint function set; dashed links (MAVROS \texttt{fcu\_url}, Jetson network, Teensy$\rightarrow$Pixhawk neutral-thrust command) are unspecified. The micro-ROS transport is USB serial on the bench and UDP over Ethernet in wet operation.}
+\label{fig:ctrl}
+\end{figure}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{d03_power.pdf}
+\caption{Electrical power distribution. The main path is 4S pack $\rightarrow$ SW1 $\rightarrow$ F1 $\rightarrow$ PM02 V3 $\rightarrow$ PDB $\rightarrow$ six ESCs, with documented auxiliary branches for the Raspberry Pi (U2) and the Fathom-X (F2). The Jetson, 5-V logic and actuator branches are register items.}
+\label{fig:power}
+\end{figure}
+
+\subsection{Electrical architecture}
+All power comes from one 4S pack (14.8~V nominal, 16.8~V full). The 4S choice is forced by the T200's 20-V limit; a 6S pack at 25.2~V would exceed it \cite{auss_merh,bluerobotics_t200}. Fig.~\ref{fig:power} shows the protection chain. The PM02 is rated 60~A continuous, while six T200s at full throttle could draw $6\times24=144$~A. This mismatch (MH-EVR-09) is resolved in firmware with ArduSub's battery-current limiter (\texttt{MOT\_BAT\_CURR\_MAX}, e.g.\ 55~A), and F1 is sized from that limit (Section~IV-E). Grounding uses the PDB negative bus as the single star point. ESC signals are referenced to the PWM-header ground, and the Rev.~7 isolator requirement remains only for Teensy-generated PWM.
+
+Tables~\ref{tab:sensors} and~\ref{tab:ports} give the sensor characteristics and the autopilot port allocation. Two details illustrate why pin-level traceability matters. On older Pixhawk~6C units the I$^2$C connector is routed to the internal bus that also carries the on-board barometer at 0x76/0x77, so an MS5837 at 0x76 can conflict there (ARD-V-09). And ArduSub's default external barometer bus is the GPS1 connector, so \texttt{BARO\_EXT\_BUS} must be set to 2 for the Bar30 on the I$^2$C port \cite{holybro_6c,ardusub_docs}. The PMW3901 is used in its UART (CX-OF) variant because the stock 6C board definition declares no free SPI device for the PixArt driver.
+
+\begin{table}[!t]
+\caption{Sensor Characteristics in the Rev.~8.0 Configuration \cite{auss_merh,bluerobotics_ping2,bluerobotics_bar30}}
+\label{tab:sensors}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{1.25cm}L{1.6cm}L{2.55cm}L{1.6cm}}
+\toprule
+Sensor & Quantity & Characteristics & Host / consumer\\
+\midrule
+Bar30 (MS5837-30BA) & Pressure $\rightarrow$ depth & 0--30 bar; 0.2 mbar ($\approx$2 mm) resolution; $\pm$200 mbar abs.\ (removed by tare); 1.25 mA & Pixhawk I$^2$C bus 2; EKF3 POSZ\\
+Pixhawk IMU + compass & Attitude, rates, heading & internal; calibrated in assembled vehicle & EKF3\\
+BNO085 & Quaternion, $\boldsymbol\omega$, $\mathbf a$ & on-chip fusion; orient.\ cov.\ 0.01 & Jetson (bus TBD); imu0\\
+PMW3901 (UART) & Angular image motion & 42$^\circ$ FOV in air (31.2$^\circ$ in water); $\ge$80 mm; $\approx$95 Hz frames; $>$60 lux & Pixhawk TELEM2 (exp.)\\
+Ping2 & Altitude & 115 kHz; 25$^\circ$ beam; 0.3--100 m; 0.5\,\% of range; 0.9 A peak & Pixhawk TELEM3\\
+PM02 V3 & Bus $V$, $I$ & 60 A cont., 120 A $<$60 s; analog & Pixhawk POWER1\\
+BMS / INA228 & SOC & coulomb counting; 0.5 m$\Omega$ shunt (BOM) & Teensy I$^2$C (TBD)\\
+Conductivity probe & Radome wet/dry & AC-excited 316 SS electrodes; 2 s dry gate & Teensy (TBD)\\
+GNSS (radome) & Surface fix & u-blox class, UART (BOM candidate) & TBD (MH-EVR-19)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\caption{Controller Interface and Port Allocation \cite{auss_merh,holybro_6c}}
+\label{tab:ports}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{1.35cm}L{1.5cm}L{2.05cm}L{2.0cm}}
+\toprule
+Port / link & Identity & Device / protocol & Status\\
+\midrule
+USB-C & SERIAL0 (OTG1) & Raspberry Pi 4, MAVLink & CONFIRMED\\
+TELEM2 & SERIAL2 (UART5) & PMW3901, CX-OF 19\,200 Bd, \texttt{FLOW\_TYPE}=4 & EXPERIMENTAL\\
+TELEM3 & SERIAL5 (USART2) & Ping2, 115\,200 Bd, \texttt{RNGFND1\_} \texttt{TYPE}=23 & CONFIRMED\\
+I2C & bus 2 (current units) & Bar30 at 0x76, \texttt{BARO\_EXT\_BUS}=2 & CONDITIONAL (ARD-V-09)\\
+POWER1 & battery monitor 1 & PM02 V3, \texttt{BATT\_MONITOR}=4 & CONFIRMED\\
+I/O PWM OUT & SERVO1--6 (IOMCU) & ESC1--ESC6, 1100/1500/1900 $\mu$s & CONFIRMED\\
+TELEM1 & SERIAL1 & spare (MAVROS candidate) & TBD (MH-EVR-03)\\
+Teensy Serial2 & pins 7/8 & RockBLOCK, 19\,200 8N1, AT\&K0 & CONFIRMED\\
+Teensy GPIO 4/5 & MOSFET gates & pump MP1, valve L1 & values TBD\\
+Jetson $\leftrightarrow$ Teensy & micro-ROS & USB (bench) / UDP (wet) & addresses TBD\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Development methodology and current status}
+Engineering follows a documentation hierarchy: the master handbook governs scope, and subsystem handbooks govern implementation. Each statement carries a status label (CONFIRMED, CONDITIONAL, EXPERIMENTAL, VERIFY, NOT SUPPORTED, TBD, SPECIFIED, INTEGRATION REQUIREMENT), and an item is closed only against recorded evidence \cite{auss_merh}. Development is staged with hold points. No electronics enter an enclosure before its proof test; Critical register items close before untethered trials; and the failsafe is to be validated bench $\rightarrow$ software-in-the-loop (SITL) $\rightarrow$ dockside $\rightarrow$ surface $\rightarrow$ full sequence. At the time of writing the Rev.~8.0 architecture is consolidated and procurement and fabrication are starting. The hardware test logs in the handbook (Appendix~K) are empty, and the paper reports results accordingly. Fig.~\ref{fig:mission} gives the mission execution logic against which the subsystems are analysed.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.93\columnwidth]{d10_mission.pdf}
+\caption{AUSS mission execution flowchart: initialisation and pre-dive gating, submerged operation, perception, threat and low-battery event handling, surfacing, telemetry and recovery. Threat-triggered surfacing is an open policy decision (MH-EVR-14).}
+\label{fig:mission}
+\end{figure}
+
+\section{Mathematical Modelling and Engineering Design}
+Table~\ref{tab:params} collects every model input with its source. ``Assumed'' values are bracketing ranges used where the handbook declares a quantity TBD; they are never presented as measured.
+
+\begin{table}[!t]
+\caption{Model Parameters, Sources and Assumptions}
+\label{tab:params}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{2.75cm}L{2.15cm}L{2.3cm}}
+\toprule
+Parameter & Value & Source / status\\
+\midrule
+Seawater density $\rho_{sw}$ & 1025 kg/m$^3$ & Handbook Eq.\,2.1\\
+Gravity $g$ & 9.806\,65 m/s$^2$ & Standard\\
+Hull ID / wall / length & 120 / 5 / 400 mm & Handbook \S3.1\\
+Al 6061-T6: $E$, $\nu$, $\sigma_y$ & 68.9 GPa, 0.33, 276 MPa & Handbook; textbook\\
+Design / proof depth & 100 / 150 m & CONDITIONAL\\
+T200 at 16 V (fwd/rev, $P$) & 5.25/4.10 kgf, 390 W & Manufacturer \cite{bluerobotics_t200}\\
+Propeller diameter & 76 mm & Manufacturer\\
+Drag area $C_DA$ & 0.01--0.10 m$^2$ & \textit{Assumed} ($C_D$ TBD, CFD)\\
+Kinematic viscosity $\nu_k$ & $1.0\times10^{-6}$ m$^2$/s & \textit{Assumed} (20--25\,$^\circ$C)\\
+Current limit & 55 A & Handbook example\\
+Pack (candidate) & 4S10P, 14.4 V, 35 Ah & BOM; TBD (MH-EVR-07)\\
+Hotel load, core / full & 49.6 / 75.9 W & Estimates (Tab.\,5.1--5.2)\\
+VBE flow $Q$ / reservoir & 50--200 mL/min / 0.8--1.0 L & BOM quote range\\
+Mast + radome emergence & $\approx$0.7 L & BOM estimate\\
+Effective heave mass & 20--80 kg & \textit{Assumed}\\
+Water temp./salinity & 25\,$^\circ$C / 35 psu & \textit{Assumed} (coastal)\\
+Flow velocity variance & 0.05 (m/s)$^2$ & Handbook ekf.yaml\\
+Depth variance & 0.01 m$^2$ & Handbook ekf.yaml\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Hydrostatics, buoyancy and static stability}
+Fig.~\ref{fig:mech} shows the mechanical and pressure-boundary configuration to which the following models apply. In a static fluid the gauge pressure at depth $z$ (m, positive down) is
+\begin{equation}
+p_g(z)=\rho_{sw}\,g\,z ,\label{eq:p}
+\end{equation}
+which gives 1.005~MPa at 100~m and 1.508~MPa at the 150-m proof depth. Archimedes' principle gives the buoyant force on a displaced volume $V_d$, and the net vertical force on a vehicle of mass $m$ follows:
+\begin{equation}
+F_B=\rho_{sw}\,g\,V_d,\qquad \Delta F_z=F_B-mg . \label{eq:archimedes}
+\end{equation}
+Neutral buoyancy, $\Delta F_z=0$, is a design requirement. The bare hull ($r_o=65$~mm, $L=400$~mm) displaces $V_d=\pi r_o^2L=5.31$~L, a buoyancy of 53.4~N (5.44~kg). The aluminium tube alone weighs 2.12~kg, so the electronics, end-caps, thrusters and frame must be offset by fairing volume and syntactic foam whose quantity follows from CAD (MH-EVR-24). The mass required for neutral trim and the corresponding ballast or foam correction are
+\begin{equation}
+\begin{gathered}m_{trim}=\rho_{sw}V_{d,tot}-m_{veh},\\V_{foam}=\frac{-m_{trim}}{\rho_{sw}-\rho_{foam}}\quad(m_{trim}<0)\end{gathered} .\label{eq:trim}
+\end{equation}
+The centres of buoyancy and gravity are the volume- and mass-weighted centroids,
+\begin{equation}
+\mathbf r_B=\frac{1}{V_d}\int_{V_d}\mathbf r\,dV,\qquad \mathbf r_G=\frac{1}{m}\sum_i m_i\mathbf r_i ,\label{eq:centroids}
+\end{equation}
+and for a fully submerged body the metacentre coincides with $B$. A heel or pitch angle $\phi$ produces the righting moment \cite{fossen2011}
+\begin{equation}
+M_R=W\,\overline{BG}\,\sin\phi,\qquad \overline{BG}=z_G-z_B>0 \;\;(z \text{ down}). \label{eq:righting}
+\end{equation}
+On the surface the immersed volume changes shape, and initial stability depends on the metacentric height
+\begin{equation}
+\overline{GM}=\overline{KB}+\frac{I_{wp}}{V_d}-\overline{KG},\qquad T_{roll}\approx\frac{2\pi k}{\sqrt{g\,\overline{GM}}}, \label{eq:gm}
+\end{equation}
+where $I_{wp}$ is the waterplane second moment and $k$ the roll radius of gyration including added mass. The mast and radome raise $\overline{KG}$ on the longest available arm. The handbook therefore requires the roll decay to be measured before fixing the 5-s stabilisation wait (SAT-EVR-06).
+
+\textit{Pitch is unactuated.} Section~IV-C shows that the vectored mixer has no pitch authority. A surge thrust $F_x$ acting at a vertical offset $h_T$ from $G$ must therefore be balanced by the restoring moment alone, so the equilibrium trim angle and the stability requirement are
+\begin{equation}
+\sin\theta_{eq}=\frac{F_x h_T}{W\,\overline{BG}}\;\;\Rightarrow\;\;\overline{BG}\ge\frac{F_x h_T}{W\sin\theta_{max}} .\label{eq:pitchreq}
+\end{equation}
+For example, with $F_x=93.6$~N (the current-limited surge thrust derived below), $h_T=20$~mm and $\theta_{max}=10^\circ$, each 100~N of vehicle weight requires $\overline{BG}\ge108$~mm. The thrusters should therefore be placed at the height of $G$; this becomes an explicit CAD constraint.
+
+\textit{Depth dependence of buoyancy.} Seawater density rises with depth through compressibility ($K_{sw}\approx2.34$~GPa), while the hull volume falls by elastic compression. The net change of hull buoyancy is
+\begin{equation}
+\frac{\Delta F_B}{F_B}=\frac{p_g}{K_{sw}}+\frac{\Delta V}{V},\qquad \frac{\Delta V}{V}\approx\frac{2u_o}{r_o}+\varepsilon_z , \label{eq:compress}
+\end{equation}
+with $u_o$ and $\varepsilon_z$ from Section~IV-B. At 100~m these terms are $+4.30\times10^{-4}$ and $-3.89\times10^{-4}$, giving only $+0.002$~N on the bare hull. The 5-mm aluminium hull is thus almost exactly compressibility-matched to seawater. The VBE is therefore sized for surfacing authority (Section~VII-D), not for depth compensation of the hull. Syntactic foam and bladder oil do not have this property, and their contribution needs measurement.
+
+\subsection{Pressure-hull mechanics}
+For a thin cylinder of mean radius $r_m$ the membrane hoop stress is $\sigma_\theta=p\,r_m/t$, which is 12.6~MPa at 100~m. With $r_o/r_i=1.083$ the Lam\'e thick-wall solution under external pressure $p$ is more accurate \cite{roark2012}:
+\begin{align}
+\sigma_r(r)&=-\frac{p\,r_o^2}{r_o^2-r_i^2}\Big(1-\frac{r_i^2}{r^2}\Big),\label{eq:lame_r}\\
+\sigma_\theta(r)&=-\frac{p\,r_o^2}{r_o^2-r_i^2}\Big(1+\frac{r_i^2}{r^2}\Big),\qquad \sigma_z=-\frac{p\,r_o^2}{r_o^2-r_i^2}.\label{eq:lame_t}
+\end{align}
+The largest hoop stress occurs at the bore: $\sigma_\theta(r_i)=-13.6$~MPa, with $\sigma_z=-6.80$~MPa. Because $\sigma_r(r_i)=0$, the von Mises stress
+\begin{equation}
+\sigma_{vm}=\sqrt{\tfrac12\big[(\sigma_\theta-\sigma_z)^2+\sigma_z^2+\sigma_\theta^2\big]}=11.8~\text{MPa}\label{eq:vm}
+\end{equation}
+gives yield safety factors $n_y=\sigma_y/\sigma_{vm}$ of 23.5 at 100~m and 15.6 at 150~m. Yield does not govern. The handbook's thin-wall sizing at a safety factor of 3 gives $t_{min}=p\,r/(\sigma_y/3)=0.65$~mm, and it flags buckling as the governing mode. We quantify this with the long-tube (Bresse) elastic critical pressure and the Windenburg--Trilling short-cylinder formula, which includes the end-cap support over the unsupported length $L$ \cite{windenburg1934,timoshenko1961}:
+\begin{align}
+p_{cr}^{\infty}&=\frac{2E}{1-\nu^2}\Big(\frac{t}{D_m}\Big)^3, \label{eq:bresse}\\
+p_{cr}^{WT}&=\frac{2.42\,E\,(t/D_o)^{5/2}}{(1-\nu^2)^{3/4}\big[L/D_o-0.45\,(t/D_o)^{1/2}\big]} .\label{eq:wt}
+\end{align}
+For $t=5$~mm, (\ref{eq:bresse}) gives 9.90~MPa and (\ref{eq:wt}) gives 17.6~MPa, which is comparable to the thin-wall plastic collapse limit $\sigma_y t/r_m=22.1$~MPa. The buckling safety factors are 17.6 at 100~m and 11.7 at 150~m. The 0.65-mm wall would buckle at 24~kPa (long tube) or 117~kPa (W--T), equivalent to 2.4--11.6~m of water. This confirms the handbook's correction quantitatively. Fig.~\ref{fig:hull}(b) shows the three collapse modes against $t$. A safety factor of 3 at design pressure on $\min(p_{cr}^{WT},\sigma_yt/r_m)$ needs only $t\ge2.43$~mm (3.33~mm under the conservative long-tube bound). The 5-mm wall is therefore set by gland machining, lead-in chamfer and stiffness, not by collapse. The radial deflection at the outer surface,
+\begin{equation}
+u_o=-\frac{p\,r_o}{E}\Big(\frac{r_o^2+r_i^2}{r_o^2-r_i^2}-\nu\Big)=-11.6~\mu\text{m},\label{eq:uo}
+\end{equation}
+is small compared with the 50-$\mu$m radial extrusion clearance and enters (\ref{eq:compress}).
+
+\begin{figure*}[!t]
+\centering
+\begin{minipage}[b]{0.69\textwidth}\centering
+\includegraphics[width=\linewidth]{d02_mechanical.pdf}
+\caption{Mechanical and pressure-boundary configuration (schematic side elevation): flooded fairing, Al~6061-T6 hull with flanged end-caps and 316L tie-rods, internal layout (battery low, foam high), external VBE bladder, fixed mast with GRP radome, sensor ports and thrusters. Inset: radial O-ring gland. Mass properties are TBD (MH-EVR-24).}
+\label{fig:mech}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.27\textwidth}\centering
+\includegraphics[width=0.93\linewidth]{d05_thrusters.pdf}
+\caption{Vectored thruster layout (FRAME\_CONFIG=1), motor numbering, body axes and ArduSub mixer factors; the pitch column is zero.}
+\label{fig:thr}
+\end{minipage}
+\end{figure*}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{g01_hull.pdf}
+\caption{Pressure-hull analysis (analytical). (a) Hydrostatic gauge pressure versus depth, with patrol, design and proof depths. (b) Elastic buckling (Windenburg--Trilling, $L=400$~mm, and long tube) and yield collapse pressure versus wall thickness for the 120-mm-ID Al~6061-T6 hull. The 0.65-mm yield-only wall lies two orders of magnitude below the design pressure in buckling.}
+\label{fig:hull}
+\end{figure*}
+
+\textit{End-caps and fasteners.} At depth the end-cap carries an axial force $F=p\,\pi a^2$ over the seal radius $a=60$~mm, or 11.4~kN (1.16~t). As a flat circular plate the required thickness is \cite{roark2012}
+\begin{equation}
+t_{ec}=a\sqrt{\frac{\beta\,p}{\sigma_{allow}}},\quad \beta=\begin{cases}3(3+\nu)/8 & \text{simply supported}\\ 3/4 & \text{clamped}\end{cases}\label{eq:endcap}
+\end{equation}
+With $\sigma_{allow}=\sigma_y/3$ this gives 7.0~mm (simply supported) and 5.4~mm (clamped), before allowances for penetrator bores. The end-cap thickness is not stated in the handbook, so (\ref{eq:endcap}) supplies a lower bound for the drawing. On the surface, internal over-pressure from heating or cell off-gassing loads the 316L tie-rods with 1.13~kN per bar, or 14.1~MPa in four M6 rods ($A_s=20.1$~mm$^2$). The rods are lightly loaded, but the design internal pressure must still be fixed.
+
+\textit{Radial O-ring gland.} For cross-section $CS$ and radial gland gap $h_g$, squeeze, gland fill and installed stretch are \cite{parker5700}
+\begin{equation}
+s=\frac{CS-h_g}{CS},\quad f=\frac{\pi CS^2/4}{h_g\,w_g},\quad \epsilon=\frac{D_{root}}{ID}-1 .\label{eq:oring}
+\end{equation}
+With $CS=3.53$~mm, $h_g=(120.00-114.24)/2=2.88$~mm and $w_g=4.75$~mm, the squeeze is 18.4\,\% (within 15--25\,\%) and the fill 71.5\,\%. A stretch of 2--5\,\% requires $ID=108.8$--112.0~mm. The diametral clearance of 0.10~mm limits extrusion as pressure increases. Table~\ref{tab:hull} collects the pressure-boundary results.
+
+\begin{table}[!t]
+\caption{Pressure-Boundary Analytical Results (Al 6061-T6, ID 120 mm, $t=5$ mm, $L=400$ mm)}
+\label{tab:hull}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{3.3cm}cc}
+\toprule
+Quantity & 100 m design & 150 m proof\\
+\midrule
+Gauge pressure (MPa) & 1.005 & 1.508\\
+Thin-wall hoop stress (MPa) & 12.6 & 18.9\\
+Lam\'e hoop stress at bore (MPa) & $-$13.6 & $-$20.4\\
+Axial stress, closed ends (MPa) & $-$6.80 & $-$10.2\\
+von Mises at bore (MPa) & 11.8 & 17.7\\
+Yield safety factor & 23.5 & 15.6\\
+Buckling, long tube / W--T (MPa) & \multicolumn{2}{c}{9.90 / 17.6}\\
+Buckling safety factor (W--T) & 17.6 & 11.7\\
+Radial deflection $u_o$ ($\mu$m) & $-$11.6 & $-$17.4\\
+End-cap axial force (kN) & 11.4 & 17.1\\
+Min.\ end-cap thickness, SF 3 (mm) & 7.0 (s.s.) / 5.4 (cl.) & --\\
+Min.\ wall for SF 3 (mm) & 2.43 (W--T), 3.33 (long) & --\\
+O-ring squeeze / fill & \multicolumn{2}{c}{18.4\,\% / 71.5\,\%}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+
+\subsection{Hydrodynamics, propulsion and thrust allocation}
+For a characteristic length $L_c$ and speed $u$, the Reynolds number is $Re=uL_c/\nu_k$. For $L_c=0.6$--0.8~m and $u=0.5$--1.5~m/s, $Re=3\times10^5$--$1.2\times10^6$. This is the transitional range in which the drag coefficient is strongly shape- and roughness-dependent, which justifies the planned OpenFOAM determination of $C_D$; no $C_D$ value exists in any source. Drag is therefore treated parametrically:
+\begin{equation}
+F_D=\tfrac12\rho_{sw}\,C_D A\,u^2 .\label{eq:drag}
+\end{equation}
+The vehicle obeys the six-degree-of-freedom model \cite{fossen2011}
+\begin{equation}
+\mathbf M\dot{\boldsymbol\nu}+\mathbf C(\boldsymbol\nu)\boldsymbol\nu+\mathbf D(\boldsymbol\nu)\boldsymbol\nu+\mathbf g(\boldsymbol\eta)=\boldsymbol\tau,\qquad \boldsymbol\tau=\mathbf B\,\mathbf f ,\label{eq:6dof}
+\end{equation}
+where $\boldsymbol\nu=[u,v,w,p,q,r]^T$, $\mathbf M=\mathbf M_{RB}+\mathbf M_A$ includes added mass, and $\mathbf D$ contains linear and quadratic damping. For a submerged neutrally buoyant vehicle the restoring vector is $\mathbf g(\boldsymbol\eta)=[0,0,0,\,W\overline{BG}\cos\theta\sin\phi,\,W\overline{BG}\sin\theta,\,0]^T$. The thrust configuration matrix $\mathbf B\in\mathbb R^{6\times6}$ maps the thruster forces $\mathbf f$ to the generalised force $\boldsymbol\tau$ \cite{johansen2013}. Rather than inverting $\mathbf B$ online, ArduSub applies a fixed mixer: each motor output is $u_i=\sum_j F_{ij}d_j$ for demands $\mathbf d=[d_\phi,d_\theta,d_\psi,d_z,d_x,d_y]^T$, after which outputs are normalised under saturation. From the factors of Fig.~\ref{fig:thr},
+\begin{equation}
+\mathbf F=\begin{bmatrix}
+0&0&1&0&-1&1\\ 0&0&-1&0&-1&-1\\ 0&0&-1&0&1&1\\ 0&0&1&0&1&-1\\ 1&0&0&-1&0&0\\ -1&0&0&-1&0&0\end{bmatrix} .\label{eq:mix}
+\end{equation}
+\textit{Executed analysis.} The pitch column is zero and $\mathrm{rank}(\mathbf F)=5$. The remaining columns are mutually orthogonal. The horizontal $4\times3$ block has equal singular values $\{2,2,2\}$, so surge, sway and yaw are decoupled and equally conditioned. It also has the null vector $[1,1,1,1]^T$, an internal thrust combination that produces no net demand. AUSS can thus command surge, sway, heave, roll and yaw, but not pitch, which must be held by (\ref{eq:righting}) and (\ref{eq:pitchreq}). With horizontal thrusters at $45^\circ$ and lever arms $(\ell_x,\ell_y)$, and vertical thrusters at $\pm\ell_v$, the attainable generalised forces for a per-thruster limit $T$ are
+\begin{equation}
+\begin{gathered}X_{max}=Y_{max}=2\sqrt2\,T,\quad Z_{max}=2T,\\N_{max}=2\sqrt2\,T(\ell_x+\ell_y),\quad K_{max}=2T\ell_v\end{gathered} .\label{eq:wrench}
+\end{equation}
+Using the manufacturer's 16-V values (51.5~N forward, 40.2~N reverse) \cite{bluerobotics_t200}, the surge capacity is 113.7--145.6~N and the heave capacity 103~N.
+
+\textit{Propulsive power.} Actuator-disc momentum theory gives the ideal power $P_i=T^{3/2}/\sqrt{2\rho_{sw}A_d}$ for disc area $A_d$. At full throttle ($T=51.5$~N, $A_d=4.54\times10^{-3}$~m$^2$), $P_i=121$~W against 390~W electrical, an overall efficiency of $\eta_0=0.31$. We bound the electrical power at partial thrust with two models anchored to this manufacturer point,
+\begin{equation}
+P_e^{(\mathrm{m})}=P_{f}\Big(\frac{T}{T_f}\Big)^{3/2},\qquad P_e^{(\mathrm{c})}=P_{f}\,\frac{T}{T_f},\label{eq:power}
+\end{equation}
+namely constant figure of merit (optimistic at low thrust) and constant 13.5~g/W (conservative). For cruise, each horizontal thruster supplies $T=F_D/(4\cos45^\circ)$. Under the 55-A limit at 16~V, 804~W remains for propulsion after the full hotel load. That is 33.1~N per horizontal thruster, or 93.6~N of surge, and gives a theoretical terminal speed of
+\begin{equation}
+u_{max}=\sqrt{\frac{2F_{x,lim}}{\rho_{sw}C_DA}}, \label{eq:umax}
+\end{equation}
+equal to 4.27, 3.02, 2.14 and 1.35~m/s for $C_DA=0.01$, 0.02, 0.04 and 0.10~m$^2$. These are upper bounds that ignore thruster--hull interaction and the speed loss of open propellers. Fig.~\ref{fig:drag} shows drag and the power band: at 0.5~m/s with $C_DA=0.04$~m$^2$ propulsion needs 10.3--54.9~W, and at 1.0~m/s it needs 82--220~W. The order-of-magnitude spread at low speed shows why thruster characterisation is one of the first planned experiments. Table~\ref{tab:prop} summarises the propulsion quantities.
+
+\begin{table}[!t]
+\caption{Propulsion and Hydrodynamic Quantities (Analytical)}
+\label{tab:prop}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{3.9cm}L{3.2cm}}
+\toprule
+Quantity & Value\\
+\midrule
+T200 at 16 V: thrust fwd / rev; power; current & 51.5 / 40.2 N; 390 W; 24 A \cite{bluerobotics_t200}\\
+Ideal disc power at full thrust; $\eta_0$ & 121 W; 0.31\\
+Surge capacity (all rev.\ / mixed / all fwd.) & 113.7 / 129.7 / 145.6 N\\
+Heave capacity (2 vertical) & 103 N\\
+Power left for propulsion at 55 A, 16 V & 804 W (full hotel load)\\
+Current-limited surge thrust & 93.6 N (33.1 N per thruster)\\
+$Re$ ($L_c$ 0.6--0.8 m, $u$ 0.5--1.5 m/s) & $3\times10^5$--$1.2\times10^6$\\
+Propulsion power, 0.5 m/s, $C_DA$ 0.04 & 10.3--54.9 W\\
+Propulsion power, 1.0 m/s, $C_DA$ 0.04 & 82--220 W\\
+Endurance (full hotel), 0.5 / 1.0 m/s & 3.08--4.68 / 1.36--2.55 h\\
+Theoretical $u_{max}$, $C_DA$ 0.01--0.10 & 4.27--1.35 m/s\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{g02_drag_power.pdf}
+\caption{Hydrodynamic analysis (analytical, $C_DA$ parametric). (a) Drag versus surge speed, with the full-throttle and current-limited surge thrust of four T200s at $45^\circ$. (b) Electrical propulsion power band between the constant-efficiency (solid) and disc-scaling (dashed) models of (\ref{eq:power}); the horizontal line is the power available under the 55-A limit.}
+\label{fig:drag}
+\end{figure*}
+
+\subsection{Control-system formulation}
+ArduSub implements cascaded attitude and depth controllers; the discrete PID form documented for AUSS is the basis for understanding and tuning them and for any controller on the Jetson or Teensy. At sample $k$ with period $\Delta t$ (100~Hz in the handbook),
+\begin{align}
+e_k&=r_k-y_k,\notag\\
+I_k&=I_{k-1}+K_ie_k\Delta t+K_{aw}\big(\bar u_{k-1}-u_{k-1}\big)\Delta t,\label{eq:pid1}\\
+u_k&=K_pe_k+I_k+K_d\frac{e_k-e_{k-1}}{\Delta t},\quad \bar u_k=\mathrm{sat}_{[-1,1]}(u_k),\label{eq:pid2}
+\end{align}
+where the back-calculation term $K_{aw}$ bleeds the integrator while the output is saturated (anti-windup) \cite{astrom2006}. The normalised command maps to ESC pulse width as $PWM=1500+400\,\bar u$~$\mu$s. The $\pm25$-$\mu$s deadband makes $|\bar u|<0.0625$ ineffective, a 6.25\,\% dead zone that the integrator must cross. Linearised heave dynamics with added mass $m_a$, linear damping $d_l$ and a residual buoyancy offset $\delta B$ are
+\begin{equation}
+(m+m_a)\ddot z+d_l\dot z=T_z+\delta B .\label{eq:heave}
+\end{equation}
+Under PD control this gives $\omega_n=\sqrt{K_p/(m+m_a)}$ and $\zeta=(d_l+K_d)/(2\sqrt{K_p(m+m_a)})$, and the steady-state error is $e_{ss}=\delta B/K_p$. This formalises the handbook's tuning observations: added mass requires a larger $K_p$ for the same bandwidth, high natural damping requires little $K_d$, and integral action is needed because $\delta B$ never vanishes, which is precisely why trim to neutral buoyancy precedes Depth-Hold tuning. With closed-loop bandwidths of order 1~rad/s, sampling at 100~Hz is far above the Nyquist limit. Including the deadband, a PD loop settles where the command just exceeds the dead zone plus the force needed to cancel $\delta B$:
+\begin{equation}
+e_{ss}=\frac{1}{K_p}\Big[u_{db}+\frac{\delta B}{T_{z,max}}(1-u_{db})\Big],\qquad u_{db}=0.0625 .\label{eq:essdb}
+\end{equation}
+
+\textit{Illustrative simulation.} To show these mechanisms with numbers, we simulated (\ref{eq:heave}) with quadratic damping and the 100-Hz loop of (\ref{eq:pid1})--(\ref{eq:pid2}), including output saturation, the deadband and the asymmetric T200 thrust (Fig.~\ref{fig:ctrlsbd}(a)). The parameters are \emph{assumed}, not identified from AUSS: $m+m_a=40$~kg, $d_l=20$~N\,s/m, quadratic damping 40~N\,s$^2$/m$^2$, $\delta B=3$~N positive buoyancy, and normalised gains $K_p=0.55$~m$^{-1}$, $K_i=0.12$~m$^{-1}$s$^{-1}$, derivative on measurement 0.9~s/m and $K_{aw}=2$~s$^{-1}$. For a 5-m step, back-calculation reduced the overshoot from 32.7\,\% to 14.8\,\% and the 2\,\% settling time from 24.7~s to 15.9~s. The PD loop stopped 0.163~m short of the setpoint, matching (\ref{eq:essdb}) exactly. The simulation is not a model of ArduSub's cascaded controller; it demonstrates why trim, saturation handling and the deadband have to be considered together during tethered tuning.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{g08_control_sbdcorr.pdf}
+\caption{(a) Illustrative heave-control simulation of a 5-m step with 3-N residual buoyancy, ESC deadband and saturation: PID with and without back-calculation anti-windup, and PD only (assumed parameters; not ArduSub's controller). (b) Probability of SBD delivery within six sessions versus session-state persistence for a Gilbert--Elliott channel (analytical).}
+\label{fig:ctrlsbd}
+\end{figure*}
+
+\subsection{Power-system engineering}
+Pack energy and usable energy to the 20-\% failsafe threshold, and endurance under a hotel load $P_h$ and a propulsion load $P_p$, are
+\begin{equation}
+\begin{gathered}E_{nom}=V_{nom}C_{Ah},\quad E_{use}=(1-\mathrm{SOC}_{fs})E_{nom},\\t_{end}=\frac{E_{use}}{P_h+P_p}\end{gathered} .\label{eq:endurance}
+\end{equation}
+For the candidate 4S10P pack, $E_{nom}=504$~Wh and $E_{use}=403$~Wh. The hotel budget (Fig.~\ref{fig:pend}(a)) sums the handbook's per-load estimates, using the upper-bound regulator figures for the Pixhawk and the Raspberry~Pi: 49.6~W for the core autonomy set and 75.9~W with the sonars, camera, lights and modem. Without propulsion, endurance is therefore 8.1~h (core) or 5.3~h (full). The 18-h requirement would need $18P_h/0.8=1.71$~kWh nominal even at zero propulsion, and 2.16~kWh with 20~W of propulsion. The handbook's own structural conclusion (MH-EVR-34) is thus confirmed with Rev.~8.0 loads. Electrical protection follows
+\begin{equation}
+\begin{gathered}I_{F1}\ge\frac{I_{lim}+P_h/V_{nom}}{k_d},\\\Delta V=I\,R'\,\ell,\qquad I=k\,\Delta T^{0.44}A^{0.725}\end{gathered} ,\label{eq:protect}
+\end{equation}
+where $k_d\approx0.8$ is a fuse derating to be confirmed against the selected fuse's datasheet. With $I_{lim}=55$~A and $I_h=5.13$~A, F1 must carry at least 60.1~A continuously, which corresponds to a nominal rating of about 75~A. A 1-m loop of 10-AWG conductor (3.28~m$\Omega$/m) drops 0.18~V (1.2\,\%) at 55~A. By IPC-2221 \cite{ipc2221}, 2-oz outer copper at $\Delta T=10$~K needs 12.7~mm of width for 25~A and 33.1~mm for 50~A, which is why ESC feeds are taken off-board.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{g03_power_endurance.pdf}
+\caption{Energy analysis. (a) Hotel-load estimates by subsystem (handbook Tables~5.1--5.2; Pixhawk and Pi values are regulator upper bounds). (b) Endurance to the 20-\% failsafe versus average propulsion power for the 403-Wh usable candidate pack and a doubled pack, against the 18-h master requirement (analytical).}
+\label{fig:pend}
+\end{figure*}
+
+\subsection{Thermal management and internal pressure}
+A sealed hull must reject the whole hotel load to the water. Treating the heat path as a series resistance network,
+\begin{equation}
+\begin{gathered}\Delta T=Q\sum_j R_j,\quad R_{conv}=\frac{1}{hA},\\ R_{cond}=\frac{\ell}{kA},\quad R_{wall}=\frac{\ln(r_o/r_i)}{2\pi kL}\end{gathered} .\label{eq:thermal}
+\end{equation}
+The aluminium wall itself is negligible ($R_{wall}=1.9\times10^{-4}$~K/W), and external convection to water ($h=100$--500~W/m$^2$K, assumed) contributes 0.012--0.061~K/W. The weak link is the internal air. With natural-convection coefficients of 3--10~W/m$^2$K (assumed) over the 0.15-m$^2$ inner surface, $R_{air}=0.66$--2.2~K/W, so rejecting 75.9~W through air alone would raise the internal temperature by 51--172~K, which is unacceptable for the Jetson and the cells. The conductive path specified in the BOM (gap pad of at least 6~W/m\,K on a 100$\times$80$\times$5-mm 6061 plate bonded to the hull) gives about 10~K for the Jetson's 12-W average and 20--21~K in its 25-W mode, with the plate's in-plane conduction (an assumed 50-mm path) dominating. Conductive mounting of the main heat sources to the hull is therefore a design requirement, not an option; air-cooled operation on a bench in air does not represent the sealed state, and on the surface in sunlight the external resistance rises further. Heating also pressurises the sealed air. For an isochoric ideal gas, $\Delta p=p_0\Delta T/T_0$, which is 3.4, 6.8 and 10.2~kPa for 10, 20 and 30~K. This loads the tie-rods with only 38--115~N, consistent with Section~IV-B, but it should be monitored by the internal BME280 because cell off-gassing can raise the pressure far more.
+
+\section{Embedded Control, Navigation and Sensor Fusion}
+\subsection{Two estimators and the ArduSub--ROS\,2 boundary}
+AUSS deliberately contains two independent estimators (Fig.~\ref{fig:nav}). ArduSub's EKF3 fuses the Pixhawk IMU and compass, the Bar30 as vertical position source, and optionally optical flow as horizontal velocity source. It governs Depth Hold, SURFTRAK, POSHOLD and GUIDED. \texttt{robot\_localization} on the Jetson fuses the BNO085, flow-derived twist and depth pose, and it governs Nav2 and AI geo-referencing \cite{moore2016,macenski2020}. The two estimators are not interchangeable. ArduSub ignores the ROS\,2 estimate unless it is forwarded, and its GUIDED mode refuses to engage without its own position estimate (NAV-EVR-20). Setpoints cross the boundary as MAVLink \texttt{SET\_POSITION\_TARGET\_LOCAL\_NED} messages, whose ignore mask is
+\begin{equation}
+\text{type\_mask}=\sum_{b\in\mathcal I}2^{\,b} .\label{eq:mask}
+\end{equation}
+The source bridge used $\mathcal I=\{0,1,5,6,7,8,9,10\}$, giving 2019. This is arithmetically correct but ArduSub tests position and velocity bits as groups, so the mask disables both and every setpoint is discarded silently. The recommended (desk-checked) alternative $\mathcal I=\{0,1,2,6,7,8,10\}$ gives 1479 (velocity plus yaw rate), with depth held by a vertical-velocity P-loop \cite{auss_merh,ardusub_docs}. Frame conventions also differ: ROS uses ENU/FLU and MAVLink uses NED/FRD \cite{rep103}:
+\begin{equation}
+\mathbf p^{NED}=\begin{bmatrix}0&1&0\\1&0&0\\0&0&-1\end{bmatrix}\mathbf p^{ENU},\quad \mathbf v^{FRD}=\mathbf S\,\mathbf v^{FLU},\label{eq:frames}
+\end{equation}
+with $\mathbf S=\mathrm{diag}(1,-1,-1)$. MAVROS already applies (\ref{eq:frames}), so a second manual negation reverses strafe and yaw (NAV-EVR-16); the depth topic must publish $z=-h$.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{d06_navigation.pdf}
+\caption{Navigation and sensor-fusion architecture: ArduSub EKF3 on the Pixhawk and \texttt{robot\_localization} on the Jetson, with Nav2 split navigation and the merged MAVROS setpoint bridge. Dashed paths are not yet implemented.}
+\label{fig:nav}
+\end{figure}
+
+\subsection{Sensor measurement models}
+\textit{Depth.} From $p=p_{atm}+\rho gh$,
+\begin{equation}
+\hat h=\frac{p-p_0}{\rho g},\qquad \frac{\delta h}{h}=\frac{\delta\rho}{\rho}, \label{eq:depth}
+\end{equation}
+where $p_0$ is the surface tare captured at boot. The Bar30's $\pm200$-mbar absolute error is an offset that the tare removes; its 0.2-mbar resolution corresponds to 2~mm in fresh water. Leaving the specific gravity at 1.000 in seawater overstates depth by 2.4\,\% \cite{bluerobotics_bar30,te_ms5837}.
+
+\textit{IMU and attitude.} Gyroscope measurements follow $\boldsymbol\omega_m=\boldsymbol\omega+\mathbf b_\omega+\mathbf n_\omega$. The BNO085 reports a unit quaternion $\mathbf q=[q_0,q_1,q_2,q_3]^T$, converted for the filter by
+\begin{equation}
+\begin{aligned}
+\phi&=\mathrm{atan2}\big(2(q_0q_1+q_2q_3),\,1-2(q_1^2+q_2^2)\big),\\
+\theta&=\arcsin\big(2(q_0q_2-q_3q_1)\big),\\
+\psi&=\mathrm{atan2}\big(2(q_0q_3+q_1q_2),\,1-2(q_2^2+q_3^2)\big).
+\end{aligned}\label{eq:quat}
+\end{equation}
+Linear acceleration is deliberately not fused, because double integration of thruster-induced vibration would dominate position error.
+
+\textit{Optical flow.} The PMW3901 reports angular image motion $\boldsymbol\omega_f$. After rotation compensation and scaling by the height $h$ above the seabed, the horizontal velocity is
+\begin{equation}
+\mathbf v_{xy}=h\,\kappa\,(\boldsymbol\omega_f-\boldsymbol\omega_{b,xy}),\qquad \frac{\sigma_v^2}{v^2}=\frac{\sigma_h^2}{h^2}+\frac{\sigma_\kappa^2}{\kappa^2}+\frac{\sigma_\omega^2}{(\omega_f-\omega_b)^2}, \label{eq:flow}
+\end{equation}
+where $\kappa$ is the optical scale factor. Behind a flat port, Snell's law $n_a\sin\theta_a=n_w\sin\theta_w$ narrows the $21^\circ$ half-angle to $15.6^\circ$. The field of view falls from $42^\circ$ to $31.2^\circ$, the footprint from $0.768h$ to $0.558h$, and $\kappa\approx1/n_w=0.750$ to first order \cite{treibitz2012}. The flow measurement is therefore metric only through $h$, which comes from the Ping2 slant range
+\begin{equation}
+h=\frac{c\,t_{tof}}{2}\cos\phi\cos\theta-\Delta z_{sens} .\label{eq:ping}
+\end{equation}
+Any error in the assumed sound speed $c$ becomes a scale error on velocity. The Medwin equation \cite{medwin1975} gives $c=1534.4$~m/s at 25\,$^\circ$C and 35~psu, so a nominal 1500~m/s setting causes a 2.3\,\% scale bias. This is one physical origin of the scale-factor term used below.
+
+\subsection{Extended Kalman filter}
+\texttt{robot\_localization} estimates the 15-element state
+\begin{equation}
+\mathbf x=[x,y,z,\phi,\theta,\psi,u,v,w,p,q,r,\dot u,\dot v,\dot w]^T ,\label{eq:state}
+\end{equation}
+with the omnidirectional kinematic model $\mathbf p_{k+1}=\mathbf p_k+\mathbf R(\boldsymbol\Theta_k)\big(\boldsymbol\nu_{1,k}\Delta t+\tfrac12\dot{\boldsymbol\nu}_{1,k}\Delta t^2\big)$ and $\boldsymbol\Theta_{k+1}=\boldsymbol\Theta_k+\mathbf T(\boldsymbol\Theta_k)\boldsymbol\nu_{2,k}\Delta t$, where $\mathbf R$ is the body-to-world rotation and $\mathbf T$ the Euler-rate transformation \cite{fossen2011,moore2016}. Prediction and update are \cite{kalman1960}
+\begin{align}
+\hat{\mathbf x}_{k|k-1}&=f(\hat{\mathbf x}_{k-1}),\quad \mathbf P_{k|k-1}=\mathbf F_k\mathbf P_{k-1}\mathbf F_k^T+\mathbf Q_k,\label{eq:ekfpred}\\
+\mathbf K_k&=\mathbf P_{k|k-1}\mathbf H_k^T\big(\mathbf H_k\mathbf P_{k|k-1}\mathbf H_k^T+\mathbf R_k\big)^{-1},\label{eq:gain}\\
+\hat{\mathbf x}_k&=\hat{\mathbf x}_{k|k-1}+\mathbf K_k\big(\mathbf z_k-\mathbf H_k\hat{\mathbf x}_{k|k-1}\big),\notag\\
+\mathbf P_k&=(\mathbf I-\mathbf K_k\mathbf H_k)\mathbf P_{k|k-1},\label{eq:update}
+\end{align}
+with Jacobian $\mathbf F_k=\partial f/\partial\mathbf x$, whose position--attitude block $\partial\mathbf p/\partial\boldsymbol\Theta=(\partial\mathbf R/\partial\boldsymbol\Theta)\boldsymbol\nu_1\Delta t$ couples heading error into position. Each sensor's boolean configuration vector defines a selection matrix $\mathbf H_k$ (Table~\ref{tab:nav}). The IMU observes $\{\phi,\theta,\psi,p,q,r\}$, flow observes $\{u,v\}$, and depth observes $\{z\}$. No input observes $x$ or $y$. The horizontal position is therefore unobservable and its covariance grows without bound:
+\begin{equation}
+P_{xx,k+1}=P_{xx,k}+\Delta t^2P_{uu,k}+2\Delta t\,P_{xu,k}+Q_{xx}. \label{eq:growth}
+\end{equation}
+Only the surface GNSS fix, gated at six or more satellites and HDOP below 5 through \texttt{navsat\_transform}, collapses it.
+
+\begin{table}[!t]
+\caption{ROS\,2 EKF Configuration (Handbook ekf.yaml, Validation Candidate)}
+\label{tab:nav}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{1.05cm}L{1.6cm}L{2.05cm}L{2.0cm}}
+\toprule
+Input & Topic & Fused states ($\mathbf H$ rows) & Covariance\\
+\midrule
+imu0 & /imu/data & $\phi,\theta,\psi$ (rel.\ yaw), $p,q,r$ & orient.\ 0.01; accel 0.05 (not fused)\\
+twist0 & /optical\_flow/ twist & $u,v$ & 0.05 (m/s)$^2$\\
+pose0 & /depth/pose & $z$ (absolute, $z=-h$) & 0.01 m$^2$ (index 14)\\
+(GNSS) & navsat\_ transform & $x,y$ at surface & gated: $\ge$6 sats, HDOP$<$5\\
+\midrule
+\multicolumn{4}{l}{30 Hz; \texttt{two\_d\_mode} false; world\_frame odom; map$\rightarrow$odom publisher TBD}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Dead-reckoning error propagation}
+For velocity-only fusion along a transect of length $d=u_0t$, the horizontal error combines a velocity random walk, an along-track scale error $\epsilon_s$ and a cross-track heading error $\sigma_\psi$:
+\begin{equation}
+\sigma_{xy}^2(t)\approx 2\,\sigma_v^2\frac{t}{f_u}+(\epsilon_s d)^2+(d\sin\sigma_\psi)^2 .\label{eq:drift}
+\end{equation}
+With the configured $\sigma_v^2=0.05$~(m/s)$^2$ at $f_u=30$~Hz, the random-walk term alone reaches only 1.0~m after 600~s; the systematic terms dominate. A Monte-Carlo evaluation of (\ref{eq:drift}) over 2000 transects at 0.5~m/s (Fig.~\ref{fig:navsbd}(a); computational, error parameters assumed) gives RMS errors after 600~m of 12.3~m for ($\epsilon_s=1\,\%$, $\sigma_\psi=1^\circ$), 34.4~m for (2.3\,\%, 3$^\circ$), 43.6~m for (5\,\%, 3$^\circ$) and 60.3~m for (5\,\%, 5$^\circ$). Even optimistic optical-flow calibration therefore leaves AUSS an order of magnitude above the DVL-era $<$1-m target. Threat positions reported while submerged must be labelled ``dead-reckoned'', and the magnitude of the drift jump at each surface fix is the vehicle's only direct drift measurement. These results quantify the cost of the DVL substitution and set an acceptance envelope for the planned tank traverses.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{g06_nav_sbd.pdf}
+\caption{(a) Horizontal RMS dead-reckoning error versus distance for velocity-only fusion (Monte-Carlo, 2000 runs; scale and heading error parameters assumed). (b) Probability of SBD delivery within $N$ sessions versus per-session success probability, with the minimum $p$ for the 19/20 criterion (analytical, independent sessions).}
+\label{fig:navsbd}
+\end{figure*}
+
+\section{Sonar Perception and Intelligent Surveillance}
+\subsection{Acoustic propagation and detection budget}
+Echo range follows the two-way time of flight, $r=c\,t/2$ (133~ms for 100~m), and the range resolution for bandwidth $B$ is $\Delta r=c/(2B)$. Transmission loss under spherical spreading with absorption $\alpha(f)$ (dB/km) is
+\begin{equation}
+TL(r)=20\log_{10}r+\alpha(f)\,\frac{r}{1000}~~\text{dB} ,\label{eq:tl}
+\end{equation}
+where $\alpha(f)=\sum_{i=1}^{2}A_iP_if_if^2/(f_i^2+f^2)+A_3P_3f^2$ is the Francois--Garrison sum of boric-acid, magnesium-sulphate and pure-water relaxations \cite{francois1982}. At 25\,$^\circ$C and 35~psu the absorption is 3.1~dB/km at 25~kHz (acoustic-modem band), 44.9~dB/km at 115~kHz (Ping2), 237~dB/km at 750~kHz and 408~dB/km at 1.2~MHz (typical FLS frequencies). Detection requires the active sonar equation
+\begin{equation}
+\begin{gathered}SNR=SL-2TL+TS-NL+DI\ge DT\\\Leftrightarrow\quad 2TL(r)\le FOM\end{gathered} ,\label{eq:sonar}
+\end{equation}
+with figure of merit $FOM=SL+TS-NL+DI-DT$ \cite{urick1983}. Diver and mine target strengths are not documented in any project source (MH-EVR-37), so we report range as a function of FOM. For $FOM=80/100$~dB, the maximum ranges are 70/147~m at 115~kHz, 37/61~m at 750~kHz and 27/43~m at 1.2~MHz (Fig.~\ref{fig:ac}). The frequency choice for the FLS, which remains open in MH-EVR-31, therefore trades angular resolution against tens of metres of detection range.
+
+The same physics forces the communication architecture. For seawater with $\sigma=3$--5~S/m and $\varepsilon_r=81$, the plane-wave attenuation
+\begin{equation}
+\begin{gathered}\alpha_{EM}=\omega\sqrt{\frac{\mu\varepsilon}{2}\Big[\sqrt{1+\big(\tfrac{\sigma}{\omega\varepsilon}\big)^2}-1\Big]},\\L_{EM}=8.686\,\alpha_{EM}~\text{dB/m}\end{gathered}\label{eq:rf}
+\end{equation}
+is 535--864~dB/m at 1.621~GHz. A 100-dB link margin is consumed in 14~cm of water at $\sigma=4$~S/m \cite{alshammaa2004}. Satellite reporting therefore requires the antenna to be in air.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{g05_acoustics.pdf}
+\caption{Acoustic analysis (analytical, 25\,$^\circ$C, 35~psu). (a) Absorption versus frequency (Francois--Garrison \cite{francois1982}, with Thorp's low-frequency formula \cite{thorp1967} for comparison) at the modem, Ping2 and FLS bands. (b) Two-way transmission loss versus range; intersections with the FOM lines give detection range.}
+\label{fig:ac}
+\end{figure*}
+
+\subsection{Sonar processing, mapping and classification}
+The perception chain (Fig.~\ref{fig:sonar}) runs on the Jetson. After despeckling, cell-averaging CFAR declares a detection when a cell exceeds $T=\alpha_{\mathrm{CFAR}}\hat\mu$, where $\hat\mu$ is the mean of $N$ reference cells. For exponentially distributed clutter \cite{rohling1983},
+\begin{equation}
+\alpha_{\mathrm{CFAR}}=N\big(P_{fa}^{-1/N}-1\big),\label{eq:cfar}
+\end{equation}
+so $N=16$ and $P_{fa}=10^{-3}$ give 8.64 (9.4~dB), and $N=32$ gives 7.71. A detection at $(r,\theta)$ with unobserved elevation $\varphi$ maps into the odometry frame as
+\begin{equation}
+\mathbf p^{o}=\mathbf R_{ob}\big(\mathbf R_{bs}\,r[\cos\varphi\cos\theta,\cos\varphi\sin\theta,\sin\varphi]^T+\mathbf t_{bs}\big)+\mathbf t_{ob} .\label{eq:pc}
+\end{equation}
+The pipeline sets $\varphi=0$ and assigns $z$ from the EKF depth. For a vertical aperture $\beta_v$ this leaves an elevation uncertainty $\Delta z=r\sin(\beta_v/2)$, which is 1.7~m at 10~m for $\beta_v=20^\circ$. This is the fundamental ambiguity of FLS mapping \cite{hurtos2015}. OctoMap fuses the points by ray-casting with the clamped log-odds update \cite{hornung2013}
+\begin{equation}
+L(n|z_{1:t})=\max\!\big(\min\big(L(n|z_{1:t-1})+L(n|z_t),\,l_{max}\big),\,l_{min}\big) .\label{eq:octomap}
+\end{equation}
+Nav2 costmaps are planar, so coupling the voxel map to avoidance is custom development (NAV-EVR-12). In parallel, the despeckled frame is resized to $640\times640$ and classified by a TensorRT FP16 YOLOv8 engine \cite{ultralytics} with CPU non-maximum suppression into \{Clear, Diver, Mine, USO\}, following the CNN-on-FLS approach \cite{valdenegro2016}. The class maps to the 2-bit telemetry field. The $>$95\,\% accuracy and 30-FPS figures are requirements that must be established on a held-out AUSS sonar data set.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{d07_sonar.pdf}
+\caption{Sonar-based environmental perception: despeckle, CA-CFAR, polar-to-Cartesian conversion, TF chain, PointCloud2 with EKF depth, OctoMap ray-casting, and the GPU classification branch feeding the threat flag.}
+\label{fig:sonar}
+\end{figure}
+
+\section{Communication, SATCOM and Autonomous Surfacing}
+\subsection{Link architecture}
+Four bearers with very different capabilities exist (Fig.~\ref{fig:arch}): (A) the development tether (HomePlug~AV, up to 80~Mb/s); (B) Iridium SBD on the surface (MO $\le$340~B, latency from tens of seconds to minutes); (C) an acoustic link (64--500~b/s, modem TBD); and (D) dock Ethernet offload. The links are not redundant. SBD carries only events, and every dashboard value carries a freshness state (LIVE, DELAYED, STALE, UNAVAILABLE, SIMULATED) so that a minutes-old satellite value is never shown as live.
+
+\subsection{Bit-packed telemetry}
+An $N$-bit frame at rate $R$ needs $t_{tx}=N/R$: 0.13--0.64~s for 64~bits at 100--500~b/s and 1.0~s at 64~b/s. The equivalent 38-byte text string would occupy the channel for 3.0~s at 100~b/s. The v1 payload packs five fields into one little-endian 64-bit word,
+\begin{equation}
+\begin{gathered}w=\sum_{i}\big(x_i\;\&\;(2^{n_i}-1)\big)\,2^{o_i},\\x_i=(w\gg o_i)\;\&\;(2^{n_i}-1)\end{gathered} ,\label{eq:pack}
+\end{equation}
+with widths $n_i$ and offsets $o_i$ listed in Table~\ref{tab:telem}. Coordinates are scaled as
+\begin{equation}
+\begin{gathered}\mathrm{lat}_s=\mathrm{round}\big((\mathrm{lat}+90)\times10^4\big),\\\mathrm{lon}_s=\mathrm{round}\big((\mathrm{lon}+180)\times10^4\big)\end{gathered} ,\label{eq:scale}
+\end{equation}
+a resolution of $10^{-4\circ}$, or 11.1~m in latitude and 10.3~m in longitude at 22.6$^\circ$N, with a maximum quantisation error of 5.6~m. The SBD write checksum is the 16-bit byte sum $C=(\sum_{i=0}^{7}b_i)\bmod2^{16}$, sent high byte first. For the example payload \texttt{490578B544EEE551}, $C=\mathtt{0x03E3}$.
+
+\textit{Executed verification.} We implemented (\ref{eq:pack})--(\ref{eq:scale}) independently in Python. The three hexadecimal vectors in the handbook decoded exactly: \texttt{490578B544EEE551} gives (Diver, 18\,\%, 5~m, 22.5726$^\circ$, 88.3639$^\circ$); \texttt{FD0578B544EEE551} gives the same message with the battery field saturated at 63; and \texttt{45C22A8F3B000000} gives (Diver, 17\,\%, 706~m, 7.5818$^\circ$, $-180^\circ$). All three re-encoded bit-exactly. A Monte-Carlo round trip of $10^5$ random valid states returned every integer field exactly, with coordinate errors no larger than $5.0\times10^{-5\circ}$, which is the half-step bound.
+
+\textit{Field-allocation analysis.} The source firmware assigns a 0--100\,\% battery value to a 6-bit field. Without saturation this keeps $b\bmod64$, so 100\,\% becomes 36, 85\,\% becomes 21 and 64\,\% becomes 0 (SAT-EVR-10). The information content of each field is $n_i^{*}=\lceil\log_2(\text{range}_i+1)\rceil$:
+\begin{equation}
+\begin{split}\textstyle\sum_i n_i^{*}&=2+\lceil\log_2101\rceil+10\\&\quad+\lceil\log_2 1\,800\,001\rceil+\lceil\log_2 3\,600\,001\rceil=62 .\end{split}\label{eq:bits}
+\end{equation}
+A v1.1 allocation (threat~2, battery~7, depth~10, latitude~21, longitude~22) therefore represents the full battery range at unchanged resolution and still frees two bits, for example for the ACK\_TIMEOUT and failsafe-state flags required in the acoustic frame. This is a format change and must be applied at both ends at once; it is proposed, not implemented.
+
+\begin{table}[!t]
+\caption{Telemetry Payload: Implemented v1 and Proposed v1.1 Allocation}
+\label{tab:telem}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{1.25cm}ccL{2.2cm}c}
+\toprule
+Field & v1 bits & v1 offset & Range / scaling & v1.1 bits\\
+\midrule
+Threat & 2 & 0 & 0 Clear, 1 Diver, 2 Mine, 3 USO & 2\\
+Battery & 6 & 2 & 0--63 \% (truncation) & 7 (0--100)\\
+Depth & 10 & 8 & 0--1023 m, clamped & 10\\
+Latitude & 23 & 18 & (lat+90)$\cdot10^4$ & 21\\
+Longitude & 23 & 41 & (lon+180)$\cdot10^4$ & 22\\
+Flags & -- & -- & ACK\_TIMEOUT, FSM state & 2\\
+\midrule
+Total & 64 & & 8 B; 2.4\,\% of MO limit & 64\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Iridium SBD session and delivery reliability}
+The modem accepts only AT commands, so the transmit job is the non-blocking sequence \texttt{AT}, \texttt{AT\&K0}, \texttt{AT+SBDWB=8}, data and checksum, then \texttt{AT+SBDIX} \cite{nal_at,rockblock9603}. A success status (MO 0--2) confirms only constellation acceptance. The master design therefore adds an application-level acknowledgement (MT type 0x81 with CRC, echoed sequence number and truncated HMAC), retrieved in the same session (Fig.~\ref{fig:satcom}). The webhook must answer HTTP~200 within 3~s, or the gateway retries with doubling back-off for about six days \cite{gc_webhook}. If sessions succeed independently with probability $p$, delivery within $N$ attempts and the minimum per-session success for a target $P^*$ are
+\begin{equation}
+P_N=1-(1-p)^N,\qquad p_{min}=1-(1-P^*)^{1/N} .\label{eq:sbd}
+\end{equation}
+For the 19-of-20 criterion of the staged validation ($P^*=0.95$), $p_{min}=0.393$ for the master's six attempts in 12~min and 0.451 for the five attempts in the firmware (Fig.~\ref{fig:navsbd}(b)). The surface-trial stage thus has a quantitative target: the measured per-session success in sea state 2--3 must exceed about 40\,\%. Wave-induced antenna wetting introduces correlation between sessions and makes (\ref{eq:sbd}) optimistic. We quantify this with a two-state Gilbert--Elliott chain. In the good state (radome clear) a session succeeds; in the bad state (wetted, or in a trough or blocked sky) it fails. The transition matrix is $\mathbf\Pi=\begin{bsmallmatrix}1-a&a\\b&1-b\end{bsmallmatrix}$ and the stationary probability of the good state is $\pi_G=b/(a+b)=\bar p$. The state persistence $\lambda=1-a-b$ is the lag-one correlation. Delivery within $N$ sessions is
+\begin{equation}
+\begin{gathered}P_N=1-\boldsymbol\pi^T\mathbf D_f\big(\mathbf\Pi\mathbf D_f\big)^{N-1}\mathbf 1,\\\mathbf D_f=\mathrm{diag}(1-p_G,1-p_B)\end{gathered} .\label{eq:ge}
+\end{equation}
+With $p_G=1$ and $p_B=0$, a mean success of $\bar p=0.5$ gives $P_6=0.984$ when sessions are independent but 0.881, 0.705 and 0.613 for $\lambda=0.5$, 0.8 and 0.9 (Fig.~\ref{fig:ctrlsbd}(b)). The 19/20 criterion then requires $\bar p\ge0.65$ at $\lambda=0.5$ and $\bar p\ge0.87$ at $\lambda=0.8$. Because the persistence of the bad state scales with wave period relative to the 120-s retry interval, the surface trials must log the full success/failure sequence, not only the success count, so that $\lambda$ can be estimated. The energy cost of the bounded hold, $E_{hold}=P_h\,t_{hold}$, is 9.9--15.2~Wh for 12~min, or 10--15\,\% of the 100.8-Wh reserve below the 20\,\% threshold. A single session costs at most $5~\text{V}\times0.45~\text{A}\times60~\text{s}=135$~J. The hold time, not the radio, dominates the surfacing energy.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.97\columnwidth]{d08_satcom.pdf}
+\caption{SATCOM architecture (Topology B): surfaced vehicle with mast-mounted RockBLOCK 9603, Iridium constellation, Ground Control gateway webhook, FastAPI ingestion and Mission Control. The MT acknowledgement service is specified but not implemented (MH-EVR-13).}
+\label{fig:satcom}
+\end{figure}
+
+
+
+\subsection{Ground segment, freshness and message integrity}
+The backend persists the raw webhook payload before parsing and is idempotent on the message sequence number (MOMSN for v1, \texttt{seq} for v2), because the gateway retries any delivery it does not see acknowledged. Every displayed value carries its age $a=t_{now}-t_{tx}$ and is classed as DELAYED when it arrived by SBD or acoustics, and STALE when $a$ exceeds a per-module limit. Integrity and authenticity are separate properties. A CRC-16 leaves a random-error undetected probability of about $2^{-16}\approx1.5\times10^{-5}$ but gives no protection against a deliberately forged acknowledgement. A truncated HMAC of $k$ bits bounds the forgery probability of a guessing adversary per attempt by $2^{-k}$ ($2.3\times10^{-10}$ for $k=32$), provided the per-vehicle key is secret. Because a valid acknowledgement releases a depleted vehicle to dive, the specified v2 contract couples CRC, echoed sequence number and HMAC. The vehicle discards a stale or malformed acknowledgement and does not count it as received, since accepting a corrupted release command is worse than waiting for ACK\_TIMEOUT. The present FastAPI validation candidate broadcasts decoded v1 messages but does not yet persist them, verify the gateway JWT or issue acknowledgements; these are requirements, not implemented features \cite{auss_merh}.
+
+\subsection{Variable buoyancy engine and surfacing}
+Transferring a volume $\Delta V$ of oil from the internal reservoir to the external bladder changes buoyancy at constant mass by $\Delta B=\rho_{sw}g\Delta V$ (10.05~N/L). The pump must overcome the depth-dependent pressure difference, and its hydraulic power and fill time are
+\begin{equation}
+\begin{gathered}\Delta p_{pump}\ge\rho_{sw}gz+p_{res,g}+\Delta p_{loss},\\P_{hyd}=\Delta p\,Q,\qquad t_{fill}=\frac{\Delta V}{Q}\end{gathered} .\label{eq:vbe}
+\end{equation}
+At 5~m the pump must overcome 0.50~bar; at 100~m it must overcome 10.05~bar, within the BOM's 15-bar rating. At 100~m and 200~mL/min, $P_{hyd}=3.35$~W, and a full 0.8-L transfer stores 804~J (40~J at 5~m). Ascent obeys
+\begin{equation}
+\begin{gathered}m_{eff}\dot w=\rho_{sw}g\,\Delta V(t)+\delta B-\tfrac12\rho_{sw}C_DA_v|w|w,\\\Delta V(t)=\min(Qt,V_{max})\end{gathered}, \label{eq:ascent}
+\end{equation}
+with terminal speed $w_\infty=\sqrt{2\Delta B/(\rho_{sw}C_DA_v)}$. For the radome to clear the water by 300~mm, the vehicle must shed the displacement of the emerging mast and radome:
+\begin{equation}
+\Delta B\ge\rho_{sw}g\,V_{emerge}\approx7.04~\text{N}\;\;\Rightarrow\;\;\Delta V\ge0.7~\text{L} .\label{eq:emerge}
+\end{equation}
+
+\textit{Computational results.} We integrated (\ref{eq:ascent}) with explicit Euler steps of 10~ms from rest at neutral trim and stopped the pump at the firmware surface threshold ($z\le0.2$~m), as Listing~G.10 does (Table~\ref{tab:vbe}, Fig.~\ref{fig:vbe}). From the 5-m patrol depth the vehicle reaches the threshold in 46--73~s, but carries only 0.5--1.5~N of added buoyancy. Equation (\ref{eq:emerge}) requires 7.04~N, which takes 840, 420 and 210~s at 50, 100 and 200~mL/min. Lifting the radome clear within the firmware's 120-s \texttt{ASCENT\_TIMEOUT} would require at least 350~mL/min. Ascent from 50~m takes 127--307~s and from 100~m 197--484~s, so most cases exceed the timeout before surfacing. A vehicle trimmed 1~N heavy needs 280~s even from 5~m. The results change by less than 13~s when $m_{eff}$ varies from 20 to 80~kg, so the conclusion does not depend on the unknown mass. Three design consequences follow: the pump must keep running in SURFACE\_LOCK until the conductivity probe reads dry for 2~s; \texttt{ASCENT\_TIMEOUT} must scale with depth and $Q$; and the fill rate becomes a procurement specification. The handbook also notes that passive oil return at the surface ($p_{ext}\approx p_{atm}$) may fail (SAT-EVR-08), because only the bladder's elastic pressure drives it, so a guaranteed return pressure or brief downward thrust is needed. For comparison, holding the same 7.04~N on the vertical thrusters costs 13.9--53.3~W, or 2.8--10.7~Wh over the 12-min hold, whereas a normally closed valve holds the VBE state at no power. This favours ballast ascent, consistent with the master rule that thrust is the resource the vehicle has run out of.
+
+\begin{table}[!t]
+\caption{VBE Ascent Simulation (Computational; Neutral Start, Pump Stops at $z\le0.2$~m)}
+\label{tab:vbe}
+\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{cccccc}
+\toprule
+Start & $Q$ & $t$ to 0.2 m & $t$ to 0.2 m & $\Delta B$ at & $t$ for 7.04 N\\
+depth & (mL/min) & $C_DA_v$=0.02 & $C_DA_v$=0.08 & arrival (N) & (radome clear)\\
+\midrule
+5 m & 50 & 58 s & 73 s & 0.5--0.6 & 840 s\\
+5 m & 100 & 46 s & 58 s & 0.8--1.0 & 420 s\\
+5 m & 200 & 36 s & 46 s & 1.2--1.5 & 210 s\\
+50 m & 50 & 202 s & 307 s & 1.7--2.6 & 840 s\\
+50 m & 200 & 127 s & 193 s & 4.3--6.5 & 210 s\\
+100 m & 50 & 312 s & 484 s & 2.6--4.1 & 840 s\\
+100 m & 200 & 197 s & 309 s & 6.6--8.0 & 210 s\\
+\midrule
+\multicolumn{6}{l}{Firmware ASCENT\_TIMEOUT = 120 s; 1 N heavy, 5 m, $Q$=50: 280 s}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{g04_vbe.pdf}
+\caption{Variable-buoyancy analysis. (a) Buoyancy change and fill time versus transferred volume, with the $\approx$0.7-L mast-emergence requirement and the 0.8--1.0-L reservoir (analytical). (b) Depth trajectories from (\ref{eq:ascent}) for three pump flows from 5~m (solid) and 50~m (dashed), $C_DA_v=0.08$~m$^2$, against the 120-s firmware timeout (simulation).}
+\label{fig:vbe}
+\end{figure*}
+
+\textit{Surfacing state machines.} Two behaviours exist (Fig.~\ref{fig:fsm}). The implemented FSM (PATROL $\rightarrow$ ASCENT $\rightarrow$ SURFACE\_LOCK $\rightarrow$ TRANSMIT $\rightarrow$ DIVE, with timeouts and a FAULT state) surfaces on a threat or at 20\,\% state of charge (SOC) and dives back after MO success. The master's normative low-battery sequence holds on the surface for a valid acknowledgement before docking and falls back to ACK\_TIMEOUT after six attempts. The two are incompatible at 20\,\% SOC (MH-EVR-14). We therefore describe neither low-battery behaviour as implemented. The FSM is the bench reference for the threat path, and the analysis above sets the timing constraints it must satisfy.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{d09_fsm.pdf}
+\caption{Autonomous surfacing and variable-buoyancy logic. (a) Teensy surfacing FSM (Listing G.10, validation candidate) with timeouts and FAULT state. (b) Master normative low-battery failsafe with acknowledgement gate and bounded ACK\_TIMEOUT bypass.}
+\label{fig:fsm}
+\end{figure}
+
+\section{Analytical and Computational Evaluation}
+Table~\ref{tab:eval} brings the results together as a requirement-traceability matrix, classifying each result and its consequence for the build. Two further evaluations complete the picture.
+
+\textit{Sensitivity.} Endurance at the reference point (full hotel load, 0.5~m/s, $C_DA=0.04$~m$^2$, constant-efficiency model) is 3.08~h. One-at-a-time variation (Fig.~\ref{fig:tornado}) shows that cruise speed (0.3--1.0~m/s: 4.22--1.36~h) and drag area (0.02--0.08~m$^2$: 3.90--2.17~h) dominate usable energy ($\pm20\,\%$: 2.47--3.70~h) and hotel power ($\pm20\,\%$: 3.49--2.76~h). The highest-value early measurements are therefore $C_D$ (CFD and tow or coast-down tests) and the low-throttle T200 efficiency, not refinement of the electronics estimates.
+
+\textit{Documented software desk checks.} The handbook reports logic-level verification that we classify separately from our own computations \cite{auss_merh}. The revised SBD job and surfacing FSM were compiled for Cortex-M7 and exercised on a PC with a 10-ms loop and a scripted modem. In these runs the nominal cycle completed with MO status 0, two failed sessions (MO 32) were retried 20~s apart, a non-rising vehicle entered FAULT after 120~s, and a previously reported low battery did not re-trigger. The corrected FastAPI server returned HTTP~200 for form-encoded and JSON posts and rejected wrong-length payloads. A mock check of the revised MAVROS bridge produced correct signs and \texttt{type\_mask}=1479. These checks show logical consistency only; none involved hardware, a live gateway or ArduSub.
+
+\begin{table*}[!t]
+\caption{Requirement-Traceability Matrix of Analytical and Computational Results}
+\label{tab:eval}
+\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{L{2.7cm}L{3.3cm}L{4.2cm}L{1.6cm}L{4.3cm}}
+\toprule
+Quantity / requirement & Model & Result & Class & Engineering consequence\\
+\midrule
+Hull at 100 m / 150 m & Lam\'e, von Mises (\ref{eq:vm}) & $\sigma_{vm}$=11.8 MPa; $n_y$=23.5 / 15.6 & Analytical & Yield not governing\\
+Hull buckling & (\ref{eq:bresse})--(\ref{eq:wt}) & $p_{cr}$=9.9--17.6 MPa; $n_b$=17.6 / 11.7; $t_{min}$=2.43 mm & Analytical & 5 mm set by glands and stiffness; 0.65 mm collapses at 0.02--0.12 MPa\\
+Hull compressibility & (\ref{eq:compress}) & $-3.89\times10^{-4}$ vs $+4.30\times10^{-4}$ at 100 m & Analytical & Negligible depth drift of hull buoyancy\\
+End-cap thickness & (\ref{eq:endcap}) & $\ge$7.0 mm (s.s.), 5.4 mm (clamped) & Analytical & New drawing constraint\\
+Controllable DOF & Rank of (\ref{eq:mix}) & rank 5; pitch column zero & Computed & $\overline{BG}$ and thrust height via (\ref{eq:pitchreq})\\
+Surge capacity / speed & (\ref{eq:wrench}), (\ref{eq:umax}) & 93.6 N at 55 A; $u_{max}$ 1.35--4.27 m/s & Analytical & $C_D$ must be measured\\
+Endurance $>$18 h & (\ref{eq:endurance}) & 5.3--8.1 h at $P_p$=0; 1.71 kWh needed & Analytical & Requirement infeasible in 120$\times$400 mm hull (MH-EVR-34)\\
+Position error $<$1 m & (\ref{eq:drift}) MC & 12--60 m RMS after 600 m & Computa\-tional & Report as dead-reckoned; GNSS at surface\\
+FLS detection range & (\ref{eq:tl})--(\ref{eq:sonar}) & 27--61 m at 0.75--1.2 MHz (FOM 80--100 dB) & Analytical & Frequency choice in MH-EVR-31\\
+Telemetry codec & (\ref{eq:pack})--(\ref{eq:scale}) & 3/3 vectors, $10^5$/$10^5$ round trips exact & Executed test & v1 codec consistent; v1.1 (62 bits) proposed\\
+SBD 19/20 in N sessions & (\ref{eq:sbd}) & $p_{min}$=0.393 (N=6), 0.451 (N=5) & Analytical & Pass criterion for surface trials\\
+VBE radome emergence & (\ref{eq:ascent})--(\ref{eq:emerge}) & 210--840 s at 50--200 mL/min & Simulation & Pump through SURFACE\_LOCK; depth-scaled timeout; $Q\ge$350 mL/min for 120 s\\
+RF through water & (\ref{eq:rf}) & 535--864 dB/m at 1.62 GHz & Analytical & Antenna must be in air (Topology B)\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{g07_tornado.pdf}
+\caption{One-at-a-time sensitivity of endurance to the 20-\% failsafe around the reference point (analytical).}
+\label{fig:tornado}
+\end{figure}
+
+\section{Experimental Methodology and Validation}
+\subsection{Status of experimental evidence}
+We inspected the handbook test logs for autopilot tests T1--T8, the SATCOM/VBE tests, the failsafe stages and the pressure tests. All of them are empty, so \emph{no measured results exist}. This section therefore defines the planned methodology, and the measured-value entries of Table~\ref{tab:tests} are explicit placeholders to be completed during physical development.
+
+\subsection{Measurement uncertainty and repeatability}
+Each test reports a combined standard uncertainty following the law of propagation of uncertainty and, for repeated trials, a confidence interval:
+\begin{equation}
+u_c^2(y)=\sum_{i}\Big(\frac{\partial f}{\partial x_i}\Big)^2u^2(x_i),\qquad \bar y\pm t_{0.975,n-1}\frac{s}{\sqrt n} .\label{eq:gum}
+\end{equation}
+For the depth test, for example, $u_c$ combines gauge-rule reading, density and the resolution of the MS5837. At least five repetitions are planned for each quasi-static test and at least 20 for the surface SBD trial, consistent with the 19/20 criterion.
+
+\begin{table*}[!t]
+\caption{Planned Validation Programme, Pass Criteria and Measured-Value Placeholders}
+\label{tab:tests}
+\centering\footnotesize
+\begin{tabular}{L{2.5cm}L{4.3cm}L{4.0cm}L{5.2cm}}
+\toprule
+Test (register link) & Method / instrumentation & Pass criterion & Measured result\\
+\midrule
+Hull, radome, penetrator proof (MH-EVR-20) & Hydrostatic, water-filled, certified vessel, calibrated gauge; vacuum hold before each dive & No leak or permanent set at 1.51 MPa; vacuum holds & \pend{leakage and hold time at 1.51 MPa}\\
+Power and current limiter (ARD-V-02, MH-EVR-09) & Clamp-meter calibration of PM02; short full-thrust tank run with BAT logging & Current $\le$ \texttt{MOT\_BAT\_CURR\_MAX}; no resets & \pend{peak and mean bus current, sag}\\
+Thruster characterisation & Load cell, bollard pull vs PWM at 16 V; electrical power & Thrust and power maps; efficiency at low throttle & \pend{T(PWM), P(PWM) for M1--M6}\\
+Depth calibration (T6) & Sensor at 0.50 m and 1.00 m below tare, fresh and sea water & Error within tolerance after tare and density & \pend{depth error with $u_c$}\\
+Depth Hold (T7) & Tethered, $\approx$0.5 m; log depth and vertical thrust & No sustained oscillation; bounded error & \pend{RMS depth error, settling time}\\
+Optical flow (T8, NAV-EVR-07/09) & Hand-push 1, 3, 5 m traverses over textured lit mat; closed loops & Error within tolerance; no EKF flow faults over 2 min & \pend{scale error $\epsilon_s$, drift per metre}\\
+VBE fill/return (SAT-EVR-08) & Bench and tank, $Z\approx0$ and depth; flow, line pressure & Return completes at surface; $Q$ meets Table~\ref{tab:vbe} & \pend{fill and return times, achieved $Q$}\\
+Surfaced stability (SAT-EVR-06) & Heel-and-release, bladder empty and inflated & GM$>$0 with margin; roll decay & \pend{roll period and decay}\\
+SBD session (MH-EVR-33 gate) & Outdoors, then dockside and surface trial & MO status 0--2; per-session $p\ge0.40$ & \pend{sessions, successes, MOMSN log}\\
+Failsafe stages 1--5 & Bench, SITL with stubbed SBD latency, dockside, surface, full & All transitions; ACK\_TIMEOUT at 12 min; 19/20 & \pend{runs/passes per stage}\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[!t]
+\caption{Critical Engineering Validation Register Items and Their Closure Evidence \cite{auss_merh}}
+\label{tab:critical}
+\centering\footnotesize
+\begin{tabular}{L{1.7cm}L{6.2cm}L{4.4cm}L{3.6cm}}
+\toprule
+Item & Issue & Analysis in this paper & Closure evidence (planned)\\
+\midrule
+MH-EVR-02 & Teensy$\rightarrow$Pixhawk path for neutral thrust / mode change unspecified & Failure-domain allocation (Sec.~III-B) & Interface design + bench test with propellers removed\\
+MH-EVR-09 & 144 A theoretical thrust current vs 60 A PM02 & Fuse and limiter sizing, (\ref{eq:protect}) & Logged full-thrust tank run\\
+MH-EVR-13 & MT acknowledgement specified, not implemented & Delivery models (\ref{eq:sbd}), (\ref{eq:ge}) & v2 encoder/decoder, ACK service, stage-1 bench test\\
+MH-EVR-14 & Two incompatible low-battery behaviours & FSM timing (Sec.~VII-D) & Written decision; updated listings\\
+MH-EVR-33 & Iridium terminal requires DoT permission & -- & Written clearance before live SBD\\
+SAT-EVR-01 & Raw bytes written to modem without AT protocol & Handshake and checksum (Sec.~VII-C) & Outdoor session with MOMSN log\\
+SAT-EVR-08 & Passive oil return may fail at surface & Return-pressure argument (Sec.~VII-D) & VBE test 7 at $Z\approx0$\\
+SAT-EVR-09 & Actuators driven directly from 3.3-V GPIO & Driver stages (Fig.~\ref{fig:power}) & Driver bench test\\
+SAT-EVR-17 & Webhook server fails on every request (artefact) & -- & Live webhook test, HTTP 200 $<$3 s\\
+NAV-EVR-16 & Double ENU$\rightarrow$NED negation reverses strafe/yaw & Frame transform (\ref{eq:frames}) & MAVLink inspector sign check\\
+NAV-EVR-18 & \texttt{type\_mask} 2019 silently discarded & Bit arithmetic (\ref{eq:mask}) & Setpoint accepted in GUIDED\\
+NAV-EVR-20 & GUIDED needs an ArduSub position estimate & Two-estimator analysis (Sec.~V-A) & Documented EKF3 source design + test\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+The twelve Critical items in Table~\ref{tab:critical} gate the untethered trials, and for each the table records whether this paper contributes analysis and what evidence will close it.
+
+\subsection{Staged integration}
+The programme follows the hold points described in Section~III. Pre-power continuity checks and single-device bring-up (T1--T5) come first. Calibration (T2, T6) precedes Depth Hold (T7), and the experimental optical-flow work package (T8) starts only after T1--T7 pass and is stopped if its acceptance criteria are not met; the vehicle remains operable without it. Before the first SATCOM test, the SITL stage injects acknowledgement latencies of several hundred seconds and complete loss, which exercises the ACK\_TIMEOUT branch that would otherwise first run at sea at 20\,\% charge. Live SBD tests wait for Department of Telecommunications clearance (MH-EVR-33). Every result is entered against its register item, which is closed only with recorded evidence.
+
+\section{Results and Discussion}
+\textit{Structural margin and where it is spent.} The analysis inverts a common expectation. The pressure hull is not the critical mechanical element at 100~m: its buckling margin of 17.6 is large and its compressibility nearly matches seawater. The critical elements are the components whose ratings are external and must be verified: penetrators (WetLink ratings are cable- and temperature-dependent), the radome after its resizing to an internal diameter of about 70~mm (MH-EVR-17), the end-cap with its penetrator pattern, and the hydraulic circuit. This shifts test priority toward those articles and supports a lighter hull wall in a later iteration.
+
+\textit{Hover capability versus pitch authority.} The vectored layout gives AUSS the ROV-grade hover control that gliders lack \cite{webb2001,eriksen2001}, but the rank-5 mixer shows that this control is five-dimensional. Pitch stability relies entirely on $\overline{BG}$, and (\ref{eq:pitchreq}) converts that into a quantitative constraint on thrust-line height. It also explains why surfaced stability must be measured, since the mast lowers the available $\overline{BG}$.
+
+\textit{The endurance gap is structural.} With realistic hotel loads, endurance is a few hours, consistent with ROV-derived conversions \cite{willners2021} rather than with gliders, whose low-power buoyancy propulsion and duty-cycled payloads explain their long endurance \cite{eriksen2001}. Closing the factor-of-three gap in the 120$\times$400-mm hull is not possible by battery chemistry alone. The project must choose between a shorter prototype endurance, a longer hull or an external battery housing, and payload duty-cycling. The tornado analysis indicates that drag and speed dominate the choice.
+
+\textit{Communication by surfacing is energetically cheap; time is the cost.} A satellite session costs about 135~J, whereas the 12-min hold costs 10--15\,\% of the final reserve, and the VBE fill time rather than the radio sets the time to report. The VBE analysis exposes a concrete inconsistency between the procurement range of the pump (50--200~mL/min) and the firmware timeout (120~s), found before any hardware exists. This is the main practical value of the cross-domain model: such conflicts are inexpensive to resolve at the drawing board and expensive at sea.
+
+\textit{Navigation honesty.} Substituting optical flow for a DVL is procurement-driven and turns navigation into a research task. The drift envelope of Fig.~\ref{fig:navsbd}(a) quantifies this change and agrees with the broader observation that dead-reckoning systems without absolute aiding drift without bound \cite{paull2014}. Surfacing for SBD doubles as a navigation fix, so the communication architecture also bounds the navigation error.
+
+\textit{Uncertainties.} The largest model uncertainties are $C_D$, the low-throttle thruster efficiency, the VBE flow curve under pressure, sea-state correlation of SBD sessions, and the mass properties. Each is bracketed rather than guessed, and each corresponds to a planned measurement in Table~\ref{tab:tests}.
+
+\section{Limitations and Future Research}
+This work has clear limits. No hardware has been tested. Simulations are low-order (one-DOF ascent, Monte-Carlo dead reckoning) and use assumed parameter ranges where the handbook records TBD. The Windenburg--Trilling formula is an elastic approximation; finite-element analysis with the penetrated end-caps and a proof test must supersede it. Twelve Critical register items remain open, including the SBD AT path in the source firmware, the ArduSub mask and sign errors, the unimplemented acknowledgement contract, the surface oil-return problem and Iridium licensing. Sonar models, target strengths and the classification data set are not yet selected, so no detection or classification performance can be claimed. Future work will follow Table~\ref{tab:tests}: proof testing, thruster and drag characterisation, VBE bench tests, tank navigation trials that measure $\epsilon_s$, Gazebo/DAVE SITL of the failsafe with stochastic SBD latency \cite{zhang2022dave,manhaes2016}, implementation of the v2 acknowledgement with HMAC, and decisions on the endurance strategy and the surfacing policy.
+
+\section{Conclusion}
+AUSS is a real COTS-based autonomous underwater surveillance vehicle whose Rev.~8.0 architecture is consolidated and whose physical development has begun. It combines open-autopilot vectored hover control, ROS\,2 navigation and GPU sonar perception, and glider-style VBE surfacing with Iridium SBD reporting, organised as three failure domains on four processors with a traceable validation register. A unified analytical model evaluated with the actual design parameters shows the following. The 5-mm hull is buckling-safe by a factor of 17.6 and compressibility-matched to seawater. The vectored mixer leaves pitch unactuated. Endurance is 5.3--8.1~h against an 18-h target. Velocity-only navigation drifts by tens of metres over hundreds of metres. SBD reporting needs a per-session success probability of about 0.4. The VBE fill rate must rise or the firmware timing must change for the radome to clear the water. The telemetry codec has been verified by execution, and a 62-bit reallocation corrects the battery field without growing the message. These results identify where engineering effort and early experiments matter most. The manuscript is intended to be strengthened with the measured data defined in its validation programme as fabrication and testing proceed.
+
+\section*{Data and Code Availability}
+The scripts \texttt{auss\_analysis.py} and \texttt{make\_graphs.py}, the generated data and every figure source are released with this manuscript.
+
+
+\appendices
+\section{Nomenclature}
+Table~\ref{tab:nomen} lists the principal symbols in SI units; symbols used only locally are defined where they appear.
+
+\begin{table}[!h]
+\caption{Principal Symbols}
+\label{tab:nomen}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{L{1.75cm}L{4.35cm}L{1.05cm}}
+\toprule
+Symbol & Meaning & Unit\\
+\midrule
+$p_g$, $p$ & gauge / external pressure & Pa\\
+$\rho_{sw}$, $g$ & seawater density, gravity & kg/m$^3$, m/s$^2$\\
+$V_d$, $F_B$, $W$ & displaced volume, buoyancy, weight & m$^3$, N, N\\
+$\overline{BG}$, $\overline{GM}$ & metacentric separation (submerged), height (surfaced) & m\\
+$I_{wp}$, $k$ & waterplane second moment, roll radius of gyration & m$^4$, m\\
+$r_i$, $r_o$, $r_m$, $t$, $L$ & hull radii, wall thickness, unsupported length & m\\
+$\sigma_r,\sigma_\theta,\sigma_z$, $\sigma_{vm}$ & radial, hoop, axial, von Mises stress & Pa\\
+$E$, $\nu$, $\sigma_y$ & Young's modulus, Poisson ratio, yield strength & Pa, --, Pa\\
+$p_{cr}^{\infty}$, $p_{cr}^{WT}$ & long-tube and Windenburg--Trilling collapse pressure & Pa\\
+$u_o$, $\varepsilon_z$, $K_{sw}$ & radial deflection, axial strain, bulk modulus & m, --, Pa\\
+$CS$, $h_g$, $w_g$ & O-ring cross-section, gland gap, gland width & m\\
+$Re$, $\nu_k$, $C_DA$ & Reynolds number, kinematic viscosity, drag area & --, m$^2$/s, m$^2$\\
+$\boldsymbol\nu$, $\boldsymbol\eta$, $\boldsymbol\tau$ & body velocity, pose, generalised force & SI\\
+$\mathbf M$, $\mathbf C$, $\mathbf D$, $\mathbf g$ & inertia, Coriolis, damping, restoring terms & SI\\
+$\mathbf B$, $\mathbf F$, $\mathbf f$ & thrust configuration, mixer factors, thruster forces & --, --, N\\
+$T$, $T_f$, $P_f$, $A_d$ & thrust, full-throttle thrust/power, disc area & N, N, W, m$^2$\\
+$e_k$, $u_k$, $\bar u_k$, $I_k$ & error, command, saturated command, integral state & --\\
+$K_p$, $K_i$, $K_d$, $K_{aw}$ & PID and anti-windup gains & SI\\
+$m_a$, $d_l$, $\delta B$ & added mass, linear damping, residual buoyancy & kg, N\,s/m, N\\
+$E_{nom}$, $E_{use}$, $P_h$, $P_p$ & pack/usable energy, hotel/propulsion power & Wh, W\\
+$R_j$, $h$ & thermal resistance, convection coefficient & K/W, W/m$^2$K\\
+$\mathbf x$, $\mathbf P$, $\mathbf Q$, $\mathbf R$ & EKF state, covariance, process/measurement noise & SI\\
+$\mathbf F_k$, $\mathbf H_k$, $\mathbf K_k$ & Jacobian, measurement selection, Kalman gain & --\\
+$\epsilon_s$, $\sigma_\psi$, $\sigma_v$ & scale error, heading error, velocity noise & --, rad, m/s\\
+$\kappa$, $n_w$, $h$ (flow) & optical scale, refractive index, height above seabed & --, --, m\\
+$c$, $\alpha(f)$, $TL$ & sound speed, absorption, transmission loss & m/s, dB/km, dB\\
+$SL$, $TS$, $NL$, $DI$, $DT$ & sonar-equation terms; $FOM$ figure of merit & dB\\
+$\alpha_{\mathrm{CFAR}}$, $P_{fa}$, $N$ & CFAR scale, false-alarm probability, cells & --\\
+$n_i$, $o_i$, $w$ & field width, offset, packed word & bit\\
+$p$, $N$, $\lambda$ & session success probability, sessions, persistence & --\\
+$Q$, $\Delta V$, $\Delta B$ & pump flow, transferred volume, buoyancy change & m$^3$/s, m$^3$, N\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\bibliographystyle{IEEEtran}
+\bibliography{auss_refs}
+
+\end{document}

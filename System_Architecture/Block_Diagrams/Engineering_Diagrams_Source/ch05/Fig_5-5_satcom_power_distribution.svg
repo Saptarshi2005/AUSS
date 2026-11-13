@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="560" viewBox="0 0 900 560">
+<title>Figure 5.5 — SATCOM / actuator power distribution (SATCOM handbook Diagram 4): battery, BMS, kill switch, fused branches and regulated rails</title>
+<rect x="0" y="0" width="900" height="560" fill="#ffffff"/>
+<defs><marker id="m_arrow_d62728" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d62728"/></marker><marker id="m_arrow_8b0000" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b0000"/></marker></defs>
+<polyline points="60.0,120.0 60.0,141.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="44.0,141.0 76.0,141.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="52.0,147.0 68.0,147.0" fill="none" stroke="#1b1f24" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="44.0,153.0 76.0,153.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="52.0,159.0 68.0,159.0" fill="none" stroke="#1b1f24" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="44.0,165.0 76.0,165.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="52.0,171.0 68.0,171.0" fill="none" stroke="#1b1f24" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="44.0,177.0 76.0,177.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="52.0,183.0 68.0,183.0" fill="none" stroke="#1b1f24" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="60.0,183.0 60.0,210.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" fill="#1b1f24"><tspan x="40.0" y="145.0" font-weight="bold">+</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="82.0" y="159.0" font-weight="bold">BT</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.0" text-anchor="start" fill="#b42318"><tspan x="82.0" y="172.8" font-weight="normal">pack V_BAT</tspan><tspan x="82.0" y="186.2" font-weight="normal">(TBD)</tspan></text>
+<polyline points="60.0,120.0 60.0,80.0 90.0,80.0" fill="none" stroke="#8b0000" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="90.0,80.0 146.0,80.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="105.0" y="75.5" width="26.0" height="9.0" rx="0" fill="#ffffff" stroke="#1b1f24" stroke-width="1.4"/>
+<polyline points="105.0,80.0 131.0,80.0" fill="none" stroke="#1b1f24" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1b1f24"><tspan x="118.0" y="70.0" font-weight="bold">F0</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#b42318"><tspan x="118.0" y="98.0" font-weight="normal">main TBD A</tspan></text>
+<polyline points="146.0,80.0 180.0,80.0" fill="none" stroke="#8b0000" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="180.0" y="55.0" width="120.0" height="50.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="240.0" y="76.5" font-weight="bold">BMS</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="240.0" y="91.1" font-weight="normal">custom (source)</tspan></text>
+<polyline points="300.0,80.0 330.0,80.0" fill="none" stroke="#8b0000" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="330.0,80.0 344.0,80.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="372.0,80.0 386.0,80.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<circle cx="344.0" cy="80.0" r="2.6" fill="#ffffff" stroke="#1b1f24" stroke-width="1.2"/>
+<circle cx="372.0" cy="80.0" r="2.6" fill="#ffffff" stroke="#1b1f24" stroke-width="1.2"/>
+<polyline points="346.0,79.0 370.0,67.0" fill="none" stroke="#1b1f24" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1b1f24"><tspan x="358.0" y="62.0" font-weight="bold">kill switch</tspan></text>
+<polyline points="386.0,80.0 420.0,80.0 420.0,470.0" fill="none" stroke="#8b0000" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#8b0000"><tspan x="430.0" y="74.0" font-weight="bold">main bus V_BAT</tspan></text>
+<polyline points="60.0,210.0 60.0,480.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="60.0,480.0 60.0,487.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="51.0,487.0 69.0,487.0" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="54.0,491.0 66.0,491.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="57.0,495.0 63.0,495.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="76.0" y="498.0" font-weight="normal">star ground</tspan></text>
+<circle cx="420.0" cy="160.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<polyline points="420.0,160.0 480.0,160.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="437.0" y="155.5" width="26.0" height="9.0" rx="0" fill="#ffffff" stroke="#1b1f24" stroke-width="1.4"/>
+<polyline points="437.0,160.0 463.0,160.0" fill="none" stroke="#1b1f24" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#b42318"><tspan x="450.0" y="148.0" font-weight="normal">TBD A</tspan></text>
+<rect x="500.0" y="140.0" width="170.0" height="50.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="585.0" y="161.5" font-weight="bold">5 V buck regulator</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="585.0" y="176.1" font-weight="normal">output current TBD</tspan></text>
+<polyline points="480.0,160.0 500.0,160.0" fill="none" stroke="#8b0000" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="670.0,150.0 690.0,150.0" fill="none" stroke="#d62728" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_d62728)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="694.0" y="154.0" font-weight="normal">Teensy 4.1 VIN (5 V)</tspan></text>
+<polyline points="670.0,166.0 690.0,166.0" fill="none" stroke="#d62728" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_d62728)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="694.0" y="170.0" font-weight="normal">RockBLOCK 5V In (≤ 450 mA)</tspan></text>
+<polyline points="670.0,182.0 690.0,182.0" fill="none" stroke="#d62728" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_d62728)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="694.0" y="186.0" font-weight="normal">Bar30 via Teensy 3.3 V</tspan></text>
+<circle cx="420.0" cy="255.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<polyline points="420.0,255.0 480.0,255.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="437.0" y="250.5" width="26.0" height="9.0" rx="0" fill="#ffffff" stroke="#1b1f24" stroke-width="1.4"/>
+<polyline points="437.0,255.0 463.0,255.0" fill="none" stroke="#1b1f24" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#b42318"><tspan x="450.0" y="243.0" font-weight="normal">TBD A</tspan></text>
+<rect x="500.0" y="235.0" width="170.0" height="50.0" rx="4" fill="#f5f5f5" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="585.0" y="256.5" font-weight="bold">Actuator rail V_ACT</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="585.0" y="271.1" font-weight="normal">voltage TBD</tspan></text>
+<polyline points="480.0,255.0 500.0,255.0" fill="none" stroke="#8b0000" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="670.0,245.0 690.0,245.0" fill="none" stroke="#8b0000" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_8b0000)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="694.0" y="249.0" font-weight="normal">Pump Q1 / solenoid Q2</tspan></text>
+<circle cx="420.0" cy="350.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<polyline points="420.0,350.0 480.0,350.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="437.0" y="345.5" width="26.0" height="9.0" rx="0" fill="#ffffff" stroke="#1b1f24" stroke-width="1.4"/>
+<polyline points="437.0,350.0 463.0,350.0" fill="none" stroke="#1b1f24" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#b42318"><tspan x="450.0" y="338.0" font-weight="normal">TBD A</tspan></text>
+<rect x="500.0" y="330.0" width="170.0" height="50.0" rx="4" fill="#f5f5f5" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="585.0" y="351.5" font-weight="bold">Jetson supply</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.898776418242493" text-anchor="middle" fill="#1b1f24"><tspan x="585.0" y="366.1" font-weight="normal">per Jetson spec (9–20 V, BOM)</tspan></text>
+<polyline points="480.0,350.0 500.0,350.0" fill="none" stroke="#8b0000" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="670.0,340.0 690.0,340.0" fill="none" stroke="#8b0000" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_8b0000)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="694.0" y="344.0" font-weight="normal">Jetson Orin Nano</tspan></text>
+<circle cx="420.0" cy="445.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<polyline points="420.0,445.0 480.0,445.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="437.0" y="440.5" width="26.0" height="9.0" rx="0" fill="#ffffff" stroke="#1b1f24" stroke-width="1.4"/>
+<polyline points="437.0,445.0 463.0,445.0" fill="none" stroke="#1b1f24" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#b42318"><tspan x="450.0" y="433.0" font-weight="normal">TBD A</tspan></text>
+<rect x="500.0" y="425.0" width="170.0" height="50.0" rx="4" fill="#f5f5f5" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="585.0" y="446.5" font-weight="bold">ESC / thruster rail</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="585.0" y="461.1" font-weight="normal">per ESC spec</tspan></text>
+<polyline points="480.0,445.0 500.0,445.0" fill="none" stroke="#8b0000" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="670.0,435.0 690.0,435.0" fill="none" stroke="#8b0000" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_8b0000)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="694.0" y="439.0" font-weight="normal">ESCs (selected: PM02 + PDB)</tspan></text>
+<rect x="40.0" y="520.0" width="820.0" height="25.6" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="48.0" y="535.5" font-weight="normal">Every branch is fused; logic/SATCOM supply separated from actuator and thruster switching. All values TBD (SATCOM handbook).</tspan></text>
+</svg>

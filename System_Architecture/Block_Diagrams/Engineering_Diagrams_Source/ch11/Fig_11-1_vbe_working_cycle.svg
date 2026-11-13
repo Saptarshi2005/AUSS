@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="520" viewBox="0 0 900 520">
+<title>Figure 11.1 — VBE hydraulic working cycle (SATCOM HB Fig. 6): stages 1–7 from neutral, pumping and ascent to valve opening, oil return and restored buoyancy</title>
+<rect x="0" y="0" width="900" height="520" fill="#ffffff"/>
+<defs><marker id="m_arrow_00695c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00695c"/></marker></defs>
+<rect x="40.0" y="40.0" width="240.0" height="90.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="160.0" y="75.2" font-weight="bold">1 Neutral (patrol)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="160.0" y="90.4" font-weight="normal">pump OFF · valve CLOSED</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="160.0" y="103.2" font-weight="normal">bladder empty</tspan></text>
+<rect x="330.0" y="40.0" width="240.0" height="90.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="450.0" y="75.2" font-weight="bold">2 Pumping</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="450.0" y="90.4" font-weight="normal">pin 4 HIGH → Q1 → MP1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="450.0" y="103.2" font-weight="normal">oil: reservoir → bladder</tspan></text>
+<rect x="620.0" y="40.0" width="240.0" height="90.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="740.0" y="75.2" font-weight="bold">3 Bladder expanded</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="740.0" y="90.4" font-weight="normal">displaced volume +ΔV</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="740.0" y="103.2" font-weight="normal">mass unchanged</tspan></text>
+<rect x="620.0" y="200.0" width="240.0" height="90.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="740.0" y="235.2" font-weight="bold">4 Ascent</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="740.0" y="250.4" font-weight="normal">ΔB = ρ_sw g ΔV &gt; 0</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="740.0" y="263.2" font-weight="normal">(Eq. 11.1)</tspan></text>
+<rect x="620.0" y="360.0" width="240.0" height="90.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="740.0" y="395.2" font-weight="bold">5 Valve opens</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="740.0" y="410.4" font-weight="normal">pin 5 HIGH → Q2 → L1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="740.0" y="423.2" font-weight="normal">(at surface, after TX)</tspan></text>
+<rect x="330.0" y="360.0" width="240.0" height="90.0" rx="4" fill="#fdecea" stroke="#b42318" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="450.0" y="395.2" font-weight="bold">6 Oil returns</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="450.0" y="410.4" font-weight="normal">needs P_ext &gt; P_res</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="450.0" y="423.2" font-weight="normal">(SAT-EVR-08: may stall at Z≈0)</tspan></text>
+<rect x="40.0" y="360.0" width="240.0" height="90.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="160.0" y="395.2" font-weight="bold">7 Restored</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="160.0" y="410.4" font-weight="normal">valve CLOSED at patrol depth</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="160.0" y="423.2" font-weight="normal">(5 m in source)</tspan></text>
+<polyline points="280.0,85.0 330.0,85.0" fill="none" stroke="#00695c" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_00695c)"/>
+<polyline points="570.0,85.0 620.0,85.0" fill="none" stroke="#00695c" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_00695c)"/>
+<polyline points="740.0,130.0 740.0,200.0" fill="none" stroke="#00695c" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_00695c)"/>
+<polyline points="740.0,290.0 740.0,360.0" fill="none" stroke="#00695c" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_00695c)"/>
+<polyline points="620.0,405.0 570.0,405.0" fill="none" stroke="#00695c" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_00695c)"/>
+<polyline points="330.0,405.0 280.0,405.0" fill="none" stroke="#00695c" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_00695c)"/>
+<polyline points="160.0,360.0 160.0,130.0" fill="none" stroke="#00695c" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_00695c)"/>
+<rect x="113.6" y="239.1" width="92.7" height="16.0" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1b1f24"><tspan x="160.0" y="250.0" font-weight="normal">cycle repeats</tspan></text>
+<rect x="320.0" y="165.0" width="270.0" height="124.3" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="328.0" y="180.8" font-weight="normal">Eq. 11.2: P_ext(Z) = P_atm + ρ_sw g Z;</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="328.0" y="194.8" font-weight="normal">Δp_pump ≥ P_ext − P_res + losses</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="328.0" y="208.9" font-weight="normal">Eq. 11.3: P_hyd = Δp·Q; t_fill = ΔV/Q</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="328.0" y="222.9" font-weight="normal">Example (illustrative): Z = 5 m → ≈ 50</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="328.0" y="237.0" font-weight="normal">  kPa;</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="328.0" y="251.0" font-weight="normal">ΔV = 0.5 L → ΔB ≈ 5.0 N</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="328.0" y="265.0" font-weight="normal">BOM: reservoir / bladder ≥ 0.8–1.0 L</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="328.0" y="279.1" font-weight="normal">  (VERIFY)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#6b7280"><tspan x="450.0" y="500.0" font-weight="normal">Hydraulic lines thick teal; numbered stages follow the SATCOM HB description (§6.1).</tspan></text>
+</svg>

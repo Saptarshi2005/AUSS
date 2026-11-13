@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="470" viewBox="0 0 900 470">
+<title>Figure 10.8 — 64-bit (8-byte) bit-packed telemetry layout used by the acoustic frame (master §7.2.2) and the SBD v1 payload (SATCOM HB Ch. 8): bit positions, scaling and little-endian byte order</title>
+<rect x="0" y="0" width="900" height="470" fill="#ffffff"/>
+<defs></defs>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1f3a5f"><tspan x="30.0" y="40.0" font-weight="bold">BIT POSITION (LSB = bit 0, transmitted in byte 0)</tspan></text>
+<rect x="30.0" y="60.0" width="26.2" height="60.0" rx="0" fill="#e8eef7" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#1b1f24"><tspan x="43.1" y="86.0" font-weight="bold">thr</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#6b7280"><tspan x="43.1" y="104.0" font-weight="normal">2b</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="30.0" y="134.0" font-weight="normal">0</tspan></text>
+<rect x="56.2" y="60.0" width="78.8" height="60.0" rx="0" fill="#fdecea" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1b1f24"><tspan x="95.6" y="86.0" font-weight="bold">battery</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#6b7280"><tspan x="95.6" y="104.0" font-weight="normal">6 bit</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="56.2" y="134.0" font-weight="normal">2</tspan></text>
+<rect x="135.0" y="60.0" width="131.2" height="60.0" rx="0" fill="#e8f5e9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1b1f24"><tspan x="200.6" y="86.0" font-weight="bold">depth (m)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#6b7280"><tspan x="200.6" y="104.0" font-weight="normal">10 bit</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="135.0" y="134.0" font-weight="normal">8</tspan></text>
+<rect x="266.2" y="60.0" width="301.9" height="60.0" rx="0" fill="#fff4e5" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1b1f24"><tspan x="417.2" y="86.0" font-weight="bold">lat_scaled</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#6b7280"><tspan x="417.2" y="104.0" font-weight="normal">23 bit</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="266.2" y="134.0" font-weight="normal">18</tspan></text>
+<rect x="568.1" y="60.0" width="301.9" height="60.0" rx="0" fill="#f3e5f5" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1b1f24"><tspan x="719.1" y="86.0" font-weight="bold">lon_scaled</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#6b7280"><tspan x="719.1" y="104.0" font-weight="normal">23 bit</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="568.1" y="134.0" font-weight="normal">41</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="870.0" y="134.0" font-weight="normal">64</tspan></text>
+<rect x="30.0" y="150.0" width="105.0" height="26.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="82.5" y="168.0" font-weight="normal">byte 0</tspan></text>
+<rect x="135.0" y="150.0" width="105.0" height="26.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="187.5" y="168.0" font-weight="normal">byte 1</tspan></text>
+<rect x="240.0" y="150.0" width="105.0" height="26.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="292.5" y="168.0" font-weight="normal">byte 2</tspan></text>
+<rect x="345.0" y="150.0" width="105.0" height="26.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="397.5" y="168.0" font-weight="normal">byte 3</tspan></text>
+<rect x="450.0" y="150.0" width="105.0" height="26.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="502.5" y="168.0" font-weight="normal">byte 4</tspan></text>
+<rect x="555.0" y="150.0" width="105.0" height="26.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="607.5" y="168.0" font-weight="normal">byte 5</tspan></text>
+<rect x="660.0" y="150.0" width="105.0" height="26.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="712.5" y="168.0" font-weight="normal">byte 6</tspan></text>
+<rect x="765.0" y="150.0" width="105.0" height="26.0" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="817.5" y="168.0" font-weight="normal">byte 7</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#6b7280"><tspan x="30.0" y="195.0" font-weight="normal">Wire order: byte 0 first (Cortex-M7 little-endian); backend: int.from_bytes(…, &#x27;little&#x27;).</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#6b7280"><tspan x="30.0" y="210.0" font-weight="normal">The modem receives the 8 bytes via AT+SBDWB=8 followed by a 2-byte checksum.</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#1f3a5f"><tspan x="34.0" y="236.0" font-weight="bold">Field</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#1f3a5f"><tspan x="200.0" y="236.0" font-weight="bold">Bits</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#1f3a5f"><tspan x="290.0" y="236.0" font-weight="bold">Range / scaling</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#1f3a5f"><tspan x="620.0" y="236.0" font-weight="bold">Note</tspan></text>
+<polyline points="30.0,244.0 870.0,244.0" fill="none" stroke="#d1d5db" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans Mono, Consolas, monospace" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="34.0" y="260.0" font-weight="normal">threat_type</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="200.0" y="260.0" font-weight="normal">0–1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="290.0" y="260.0" font-weight="normal">0 Clear · 1 Diver · 2 Mine · 3 USO</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#b42318"><tspan x="620.0" y="260.0" font-weight="normal">source FW sends only 0/1 (SAT-EVR-11)</tspan></text>
+<polyline points="30.0,268.0 870.0,268.0" fill="none" stroke="#d1d5db" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans Mono, Consolas, monospace" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="34.0" y="284.0" font-weight="normal">battery_lvl</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="200.0" y="284.0" font-weight="normal">2–7</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="290.0" y="284.0" font-weight="normal">0–63 (% — cannot hold 64–100)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#b42318"><tspan x="620.0" y="284.0" font-weight="normal">saturate / scale (SAT-EVR-10)</tspan></text>
+<polyline points="30.0,292.0 870.0,292.0" fill="none" stroke="#d1d5db" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans Mono, Consolas, monospace" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="34.0" y="308.0" font-weight="normal">depth</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="200.0" y="308.0" font-weight="normal">8–17</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="290.0" y="308.0" font-weight="normal">0–1023 m, integer</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="620.0" y="308.0" font-weight="normal">clamp before cast</tspan></text>
+<polyline points="30.0,316.0 870.0,316.0" fill="none" stroke="#d1d5db" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans Mono, Consolas, monospace" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="34.0" y="332.0" font-weight="normal">lat_scaled</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="200.0" y="332.0" font-weight="normal">18–40</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="290.0" y="332.0" font-weight="normal">lat = scaled/10⁴ − 90 (Eq. 10.3)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="620.0" y="332.0" font-weight="normal">≈ 11 m resolution</tspan></text>
+<polyline points="30.0,340.0 870.0,340.0" fill="none" stroke="#d1d5db" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans Mono, Consolas, monospace" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="34.0" y="356.0" font-weight="normal">lon_scaled</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="200.0" y="356.0" font-weight="normal">41–63</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#1b1f24"><tspan x="290.0" y="356.0" font-weight="normal">lon = scaled/10⁴ − 180</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" text-anchor="start" fill="#b42318"><tspan x="620.0" y="356.0" font-weight="normal">position source TBD (MH-EVR-19)</tspan></text>
+<rect x="30.0" y="374.0" width="840.0" height="53.0" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="389.5" font-weight="normal">Worked example (SATCOM HB desk check): threat 1, battery 63, depth 5 m, 22.5726° N, 88.3639° E</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="403.1" font-weight="normal">→ FD0578B544EEE551 (hex, byte 0 first). Layout verified with arm-none-eabi-g++ 13.2 static_asserts</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="416.8" font-weight="normal">(packed: 8 B; without packed: 12 B). Explicit shift/mask packer: Listing G.9.</tspan></text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="640" viewBox="0 0 900 640">
+<title>Figure 11.5 — Autonomous surfacing finite-state machine (Listing G.10, validation candidate): source transitions solid, recommended timeouts and fault paths dashed</title>
+<rect x="0" y="0" width="900" height="640" fill="#ffffff"/>
+<defs><marker id="m_arrow_1f3a5f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3a5f"/></marker><marker id="m_arrow_6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="m_arrow_b42318" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b42318"/></marker></defs>
+<rect x="340.0" y="30.0" width="220.0" height="80.0" rx="14" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="450.0" y="52.0" font-weight="bold">STATE_PATROL</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="450.0" y="70.0" font-weight="normal">pump OFF · valve OFF</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="450.0" y="84.0" font-weight="normal">thrusters_enabled = true</tspan></text>
+<rect x="620.0" y="170.0" width="240.0" height="80.0" rx="14" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="740.0" y="192.0" font-weight="bold">STATE_ASCENT</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="740.0" y="210.0" font-weight="normal">pin 4 HIGH (pump)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="740.0" y="224.0" font-weight="normal">thrusters neutral</tspan></text>
+<rect x="620.0" y="330.0" width="240.0" height="80.0" rx="14" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="740.0" y="352.0" font-weight="bold">STATE_SURFACE_LOCK</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="740.0" y="370.0" font-weight="normal">pump OFF · wait 5 s</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="740.0" y="384.0" font-weight="normal">(stabilise upright)</tspan></text>
+<rect x="340.0" y="470.0" width="220.0" height="80.0" rx="14" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="450.0" y="492.0" font-weight="bold">STATE_TRANSMIT</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="450.0" y="510.0" font-weight="normal">sat_update() — non-blocking</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="450.0" y="524.0" font-weight="normal">AT/SBDWB/SBDIX job</tspan></text>
+<rect x="40.0" y="330.0" width="240.0" height="80.0" rx="14" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.8"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="160.0" y="352.0" font-weight="bold">STATE_DIVE</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="160.0" y="370.0" font-weight="normal">pin 5 HIGH (valve open)</tspan></text>
+<rect x="40.0" y="170.0" width="240.0" height="80.0" rx="14" fill="#fdecea" stroke="#b42318" stroke-width="1.8"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#b42318"><tspan x="160.0" y="192.0" font-weight="bold">STATE_FAULT</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="160.0" y="210.0" font-weight="normal">actuators OFF, thrusters</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="160.0" y="224.0" font-weight="normal">neutral; recovery TBD</tspan></text>
+<polyline points="560.0,70.0 740.0,70.0 740.0,170.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<rect x="549.1" y="42.0" width="261.8" height="27.6" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="680.0" y="52.0" font-weight="normal">threat OR (battery ≤ 20 % AND not latched)</tspan><tspan x="680.0" y="64.8" font-weight="normal">→ pack payload, latch</tspan></text>
+<polyline points="740.0,250.0 740.0,330.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<rect x="733.1" y="284.0" width="133.9" height="14.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="800.0" y="294.0" font-weight="normal">depth ≤ 0.2 m for 1 s</tspan></text>
+<polyline points="740.0,410.0 740.0,510.0 560.0,510.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<rect x="620.9" y="520.0" width="158.2" height="14.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="700.0" y="530.0" font-weight="normal">5 s elapsed → sat_start()</tspan></text>
+<polyline points="340.0,510.0 160.0,510.0 160.0,410.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<rect x="195.2" y="520.0" width="109.5" height="14.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="250.0" y="530.0" font-weight="normal">SAT_DONE (MO 0–4)</tspan></text>
+<polyline points="340.0,490.0 250.0,450.0 250.0,410.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_6b7280)"/>
+<rect x="277.7" y="430.5" width="104.6" height="26.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#1b1f24"><tspan x="330.0" y="440.0" font-weight="normal">SAT_FAILED → DIVE</tspan><tspan x="330.0" y="452.2" font-weight="normal">(policy TBD)</tspan></text>
+<polyline points="40.0,370.0 22.0,370.0 22.0,70.0 340.0,70.0" fill="none" stroke="#1f3a5f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<rect x="33.9" y="52.0" width="292.2" height="14.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="180.0" y="62.0" font-weight="normal">depth ≥ 5 m → valve CLOSED, reset_threat_flag()</tspan></text>
+<polyline points="620.0,200.0 280.0,200.0" fill="none" stroke="#b42318" stroke-width="1.3" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_b42318)"/>
+<rect x="367.8" y="182.0" width="164.3" height="14.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#b42318"><tspan x="450.0" y="192.0" font-weight="normal">ASCENT_TIMEOUT 120 s (TBD)</tspan></text>
+<polyline points="160.0,330.0 160.0,250.0" fill="none" stroke="#b42318" stroke-width="1.3" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_b42318)"/>
+<rect x="37.2" y="285.0" width="115.6" height="14.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#b42318"><tspan x="95.0" y="295.0" font-weight="normal">DIVE_TIMEOUT 120 s</tspan></text>
+<rect x="380.0" y="250.0" width="220.0" height="134.9" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="388.0" y="265.5" font-weight="normal">Source (Listing G.6) has 5</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="388.0" y="279.1" font-weight="normal">  states and no</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="388.0" y="292.8" font-weight="normal">error paths; delay(2000) in</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="388.0" y="306.4" font-weight="normal">  TRANSMIT</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="388.0" y="320.1" font-weight="normal">(SAT-EVR-15) and no battery</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="388.0" y="333.7" font-weight="normal">  latch</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="388.0" y="347.4" font-weight="normal">(SAT-EVR-12). Recommended FSM:</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="388.0" y="361.0" font-weight="normal">Listing G.10 — NOT hardware-</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="388.0" y="374.7" font-weight="normal">  tested.</tspan></text>
+<rect x="40.0" y="575.0" width="820.0" height="39.3" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="48.0" y="590.5" font-weight="normal">Low-battery behaviour differs from §11.5 (master §4.7, ACK-gated docking) — MH-EVR-14. Thruster neutral on surface needs a</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="48.0" y="604.1" font-weight="normal">  Teensy→Pixhawk path — MH-EVR-02.</tspan></text>
+</svg>

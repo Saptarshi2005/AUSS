@@ -1,0 +1,28 @@
+\documentclass[tikz,border=2pt]{standalone}
+\input{auss_style.tex}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\tikzset{pb/.style={proc, minimum width=1.65cm, minimum height=0.95cm}}
+% row 1
+\node[sens, minimum width=1.65cm, minimum height=0.95cm] (fls) at (0,0) {FLS acoustic\\image $I(r,\theta)$\\10--15 Hz};
+\node[pb] (sp) at (2.05,0) {despeckle\\(median /\\Lee / Kuan)};
+\node[pb] (cf) at (4.1,0) {CA-CFAR\\$T=\alpha_{\mathrm{CFAR}}\,\hat\mu$};
+\node[pb] (pc) at (6.15,0) {polar$\rightarrow$Cartesian\\$x=r\cos\theta$\\$y=r\sin\theta$};
+% row 2 (right to left)
+\node[pb] (tf) at (6.15,-1.45) {TF chain\\sonar\_link$\rightarrow$\\base\_link$\rightarrow$odom};
+\node[pb] (pcl) at (4.1,-1.45) {PointCloud2\\$z$ from EKF depth\\($\varphi$ unobserved)};
+\node[pb] (oc) at (2.05,-1.45) {OctoMap\\log-odds\\ray-casting};
+\node[pb] (pl) at (0,-1.45) {avoidance check\\(custom; not a\\Nav2 layer)};
+\draw[doc] (fls) -- (sp); \draw[doc] (sp) -- (cf); \draw[doc] (cf) -- (pc); \draw[doc] (pc) -- (tf);
+\draw[doc] (tf) -- (pcl); \draw[doc] (pcl) -- (oc); \draw[doc] (oc) -- (pl);
+\node[tbd, minimum width=1.65cm] (odo) at (4.1,-2.75) {/odometry/filtered\\(dead-reckoned)};
+\draw[und] (odo) -- (pcl);
+\node[tbd, minimum width=1.65cm] (gn) at (6.15,-2.75) {surface GNSS fix\\(MH-EVR-19)};
+\draw[und] (gn) -- (odo);
+% GPU branch above
+\node[ground, minimum width=6.4cm] (ai) at (3.1,1.35) {GPU: resize 640$\times$640 $\rightarrow$ TensorRT FP16 YOLOv8 $\rightarrow$ CPU NMS\\$\rightarrow$ \{Clear, Diver, Mine, USO\} $\rightarrow$ 2-bit threat field ($>$95\,\%, 30 FPS: targets only)};
+\draw[doc] (sp.north) -- (sp.north|-ai.south);
+\draw[doc] (ai.west) -- ++(-0.35,0) |- (pl.west);
+\draw[doc] (ai.east) -- ++(0.3,0) node[right, font=\tiny, align=left]{micro-ROS threat flag\\$\rightarrow$ Teensy FSM};
+\end{tikzpicture}
+\end{document}

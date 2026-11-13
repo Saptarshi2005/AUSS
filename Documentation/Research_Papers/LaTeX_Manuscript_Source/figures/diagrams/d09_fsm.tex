@@ -1,0 +1,49 @@
+\documentclass[tikz,border=2pt]{standalone}
+\input{auss_style.tex}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+% Left column: SATCOM handbook FSM (Listing G.10, validation candidate)
+\node[font=\tiny\bfseries, text=navy] at (1.1,0.75) {(a) Surfacing FSM, Teensy (Listing G.10)};
+\node[st] (pat) at (1.1,0) {PATROL\\pump OFF, valve CLOSED};
+\node[dec] (trg) at (1.1,-1.15) {threat OR\\SOC$\le$20\,\%?};
+\node[st] (asc) at (1.1,-2.35) {ASCENT\\pump ON (oil$\rightarrow$bladder)};
+\node[dec] (sur) at (1.1,-3.55) {$z\le$0.2 m\\for 1 s?};
+\node[st] (lock) at (1.1,-4.75) {SURFACE\_LOCK\\pump OFF, thrust neutral*\\stabilise 5 s};
+\node[st] (tx) at (1.1,-5.95) {TRANSMIT\\non-blocking SBD job};
+\node[dec] (mo) at (1.1,-7.15) {MO status\\0--2?};
+\node[st] (dive) at (1.1,-8.35) {DIVE\\valve OPEN (oil$\rightarrow$res.)};
+\node[dec] (z5) at (1.1,-9.55) {$z\ge$5 m?};
+\node[st, draw=brick, fill=brick!8] (flt) at (3.85,-5.35) {FAULT\\pump OFF, valve\\CLOSED; recovery\\undefined};
+\draw[doc] (pat) -- (trg); \draw[doc] (trg) -- node[lab,right]{yes} (asc);
+\draw[doc] (trg.west) -- (-0.5,-1.15) node[lab,above]{no} |- (pat.west);
+\draw[doc] (asc) -- (sur); \draw[doc] (sur) -- node[lab,right]{yes} (lock);
+\draw[doc] (lock) -- (tx); \draw[doc] (tx) -- (mo); \draw[doc] (mo) -- node[lab,right]{yes} (dive);
+\draw[doc] (mo.west) -- (-0.2,-7.15) node[lab,below,xshift=2pt]{no: retry 20 s} |- (tx.west);
+\draw[doc] (dive) -- (z5);
+\draw[doc] (z5.west) -- (-0.8,-9.55) node[lab,below, align=center]{yes: valve CLOSED,\\latch reset} |- ($(pat.west)+(0,0.12)$);
+\draw[doc, brick] (sur.east) -| node[lab,pos=0.25,above]{$t>120$ s} (flt.north);
+\draw[doc, brick] (z5.east) -| node[lab,pos=0.25,above]{$t>120$ s} (flt.south);
+\draw[doc, brick] (mo.east) -- ++(0.55,0) node[lab,above]{5 fails} |- (flt.west);
+% Right column: master normative low-battery sequence
+\node[font=\tiny\bfseries, text=navy] at (7.15,0.75) {(b) Low-battery failsafe (master, normative)};
+\node[st] (nom) at (7.15,0) {NOMINAL\\Jetson trajectory};
+\node[dec] (soc) at (7.15,-1.15) {SOC$\le$20\,\%\\(latched)?};
+\node[st] (lba) at (7.15,-2.35) {LOW\_BATT\_ASCENT\\VBE positive; thrust\\attitude only};
+\node[st] (stx) at (7.15,-3.65) {SATCOM\_TX\\GNSS fix, 26 B v2 alert};
+\node[st] (ack) at (7.15,-4.85) {AWAIT\_ACK\\station-keep; retry 120 s};
+\node[dec] (ok) at (7.15,-6.05) {valid MT 0x81\\(CRC, seq, HMAC)?};
+\node[dec] (n6) at (7.15,-7.45) {6 attempts\\(12 min)?};
+\node[st] (dock) at (7.15,-8.75) {DOCK\_TRANSIT\\$\rightarrow$ WPT approach};
+\node[st] (chg) at (7.15,-9.85) {CHARGING};
+\node[st, draw=leaf, fill=leaf!8] (hold) at (10.05,-6.05) {HOLD for\\recovery (0x02)};
+\draw[doc] (nom) -- (soc); \draw[doc] (soc) -- node[lab,right]{yes} (lba); \draw[doc] (soc.west) -- ++(-0.3,0) node[lab,above]{no} |- (nom.west);
+\draw[doc] (lba) -- node[lab,right]{mast clear} (stx); \draw[doc] (stx) -- (ack); \draw[doc] (ack) -- (ok);
+\draw[doc] (ok.east) -- node[lab,above]{0x02} (hold.west);
+\draw[doc] (ok.west) -- ++(-0.45,0) node[lab,above]{0x00 / 0x01} |- ($(dock.west)+(0,0.1)$);
+\draw[doc] (ok) -- node[lab,right]{no} (n6);
+\draw[doc] (n6.east) -- ++(0.35,0) node[lab,above]{no} |- (ack.east);
+\draw[doc] (n6) -- node[lab,right]{yes: ACK\_TIMEOUT} (dock);
+\draw[doc] (dock) -- (chg);
+\node[font=\tiny, align=left, anchor=north west, text width=9.2cm] at (-0.75,-10.35) {*Neutral thrust requires the unspecified Teensy$\rightarrow$Pixhawk path (MH-EVR-02). The two machines are incompatible at 20\,\% SOC (MH-EVR-14): (a) dives back to patrol without acknowledgement; (b) holds for an application-level acknowledgement. Neither low-battery behaviour is described as implemented.};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="720" viewBox="0 0 900 720">
+<title>Figure 10.6 — RockBLOCK 9603 message-handling sequence: non-blocking AT / +SBDWB / +SBDIX handshake, satellite session, webhook delivery and dashboard broadcast</title>
+<rect x="0" y="0" width="900" height="720" fill="#ffffff"/>
+<defs><marker id="m_arrow_1565c0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker><marker id="m_arrow_5e35b1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5e35b1"/></marker><marker id="m_arrow_0d47a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d47a1"/></marker><marker id="m_arrow_1f3a5f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3a5f"/></marker><marker id="m_arrow_2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker></defs>
+<rect x="10.0" y="20.0" width="124.0" height="44.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="72.0" y="37.9" font-weight="bold">Teensy 4.1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="72.0" y="51.4" font-weight="bold">sat_update()</tspan></text>
+<polyline points="72.0,64.0 72.0,640.0" fill="none" stroke="#6b7280" stroke-width="1" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="160.0" y="20.0" width="124.0" height="44.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="222.0" y="37.9" font-weight="bold">RockBLOCK</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="222.0" y="51.4" font-weight="bold">9603</tspan></text>
+<polyline points="222.0,64.0 222.0,640.0" fill="none" stroke="#6b7280" stroke-width="1" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="320.0" y="20.0" width="124.0" height="44.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="382.0" y="37.9" font-weight="bold">Iridium</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="382.0" y="51.4" font-weight="bold">constellation</tspan></text>
+<polyline points="382.0,64.0 382.0,640.0" fill="none" stroke="#6b7280" stroke-width="1" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="480.0" y="20.0" width="124.0" height="44.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="542.0" y="37.9" font-weight="bold">Ground Control</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="542.0" y="51.4" font-weight="bold">gateway</tspan></text>
+<polyline points="542.0,64.0 542.0,640.0" fill="none" stroke="#6b7280" stroke-width="1" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="636.0" y="20.0" width="124.0" height="44.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="698.0" y="37.9" font-weight="bold">FastAPI</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="698.0" y="51.4" font-weight="bold">backend</tspan></text>
+<polyline points="698.0,64.0 698.0,640.0" fill="none" stroke="#6b7280" stroke-width="1" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="772.0" y="20.0" width="124.0" height="44.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="834.0" y="37.9" font-weight="bold">Dashboard</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="834.0" y="51.4" font-weight="bold">(/ws)</tspan></text>
+<polyline points="834.0,64.0 834.0,640.0" fill="none" stroke="#6b7280" stroke-width="1" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="20.0" y="77.0" width="860.0" height="20.0" rx="0" fill="#f3f4f6" stroke="none" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1f3a5f"><tspan x="26.0" y="92.0" font-weight="bold">SAT_SEND_AT / SAT_SEND_K0 — 2 s command timeout each</tspan></text>
+<polyline points="72.0,118.0 222.0,118.0" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1565c0)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1565c0"><tspan x="147.0" y="113.0" font-weight="normal">AT\r</tspan></text>
+<polyline points="222.0,146.0 72.0,146.0" fill="none" stroke="#5e35b1" stroke-width="1.5" stroke-dasharray="6,4" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_5e35b1)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#5e35b1"><tspan x="147.0" y="141.0" font-weight="normal">OK</tspan></text>
+<polyline points="72.0,174.0 222.0,174.0" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1565c0)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1565c0"><tspan x="147.0" y="169.0" font-weight="normal">AT&amp;K0\r</tspan></text>
+<polyline points="222.0,202.0 72.0,202.0" fill="none" stroke="#5e35b1" stroke-width="1.5" stroke-dasharray="6,4" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_5e35b1)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#5e35b1"><tspan x="147.0" y="197.0" font-weight="normal">OK</tspan></text>
+<rect x="20.0" y="215.0" width="860.0" height="20.0" rx="0" fill="#f3f4f6" stroke="none" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1f3a5f"><tspan x="26.0" y="230.0" font-weight="bold">SAT_SEND_WB → SAT_SEND_DATA</tspan></text>
+<polyline points="72.0,256.0 222.0,256.0" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1565c0)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1565c0"><tspan x="147.0" y="251.0" font-weight="normal">AT+SBDWB=8\r</tspan></text>
+<polyline points="222.0,284.0 72.0,284.0" fill="none" stroke="#5e35b1" stroke-width="1.5" stroke-dasharray="6,4" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_5e35b1)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#5e35b1"><tspan x="147.0" y="279.0" font-weight="normal">READY</tspan></text>
+<polyline points="72.0,312.0 222.0,312.0" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1565c0)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1565c0"><tspan x="147.0" y="307.0" font-weight="normal">8 bytes + checksum (sum, high byte first)</tspan></text>
+<polyline points="222.0,340.0 72.0,340.0" fill="none" stroke="#5e35b1" stroke-width="1.5" stroke-dasharray="6,4" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_5e35b1)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#5e35b1"><tspan x="147.0" y="335.0" font-weight="normal">0 ok · 1 timeout · 2 cksum · 3 size</tspan></text>
+<rect x="20.0" y="353.0" width="860.0" height="20.0" rx="0" fill="#f3f4f6" stroke="none" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1f3a5f"><tspan x="26.0" y="368.0" font-weight="bold">SAT_SEND_IX — 90 s session timeout; retry every 20 s, max 5 attempts (Listing G.9 constants, TBD by mission)</tspan></text>
+<polyline points="72.0,394.0 222.0,394.0" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1565c0)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1565c0"><tspan x="147.0" y="389.0" font-weight="normal">AT+SBDIX\r</tspan></text>
+<polyline points="222.0,422.0 382.0,422.0" fill="none" stroke="#0d47a1" stroke-width="1.5" stroke-dasharray="2,3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_0d47a1)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#0d47a1"><tspan x="302.0" y="417.0" font-weight="normal">MO burst (L-band)</tspan></text>
+<polyline points="382.0,450.0 542.0,450.0" fill="none" stroke="#0d47a1" stroke-width="1.5" stroke-dasharray="2,3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_0d47a1)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#0d47a1"><tspan x="462.0" y="445.0" font-weight="normal">store-and-forward</tspan></text>
+<polyline points="222.0,478.0 72.0,478.0" fill="none" stroke="#5e35b1" stroke-width="1.5" stroke-dasharray="6,4" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_5e35b1)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#5e35b1"><tspan x="147.0" y="473.0" font-weight="normal">+SBDIX: MO,MOMSN,MT,MTMSN,len,queued</tspan></text>
+<rect x="20.0" y="491.0" width="860.0" height="20.0" rx="0" fill="#f3f4f6" stroke="none" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1f3a5f"><tspan x="26.0" y="506.0" font-weight="bold">Delivery to the backend (Ground Control webhook)</tspan></text>
+<polyline points="542.0,532.0 698.0,532.0" fill="none" stroke="#1f3a5f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1f3a5f"><tspan x="620.0" y="527.0" font-weight="normal">HTTP POST (form or JSON): imei, momsn, data=hex</tspan></text>
+<polyline points="698.0,560.0 542.0,560.0" fill="none" stroke="#2e7d32" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_2e7d32)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#2e7d32"><tspan x="620.0" y="555.0" font-weight="normal">HTTP 200 within 3 s (else retry 1 min, doubling)</tspan></text>
+<polyline points="698.0,588.0 834.0,588.0" fill="none" stroke="#1f3a5f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1f3a5f)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1f3a5f"><tspan x="766.0" y="583.0" font-weight="normal">WebSocket JSON broadcast</tspan></text>
+<rect x="30.0" y="620.0" width="840.0" height="53.0" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="635.5" font-weight="normal">MO status 0–2 = transferred; the firmware accepts 0–4 as done (Listing G.9) — VERIFY against the Iridium AT</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="649.1" font-weight="normal">reference. MO status confirms only that the message left the vehicle; it is NOT the application acknowledgement</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="662.8" font-weight="normal">(§10.8, §12.5). Do not close and reopen a session to look for the ACK: read &#x27;MT queued&#x27; in the same +SBDIX.</tspan></text>
+</svg>

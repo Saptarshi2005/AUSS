@@ -1,0 +1,30 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Source code line endings
+*.ino text eol=lf
+*.py text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.tex text eol=lf
+*.bib text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# Git LFS (Large File Storage) Tracking for Engineering Assets
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.step filter=lfs diff=lfs merge=lfs -text
+*.stp filter=lfs diff=lfs merge=lfs -text
+*.stl filter=lfs diff=lfs merge=lfs -text
+*.obj filter=lfs diff=lfs merge=lfs -text
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.db filter=lfs diff=lfs merge=lfs -text
+*.sqlite filter=lfs diff=lfs merge=lfs -text
+
+# Specific large documents & media (>10 MB)
+Documentation/Master_Handbook/AUSS_Final_Master_Engineering_Handbook.pdf filter=lfs diff=lfs merge=lfs -text
+References/jmse-12-01725.pdf filter=lfs diff=lfs merge=lfs -text
+Images_and_Media/*.png filter=lfs diff=lfs merge=lfs -text

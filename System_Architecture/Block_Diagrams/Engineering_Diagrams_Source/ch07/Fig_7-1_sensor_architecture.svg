@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="610" viewBox="0 0 900 610">
+<title>Figure 7.1 — AUSS sensor architecture: each sensor, its physical host, driver and consumers (selected configuration)</title>
+<rect x="0" y="0" width="900" height="610" fill="#ffffff"/>
+<defs><marker id="m_arrow_6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1f3a5f"><tspan x="30.0" y="40.0" font-weight="bold">SENSOR</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1f3a5f"><tspan x="230.0" y="40.0" font-weight="bold">PHYSICAL HOST / PORT</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1f3a5f"><tspan x="450.0" y="40.0" font-weight="bold">DRIVER / FIRMWARE PATH</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1f3a5f"><tspan x="690.0" y="40.0" font-weight="bold">CONSUMERS</tspan></text>
+<rect x="20.0" y="56.0" width="190.0" height="36.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="115.0" y="76.6" font-weight="bold">Bar30 MS5837-30BA</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="230.0" y="78.0" font-weight="normal">Pixhawk I2C bus 2</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="450.0" y="78.0" font-weight="normal">AP_Baro → EKF3 Pos Z</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="690.0" y="72.0" font-weight="normal">ALT_HOLD; dashboard depth;</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#b42318"><tspan x="690.0" y="85.0" font-weight="normal">ROS /depth/pose via MAVROS (TBD)</tspan></text>
+<polyline points="212.0,74.0 226.0,74.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_6b7280)"/>
+<rect x="20.0" y="100.0" width="190.0" height="36.0" rx="4" fill="#fff4e5" stroke="#c25e00" stroke-width="1.4" stroke-dasharray="7,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="115.0" y="120.6" font-weight="bold">PMW3901 (Holybro UART)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="230.0" y="122.0" font-weight="normal">Pixhawk TELEM2 (SERIAL2)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="450.0" y="122.0" font-weight="normal">AP_OpticalFlow CXOF → EKF3 Vel XY</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#b42318"><tspan x="690.0" y="116.0" font-weight="normal">POSHOLD (exp.); ROS src TBD</tspan></text>
+<polyline points="212.0,118.0 226.0,118.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_6b7280)"/>
+<rect x="20.0" y="144.0" width="190.0" height="36.0" rx="4" fill="#f7f9fc" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="2.5,3"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="115.0" y="164.6" font-weight="bold">Ping2 sonar</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="230.0" y="166.0" font-weight="normal">Pixhawk TELEM3 (SERIAL5)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="450.0" y="166.0" font-weight="normal">AP_RangeFinder (type 23)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="690.0" y="160.0" font-weight="normal">flow scaling; SURFTRAK</tspan></text>
+<polyline points="212.0,162.0 226.0,162.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_6b7280)"/>
+<rect x="20.0" y="188.0" width="190.0" height="36.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="115.0" y="208.6" font-weight="bold">Pixhawk IMU + compass</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="230.0" y="210.0" font-weight="normal">Pixhawk internal</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="450.0" y="210.0" font-weight="normal">EKF3 attitude / heading</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="690.0" y="204.0" font-weight="normal">ArduSub control; MAVLink</tspan></text>
+<polyline points="212.0,206.0 226.0,206.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_6b7280)"/>
+<rect x="20.0" y="232.0" width="190.0" height="36.0" rx="4" fill="#f5f5f5" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="115.0" y="252.6" font-weight="bold">BNO085 AHRS</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#b42318"><tspan x="230.0" y="254.0" font-weight="normal">Jetson — bus/pins TBD</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="450.0" y="254.0" font-weight="normal">bno08x_driver → /imu/data</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="690.0" y="248.0" font-weight="normal">robot_localization imu0</tspan></text>
+<polyline points="212.0,250.0 226.0,250.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_6b7280)"/>
+<rect x="20.0" y="276.0" width="190.0" height="36.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="115.0" y="296.6" font-weight="bold">PM02 V3 (V / I)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="230.0" y="298.0" font-weight="normal">Pixhawk POWER1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="450.0" y="298.0" font-weight="normal">BATT_MONITOR = 4</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="690.0" y="292.0" font-weight="normal">failsafe; dashboard battery</tspan></text>
+<polyline points="212.0,294.0 226.0,294.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_6b7280)"/>
+<rect x="20.0" y="320.0" width="190.0" height="36.0" rx="4" fill="#f5f5f5" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="115.0" y="340.6" font-weight="bold">BMS / INA228 (SOC)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#b42318"><tspan x="230.0" y="342.0" font-weight="normal">Teensy I²C — TBD</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="450.0" y="342.0" font-weight="normal">read_bms_battery()</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="690.0" y="336.0" font-weight="normal">20 % trigger; SBD payload</tspan></text>
+<polyline points="212.0,338.0 226.0,338.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_6b7280)"/>
+<rect x="20.0" y="364.0" width="190.0" height="36.0" rx="4" fill="#f5f5f5" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="115.0" y="384.6" font-weight="bold">Conductivity probe</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#b42318"><tspan x="230.0" y="386.0" font-weight="normal">Teensy GPIO/ADC — TBD</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="450.0" y="386.0" font-weight="normal">2 s dry gate</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="690.0" y="380.0" font-weight="normal">SBD keying</tspan></text>
+<polyline points="212.0,382.0 226.0,382.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_6b7280)"/>
+<rect x="20.0" y="408.0" width="190.0" height="36.0" rx="4" fill="#f5f5f5" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="115.0" y="428.6" font-weight="bold">GNSS (in radome)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#b42318"><tspan x="230.0" y="430.0" font-weight="normal">Teensy/Jetson UART — TBD</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="450.0" y="430.0" font-weight="normal">navsat_transform (master §5.3)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="690.0" y="424.0" font-weight="normal">EKF X/Y fix; alert lat/lon</tspan></text>
+<polyline points="212.0,426.0 226.0,426.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_6b7280)"/>
+<rect x="20.0" y="452.0" width="190.0" height="36.0" rx="4" fill="#f5f5f5" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="115.0" y="472.6" font-weight="bold">FLS / SSS sonar</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#b42318"><tspan x="230.0" y="474.0" font-weight="normal">Jetson Ethernet — models TBD</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="450.0" y="474.0" font-weight="normal">CFAR → PointCloud2</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="690.0" y="468.0" font-weight="normal">OctoMap; YOLOv8</tspan></text>
+<polyline points="212.0,470.0 226.0,470.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_6b7280)"/>
+<rect x="20.0" y="496.0" width="190.0" height="36.0" rx="4" fill="#f5f5f5" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1f3a5f"><tspan x="115.0" y="516.6" font-weight="bold">Camera (BOM: exploreHD)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="230.0" y="518.0" font-weight="normal">Jetson USB UVC — verify</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="450.0" y="518.0" font-weight="normal">GStreamer H.264</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="690.0" y="512.0" font-weight="normal">YOLOv8; recording; dashboard</tspan></text>
+<polyline points="212.0,514.0 226.0,514.0" fill="none" stroke="#6b7280" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_6b7280)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1f3a5f"><tspan x="28.0" y="561.0" font-weight="bold">STATUS</tspan></text>
+<rect x="30.0" y="566.0" width="34.0" height="13.0" rx="2" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.2"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="74.0" y="577.0" font-weight="normal">Documented / CONFIRMED</tspan></text>
+<rect x="30.0" y="584.0" width="34.0" height="13.0" rx="2" fill="#fff4e5" stroke="#c25e00" stroke-width="1.2" stroke-dasharray="7,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="74.0" y="595.0" font-weight="normal">EXPERIMENTAL</tspan></text>
+<rect x="350.0" y="566.0" width="34.0" height="13.0" rx="2" fill="#f7f9fc" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="2.5,3"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="394.0" y="577.0" font-weight="normal">OPTIONAL / RECOMMENDED</tspan></text>
+<rect x="350.0" y="584.0" width="34.0" height="13.0" rx="2" fill="#f5f5f5" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5,4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="394.0" y="595.0" font-weight="normal">TBD / VERIFY (not specified)</tspan></text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1300" height="620" viewBox="0 0 1300 620">
+<title>Figure 10.9 — LCC-LCC resonant compensation network for docking wireless power transfer (85 kHz, master §7.3): topology only — component values not specified in the source</title>
+<rect x="0" y="0" width="1300" height="620" fill="#ffffff"/>
+<defs><marker id="m_arrow_6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker></defs>
+<rect x="6.0" y="6.0" width="1288.0" height="608.0" rx="0" fill="none" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="start" fill="#1f3a5f"><tspan x="18.0" y="28.0" font-weight="bold">DOCK WIRELESS POWER TRANSFER — LCC-LCC COMPENSATION (topology schematic)</tspan></text>
+<rect x="934.0" y="574.0" width="360.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f3a5f" stroke-width="1.2"/>
+<polyline points="934.0,594.0 1294.0,594.0" fill="none" stroke="#1f3a5f" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1164.0,574.0 1164.0,614.0" fill="none" stroke="#1f3a5f" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#1f3a5f"><tspan x="942.0" y="588.5" font-weight="bold">AUSS Master Eng. Handbook</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="942.0" y="608.5" font-weight="normal">AUSS-MERH-001 · Rev 8.0</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#1f3a5f"><tspan x="1172.0" y="588.5" font-weight="bold">Figure 10.9</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="1172.0" y="608.5" font-weight="normal">Sheet 1 of 1</tspan></text>
+<rect x="50.0" y="250.0" width="150.0" height="140.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" fill="#1f3a5f"><tspan x="125.0" y="303.8" font-weight="bold">Dock HF inverter</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="125.0" y="319.0" font-weight="normal">full-bridge MOSFETs</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="125.0" y="331.8" font-weight="normal">85 kHz</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="125.0" y="344.7" font-weight="normal">DC supply TBD</tspan></text>
+<polyline points="200.0,280.0 240.0,280.0 240.0,200.0" fill="none" stroke="#1b1f24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="200.0,360.0 240.0,360.0 240.0,440.0" fill="none" stroke="#1b1f24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M240,200 L267.0,200 A4.5,4.5 0 0 1 276.0,200 A4.5,4.5 0 0 1 285.0,200 A4.5,4.5 0 0 1 294.0,200 A4.5,4.5 0 0 1 303.0,200 L330,200" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" />
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1b1f24"><tspan x="285.0" y="185.5" font-weight="bold">Lf1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#6b7280"><tspan x="285.0" y="216.0" font-weight="normal">TBD</tspan></text>
+<polyline points="330.0,200.0 420.0,200.0" fill="none" stroke="#1b1f24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<circle cx="370.0" cy="200.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<polyline points="370.0,200.0 370.0,315.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="370.0,325.0 370.0,440.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="359.0,315.0 381.0,315.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="359.0,325.0 381.0,325.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="386.0" y="317.0" font-weight="bold">Cf1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.0" text-anchor="start" fill="#b42318"><tspan x="386.0" y="330.8" font-weight="normal">TBD</tspan></text>
+<polyline points="420.0,200.0 450.0,200.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="460.0,200.0 490.0,200.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="450.0,189.0 450.0,211.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="460.0,189.0 460.0,211.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1b1f24"><tspan x="455.0" y="183.0" font-weight="bold">C1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#6b7280"><tspan x="455.0" y="225.0" font-weight="normal">TBD</tspan></text>
+<polyline points="490.0,200.0 540.0,200.0" fill="none" stroke="#1b1f24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="240.0,440.0 540.0,440.0" fill="none" stroke="#1b1f24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<circle cx="370.0" cy="440.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<path d="M540,200 L540,302.0 A3.0,3.0 0 0 1 540,308.0 A3.0,3.0 0 0 1 540,314.0 A3.0,3.0 0 0 1 540,320.0 A3.0,3.0 0 0 1 540,326.0 A3.0,3.0 0 0 1 540,332.0 A3.0,3.0 0 0 1 540,338.0 L540,440" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" />
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" fill="#1b1f24"><tspan x="528.0" y="316.0" font-weight="bold">L1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="end" fill="#6b7280"><tspan x="520.0" y="470.0" font-weight="normal">dock coil</tspan></text>
+<path d="M720,200 L720,302.0 A3.0,3.0 0 0 1 720,308.0 A3.0,3.0 0 0 1 720,314.0 A3.0,3.0 0 0 1 720,320.0 A3.0,3.0 0 0 1 720,326.0 A3.0,3.0 0 0 1 720,332.0 A3.0,3.0 0 0 1 720,338.0 L720,440" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" />
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#1b1f24"><tspan x="736.0" y="316.0" font-weight="bold">L2</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#6b7280"><tspan x="740.0" y="470.0" font-weight="normal">L2 (vehicle coil, OUTSIDE Al hull)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#1b1f24"><tspan x="630.0" y="320.0" font-weight="bold">M</tspan></text>
+<polyline points="600.0,280.0 660.0,280.0" fill="none" stroke="#6b7280" stroke-width="1" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_6b7280)" marker-start="url(#m_arrow_6b7280)"/>
+<polyline points="600.0,360.0 660.0,360.0" fill="none" stroke="#6b7280" stroke-width="1" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_6b7280)" marker-start="url(#m_arrow_6b7280)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1565c0"><tspan x="630.0" y="400.0" font-weight="normal">seawater gap</tspan></text>
+<polyline points="720.0,200.0 770.0,200.0" fill="none" stroke="#1b1f24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="770.0,200.0 800.0,200.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="810.0,200.0 840.0,200.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="800.0,189.0 800.0,211.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="810.0,189.0 810.0,211.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1b1f24"><tspan x="805.0" y="183.0" font-weight="bold">C2</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#6b7280"><tspan x="805.0" y="225.0" font-weight="normal">TBD</tspan></text>
+<polyline points="840.0,200.0 930.0,200.0" fill="none" stroke="#1b1f24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<circle cx="890.0" cy="200.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<polyline points="890.0,200.0 890.0,315.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="890.0,325.0 890.0,440.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="879.0,315.0 901.0,315.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="879.0,325.0 901.0,325.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="906.0" y="317.0" font-weight="bold">Cf2</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.0" text-anchor="start" fill="#b42318"><tspan x="906.0" y="330.8" font-weight="normal">TBD</tspan></text>
+<path d="M930,200 L957.0,200 A4.5,4.5 0 0 1 966.0,200 A4.5,4.5 0 0 1 975.0,200 A4.5,4.5 0 0 1 984.0,200 A4.5,4.5 0 0 1 993.0,200 L1020,200" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" />
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1b1f24"><tspan x="975.0" y="185.5" font-weight="bold">Lf2</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#6b7280"><tspan x="975.0" y="216.0" font-weight="normal">TBD</tspan></text>
+<polyline points="720.0,440.0 1060.0,440.0" fill="none" stroke="#1b1f24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<circle cx="890.0" cy="440.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<polyline points="1020.0,200.0 1060.0,200.0 1060.0,250.0" fill="none" stroke="#1b1f24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1060.0,440.0 1060.0,390.0" fill="none" stroke="#1b1f24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="1060.0" y="250.0" width="180.0" height="140.0" rx="4" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="1150.0" y="303.7" font-weight="bold">Rectifier + CC/CV</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="1150.0" y="318.3" font-weight="normal">SiC Schottky bridge,</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="1150.0" y="331.1" font-weight="normal">filter, charge stage</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="1150.0" y="343.9" font-weight="normal">→ BMS / 4S pack (BOM L)</tspan></text>
+<rect x="560.0" y="170.0" width="140.0" height="300.0" rx="0" fill="none" stroke="#1565c0" stroke-width="1" stroke-dasharray="3,3"/>
+<rect x="50.0" y="500.0" width="1180.0" height="53.0" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="58.0" y="515.5" font-weight="normal">Master §7.3: Faraday induction at ~85 kHz; LCC-LCC network keeps efficiency high (often &gt; 85 % in seawater per master) under misalignment — not measured for AUSS.</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="58.0" y="529.1" font-weight="normal">Docking/WPT hardware is DEFERRED in the BOM (category L). Coil L2 must sit outside the aluminium hull (Al shields 85 kHz fields; BOM item 132).</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="58.0" y="542.8" font-weight="normal">All L, C values, inverter rating and coil geometry: TBD — no value is drawn that the sources do not give.</tspan></text>
+</svg>

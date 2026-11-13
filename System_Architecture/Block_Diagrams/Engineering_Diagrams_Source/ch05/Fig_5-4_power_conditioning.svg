@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1300" height="740" viewBox="0 0 1300 740">
+<title>Figure 5.4 — Regulated supply input stage: transient suppression, ideal-diode reverse-polarity protection, LC π-filters, synchronous buck, SATCOM reservoir and 3.3 V LDO (master §3.5)</title>
+<rect x="0" y="0" width="1300" height="740" fill="#ffffff"/>
+<defs></defs>
+<rect x="6.0" y="6.0" width="1288.0" height="728.0" rx="0" fill="none" stroke="#1f3a5f" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="start" fill="#1f3a5f"><tspan x="18.0" y="28.0" font-weight="bold">LOGIC-SUPPLY CONDITIONING CHAIN (custom motherboard, master §3.5) — simplified functional schematic</tspan></text>
+<rect x="934.0" y="694.0" width="360.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f3a5f" stroke-width="1.2"/>
+<polyline points="934.0,714.0 1294.0,714.0" fill="none" stroke="#1f3a5f" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1164.0,694.0 1164.0,734.0" fill="none" stroke="#1f3a5f" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#1f3a5f"><tspan x="942.0" y="708.5" font-weight="bold">AUSS Master Eng. Handbook</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="942.0" y="728.5" font-weight="normal">AUSS-MERH-001 · Rev 8.0</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#1f3a5f"><tspan x="1172.0" y="708.5" font-weight="bold">Figure 5.4</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="1172.0" y="728.5" font-weight="normal">Sheet 1 of 1</tspan></text>
+<polygon points="30.0,291.0 163.2,291.0 172.2,300.0 163.2,309.0 30.0,309.0" fill="#fff8e1" stroke="#8b0000" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#8b0000"><tspan x="35.0" y="304.1" font-weight="bold">VBAT_IN (feed TBD)</tspan></text>
+<path d="M190,300 L380,300" fill="none" stroke="#8b0000" stroke-width="3.6" stroke-linejoin="round" />
+<circle cx="260.0" cy="300.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<polyline points="260.0,300.0 260.0,360.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polygon points="249.0,335.5 271.0,335.5 260.0,324.5" fill="#ffffff" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="249.0,324.5 271.0,324.5" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="249.0,324.5 245.0,328.5" fill="none" stroke="#1b1f24" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="271.0,324.5 275.0,320.5" fill="none" stroke="#1b1f24" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="277.0" y="328.0" font-weight="bold">D1</tspan></text>
+<polyline points="260.0,360.0 260.0,367.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="251.0,367.0 269.0,367.0" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="254.0,371.0 266.0,371.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="257.0,375.0 263.0,375.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#6b7280"><tspan x="280.0" y="390.0" font-weight="normal">TVS SMBJ28A / SMCJ30A</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#b42318"><tspan x="280.0" y="404.0" font-weight="normal">re-select for 4S — VERIFY</tspan></text>
+<g transform="rotate(90 420 288)">
+<polyline points="412.0,272.0 412.0,304.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="390.0,300.0 412.0,300.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="418.0,271.0 418.0,281.0" fill="none" stroke="#1b1f24" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="418.0,283.0 418.0,293.0" fill="none" stroke="#1b1f24" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="418.0,295.0 418.0,305.0" fill="none" stroke="#1b1f24" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="418.0,276.0 432.0,276.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="432.0,276.0 432.0,254.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="418.0,300.0 432.0,300.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="432.0,300.0 432.0,322.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="418.0,288.0 432.0,288.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="432.0,288.0 432.0,300.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polygon points="421.0,288.0 428.0,284.0 428.0,292.0" fill="#1b1f24" stroke="#1b1f24" stroke-width="1" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="432.0,266.0 444.0,266.0" fill="none" stroke="#1b1f24" stroke-width="1" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="432.0,310.0 444.0,310.0" fill="none" stroke="#1b1f24" stroke-width="1" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="444.0,266.0 444.0,310.0" fill="none" stroke="#1b1f24" stroke-width="1" stroke-linejoin="round" stroke-linecap="butt"/>
+<polygon points="439.0,292.0 449.0,292.0 444.0,284.0" fill="#ffffff" stroke="#1b1f24" stroke-width="1" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="439.0,284.0 449.0,284.0" fill="none" stroke="#1b1f24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<circle cx="424.0" cy="288.0" r="22" fill="none" stroke="#1b1f24" stroke-width="1.1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" fill="#6b7280"><tspan x="436.0" y="264.0" font-weight="normal">D</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" fill="#6b7280"><tspan x="436.0" y="320.0" font-weight="normal">S</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" fill="#6b7280"><tspan x="392.0" y="296.0" font-weight="normal">G</tspan></text>
+</g>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1b1f24"><tspan x="420.0" y="340.0" font-weight="bold">Q1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="420.0" y="354.0" font-weight="normal">N-MOSFET ≤ 2 mΩ</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="420.0" y="367.0" font-weight="normal">(BOM: CSD18540Q5B)</tspan></text>
+<rect x="345.0" y="120.0" width="150.0" height="64.0" rx="2" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.6"/>
+<polyline points="382.5,184.0 382.5,208.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#6b7280"><tspan x="385.5" y="196.0" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#1b1f24"><tspan x="382.5" y="178.0" font-weight="normal">ANODE</tspan></text>
+<polyline points="420.0,184.0 420.0,208.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#6b7280"><tspan x="423.0" y="196.0" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#1b1f24"><tspan x="420.0" y="178.0" font-weight="normal">GATE</tspan></text>
+<polyline points="457.5,184.0 457.5,208.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#6b7280"><tspan x="460.5" y="196.0" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#1b1f24"><tspan x="457.5" y="178.0" font-weight="normal">CATHODE</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#1f3a5f"><tspan x="345.0" y="112.0" font-weight="bold">U3</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1f3a5f"><tspan x="420.0" y="144.0" font-weight="bold">LM74700-Q1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#6b7280"><tspan x="420.0" y="162.0" font-weight="normal">ideal-diode controller</tspan></text>
+<polyline points="382.5,208.0 382.5,300.0" fill="none" stroke="#1b1f24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<circle cx="382.5" cy="300.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<polyline points="420.0,208.0 420.0,250.0 408.0,250.0 408.0,258.0" fill="none" stroke="#1b1f24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="457.5,208.0 457.5,300.0" fill="none" stroke="#1b1f24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<circle cx="457.5" cy="300.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#b42318"><tspan x="510.0" y="140.0" font-weight="normal">GND &amp; support parts per TI datasheet</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#b42318"><tspan x="510.0" y="154.0" font-weight="normal">(pin numbers not in source — VERIFY)</tspan></text>
+<path d="M454,300 L560,300" fill="none" stroke="#8b0000" stroke-width="3.6" stroke-linejoin="round" />
+<circle cx="560.0" cy="300.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<polyline points="560.0,300.0 560.0,320.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="560.0,330.0 560.0,350.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="549.0,320.0 571.0,320.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="549.0,330.0 571.0,330.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="576.0" y="322.0" font-weight="bold">C1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.0" text-anchor="start" fill="#6b7280"><tspan x="576.0" y="335.8" font-weight="normal">22 µF</tspan></text>
+<polyline points="560.0,350.0 560.0,357.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="551.0,357.0 569.0,357.0" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="554.0,361.0 566.0,361.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="557.0,365.0 563.0,365.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M560,300 L592.0,300 A4.5,4.5 0 0 1 601.0,300 A4.5,4.5 0 0 1 610.0,300 A4.5,4.5 0 0 1 619.0,300 A4.5,4.5 0 0 1 628.0,300 L660,300" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" />
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="610.0" y="278.0" font-weight="bold">L1 10 µH (Isat ≥ 6 A)</tspan></text>
+<circle cx="660.0" cy="300.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<polyline points="660.0,300.0 660.0,320.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="660.0,330.0 660.0,350.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="649.0,320.0 671.0,320.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="649.0,330.0 671.0,330.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="676.0" y="322.0" font-weight="bold">C2</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.0" text-anchor="start" fill="#6b7280"><tspan x="676.0" y="335.8" font-weight="normal">22 µF</tspan></text>
+<polyline points="660.0,350.0 660.0,357.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="651.0,357.0 669.0,357.0" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="654.0,361.0 666.0,361.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="657.0,365.0 663.0,365.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="610.0" y="390.0" font-weight="normal">input π-filter (22 µF low-ESR ceramic)</tspan></text>
+<path d="M660,300 L740,300" fill="none" stroke="#8b0000" stroke-width="3.6" stroke-linejoin="round" />
+<rect x="740.0" y="250.0" width="170.0" height="120.0" rx="2" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.6"/>
+<polyline points="740.0,310.0 740.0,310.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="end" fill="#6b7280"><tspan x="736.0" y="307.0" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="746.0" y="314.0" font-weight="normal">VIN</tspan></text>
+<polyline points="910.0,310.0 910.0,310.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#6b7280"><tspan x="914.0" y="307.0" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#1b1f24"><tspan x="904.0" y="314.0" font-weight="normal">VOUT</tspan></text>
+<polyline points="825.0,370.0 825.0,370.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#6b7280"><tspan x="828.0" y="382.0" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#1b1f24"><tspan x="825.0" y="364.0" font-weight="normal">GND</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#1f3a5f"><tspan x="740.0" y="242.0" font-weight="bold">U4</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1f3a5f"><tspan x="825.0" y="314.0" font-weight="bold">TPS54560</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="825.0" y="330.0" font-weight="normal">sync buck (alt. LM2596S)</tspan></text>
+<polyline points="825.0,370.0 825.0,377.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="816.0,377.0 834.0,377.0" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="819.0,381.0 831.0,381.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="822.0,385.0 828.0,385.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#b42318"><tspan x="825.0" y="418.0" font-weight="normal">L, C_out, FB divider per datasheet — TBD</tspan></text>
+<path d="M910,300 L960,300" fill="none" stroke="#d62728" stroke-width="1.8" stroke-linejoin="round" />
+<circle cx="960.0" cy="300.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<polyline points="960.0,300.0 960.0,320.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="960.0,330.0 960.0,350.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="949.0,320.0 971.0,320.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="949.0,330.0 971.0,330.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="976.0" y="322.0" font-weight="bold">C3</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.0" text-anchor="start" fill="#6b7280"><tspan x="976.0" y="335.8" font-weight="normal">22 µF</tspan></text>
+<polyline points="960.0,350.0 960.0,357.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="951.0,357.0 969.0,357.0" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="954.0,361.0 966.0,361.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="957.0,365.0 963.0,365.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M960,300 L987.0,300 A4.5,4.5 0 0 1 996.0,300 A4.5,4.5 0 0 1 1005.0,300 A4.5,4.5 0 0 1 1014.0,300 A4.5,4.5 0 0 1 1023.0,300 L1050,300" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" />
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="1005.0" y="278.0" font-weight="bold">L2 10 µH</tspan></text>
+<circle cx="1050.0" cy="300.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<polyline points="1050.0,300.0 1050.0,320.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1050.0,330.0 1050.0,350.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1039.0,320.0 1061.0,320.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1039.0,330.0 1061.0,330.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="1066.0" y="322.0" font-weight="bold">C4</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.0" text-anchor="start" fill="#6b7280"><tspan x="1066.0" y="335.8" font-weight="normal">22 µF</tspan></text>
+<polyline points="1050.0,350.0 1050.0,357.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1041.0,357.0 1059.0,357.0" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1044.0,361.0 1056.0,361.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1047.0,365.0 1053.0,365.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="1005.0" y="404.0" font-weight="normal">output π-filter</tspan></text>
+<path d="M1050,300 L1240,300" fill="none" stroke="#d62728" stroke-width="1.8" stroke-linejoin="round" />
+<polyline points="1240.0,300.0 1240.0,292.0" fill="none" stroke="#d62728" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1231.0,292.0 1249.0,292.0" fill="none" stroke="#d62728" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#d62728"><tspan x="1240.0" y="287.0" font-weight="bold">+5V CLEAN</tspan></text>
+<circle cx="1100.0" cy="300.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<circle cx="1170.0" cy="300.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<path d="M1170,300 L1170,450" fill="none" stroke="#d62728" stroke-width="1.8" stroke-linejoin="round" />
+<polyline points="1170.0,450.0 1226.0,450.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="1187.0" y="444.0" width="22.0" height="12.0" rx="0" fill="#1b1f24" stroke="#1b1f24" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1b1f24"><tspan x="1198.0" y="438.0" font-weight="bold">FB1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#6b7280"><tspan x="1198.0" y="470.0" font-weight="normal">≥ 2 A</tspan></text>
+<circle cx="1226.0" cy="450.0" r="3.2" fill="#1b1f24" stroke="#1b1f24" stroke-width="0.5"/>
+<polyline points="1226.0,450.0 1226.0,470.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1226.0,480.0 1226.0,500.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1215.0,470.0 1237.0,470.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M1215.0,484.0 Q1226,478.0 1237.0,484.0" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" />
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" fill="#1b1f24"><tspan x="1211.0" y="467.0" font-weight="normal">+</tspan></text>
+<polyline points="1226.0,500.0 1226.0,507.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1217.0,507.0 1235.0,507.0" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1220.0,511.0 1232.0,511.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1223.0,515.0 1229.0,515.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#1b1f24"><tspan x="1238.0" y="468.0" font-weight="bold">C5</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#1b1f24"><tspan x="1130.0" y="528.0" font-weight="normal">C5 470 µF low-ESR ≥ 10 V</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#d62728"><tspan x="1130.0" y="542.0" font-weight="bold">→ RockBLOCK 5V In (pin 8)</tspan></text>
+<path d="M1100,300 L1100,580" fill="none" stroke="#d62728" stroke-width="1.8" stroke-linejoin="round" />
+<rect x="1040.0" y="580.0" width="130.0" height="70.0" rx="2" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.6"/>
+<polyline points="1040.0,615.0 1040.0,615.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="end" fill="#6b7280"><tspan x="1036.0" y="612.0" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#1b1f24"><tspan x="1046.0" y="619.0" font-weight="normal">GND</tspan></text>
+<polyline points="1170.0,615.0 1170.0,615.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#6b7280"><tspan x="1174.0" y="612.0" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#1b1f24"><tspan x="1164.0" y="619.0" font-weight="normal">OUT</tspan></text>
+<polyline points="1105.0,580.0 1105.0,580.0" fill="none" stroke="#1b1f24" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#6b7280"><tspan x="1108.0" y="576.0" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#1b1f24"><tspan x="1105.0" y="594.0" font-weight="normal">IN</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#1f3a5f"><tspan x="1040.0" y="572.0" font-weight="bold">U5</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1f3a5f"><tspan x="1105.0" y="619.0" font-weight="bold">3.3 V LDO</tspan></text>
+<polyline points="1040.0,615.0 1020.0,615.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1020.0,615.0 1020.0,622.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1011.0,622.0 1029.0,622.0" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1014.0,626.0 1026.0,626.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1017.0,630.0 1023.0,630.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M1170,615 L1220,615" fill="none" stroke="#c2185b" stroke-width="1.6" stroke-dasharray="10,3,2,3" stroke-linejoin="round" />
+<polyline points="1220.0,615.0 1220.0,607.0" fill="none" stroke="#d62728" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<polyline points="1211.0,607.0 1229.0,607.0" fill="none" stroke="#d62728" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#d62728"><tspan x="1220.0" y="602.0" font-weight="bold">+3.3V</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#6b7280"><tspan x="1105.0" y="668.0" font-weight="normal">500 mA (BOM: TI TLV75533)</tspan></text>
+<rect x="30.0" y="420.0" width="192.0" height="120.0" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1f3a5f"><tspan x="38.0" y="436.0" font-weight="bold">LEGEND</tspan></text>
+<polyline points="38.0,448.0 76.0,448.0" fill="none" stroke="#8b0000" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="84.0" y="452.0" font-weight="normal">Battery input</tspan></text>
+<polyline points="38.0,466.0 76.0,466.0" fill="none" stroke="#d62728" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="84.0" y="470.0" font-weight="normal">+5 V</tspan></text>
+<polyline points="38.0,484.0 76.0,484.0" fill="none" stroke="#c2185b" stroke-width="1.6" stroke-dasharray="10,3,2,3" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="84.0" y="488.0" font-weight="normal">+3.3 V</tspan></text>
+<polyline points="38.0,502.0 76.0,502.0" fill="none" stroke="#1b1f24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="84.0" y="506.0" font-weight="normal">control</tspan></text>
+<polyline points="38.0,520.0 76.0,520.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" fill="#1b1f24"><tspan x="84.0" y="524.0" font-weight="normal">ground</tspan></text>
+<rect x="250.0" y="470.0" width="660.0" height="121.2" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="258.0" y="485.5" font-weight="normal">• Chain (master §3.5): [Raw V_BAT] → TVS → ideal diode / PFET → LC π-filter → buck → +5 V clean.</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="258.0" y="499.1" font-weight="normal">• Values shown are those documented (L 10 µH, C 22 µF, 470 µF + ferrite); all other values and pin</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="258.0" y="512.8" font-weight="normal">  numbers → TBD at PCB design.</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="258.0" y="526.4" font-weight="normal">• TVS documented for 6S; bus is 4S (16.8 V max) — BOM recommends re-selection (e.g. SMCJ18A family) —</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="258.0" y="540.1" font-weight="normal">  VERIFY.</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="258.0" y="553.7" font-weight="normal">• RockBLOCK 9603 5 V input is limited to 450 mA (super-capacitor buffered); keep C5 + FB1 (MH-EVR-16).</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="258.0" y="567.4" font-weight="normal">• Feed point of this stage within the ArduSub power path (PDB AUX vs own fused branch) is not</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="258.0" y="581.0" font-weight="normal">  specified — MH-EVR-12.</tspan></text>
+</svg>

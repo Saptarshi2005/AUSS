@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="340" viewBox="0 0 900 340">
+<title>Figure 8.4 — Coordinate-frame conventions: ROS (ENU world, FLU body) versus MAVLink (NED local, FRD body) and the sign mapping applied by MAVROS</title>
+<rect x="0" y="0" width="900" height="340" fill="#ffffff"/>
+<defs><marker id="m_arrow_1565c0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker><marker id="m_arrow_2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker><marker id="m_arrow_b42318" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b42318"/></marker></defs>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="150.0" y="100.0" font-weight="bold">ROS base_link (FLU)</tspan></text>
+<polyline points="150.0,170.0 220.0,170.0" fill="none" stroke="#1565c0" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1565c0)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1565c0"><tspan x="232.6" y="174.0" font-weight="bold">x fwd</tspan></text>
+<polyline points="150.0,170.0 150.0,100.0" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_2e7d32)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#2e7d32"><tspan x="150.0" y="91.4" font-weight="bold">y left</tspan></text>
+<polyline points="150.0,170.0 110.0,210.0" fill="none" stroke="#b42318" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_b42318)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#b42318"><tspan x="102.8" y="221.2" font-weight="bold">z up (out)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="450.0" y="100.0" font-weight="bold">MAVLink body (FRD)</tspan></text>
+<polyline points="450.0,170.0 520.0,170.0" fill="none" stroke="#1565c0" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1565c0)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1565c0"><tspan x="532.6" y="174.0" font-weight="bold">x fwd</tspan></text>
+<polyline points="450.0,170.0 450.0,240.0" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_2e7d32)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#2e7d32"><tspan x="450.0" y="256.6" font-weight="bold">y right</tspan></text>
+<polyline points="450.0,170.0 410.0,210.0" fill="none" stroke="#b42318" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_b42318)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#b42318"><tspan x="402.8" y="221.2" font-weight="bold">z down (in)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="150.0" y="270.0" font-weight="normal">yaw + = CCW</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#1b1f24"><tspan x="450.0" y="270.0" font-weight="normal">yaw + = CW</tspan></text>
+<rect x="600.0" y="70.0" width="280.0" height="203.1" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="608.0" y="85.5" font-weight="normal">MAVROS setpoint_raw (FRAME_BODY_NED):</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="608.0" y="99.2" font-weight="normal">  vy_FRD = −vy_FLU,  vz_FRD = −vz_FLU</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="608.0" y="112.8" font-weight="normal">  yaw_rate_NED = −yaw_rate_ENU</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="608.0" y="126.5" font-weight="normal">→ publish ROS-convention values;</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="608.0" y="140.1" font-weight="normal">  never negate in the bridge (NAV-</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="608.0" y="153.8" font-weight="normal">  EVR-16).</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="608.0" y="167.4" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="608.0" y="181.1" font-weight="normal">ArduSub: body-frame positions are</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="608.0" y="194.7" font-weight="normal">offsets from current position (NAV-</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="608.0" y="208.4" font-weight="normal">  EVR-17).</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="608.0" y="222.0" font-weight="normal"></tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="608.0" y="235.7" font-weight="normal">Depth: publish /depth/pose z = −depth in</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="608.0" y="249.3" font-weight="normal">odom (REP-103); +down only on MAVLink</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="608.0" y="263.0" font-weight="normal">side (NAV-EVR-11).</tspan></text>
+</svg>

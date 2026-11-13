@@ -1,0 +1,35 @@
+\documentclass[tikz,border=2pt]{standalone}
+\input{auss_style.tex}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+% ArduSub side
+\node[zone, minimum width=3.9cm, minimum height=5.2cm, anchor=north west] at (-0.25,0.35) {};
+\node[anchor=north west, font=\tiny\bfseries, text=navy] at (-0.2,0.32) {PIXHAWK 6C / ArduSub};
+\node[sens, minimum width=1.6cm] (imu) at (0.6,-0.45) {internal IMU\\+ compass};
+\node[sens, minimum width=1.6cm] (bar) at (2.6,-0.45) {Bar30\\$z$ (I$^2$C)};
+\node[expt, minimum width=1.6cm] (flw) at (0.6,-1.45) {PMW3901\\flow (exp.)};
+\node[sens, minimum width=1.6cm] (png) at (2.6,-1.45) {Ping2\\altitude $h$};
+\node[proc, minimum width=3.4cm, minimum height=0.9cm] (ekf3) at (1.6,-2.75) {\textbf{EKF3}\\POSZ = Baro, VELXY = OptFlow (exp.),\\YAW = Compass};
+\node[proc, minimum width=3.4cm] (modes) at (1.6,-4.15) {Depth Hold, SURFTRAK,\\POSHOLD / GUIDED (needs position)};
+\draw[doc] (imu) -- (imu|-ekf3.north); \draw[doc] (bar) -- (bar|-ekf3.north);
+\draw[doc] (flw) -- (flw|-ekf3.north); \draw[doc] (png.west) -- (flw.east);
+\draw[doc] (ekf3) -- (modes);
+% ROS 2 side
+\node[zone, minimum width=4.55cm, minimum height=5.2cm, anchor=north west] at (3.95,0.35) {};
+\node[anchor=north west, font=\tiny\bfseries, text=navy] at (4.0,0.32) {JETSON ORIN NANO / ROS\,2};
+\node[tbd, minimum width=1.4cm] (bno) at (7.85,-0.45) {BNO085\\/imu/data};
+\node[tbd, minimum width=1.55cm] (tw) at (4.75,-0.45) {/optical\_flow/\\twist (node TBD)};
+\node[tbd, minimum width=1.4cm] (dp) at (6.3,-0.45) {/depth/pose\\(node TBD)};
+\node[proc, minimum width=4.1cm, minimum height=0.9cm] (rl) at (6.25,-1.85) {\textbf{robot\_localization EKF} (30 Hz)\\imu0: $\phi,\theta,\psi,\dot\phi,\dot\theta,\dot\psi$ $\cdot$ twist0: $u,v$\\pose0: $z$ $\cdot$ world\_frame = odom};
+\node[proc, minimum width=1.9cm] (nav) at (5.15,-3.25) {Nav2 ($x,y$)\\+ /target\_depth};
+\node[proc, minimum width=1.9cm] (ai) at (7.35,-3.25) {AI geo-referencing\\OctoMap (sonar)};
+\node[proc, minimum width=4.1cm] (br) at (6.25,-4.35) {nav2\_mavros\_bridge v2: type\_mask 1479,\\10 Hz keep-alive, 0.5 s timeout};
+\draw[und] (bno) -- (bno|-rl.north); \draw[und] (tw) -- (tw|-rl.north); \draw[und] (dp) -- (dp|-rl.north);
+\draw[doc] (rl.south-|nav) -- (nav); \draw[doc] (rl.south-|ai) -- (ai);
+\draw[doc] (nav) -- (nav|-br.north);
+% cross links
+\draw[und] (bar.east) -- node[lab,above]{MAVROS} (tw.west);
+\draw[und] (br.west) -- (modes.east);
+\node[font=\tiny, anchor=north west, align=left] at (-0.25,-4.95) {Two independent estimators: EKF3 governs ArduSub control; robot\_localization governs Nav2 / AI. ArduSub does not\\see the ROS\,2 estimate unless forwarded (NAV-EVR-20). Flow and depth reach ROS\,2 only through MAVROS-derived nodes (MH-EVR-05/06);\\setpoints return as MAVLink \#84 over a link whose fcu\_url is TBD (MH-EVR-03). Dashed: data path required but not yet implemented.};
+\end{tikzpicture}
+\end{document}

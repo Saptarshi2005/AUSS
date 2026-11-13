@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="420" viewBox="0 0 900 420">
+<title>Figure 7.2 — MS5837-30BA (Bar30) to Pixhawk 6C I²C interface (straight-through, pin n ↔ pin n)</title>
+<rect x="0" y="0" width="900" height="420" fill="#ffffff"/>
+<defs></defs>
+<rect x="60.0" y="70.0" width="120.0" height="156.0" rx="0" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.6"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1f3a5f"><tspan x="120.0" y="62.0" font-weight="bold">PIXHAWK 6C — I2C (JST-GH 4)</tspan></text>
+<rect x="620.0" y="70.0" width="150.0" height="156.0" rx="0" fill="#eef3f9" stroke="#1f3a5f" stroke-width="1.6"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#1f3a5f"><tspan x="695.0" y="62.0" font-weight="bold">U3 Bar30 (MS5837-30BA)</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="end" fill="#1b1f24"><tspan x="172.0" y="92.0" font-weight="normal">VCC</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" fill="#6b7280"><tspan x="68.0" y="92.0" font-weight="normal">+5 V</tspan></text>
+<rect x="180.0" y="79.0" width="22.0" height="18.0" rx="0" fill="#fffdf5" stroke="#1b1f24" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="191.0" y="92.0" font-weight="bold">1</tspan></text>
+<rect x="598.0" y="79.0" width="22.0" height="18.0" rx="0" fill="#fffdf5" stroke="#1b1f24" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="609.0" y="92.0" font-weight="bold">1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="628.0" y="92.0" font-weight="normal">Vin (red)</tspan></text>
+<polyline points="202.0,88.0 598.0,88.0" fill="none" stroke="#d62728" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="261.1" y="71.5" width="47.8" height="13.0" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#1b1f24"><tspan x="285.0" y="80.0" font-weight="normal">P:I2C-1</tspan></text>
+<rect x="496.5" y="71.5" width="37.0" height="13.0" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#1b1f24"><tspan x="515.0" y="80.0" font-weight="normal">B30-1</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="end" fill="#1b1f24"><tspan x="172.0" y="126.0" font-weight="normal">I2C2_SCL</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" fill="#6b7280"><tspan x="68.0" y="126.0" font-weight="normal">3.3 V</tspan></text>
+<rect x="180.0" y="113.0" width="22.0" height="18.0" rx="0" fill="#fffdf5" stroke="#1b1f24" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="191.0" y="126.0" font-weight="bold">2</tspan></text>
+<rect x="598.0" y="113.0" width="22.0" height="18.0" rx="0" fill="#fffdf5" stroke="#1b1f24" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="609.0" y="126.0" font-weight="bold">2</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="628.0" y="126.0" font-weight="normal">SCL (green!)</tspan></text>
+<polyline points="202.0,122.0 598.0,122.0" fill="none" stroke="#b8860b" stroke-width="1.8" stroke-dasharray="7,3" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="261.1" y="105.5" width="47.8" height="13.0" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#1b1f24"><tspan x="285.0" y="114.0" font-weight="normal">P:I2C-2</tspan></text>
+<rect x="496.5" y="105.5" width="37.0" height="13.0" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#1b1f24"><tspan x="515.0" y="114.0" font-weight="normal">B30-2</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="end" fill="#1b1f24"><tspan x="172.0" y="160.0" font-weight="normal">I2C2_SDA</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" fill="#6b7280"><tspan x="68.0" y="160.0" font-weight="normal">3.3 V</tspan></text>
+<rect x="180.0" y="147.0" width="22.0" height="18.0" rx="0" fill="#fffdf5" stroke="#1b1f24" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="191.0" y="160.0" font-weight="bold">3</tspan></text>
+<rect x="598.0" y="147.0" width="22.0" height="18.0" rx="0" fill="#fffdf5" stroke="#1b1f24" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="609.0" y="160.0" font-weight="bold">3</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="628.0" y="160.0" font-weight="normal">SDA (white!)</tspan></text>
+<polyline points="202.0,156.0 598.0,156.0" fill="none" stroke="#2e7d32" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="261.1" y="139.4" width="47.8" height="13.0" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#1b1f24"><tspan x="285.0" y="148.0" font-weight="normal">P:I2C-3</tspan></text>
+<rect x="496.5" y="139.4" width="37.0" height="13.0" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#1b1f24"><tspan x="515.0" y="148.0" font-weight="normal">B30-3</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="end" fill="#1b1f24"><tspan x="172.0" y="194.0" font-weight="normal">GND</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" text-anchor="start" fill="#6b7280"><tspan x="68.0" y="194.0" font-weight="normal">0 V</tspan></text>
+<rect x="180.0" y="181.0" width="22.0" height="18.0" rx="0" fill="#fffdf5" stroke="#1b1f24" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="191.0" y="194.0" font-weight="bold">4</tspan></text>
+<rect x="598.0" y="181.0" width="22.0" height="18.0" rx="0" fill="#fffdf5" stroke="#1b1f24" stroke-width="1"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#1b1f24"><tspan x="609.0" y="194.0" font-weight="bold">4</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="628.0" y="194.0" font-weight="normal">GND (black)</tspan></text>
+<polyline points="202.0,190.0 598.0,190.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="261.1" y="173.4" width="47.8" height="13.0" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#1b1f24"><tspan x="285.0" y="182.0" font-weight="normal">P:I2C-4</tspan></text>
+<rect x="496.5" y="173.4" width="37.0" height="13.0" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#1b1f24"><tspan x="515.0" y="182.0" font-weight="normal">B30-4</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" fill="#b42318"><tspan x="450.0" y="242.0" font-weight="normal">Harness colour code: SCL yellow, SDA green — factory leads differ → wire by PIN NUMBER, never by colour.</tspan></text>
+<rect x="30.0" y="260.0" width="840.0" height="121.2" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="275.5" font-weight="normal">Electrical (CONFIRMED): Vin 2.5–5.5 V ← pin 1 +5 V; I²C logic 2.5–3.6 V = Pixhawk 3.3 V → no level shifter; 0x76; 1.25 mA peak.</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="289.1" font-weight="normal">Firmware: I2C port = I2C2 = ArduPilot bus 2 → BARO_EXT_BUS = 2 (default 1 = GPS1). Diagnostic: BARO_EXT_BUS = −1 + BARO_PROBE_EXT</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="302.8" font-weight="normal">  = 512.</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="316.4" font-weight="normal">Fluid: BARO_SPEC_GRAV = 1.000 fresh / 1.024 sea. Pass: depth in QGC; BARO2_DEVID ≠ 0.</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="330.1" font-weight="normal">CONDITIONAL: units with SN suffix ≤ 20221100 → I2C port carries I2C4 (internal baro 0x76/0x77 conflict) → use GPS2 pins 4 (SCL) /</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="343.7" font-weight="normal">  5 (SDA),</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="357.4" font-weight="normal">  pin 1 +5 V, pin 6 GND, via 6-to-4-pin adapter; keep BARO_EXT_BUS = 2.  Master rule: keep I²C runs short (≤ 15 cm) — VERIFY (MH-</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="38.0" y="371.0" font-weight="normal">  EVR-22).</tspan></text>
+</svg>

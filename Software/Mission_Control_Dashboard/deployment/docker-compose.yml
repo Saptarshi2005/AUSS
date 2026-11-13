@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  auss-control-center:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile
+    container_name: auss_mission_control
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite+aiosqlite:///storage/auss_control.db
+      - ENVIRONMENT=production
+      - LOG_LEVEL=INFO
+    volumes:
+      - auss_storage:/app/storage
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  auss_storage:
+    name: auss_control_storage

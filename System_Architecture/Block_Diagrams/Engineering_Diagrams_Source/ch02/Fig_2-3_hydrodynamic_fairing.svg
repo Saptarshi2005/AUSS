@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="430" viewBox="0 0 900 430">
+<title>Figure 2.3 — Hydrodynamic hull and fairing representation: flooded streamlined fairing over cylindrical pressure vessels, with the fixed SATCOM mast contributing frontal area</title>
+<rect x="0" y="0" width="900" height="430" fill="#ffffff"/>
+<defs><marker id="m_arrow_1565c0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker></defs>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="450.0" y="26.0" font-weight="bold">SIDE ELEVATION (schematic — dimensions and C_D from CAD/CFD, not yet available)</tspan></text>
+<path d="M30,80 C200,80 220,80 870,80" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,114 C200,114 220,114 870,114" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,148 C200,148 220,148 870,148" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,182 C200,182 220,182 870,182" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,216 C200,216 220,216 870,216" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,250 C200,250 220,250 870,250" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,284 C200,284 220,284 870,284" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,318 C200,318 220,318 870,318" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,352 C200,352 220,352 870,352" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,386 C200,386 220,386 870,386" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M120,240 C120,170 210,140 330,140 L640,140 C740,140 800,190 840,240 C800,290 740,330 640,330 L330,330 C210,330 120,300 120,240 Z" fill="#ffffff" stroke="#1f3a5f" stroke-width="2.2" stroke-linejoin="round" />
+<rect x="260.0" y="195.0" width="380.0" height="90.0" rx="8" fill="#eef3f9" stroke="#1b1f24" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1b1f24"><tspan x="450.0" y="245.0" font-weight="bold">pressure hull ID 120 / OD 130 × L 400 mm</tspan></text>
+<rect x="450.0" y="60.0" width="14.0" height="82.0" rx="0" fill="#cfd8dc" stroke="#1b1f24" stroke-width="1.2"/>
+<ellipse cx="457.0" cy="52.0" rx="28" ry="17" fill="#fff3e0" stroke="#c25e00" stroke-width="1.4"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#c25e00"><tspan x="492.0" y="50.0" font-weight="normal">fixed mast + radome: drag on every transit (§2.3)</tspan></text>
+<polyline points="40.0,240.0 110.0,240.0" fill="none" stroke="#1565c0" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#m_arrow_1565c0)"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#1565c0"><tspan x="40.0" y="230.0" font-weight="bold">flow, v</tspan></text>
+<rect x="150.0" y="336.0" width="600.0" height="0.1" rx="0" fill="none" stroke="#6b7280" stroke-width="1.2"/>
+<rect x="150.0" y="355.0" width="620.0" height="80.2" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="0.9"/>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="158.0" y="370.5" font-weight="normal">F_D = ½ ρ v² C_D A   (Eq. 2.6) — drag ∝ v²; A must include the mast/radome frontal area.</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="158.0" y="384.1" font-weight="normal">Fairing: flooded fibreglass or carbon fibre (non-pressure). Radome: GRP only — never carbon</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="158.0" y="397.8" font-weight="normal">  fibre (§3.8).</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="158.0" y="411.4" font-weight="normal">Thruster positions: 6 × T200 Vectored layout (Fig. 6.2) — integration into the fairing: CAD,</tspan></text>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#1b1f24"><tspan x="158.0" y="425.1" font-weight="normal">  VERIFY (MH-EVR-01).</tspan></text>
+</svg>
