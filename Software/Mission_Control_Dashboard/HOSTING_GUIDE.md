@@ -43,6 +43,26 @@ To cleanly stop all background processes:
 
 ---
 
+## 0.2 Running on XAMPP Server (Apache + PHP + MySQL) on Localhost
+
+The AUSS Mission Control Center includes a native **PHP & MySQL REST backend** (`api/`) with **Server-Sent Events (SSE) real-time streaming** designed specifically for XAMPP!
+
+### How to Run in XAMPP:
+1. Start **Apache** and **MySQL** in your XAMPP Control Panel.
+2. Deploy to your XAMPP `htdocs` directory:
+   * **macOS / Linux**: Run `./DEPLOY_TO_XAMPP.sh` (or copy this folder to `/Applications/XAMPP/xamppfiles/htdocs/auss/`).
+   * **Windows**: Double-click `DEPLOY_TO_XAMPP.bat` (or copy this folder to `C:\xampp\htdocs\auss\`).
+3. Open in your web browser:
+   * **👉 `http://localhost/auss/`** (or `http://localhost/auss/index.html`)
+
+### What Happens Automatically:
+* **Real-time Live Telemetry**: The dashboard establishes an SSE live connection to `http://localhost/auss/api/telemetry.php?stream=1`, streaming live updates (depth, speed, heading, battery discharge, coordinates) at 1 Hz directly from Apache!
+* **Database Connection**: The PHP backend connects automatically to MySQL (`localhost:3306`, user `root`, no password, database `auss_control`). If MySQL is not running, it gracefully falls back to SQLite.
+* **Header Status**: The command header will display `XAMPP PHP` in vibrant green (`ONLINE`).
+* **Database Schema**: To view or import the MySQL schema via phpMyAdmin, open `http://localhost/phpmyadmin` and import `storage/auss_mysql_schema.sql`.
+
+---
+
 ## 1. Option A: Local & Lab Network Hosting (Easiest & Fastest)
 
 Use this method to demonstrate the dashboard in your lab, classroom, or presentation room. Anyone connected to the same Wi-Fi network can view the dashboard on their phone, tablet, or laptop.

@@ -104,6 +104,7 @@ interface TelemetryContextType {
   setVehicleOperatingMode: (mode: VehicleOperatingMode) => void;
   failsafeState: FailsafeState;
   backendConnected: boolean;
+  backendType: 'FASTAPI_WS' | 'XAMPP_PHP' | 'SIMULATION';
   
   // Real-time Telemetry Data
   navigation: NavigationTelemetry;
@@ -271,90 +272,153 @@ export const TelemetryProvider: React.FC<{ children: ReactNode }> = ({ children 
     }
   }, [audioMuted]);
 
-  // Backend Health Polling & WebSocket connection
+  const [backendType, setBackendType] = useState<'FASTAPI_WS' | 'XAMPP_PHP' | 'SIMULATION'>('SIMULATION');
+
+  const applyTelemetryData = useCallback((data: any) => {
+    if (data.navigation) {
+      const depth = Number(data.navigation.depth_m ?? data.navigation.depth ?? 14.0);
+      const speed = Number(data.navigation.speed_mps ?? data.navigation.speed ?? 0.71);
+      const heading = Number(data.navigation.heading_deg ?? data.navigation.heading ?? 88.0);
+      const pitch = Number(data.navigation.pitch_deg ?? data.navigation.pitch ?? 0.0);
+      const roll = Number(data.navigation.roll_deg ?? data.navigation.roll ?? 0.0);
+      const xm = Number(data.navigation.x_m ?? data.navigation.x ?? 0.0);
+      const ym = Number(data.navigation.y_m ?? data.navigation.y ?? 0.0);
+      const uncert = Number(data.navigation.uncertainty_1sigma_m ?? data.navigation.uncertainty ?? 2.0);
+
+      setNavigation((prev) => ({
+        ...prev,
+        depthM: depth,
+        depth: depth,
+        speedMps: speed,
+        speed: speed,
+        headingDeg: heading,
+        heading: heading,
+        pitchDeg: pitch,
+        pitch: pitch,
+        rollDeg: roll,
+        roll: roll,
+        xM: xm,
+        yM: ym,
+        uncertainty1SigmaM: uncert,
+        uncertainty1Sigma: uncert,
+      }));
+    }
+
+    if (data.power) {
+      const soc = Number(data.power.battery_soc_pct ?? data.power.soc ?? 77.3);
+      const v = Number(data.power.battery_v ?? data.power.voltage ?? 16.16);
+      const a = Number(data.power.battery_a ?? data.power.current ?? 3.92);
+      const pwr = Number(data.power.power_w ?? data.power.power ?? 63.8);
+      const endur = Number(data.power.est_endurance_h ?? data.power.enduranceHours ?? 4.1);
+
+      setPower((prev) => ({
+        ...prev,
+        socPct: soc,
+        soc: soc,
+        packVoltageV: v,
+        voltage: v,
+        packCurrentA: a,
+        current: a,
+        powerW: pwr,
+        estimatedEnduranceHours: endur,
+        enduranceHours: endur,
+      }));
+    }
+
+    if (data.playback) {
+      if (data.playback.elapsed_s !== undefined) {
+        setCurrentTimeS(Number(data.playback.elapsed_s));
+      }
+      if (data.playback.is_running !== undefined) {
+        setIsPaused(!data.playback.is_running);
+      }
+    }
+
+    if (data.vehicle) {
+      if (data.vehicle.failsafe_state) {
+        setFailsafeState(data.vehicle.failsafe_state as FailsafeState);
+      }
+    }
+  }, []);
+
+  // Multi-Backend Health Polling & Live Data Streaming
   useEffect(() => {
     let ws: WebSocket | null = null;
+    let sse: EventSource | null = null;
     let pollInterval: NodeJS.Timeout | null = null;
 
-    const checkBackend = async () => {
+    const checkBackends = async () => {
+      // 1. First probe XAMPP Apache PHP backend on current host or relative origin
+      if (window.location.protocol.startsWith('http')) {
+        try {
+          const phpUrl = new URL('api/health.php', window.location.href).href;
+          const resp = await fetch(phpUrl, { signal: AbortSignal.timeout(1200) });
+          if (resp.ok) {
+            const info = await resp.json();
+            if (info.backend === 'xampp_php') {
+              setBackendConnected(true);
+              setBackendType('XAMPP_PHP');
+              if (!sse || sse.readyState === EventSource.CLOSED) {
+                const streamUrl = new URL('api/telemetry.php?stream=1', window.location.href).href;
+                sse = new EventSource(streamUrl);
+                sse.onmessage = (event) => {
+                  try {
+                    const d = JSON.parse(event.data);
+                    applyTelemetryData(d);
+                  } catch {}
+                };
+                sse.onerror = () => {
+                  if (sse) sse.close();
+                  sse = null;
+                };
+              }
+              return;
+            }
+          }
+        } catch {}
+      }
+
+      // 2. Check Python FastAPI on port 8000
       try {
         const resp = await fetch('http://localhost:8000/api/v1/health', { signal: AbortSignal.timeout(1200) });
         if (resp.ok) {
           setBackendConnected(true);
+          setBackendType('FASTAPI_WS');
           if (!ws || ws.readyState === WebSocket.CLOSED) {
-            connectWebSocket();
+            ws = new WebSocket('ws://localhost:8000/ws/telemetry');
+            ws.onmessage = (event) => {
+              try {
+                const d = JSON.parse(event.data);
+                applyTelemetryData(d);
+              } catch {}
+            };
+            ws.onerror = () => {
+              if (ws) ws.close();
+              ws = null;
+            };
           }
-        } else {
-          setBackendConnected(false);
+          return;
         }
-      } catch {
-        setBackendConnected(false);
-      }
+      } catch {}
+
+      // 3. Fallback to offline client-side simulation
+      setBackendConnected(false);
+      setBackendType('SIMULATION');
+      if (ws) { ws.close(); ws = null; }
+      if (sse) { sse.close(); sse = null; }
     };
 
-    const connectWebSocket = () => {
-      try {
-        ws = new WebSocket('ws://localhost:8000/ws/telemetry');
-        ws.onmessage = (event) => {
-          try {
-            const data = JSON.parse(event.data);
-            if (data.navigation) {
-              setNavigation((prev) => ({
-                ...prev,
-                depthM: data.navigation.depth_m ?? prev.depthM,
-                speedMps: data.navigation.speed_mps ?? prev.speedMps,
-                headingDeg: data.navigation.heading_deg ?? prev.headingDeg,
-                pitchDeg: data.navigation.pitch_deg ?? prev.pitchDeg,
-                rollDeg: data.navigation.roll_deg ?? prev.rollDeg,
-                xM: data.navigation.x_m ?? prev.xM,
-                yM: data.navigation.y_m ?? prev.yM,
-                uncertainty1SigmaM: data.navigation.uncertainty_1sigma_m ?? prev.uncertainty1SigmaM,
-              }));
-            }
-            if (data.power) {
-              setPower((prev) => ({
-                ...prev,
-                socPct: data.power.battery_soc_pct ?? prev.socPct,
-                packVoltageV: data.power.battery_v ?? prev.packVoltageV,
-                packCurrentA: data.power.battery_a ?? prev.packCurrentA,
-                powerW: data.power.power_w ?? prev.powerW,
-                estimatedEnduranceHours: data.power.est_endurance_h ?? prev.estimatedEnduranceHours,
-              }));
-            }
-            if (data.playback) {
-              setCurrentTimeS(data.playback.elapsed_s);
-              setIsPaused(!data.playback.is_running);
-            }
-            if (data.vehicle) {
-              if (data.vehicle.failsafe_state) {
-                setFailsafeState(data.vehicle.failsafe_state as FailsafeState);
-              }
-            }
-          } catch {
-            // Ignore malformed WS frames
-          }
-        };
-        ws.onerror = () => {
-          setBackendConnected(false);
-        };
-        ws.onclose = () => {
-          setBackendConnected(false);
-        };
-      } catch {
-        setBackendConnected(false);
-      }
-    };
-
-    checkBackend();
-    pollInterval = setInterval(checkBackend, 3000);
+    checkBackends();
+    pollInterval = setInterval(checkBackends, 3500);
 
     return () => {
       if (pollInterval) clearInterval(pollInterval);
       if (ws) ws.close();
+      if (sse) sse.close();
     };
-  }, []);
+  }, [applyTelemetryData]);
 
-  // Client-side physics simulation ticker (runs smoothly whether backend is alive or offline!)
+  // Real-time client-side physics simulation ticker (runs continuously to provide live updating data!)
   useEffect(() => {
     if (isPaused) return;
 
@@ -382,26 +446,37 @@ export const TelemetryProvider: React.FC<{ children: ReactNode }> = ({ children 
         const depth = 14.0 + 0.3 * Math.sin(nextTime * 0.08);
         const speed = 0.71 + 0.05 * Math.sin(nextTime * 0.04);
         const uncert = 2.0 + 0.0018 * nextTime;
+        const endur = Math.max(0.5, ((currentSoc - 20.0) / 100.0 * 504.0) / pwrW);
 
         setNavigation((p) => ({
           ...p,
           depthM: depth,
+          depth: depth,
           speedMps: speed,
+          speed: speed,
           headingDeg: heading,
+          heading: heading,
           pitchDeg: 0.3 * Math.sin(nextTime * 0.15),
+          pitch: 0.3 * Math.sin(nextTime * 0.15),
           rollDeg: 0.4 * Math.cos(nextTime * 0.12),
+          roll: 0.4 * Math.cos(nextTime * 0.12),
           xM: xM,
           yM: yM,
           uncertainty1SigmaM: uncert,
+          uncertainty1Sigma: uncert,
         }));
 
         setPower((p) => ({
           ...p,
           socPct: currentSoc,
+          soc: currentSoc,
           packVoltageV: currentV,
+          voltage: currentV,
           packCurrentA: currentA,
+          current: currentA,
           powerW: pwrW,
-          estimatedEnduranceHours: Math.max(0.5, ((currentSoc - 20.0) / 100.0 * 504.0) / pwrW),
+          estimatedEnduranceHours: endur,
+          enduranceHours: endur,
         }));
 
         setMissionProgress((p: MissionExecutionProgress) => ({
@@ -411,6 +486,35 @@ export const TelemetryProvider: React.FC<{ children: ReactNode }> = ({ children 
           phase: `mission · WP${Math.min(16, Math.floor(progressPct / 6.25) + 1)}`,
         }));
 
+        // Dynamically update telemetry history so charts crawl across the screen live
+        if (Math.floor(nextTime) % 2 === 0) {
+          const formatTimeStr = (sec: number) => {
+            const h = Math.floor(sec / 3600);
+            const m = Math.floor((sec % 3600) / 60);
+            const s = Math.floor(sec % 60);
+            return `T+${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+          };
+          const timeStr = formatTimeStr(nextTime);
+          setTelemetryHistory((h) => [
+            ...h.slice(-40),
+            {
+              time: timeStr,
+              timestamp: timeStr,
+              depth: Number(depth.toFixed(1)),
+              battery: Number(currentSoc.toFixed(1)),
+              soc: Number(currentSoc.toFixed(1)),
+              voltage: Number(currentV.toFixed(2)),
+              power: Number(pwrW.toFixed(1)),
+              powerW: Number(pwrW.toFixed(1)),
+              speed: Number(speed.toFixed(2)),
+              heading: Number(heading.toFixed(0)),
+              pitch: 0.1,
+              roll: -0.1,
+              temperature: 24.5,
+            }
+          ]);
+        }
+
         return nextTime;
       });
     }, 1000);
@@ -418,42 +522,44 @@ export const TelemetryProvider: React.FC<{ children: ReactNode }> = ({ children 
     return () => clearInterval(interval);
   }, [isPaused, simulationSpeed, totalDurationS]);
 
-  // Simulation Controls
-  const pauseSimulation = () => {
-    setIsPaused(true);
+  const sendSimulationCommand = (body: Record<string, any>) => {
+    // 1. Try XAMPP PHP backend
+    if (window.location.protocol.startsWith('http')) {
+      const phpSimUrl = new URL('api/simulation.php', window.location.href).href;
+      fetch(phpSimUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+      }).catch(() => {});
+    }
+    // 2. Try FastAPI backend
     fetch('http://localhost:8000/api/v1/simulation/control', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'pause' }),
+      body: JSON.stringify(body),
     }).catch(() => {});
+  };
+
+  // Simulation Controls
+  const pauseSimulation = () => {
+    setIsPaused(true);
+    sendSimulationCommand({ action: 'pause' });
   };
 
   const resumeSimulation = () => {
     setIsPaused(false);
-    fetch('http://localhost:8000/api/v1/simulation/control', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'resume' }),
-    }).catch(() => {});
+    sendSimulationCommand({ action: 'resume' });
   };
 
   const restartSimulation = () => {
     setCurrentTimeS(0);
     setIsPaused(false);
-    fetch('http://localhost:8000/api/v1/simulation/control', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'restart' }),
-    }).catch(() => {});
+    sendSimulationCommand({ action: 'restart' });
   };
 
   const setSimulationTime = (timeS: number) => {
     setCurrentTimeS(timeS);
-    fetch('http://localhost:8000/api/v1/simulation/control', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'set_time', time_s: timeS }),
-    }).catch(() => {});
+    sendSimulationCommand({ action: 'seek', time_s: timeS });
   };
 
   const setScenario = (scenarioId: string) => {
@@ -462,13 +568,14 @@ export const TelemetryProvider: React.FC<{ children: ReactNode }> = ({ children 
     if (scen) {
       setTotalDurationS(scen.duration_s);
       setCurrentTimeS(0);
-      setNavigation((p) => ({ ...p, depthM: scen.target_depth_m }));
+      setNavigation((p) => ({ ...p, depthM: scen.target_depth_m, depth: scen.target_depth_m }));
     }
-    fetch('http://localhost:8000/api/v1/simulation/control', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'set_scenario', scenario_id: scenarioId }),
-    }).catch(() => {});
+    sendSimulationCommand({ action: 'set_scenario', scenario_id: scenarioId, scenario_name: scen?.name });
+  };
+
+  const handleSetSimulationSpeed = (speed: number) => {
+    setSimulationSpeed(speed);
+    sendSimulationCommand({ action: 'set_speed', speed });
   };
 
   const setOperatingMode = (mode: 'SIMULATION' | 'LIVE_HARDWARE') => {
@@ -555,6 +662,7 @@ export const TelemetryProvider: React.FC<{ children: ReactNode }> = ({ children 
         setVehicleOperatingMode,
         failsafeState,
         backendConnected,
+        backendType,
 
         navigation,
         power,
@@ -576,7 +684,7 @@ export const TelemetryProvider: React.FC<{ children: ReactNode }> = ({ children 
         resumeSimulation,
         restartSimulation,
         simulationSpeed,
-        setSimulationSpeed,
+        setSimulationSpeed: handleSetSimulationSpeed,
         currentTimeS,
         setSimulationTime,
         seekToTime: (t: number) => setCurrentTimeS(t),

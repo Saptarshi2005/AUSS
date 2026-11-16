@@ -30,6 +30,7 @@ export const Header: React.FC<HeaderProps> = ({ onToggleAlertsDrawer }) => {
     vehicleOperatingMode, 
     failsafeState,
     backendConnected,
+    backendType,
     events, 
     audioMuted, 
     setAudioMuted,
@@ -249,11 +250,11 @@ export const Header: React.FC<HeaderProps> = ({ onToggleAlertsDrawer }) => {
               )}
             </div>
 
-            {/* Backend Connectivity Status */}
-            <div className="hidden md:flex items-center space-x-1 text-[10px] text-slate-400" title={backendConnected ? "Connected to Python FastAPI Backend & SQLite" : "Local Standalone Simulation"}>
+            {/* Backend Connectivity Status (XAMPP PHP / FastAPI WS / Local Simulation) */}
+            <div className="hidden md:flex items-center space-x-1.5 text-[10px] text-slate-400" title={backendConnected ? `Connected to ${backendType === 'XAMPP_PHP' ? 'XAMPP Apache PHP & MySQL' : 'FastAPI ROS 2 WebSocket'}` : "Local Standalone Simulation"}>
               <Server className={`w-3 h-3 ${backendConnected ? 'text-emerald-400' : 'text-amber-400'}`} />
-              <span className={backendConnected ? 'text-emerald-300' : 'text-amber-300'}>
-                {backendConnected ? 'API OK' : 'LOCAL SIM'}
+              <span className={`font-mono text-[10px] ${backendConnected ? 'text-emerald-300 font-bold' : 'text-amber-300'}`}>
+                {backendType === 'XAMPP_PHP' ? 'XAMPP PHP' : backendType === 'FASTAPI_WS' ? 'FASTAPI WS' : 'LOCAL SIM'}
               </span>
             </div>
 

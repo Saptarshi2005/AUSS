@@ -192,11 +192,13 @@ The hardware stack is documented in detail in the [Master Engineering Reference 
 
 The repository includes a modern Command and Control (C2) web application located in [`Software/Mission_Control_Dashboard/`](Software/Mission_Control_Dashboard/):
 
-- **Frontend:** React 18, TypeScript, Vite, Tailwind CSS, Lucide icons.
+- **Frontend:** React 18, TypeScript, Vite, Tailwind CSS, Lucide icons, independent panel scrolling, and tactical cross-browser scrollbar controls.
 - **3D Telemetry:** Three.js-powered real-time 3D vehicle attitude indicator (pitch, roll, yaw visualization).
 - **Geospatial Mapping:** Leaflet / OpenStreetMap integration displaying vehicle surface coordinates, planned waypoints, and acoustic tracking vectors.
-- **Backend Server:** FastAPI Python backend serving REST APIs, WebSocket streaming endpoints, and SQLite mission telemetry storage.
-- **Simulation & Testing:** Includes built-in mock telemetry generator (`python -m backend.app.mock_telemetry`) for standalone UI validation without physical hardware.
+- **Dual-Backend Support:**
+  - **FastAPI Python Backend:** Serving high-performance async REST APIs, WebSocket streaming endpoints (`/api/v1/telemetry/ws`), and SQLite mission storage.
+  - **Native XAMPP PHP & MySQL Backend (`api/`):** Dedicated Apache/PHP REST API with Server-Sent Events (SSE) streaming (`api/telemetry.php?stream=1`), MySQL persistence (`storage/auss_mysql_schema.sql`), `.htaccess` routing, and one-click deployment scripts (`DEPLOY_TO_XAMPP.sh`, `DEPLOY_TO_XAMPP.bat`).
+- **Simulation & Testing:** Built-in mock telemetry generators supporting both FastAPI and PHP simulation control endpoints for complete offline validation without hardware.
 
 ---
 
