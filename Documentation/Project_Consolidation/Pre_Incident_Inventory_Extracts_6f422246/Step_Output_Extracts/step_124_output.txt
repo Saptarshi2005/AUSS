@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+      "browser_download_url": "https://github.com/cli/cli/releases/download/v2.104.0/gh_2.104.0_macOS_amd64.zip"
+      "browser_download_url": "https://github.com/cli/cli/releases/download/v2.104.0/gh_2.104.0_macOS_arm64.zip"
+      "browser_download_url": "https://github.com/cli/cli/releases/download/v2.104.0/gh_2.104.0_macOS_universal.pkg"

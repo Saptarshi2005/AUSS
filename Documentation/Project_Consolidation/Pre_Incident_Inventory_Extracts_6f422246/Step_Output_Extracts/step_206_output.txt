@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+Listing tracked patterns
+    *.zip (.gitattributes)
+    *.step (.gitattributes)
+    *.stp (.gitattributes)
+    *.stl (.gitattributes)
+    *.obj (.gitattributes)
+    *.blend (.gitattributes)
+    *.db (.gitattributes)
+    *.sqlite (.gitattributes)
+    documentation/master_handbook/auss_final_master_engineering_handbook.pdf (.gitattributes)
+    references/jmse-12-01725.pdf (.gitattributes)
+    images_and_media/*.png (.gitattributes)
+Listing excluded patterns

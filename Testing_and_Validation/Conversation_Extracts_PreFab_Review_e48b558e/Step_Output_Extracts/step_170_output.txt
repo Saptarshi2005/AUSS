@@ -1,0 +1,13 @@
+Created At: 2026-11-30T19:41:06+05:30
+Completed At: 2026-11-30T19:41:07+05:30
+Command exited with code 0.
+
+Command output:
+Total Dry Assembly Mass: 16.049 kg
+Centre of Gravity (CG): Z=433.95 mm (fore-aft), Y=-5.05 mm (vertical), X=-0.20 mm (lateral)
+Displacement of Pressure Hull: 5.769 kgf
+Displacement of Fairing Plastic & Wet HW: 3.758 kgf
+Required Net Buoyancy from Syntactic Foam: 7.022 kgf
+Required Syntactic Foam Volume: 12.21 Litres (Mass: 5.50 kg)
+Centre of Buoyancy (CB): Z=450.00 mm, Y=21.22 mm
+Metacentric Height (BG = CB_y - CG_y): 26.27 mm

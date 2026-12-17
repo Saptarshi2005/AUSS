@@ -1,0 +1,97 @@
+Created At: 2026-11-30T17:29:29+05:30
+Completed At: 2026-11-30T17:29:30+05:30
+Command exited with code 0.
+
+Command output:
+Page 1 mentions vectored thruster:
+   Final consolidated edition — construction, wiring, integration, configuration, 
+   Reference configuration
+   T200 (Vectored) · Bar30 · BNO085 · PMW3901 (experimental) · Ping2
+   over-discharged or overcharged; fit the main fuse before the first connection. Thrusters start without warning when the 
+Page 13 mentions vectored thruster:
+   Figure 6.2 — Vectored frame (FRAME_CONFIG = 1): thruster positions, motor numbering and AP_Motors6DOF 
+   Figure 6.3 — Pixhawk 6C I/O PWM OUT to PWM breakout, six Basic ESCs and six T200 thrusters (pin-level).......64
+   configuration)..........................................................................................................
+Page 23 mentions vectored thruster:
+   the companion computer as /imu/data (§7.5, §8.5). Its ROS 2 driver, covariance configuration, calibration
+   running ArduSub. The Rev 7 two-thruster mixing law and Teensy PWM generation are retained only as control-
+   Two-thruster differential drive (master 
+   §4.3) vs six-thruster Vectored frame 
+   Six T200 in the Vectored layout (FRAME_CONFIG = 1). 
+   Teensy-based thruster control (master 
+   “thrusters neutral on surface” requires a Teensy → 
+   4S bus voltage adopted by all (T200 20 V limit). PM02 → 
+Page 30 mentions vectored thruster:
+   treating it as an appendage to be added later. In the selected configuration the six T200 thrusters of the
+   Vectored frame (Fig. 6.2) must also be integrated into the fairing; their placement is a CAD item (MH-EVR-01).
+Page 41 mentions vectored thruster:
+   Rev 7 specified a master / slave dual-processor architecture (Jetson + Teensy). The selected configuration
+   Table 4.1 — AUSS subsystem component matrix (selected configuration)
+   (AP_Motors6DOF), failsafes
+   6 × Blue Robotics T200 
+   Vectored frame: M1–M4 horizontal 
+   24 A per thruster at 16 V full 
+Page 62 mentions vectored thruster:
+   6.2 Vehicle kinematics and the Vectored frame
+   rate, rad/s). With D the distance between the left and right thrusters, the thrust effort per motor was:
+   Pure forward motion (v x>0, ωz=0) spins both thrusters equally; a pivot (v x=0, ωz>0) gives a zero-radius
+   turn. The BOM audit (C13) observed that two fixed horizontal thrusters control only surge and yaw. This law is
+   retained as background; it is superseded for implementation by the six-thruster Vectored frame (MH-EVR-01).
+   6.2.2 Selected Vectored frame (FRAME_CONFIG = 1)
+   AUSS uses the BlueROV2-style Vectored configuration: four horizontal thrusters mounted at 45° provide surge,
+   sway and yaw; two vertical thrusters provide heave and roll. ArduSub’s AP_Motors6DOF mixer converts roll,
+   yaw, throttle, forward and lateral demands into six outputs. Select Vectored, not Vectored 6DOF (the eight-
+   thruster layout) [S2 §9.5].
+Page 63 mentions vectored thruster:
+   Table 6.2 — Motor factors in AP_Motors6DOF for SUB_FRAME_VECTORED (pitch factor 0 for all six motors) [S2 Fig. 10.1]
+   reproduced from the figure layout of [S2 Fig. 10.1] — confirm every factor against AP_Motors6DOF.cpp 
+   (SUB_FRAME_VECTORED) for the flashed firmware before the first wet test. The BOM bought one CW and one CCW 
+   T200 for two thrusters; the six-thruster layout needs a CW / CCW allocation per position. Thrust direction is set in 
+   Figure 6.2 — Vectored frame (FRAME_CONFIG = 1): thruster positions, motor numbering and AP_Motors6DOF motor factors
+   ArduSub hard-codes the 1500 µs neutral in AP_Motors6DOF and scales thrust between MOT_PWM_MIN and
+   MOT_PWM_MAX. For the Vectored frame, motor n is driven by output n (SERVOn, IO_CHn): connect ESCn to
+Page 94 mentions vectored thruster:
+   Holonomic movement. Submarines strafe sideways using vectored thrusters; Nav2’s local planner must be told
+Page 142 mentions vectored thruster:
+   Select the vehicle frame. Vehicle Setup → Frame → Vectored (BlueROV2-style, six thrusters); do not select
+   Vectored 6DOF (eight thrusters). Apply, reboot, and confirm FRAME_CONFIG = 1.
+Page 154 mentions vectored thruster:
+   power budget; finalise the mathematical model of the thruster layout (now the Vectored frame, §6.2).
+Page 155 mentions vectored thruster:
+   penetrator (thrusters × 6, Bar30, Ping2, PMW3901 window, camera, lights, sonar, tether, SATCOM
+   configuration; recount for the Vectored frame and split over both end-caps.
+Page 158 mentions vectored thruster:
+   This is the single consolidated BOM for the selected configuration. It merges the BOM & procurement audit (Rev
+   superseded configuration (VN-100, DVL A50, two T200s) and are not valid for the selected hardware. Re-establish the 
+   Blue Robotics T200 
+   thruster with 
+   Vectored propulsion 
+   Thruster drive (§6.3)
+Page 160 mentions vectored thruster:
+   mounting
+   Mount hull, thrusters,
+   Thruster mounting 
+   Vectored layout (Rev 
+Page 168 mentions vectored thruster:
+   Adopted — required by the T200 20 V limit and the ArduSub power 
+   Open — MH-EVR-34; with six thrusters the propulsion budget rises 
+   Does “dual-thrust vectored” mean gimballed 
+   thrusters?
+   Resolved — fixed six-thruster Vectored frame (MH-EVR-01); no servos
+Page 173 mentions vectored thruster:
+   Thrusters / ESCs
+   Fixed by [S2]: 6 × T200 / Basic ESC, Vectored frame, I/O 
+Page 177 mentions vectored thruster:
+   SERIAL, FLOW, RNGFND, EK3_SRC and FRAME parameters). Save a .params backup after every configuration
+   1 (Vectored)
+   Six thrusters: M1–M4 
+   Thruster layout of 
+   Reverse thruster n 
+Page 211 mentions vectored thruster:
+   Thruster configuration: Rev 7 dual-thrust vs 
+   ArduSub 6 × T200 Vectored; fairing / frame 
+   integration of six thrusters
+   Resolved (Vectored per 
+   Teensy ↔ Pixhawk path for thruster neutral / 
+   Six-thruster worst case 144 A exceeds PM02 60 
+   selected configuration

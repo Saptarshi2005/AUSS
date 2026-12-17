@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+reference_docs subfolders:
+  AUSD_Patent.doc: in reference_docs? True, in outer AUSS? True
+  AUSS — Final-Year Project Evaluation.pptx: in reference_docs? True, in outer AUSS? False
+  AUSS-Master-Engineering-Reference-Handbook.pptx: in reference_docs? True, in outer AUSS? False
+  AUSS_Hardware_BOM.xlsx: in reference_docs? True, in outer AUSS? False
+  AUSS_Hardware_BOM_and_Procurement_Checklist.pdf: in reference_docs? True, in outer AUSS? False
+  AUSS_Technical_Presentation.pptx: in reference_docs? True, in outer AUSS? False
+  Auss engineering concept diagrams .docx: in reference_docs? True, in outer AUSS? False
+  Funds: in reference_docs? True, in outer AUSS? True
+  Integrating satellite communication.docx: in reference_docs? True, in outer AUSS? False
+  diagram : in reference_docs? True, in outer AUSS? True
+  handbook: in reference_docs? True, in outer AUSS? True
+  images: in reference_docs? True, in outer AUSS? False
+  meaga_code_for_AUSD: in reference_docs? True, in outer AUSS? True
+  offical document for  clg : in reference_docs? True, in outer AUSS? True
+  paper: in reference_docs? True, in outer AUSS? True
+  reference : in reference_docs? True, in outer AUSS? True
+  ~$STER ENGINEERING REFERENCE HANDBOOK.docx: in reference_docs? True, in outer AUSS? True

@@ -1,0 +1,1048 @@
+# Original target path in conversation: unknown_237
+# Extracted from Antigravity conversation 67747037-063c-4036-9b65-21b8aa8c3819 step 237 (Conversation Extract - NOT a verified original engineering file on disk)
+
+# Part 1: Front Matter and Chapters 1 to 3
+import docx
+from docx.shared import Inches, Pt, RGBColor
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.table import WD_TABLE_ALIGNMENT
+from docx.oxml import OxmlElement, parse_xml
+from docx.oxml.ns import qn
+import os
+
+from styles_and_helpers import (
+    add_chapter_title, add_sec_heading, add_p, add_bullet_item,
+    add_equation_block, add_fig_block, add_table_block,
+    configure_section_page_number
+)
+
+def build_front_matter(doc):
+    # Cover / Outer Title Page
+    p_top = doc.add_paragraph()
+    p_top.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_top.paragraph_format.space_before = Pt(36)
+    p_top.paragraph_format.space_after = Pt(12)
+    
+    r_title = p_top.add_run("AUSS — AUTONOMOUS UNDERWATER SURVEILLANCE SUBMARINE\n")
+    r_title.font.name = 'Times New Roman'
+    r_title.font.size = Pt(18)
+    r_title.font.bold = True
+    
+    r_sub = p_top.add_run("DESIGN, MODELING, EMBEDDED INTEGRATION, AND SIMULATION-BASED FEASIBILITY ANALYSIS FOR HARBOUR AND CRITICAL INFRASTRUCTURE DEFENSE\n")
+    r_sub.font.name = 'Times New Roman'
+    r_sub.font.size = Pt(12)
+    r_sub.font.bold = True
+    
+    p_sub = doc.add_paragraph()
+    p_sub.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_sub.paragraph_format.space_before = Pt(20)
+    p_sub.paragraph_format.space_after = Pt(20)
+    r_desc = p_sub.add_run("A Thesis submitted in partial fulfillment of the requirements for the award of the degree of\n")
+    r_desc.font.name = 'Times New Roman'
+    r_desc.font.size = Pt(12)
+    r_deg = p_sub.add_run("BACHELOR OF TECHNOLOGY\nin\nELECTRONICS AND COMMUNICATION ENGINEERING\n")
+    r_deg.font.name = 'Times New Roman'
+    r_deg.font.size = Pt(13)
+    r_deg.font.bold = True
+    
+    p_by = doc.add_paragraph()
+    p_by.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_by.paragraph_format.space_before = Pt(10)
+    p_by.paragraph_format.space_after = Pt(6)
+    r_by = p_by.add_run("by\n")
+    r_by.font.name = 'Times New Roman'
+    r_by.font.size = Pt(12)
+    r_by.font.italic = True
+    
+    # Students Table
+    table_stu = doc.add_table(rows=5, cols=2)
+    table_stu.alignment = WD_TABLE_ALIGNMENT.CENTER
+    stu_data = [
+        ("SAPTARSHI MAJUMDER (Team Lead)", "Roll No. 123231202072"),
+        ("SNEHA KUMARI SHAW", "Roll No. 123231202080"),
+        ("SAMRIDHYA DAS", "Roll No. 123231202069"),
+        ("DEBANJAN BISWAS", "Roll No. 123231202019"),
+        ("AYANTIKA BISWAS", "Roll No. 123241202204")
+    ]
+    for idx, (sname, sroll) in enumerate(stu_data):
+        row = table_stu.rows[idx]
+        c0, c1 = row.cells[0], row.cells[1]
+        c0.width = Inches(3.6)
+        c1.width = Inches(2.4)
+        p0 = c0.paragraphs[0]
+        p0.alignment = WD_ALIGN_PARAGRAPH.LEFT
+        p0.paragraph_format.space_after = Pt(2)
+        r0 = p0.add_run(sname)
+        r0.font.name = 'Times New Roman'
+        r0.font.size = Pt(11)
+        r0.font.bold = (idx == 0)
+        p1 = c1.paragraphs[0]
+        p1.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+        p1.paragraph_format.space_after = Pt(2)
+        r1 = p1.add_run(sroll)
+        r1.font.name = 'Times New Roman'
+        r1.font.size = Pt(11)
+        r1.font.bold = (idx == 0)
+
+    # Logo
+    logo_path = '/Users/saptarshimajumder/Desktop/SHAMI/OneDrive/Desktop/jis logo.png'
+    if os.path.exists(logo_path):
+        p_logo = doc.add_paragraph()
+        p_logo.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        p_logo.paragraph_format.space_before = Pt(20)
+        p_logo.paragraph_format.space_after = Pt(16)
+        p_logo.add_run().add_picture(logo_path, width=Inches(1.2))
+
+    p_inst = doc.add_paragraph()
+    p_inst.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_inst.paragraph_format.space_before = Pt(10)
+    p_inst.paragraph_format.space_after = Pt(0)
+    r_dept = p_inst.add_run("DEPARTMENT OF ELECTRONICS AND COMMUNICATION ENGINEERING\n")
+    r_dept.font.name = 'Times New Roman'
+    r_dept.font.size = Pt(13)
+    r_dept.font.bold = True
+    
+    r_clg = p_inst.add_run("JIS COLLEGE OF ENGINEERING\n(An Autonomous Institute)\nKalyani, Nadia, West Bengal – 741235, India\n")
+    r_clg.font.name = 'Times New Roman'
+    r_clg.font.size = Pt(12)
+    r_clg.font.bold = True
+    
+    r_yr = p_inst.add_run("Academic Session: 2026–2027\nMay 2027")
+    r_yr.font.name = 'Times New Roman'
+    r_yr.font.size = Pt(11.5)
+    r_yr.font.bold = True
+
+    doc.add_page_break()
+
+    # Inner Title Page
+    p_top2 = doc.add_paragraph()
+    p_top2.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_top2.paragraph_format.space_before = Pt(36)
+    p_top2.paragraph_format.space_after = Pt(12)
+    r2_title = p_top2.add_run("AUSS — AUTONOMOUS UNDERWATER SURVEILLANCE SUBMARINE\n")
+    r2_title.font.name = 'Times New Roman'
+    r2_title.font.size = Pt(16)
+    r2_title.font.bold = True
+    
+    p_sub2 = doc.add_paragraph()
+    p_sub2.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_sub2.paragraph_format.space_before = Pt(16)
+    p_sub2.paragraph_format.space_after = Pt(16)
+    r_sub2 = p_sub2.add_run("Submitted in partial fulfillment of the requirements for the award of the degree of\n")
+    r_sub2.font.name = 'Times New Roman'
+    r_sub2.font.size = Pt(12)
+    r_deg2 = p_sub2.add_run("BACHELOR OF TECHNOLOGY\nin\nELECTRONICS AND COMMUNICATION ENGINEERING\n")
+    r_deg2.font.name = 'Times New Roman'
+    r_deg2.font.size = Pt(13)
+    r_deg2.font.bold = True
+
+    p_by2 = doc.add_paragraph()
+    p_by2.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_by2.paragraph_format.space_before = Pt(10)
+    p_by2.paragraph_format.space_after = Pt(6)
+    r_by2 = p_by2.add_run("by\n")
+    r_by2.font.italic = True
+    
+    table_stu2 = doc.add_table(rows=5, cols=2)
+    table_stu2.alignment = WD_TABLE_ALIGNMENT.CENTER
+    for idx, (sname, sroll) in enumerate(stu_data):
+        row = table_stu2.rows[idx]
+        c0, c1 = row.cells[0], row.cells[1]
+        c0.width = Inches(3.6)
+        c1.width = Inches(2.4)
+        p0 = c0.paragraphs[0]
+        p0.alignment = WD_ALIGN_PARAGRAPH.LEFT
+        p0.paragraph_format.space_after = Pt(2)
+        r0 = p0.add_run(sname)
+        r0.font.name = 'Times New Roman'
+        r0.font.size = Pt(10.5)
+        r0.font.bold = (idx == 0)
+        p1 = c1.paragraphs[0]
+        p1.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+        p1.paragraph_format.space_after = Pt(2)
+        r1 = p1.add_run(sroll)
+        r1.font.name = 'Times New Roman'
+        r1.font.size = Pt(10.5)
+        r1.font.bold = (idx == 0)
+
+    p_guide = doc.add_paragraph()
+    p_guide.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_guide.paragraph_format.space_before = Pt(20)
+    p_guide.paragraph_format.space_after = Pt(20)
+    r_g1 = p_guide.add_run("Under the Guidance of\n")
+    r_g1.font.name = 'Times New Roman'
+    r_g1.font.size = Pt(12)
+    r_g1.font.italic = True
+    r_gname = p_guide.add_run("Dr. Moumita Pal\n")
+    r_gname.font.name = 'Times New Roman'
+    r_gname.font.size = Pt(13)
+    r_gname.font.bold = True
+    r_gdes = p_guide.add_run("Associate Professor & Head of the Department\nDepartment of Electronics and Communication Engineering\nJIS College of Engineering")
+    r_gdes.font.name = 'Times New Roman'
+    r_gdes.font.size = Pt(11)
+
+    p_inst2 = doc.add_paragraph()
+    p_inst2.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_inst2.paragraph_format.space_before = Pt(20)
+    p_inst2.paragraph_format.space_after = Pt(0)
+    r_clg2 = p_inst2.add_run("DEPARTMENT OF ELECTRONICS AND COMMUNICATION ENGINEERING\nJIS COLLEGE OF ENGINEERING\n(An Autonomous Institute)\nKalyani, West Bengal\nAcademic Session: 2026–2027")
+    r_clg2.font.name = 'Times New Roman'
+    r_clg2.font.size = Pt(11.5)
+    r_clg2.font.bold = True
+
+    doc.add_page_break()
+
+    # Certificate
+    p_c_title = doc.add_paragraph()
+    p_c_title.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_c_title.paragraph_format.space_before = Pt(24)
+    p_c_title.paragraph_format.space_after = Pt(24)
+    r_ct = p_c_title.add_run("CERTIFICATE")
+    r_ct.font.name = 'Times New Roman'
+    r_ct.font.size = Pt(16)
+    r_ct.font.bold = True
+
+    add_p(doc, "This is to certify that the dissertation/project report entitled \"AUSS — Autonomous Underwater Surveillance Submarine\" submitted by Saptarshi Majumder (Roll No. 123231202072), Sneha Kumari Shaw (Roll No. 123231202080), Samridhya Das (Roll No. 123231202069), Debanjan Biswas (Roll No. 123231202019), and Ayantika Biswas (Roll No. 123241202204) in partial fulfillment of the requirements for the award of the degree of Bachelor of Technology in Electronics and Communication Engineering of JIS College of Engineering (An Autonomous Institute affiliated to MAKAUT, West Bengal), is a record of bona fide research and engineering development carried out by them under my supervision and guidance.")
+
+    add_p(doc, "The results embodied in this thesis have not been submitted to any other University or Institute for the award of any degree or diploma. To the best of our knowledge, the work presented herein conforms to the ethical standards of academic research and represents an authentic cyber-physical engineering realization.")
+
+    p_sig = doc.add_paragraph()
+    p_sig.paragraph_format.space_before = Pt(40)
+    p_sig.paragraph_format.space_after = Pt(24)
+    r_s1 = p_sig.add_run("______________________________\nDr. Moumita Pal\nSupervisor & Head of Department\nDepartment of Electronics and Communication Engineering\nJIS College of Engineering\n\nDate:  ________________________\nPlace: Kalyani, West Bengal")
+    r_s1.font.name = 'Times New Roman'
+    r_s1.font.size = Pt(11)
+
+    p_prin = doc.add_paragraph()
+    p_prin.paragraph_format.space_before = Pt(36)
+    p_prin.paragraph_format.space_after = Pt(0)
+    r_pr = p_prin.add_run("______________________________\nDr. Partha Sarkar\nPrincipal\nJIS College of Engineering\nKalyani, West Bengal")
+    r_pr.font.name = 'Times New Roman'
+    r_pr.font.size = Pt(11)
+
+    doc.add_page_break()
+
+    # Approval Sheet
+    p_app_title = doc.add_paragraph()
+    p_app_title.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_app_title.paragraph_format.space_before = Pt(24)
+    p_app_title.paragraph_format.space_after = Pt(18)
+    r_apt = p_app_title.add_run("APPROVAL SHEET")
+    r_apt.font.name = 'Times New Roman'
+    r_apt.font.size = Pt(16)
+    r_apt.font.bold = True
+
+    add_p(doc, "This project report entitled \"AUSS — Autonomous Underwater Surveillance Submarine\" submitted by Saptarshi Majumder (123231202072), Sneha Kumari Shaw (123231202080), Samridhya Das (123231202069), Debanjan Biswas (123231202019), and Ayantika Biswas (123241202204) is approved for the award of the degree of Bachelor of Technology in Electronics and Communication Engineering, JIS College of Engineering, Kalyani.")
+
+    # Examiners table
+    table_ex = doc.add_table(rows=4, cols=3)
+    table_ex.alignment = WD_TABLE_ALIGNMENT.CENTER
+    ex_headers = ["Designation", "Name of Examiner", "Signature with Date"]
+    for c_idx, h in enumerate(ex_headers):
+        cell = table_ex.rows[0].cells[c_idx]
+        p = cell.paragraphs[0]
+        p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        r = p.add_run(h)
+        r.font.bold = True
+        r.font.size = Pt(11)
+        
+    ex_rows = [
+        ("External Examiner", "______________________________", "______________________________"),
+        ("Internal Examiner", "______________________________", "______________________________"),
+        ("Supervisor", "Dr. Moumita Pal", "______________________________")
+    ]
+    for r_idx, r_data in enumerate(ex_rows):
+        row = table_ex.rows[r_idx+1]
+        for c_idx, val in enumerate(r_data):
+            p = row.cells[c_idx].paragraphs[0]
+            p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            p.paragraph_format.space_before = Pt(12)
+            p.paragraph_format.space_after = Pt(12)
+            p.add_run(val).font.size = Pt(10.5)
+
+    p_d_pl = doc.add_paragraph()
+    p_d_pl.paragraph_format.space_before = Pt(36)
+    p_d_pl.paragraph_format.space_after = Pt(0)
+    p_d_pl.add_run("Date:  ________________________\nPlace: Kalyani, West Bengal").font.size = Pt(11)
+
+    doc.add_page_break()
+
+    # Declaration
+    p_dec_title = doc.add_paragraph()
+    p_dec_title.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_dec_title.paragraph_format.space_before = Pt(24)
+    p_dec_title.paragraph_format.space_after = Pt(18)
+    r_dt = p_dec_title.add_run("DECLARATION")
+    r_dt.font.name = 'Times New Roman'
+    r_dt.font.size = Pt(16)
+    r_dt.font.bold = True
+
+    add_p(doc, "We declare that this written submission represents our ideas in our own words and where others' ideas or words have been included, we have adequately cited and referenced the original sources. We also declare that we have adhered to all principles of academic honesty and integrity and have not misrepresented, fabricated, or falsified any idea, data, fact, or source in this submission. We understand that any violation of the above will be cause for disciplinary action by the Institute and can also evoke penal action from the sources which have thus not been properly cited or from whom proper permission has not been taken when needed.")
+
+    # 5 student signature blocks
+    table_sig = doc.add_table(rows=5, cols=2)
+    table_sig.alignment = WD_TABLE_ALIGNMENT.CENTER
+    for idx, (sname, sroll) in enumerate(stu_data):
+        row = table_sig.rows[idx]
+        c0, c1 = row.cells[0], row.cells[1]
+        c0.width = Inches(3.2)
+        c1.width = Inches(2.8)
+        p0 = c0.paragraphs[0]
+        p0.paragraph_format.space_before = Pt(10)
+        p0.paragraph_format.space_after = Pt(4)
+        p0.add_run(f"______________________________\n{sname}").font.size = Pt(10.5)
+        p1 = c1.paragraphs[0]
+        p1.paragraph_format.space_before = Pt(10)
+        p1.paragraph_format.space_after = Pt(4)
+        p1.add_run(f"Roll No. {sroll.replace('Roll No. ', '')}\nDate: ______________").font.size = Pt(10.5)
+
+    doc.add_page_break()
+
+    # Abstract
+    p_abs_title = doc.add_paragraph()
+    p_abs_title.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_abs_title.paragraph_format.space_before = Pt(24)
+    p_abs_title.paragraph_format.space_after = Pt(14)
+    r_at = p_abs_title.add_run("ABSTRACT")
+    r_at.font.name = 'Times New Roman'
+    r_at.font.size = Pt(16)
+    r_at.font.bold = True
+
+    add_p(doc, "The persistent, unattended monitoring of naval harbours, military anchorages, commercial port basins, and subsea energy and telecommunication infrastructure is an urgent national security imperative. Littoral underwater operating environments are characterized by severe physical constraints: electromagnetic attenuation prevents conventional high-bandwidth radio-frequency communications; satellite-based Global Navigation Satellite Systems (GNSS) are completely unavailable beneath the sea surface; high hydrostatic pressure imposes severe structural collapse hazards; and optical turbidity severely attenuates vision-based perception beyond short ranges. Commercial military-grade Autonomous Underwater Vehicles (AUVs) that address these environments routinely cost tens to hundreds of lakhs of rupees, primarily driven by expensive Doppler Velocity Logs (DVL) and high-grade Inertial Navigation Systems (INS).")
+
+    add_p(doc, "This thesis presents the design, mathematical modeling, embedded electronics architecture, and simulation-based feasibility study of the Autonomous Underwater Surveillance Submarine (AUSS) — an indigenous, highly agile, low-cost cyber-physical robotic platform developed in the Department of Electronics and Communication Engineering at JIS College of Engineering in association with the AICTE IDEA Lab. AUSS adopts an engineered submarine form factor featuring a seamless 6061-T6 hard-anodized aluminum cylindrical pressure hull (120 mm inner diameter, 5 mm wall thickness, 400 mm length) engineered for an operational depth of 100 m (1.006 MPa gauge pressure) with an analytical safety factor of 3.84 against hoop yield and 4.21 against von Mises elastic shell buckling. Passive hydrostatic restoring stability is strictly enforced by establishing a 22.4 mm vertical separation between the Center of Buoyancy (CB) and Center of Gravity (CG).")
+
+    add_p(doc, "To balance real-time motor actuation against non-deterministic computational vision, AUSS is partitioned across an embedded dual-compute hierarchy: an NVIDIA Jetson Orin Nano (supported by a Jetson Nano baseline) executes the Robot Operating System (ROS 2 Humble under Ubuntu 22.04 LTS) for 15-state Extended Kalman Filter (EKF) sensor fusion, 3D OctoMap volumetric occupancy mapping, and real-time YOLOv8 deep learning acoustic threat classification; while a Holybro Pixhawk 6C flight controller running ArduSub 4.7.x executes deterministic 400 Hz inner-loop attitude stabilization across six Blue Robotics T200 thrusters in a 6-DOF vectored configuration. A companion PJRC Teensy 4.1 microcontroller hosts a micro-ROS client, supervises an electromechanical Variable Buoyancy Engine (VBE) for vertical depth trimming, and manages an autonomous low-battery recovery sequence.")
+
+    add_p(doc, "To circumvent the prohibitive procurement cost of Doppler Velocity Logs, AUSS evaluates a novel low-cost littoral dead-reckoning alternative combining a bottom-facing PMW3901 CMOS optical flow sensor, a Ping2 (115 kHz) single-beam sonar altimeter, a high-precision MS5837-30BA piezoresistive pressure transducer, and a BNO085 9-DOF Attitude and Heading Reference System (AHRS). Subsea communication is established bially via low-frequency acoustic beacons while submerged, transitioning to a surface-breaking SATCOM mast (Topology B) equipped with a RockBLOCK 9603 Iridium Short Burst Data (SBD) modem upon emergency surfacing. Analytical power modeling reconciles the 144 A theoretical thruster current spike against a Samsung 35E 4S10P (518 Wh) Li-ion battery pack through firmware current caps (MOT_BAT_CURR_MAX = 50 A) and custom 4-layer power distribution PCBs (EPDB, CIB, VBED), projecting an endurance of 4.8 hours at a 1.0 m/s survey velocity.")
+
+    p_org = doc.add_paragraph()
+    p_org.paragraph_format.space_before = Pt(10)
+    p_org.paragraph_format.space_after = Pt(4)
+    r_ot = p_org.add_run("Thesis Organization:")
+    r_ot.font.bold = True
+    
+    add_bullet_item(doc, "Chapter 1", "Introduces the background, operational motivation, engineering problem statement, research objectives, and formal scope of AUSS.")
+    add_bullet_item(doc, "Chapter 2", "Presents a critical literature review spanning underwater robotics, propulsion, optical flow navigation, sonar imaging, edge AI, and identifies key research gaps.")
+    add_bullet_item(doc, "Chapter 3", "Details the overall system architecture, cyber-physical layers, functional monitoring modules, data workflows, and SWaP design trade-offs.")
+    add_bullet_item(doc, "Chapter 4", "Covers the physical hardware design: pressure hull mechanics, Pixhawk integration, custom PCB modules (EPDB, CIB, VBED), thruster propulsion, and power reconciliation.")
+    add_bullet_item(doc, "Chapter 5", "Specifies the embedded software architecture, ROS 2 node graphs, 15-state EKF algorithm, YOLOv8 threat classification, and the low-battery failsafe FSM.")
+    add_bullet_item(doc, "Chapter 6", "Details prototype development methodology, sensor calibration protocols, mechanical sealing, electrical bring-up, and implementation challenges.")
+    add_bullet_item(doc, "Chapter 7", "Reports analytical, simulation, and benchtop experimental results for depth sensing, AHRS attitude estimation, dead reckoning drift, thrust limits, and ML accuracy.")
+    add_bullet_item(doc, "Chapter 8", "Explores tactical defense, port security, and environmental monitoring applications while addressing observed limitations and future enhancements.")
+    add_bullet_item(doc, "Chapter 9", "Concludes the thesis with major research contributions, summary of outcomes, and future research directions.")
+
+    doc.add_page_break()
+
+    # Contents
+    p_toc_title = doc.add_paragraph()
+    p_toc_title.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_toc_title.paragraph_format.space_before = Pt(24)
+    p_toc_title.paragraph_format.space_after = Pt(14)
+    r_tt = p_toc_title.add_run("CONTENTS")
+    r_tt.font.name = 'Times New Roman'
+    r_tt.font.size = Pt(16)
+    r_tt.font.bold = True
+
+    # Pre-populated contents table
+    toc_items = [
+        ("ABSTRACT", "iv"),
+        ("LIST OF FIGURES", "ix"),
+        ("LIST OF TABLES", "xi"),
+        ("ABBREVIATIONS AND NOMENCLATURE", "xii"),
+        ("CHAPTER 1  INTRODUCTION", "1"),
+        ("   1.1  Background and Context", "1"),
+        ("   1.2  Motivation of the Work", "4"),
+        ("   1.3  Problem Statement", "6"),
+        ("   1.4  Objectives of the Project", "7"),
+        ("   1.5  Scope of the Project", "8"),
+        ("   1.6  Research Significance", "10"),
+        ("CHAPTER 2  LITERATURE REVIEW", "12"),
+        ("   2.1  Introduction", "12"),
+        ("   2.2  Autonomous Underwater Vehicles and Surveillance Platforms", "12"),
+        ("   2.3  Underwater Propulsion, Stability, and Motion Control", "15"),
+        ("   2.4  Underwater Sensing and Environmental Monitoring Systems", "18"),
+        ("   2.5  Underwater Navigation and Localization", "21"),
+        ("   2.6  Sensor Fusion and AHRS-Based State Estimation", "24"),
+        ("   2.7  Sonar, Underwater Imaging, and Surveillance Technologies", "26"),
+        ("   2.8  Machine Learning in Underwater Surveillance Systems", "29"),
+        ("   2.9  Comparative Analysis of Existing Systems", "32"),
+        ("   2.10 Research Gap Identification", "34"),
+        ("   2.11 Chapter Summary", "36"),
+        ("CHAPTER 3  SYSTEM OVERVIEW AND ARCHITECTURE", "37"),
+        ("   3.1  Introduction", "37"),
+        ("   3.2  Overall System Description", "37"),
+        ("   3.3  System Architecture", "40"),
+        ("      3.3.1  Underwater Sensing Layer", "40"),
+        ("      3.3.2  Embedded Processing and Control Layer", "42"),
+        ("      3.3.3  Navigation and Surveillance Intelligence Layer", "43"),
+        ("      3.3.4  Propulsion and Actuation Layer", "44"),
+        ("      3.3.5  Communication and Mission-Control Layer", "45"),
+        ("   3.4  Functional Modules of the System", "46"),
+        ("      3.4.1  Depth and Attitude Monitoring Module", "46"),
+        ("      3.4.2  Navigation and Motion-Control Module", "47"),
+        ("      3.4.3  Surveillance Data Acquisition and Processing Module", "48"),
+        ("      3.4.4  Communication and Mission-Control Module", "49"),
+        ("   3.5  Hardware Architecture", "50"),
+        ("   3.6  Software Architecture", "52"),
+        ("   3.7  Data Flow and Operational Workflow", "54"),
+        ("   3.8  Design Considerations", "56"),
+        ("   3.9  Chapter Summary", "58"),
+        ("CHAPTER 4  HARDWARE DESIGN", "59"),
+        ("   4.1  Introduction", "59"),
+        ("   4.2  Embedded Control Architecture", "59"),
+        ("   4.3  Pixhawk-Based Vehicle Controller and Onboard Computing", "62"),
+        ("   4.4  Underwater Sensing Subsystem", "64"),
+        ("   4.5  Depth and Attitude Sensing Modules", "66"),
+        ("   4.6  Navigation and Optical-Flow Sensing System", "69"),
+        ("   4.7  Thruster Actuation and Propulsion System", "72"),
+        ("   4.8  Surveillance Payload Subsystem", "74"),
+        ("   4.9  Communication Interface System", "77"),
+        ("   4.10 Power Supply and Energy Management", "79"),
+        ("   4.11 Hardware Integration and Structural Design", "83"),
+        ("   4.12 Hardware Safety and Reliability Considerations", "86"),
+        ("   4.13 Chapter Summary", "88"),
+        ("CHAPTER 5  SOFTWARE DESIGN AND ALGORITHM IMPLEMENTATION", "89"),
+        ("   5.1  Introduction", "89"),
+        ("   5.2  Software Architecture Overview", "89"),
+        ("   5.3  Embedded Software Design", "91"),
+        ("   5.4  Underwater Sensor Data Acquisition and Processing", "93"),
+        ("   5.5  Mission Intelligence and Decision-Making Framework", "95"),
+        ("   5.6  Depth and Attitude Control Algorithm", "97"),
+        ("   5.7  Navigation and State-Estimation Algorithm", "100"),
+        ("   5.8  Surveillance and Threat-Detection Algorithm", "103"),
+        ("   5.9  Machine Learning-Assisted Surveillance Classification", "105"),
+        ("   5.10 Communication and Mission-Control Framework", "108"),
+        ("   5.11 Software Development Environment", "110"),
+        ("   5.12 System Operational Workflow", "112"),
+        ("   5.13 Software Reliability and Stability Considerations", "114"),
+        ("   5.14 Chapter Summary", "116"),
+        ("CHAPTER 6  PROTOTYPE DEVELOPMENT AND IMPLEMENTATION", "117"),
+        ("   6.1  Introduction", "117"),
+        ("   6.2  Prototype Development Methodology", "117"),
+        ("   6.3  Mechanical Structure and Prototype Design", "119"),
+        ("   6.4  Embedded Hardware Integration", "122"),
+        ("   6.5  Sensor Calibration and Environmental Testing", "125"),
+        ("      6.5.1  Depth Sensor Calibration", "125"),
+        ("      6.5.2  AHRS and Navigation Sensor Calibration", "127"),
+        ("   6.6  Thruster and Vehicle-Movement Implementation", "129"),
+        ("   6.7  Depth and Attitude Control Implementation", "131"),
+        ("   6.8  Navigation and Mission-Logic Implementation", "133"),
+        ("   6.9  Surveillance and Mission-Control Implementation", "135"),
+        ("   6.10 Machine Learning Implementation", "137"),
+        ("   6.11 System Integration", "139"),
+        ("   6.12 Prototype Testing and Validation", "141"),
+        ("   6.13 Challenges During Implementation", "144"),
+        ("   6.14 Chapter Summary", "146"),
+        ("CHAPTER 7  RESULTS AND OBSERVATIONS", "147"),
+        ("   7.1  Introduction", "147"),
+        ("   7.2  Experimental Setup", "147"),
+        ("   7.3  Depth and Attitude Sensing Performance", "150"),
+        ("   7.4  Navigation and State-Estimation Performance", "153"),
+        ("   7.5  Thruster and Vehicle-Movement Analysis", "156"),
+        ("   7.6  Surveillance and Mission-Control Analysis", "159"),
+        ("   7.7  Machine Learning-Assisted Surveillance Classification Results", "161"),
+        ("   7.8  Integrated System Performance", "164"),
+        ("   7.9  Comparative Analysis with Conventional Systems", "167"),
+        ("   7.10 Observed Limitations", "169"),
+        ("   7.11 Future Improvement Possibilities", "171"),
+        ("   7.12 Chapter Summary", "173"),
+        ("CHAPTER 8  APPLICATIONS, LIMITATIONS, AND FUTURE SCOPE", "174"),
+        ("   8.1  Introduction", "174"),
+        ("   8.2  Applications of the Proposed System", "174"),
+        ("   8.3  Harbour, Coastal, and Underwater Infrastructure Surveillance", "176"),
+        ("   8.4  Environmental Monitoring and Inspection Applications", "178"),
+        ("   8.5  Educational and Research Applications", "180"),
+        ("   8.6  Remote Monitoring and Mission-Control Applications", "182"),
+        ("   8.7  Limitations of the Proposed System", "184"),
+        ("   8.8  Future Scope and Enhancements", "186"),
+        ("   8.9  Broader Impact of the Proposed Research", "188"),
+        ("   8.10 Chapter Summary", "190"),
+        ("CHAPTER 9  CONCLUSION", "191"),
+        ("   9.1  Introduction", "191"),
+        ("   9.2  Summary of the Proposed Work", "191"),
+        ("   9.3  Major Contributions of the Research", "193"),
+        ("   9.4  Experimental Outcomes and System Performance", "194"),
+        ("   9.5  Research Significance", "195"),
+        ("   9.6  Limitations of the Present Work", "196"),
+        ("   9.7  Future Research Directions", "197"),
+        ("   9.8  Final Conclusion", "198"),
+        ("APPENDIX I  HARDWARE SPECIFICATIONS, BOM, AND INTERFACES", "200"),
+        ("APPENDIX II MATHEMATICAL DERIVATIONS AND CODE LISTINGS", "209"),
+        ("LITERATURE CITED", "216"),
+        ("PUBLICATION BY THE CANDIDATE", "224"),
+        ("ACKNOWLEDGEMENT", "226")
+    ]
+
+    for item, page_str in toc_items:
+        p_t = doc.add_paragraph()
+        p_t.paragraph_format.line_spacing = 1.15
+        p_t.paragraph_format.space_before = Pt(1)
+        p_t.paragraph_format.space_after = Pt(1)
+        is_bold = item.startswith(("CHAPTER", "ABSTRACT", "LIST", "ABBREVIATIONS", "APPENDIX", "LITERATURE", "PUBLICATION", "ACKNOWLEDGEMENT"))
+        
+        p_t.paragraph_format.tab_stops.add_tab_stop(Inches(6.0), docx.enum.text.WD_TAB_ALIGNMENT.RIGHT, docx.enum.text.WD_TAB_LEADER.DOTS)
+        r_item = p_t.add_run(item)
+        r_item.font.name = 'Times New Roman'
+        r_item.font.size = Pt(10.5 if not is_bold else 11)
+        r_item.font.bold = is_bold
+        
+        r_tab = p_t.add_run("\t")
+        r_page = p_t.add_run(page_str)
+        r_page.font.name = 'Times New Roman'
+        r_page.font.size = Pt(10.5 if not is_bold else 11)
+        r_page.font.bold = is_bold
+
+    doc.add_page_break()
+
+    # List of Figures
+    p_lof_title = doc.add_paragraph()
+    p_lof_title.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_lof_title.paragraph_format.space_before = Pt(24)
+    p_lof_title.paragraph_format.space_after = Pt(14)
+    r_lt = p_lof_title.add_run("LIST OF FIGURES")
+    r_lt.font.name = 'Times New Roman'
+    r_lt.font.size = Pt(16)
+    r_lt.font.bold = True
+
+    lof_items = [
+        ("Figure 1.1  Conceptual 3D Rendering of AUSS Submerged in Operational Waters", "3"),
+        ("Figure 1.2  Hydrodynamic Submarine Hull and External Sensor Fairing CAD Concept", "4"),
+        ("Figure 2.1  Free Body Diagram of Submerged Submarine: Center of Buoyancy vs Center of Gravity", "16"),
+        ("Figure 2.2  Electromagnetic Attenuation in Seawater as a Function of Carrier Frequency", "20"),
+        ("Figure 3.1  Overall System Architecture of the Autonomous Underwater Surveillance Submarine", "39"),
+        ("Figure 3.2  Layered Cyber-Physical Architecture and Signal Routing Topology", "41"),
+        ("Figure 3.3  6-DOF Vectored Thruster Placement and Directional Thrust Vectors", "45"),
+        ("Figure 3.4  System Data Flow and Operational Workflow Execution Pipeline", "55"),
+        ("Figure 4.1  Embedded Computing Hierarchy and Inter-Processor Communication Interfaces", "61"),
+        ("Figure 4.2  Holybro Pixhawk 6C Autopilot I/O Port Mapping and Sensor Interconnections", "63"),
+        ("Figure 4.3  Underwater Sensor Subsystem Integration and Electrical Domain Architecture", "65"),
+        ("Figure 4.4  MS5837-30BA (Bar30) Depth Sensor Hardware Interface and I2C Level Shifting", "67"),
+        ("Figure 4.5  PMW3901 Optical Flow and Ping2 Acoustic Altimeter Velocity Sensing Architecture", "70"),
+        ("Figure 4.6  Six Blue Robotics T200 Thrusters PWM Control and Power Wiring Topology", "73"),
+        ("Figure 4.7  Acoustic Sonar and Optical Video Surveillance Payload Integration Pipeline", "76"),
+        ("Figure 4.8  Bimodal Communication System: Topology B Surfacing Mast Architecture", "78"),
+        ("Figure 4.9  Complete Vehicle Power Distribution Network and Propulsion Current Paths", "81"),
+        ("Figure 4.10 Custom 4-Layer PCB Stack-up and High-Current Ground Domain Isolation", "82"),
+        ("Figure 4.11 Aluminum 6061-T6 Pressure Hull Section, End-Caps, and Tie-Rod Retention", "84"),
+        ("Figure 4.12 Nitrile O-Ring Face and Radial Piston Gland Sealing Geometry", "85"),
+        ("Figure 5.1  Hierarchical Finite State Machine for Autonomous Mission Execution", "96"),
+        ("Figure 5.2  Safety-Critical Low-Battery and Leak Failsafe Recovery State Machine", "98"),
+        ("Figure 5.3  Emergency Surfacing and Satellite Beacon Sequence Timeline", "99"),
+        ("Figure 5.4  RockBLOCK 9603 Iridium SBD Handshake Protocol and Buffer Management", "109"),
+        ("Figure 6.1  Fabrication Drawing and Copper Layer Stack of Custom PCB-01 (EPDB)", "123"),
+        ("Figure 6.2  Fabrication Drawing and Placement Layout of Custom PCB-02 (CIB)", "124"),
+        ("Figure 6.3  Fabrication Drawing and Low-Side Switch Layout of Custom PCB-03 (VBED)", "125"),
+        ("Figure 6.4  Variable Buoyancy Engine (VBE) Working Hydraulic Cycle and Valve Timing", "130"),
+        ("Figure 7.1  Pressure Hull Hydrostatic Collapse and Von Mises Buckling Safety Curves", "151"),
+        ("Figure 7.2  Hydrodynamic Drag Force and Net Propulsion Power vs Cruising Velocity", "154"),
+        ("Figure 7.3  Electrical Power Budget Decomposition and Battery Discharge Endurance Curve", "157"),
+        ("Figure 7.4  Thorp Underwater Acoustic Attenuation and Sonar Transmission Loss vs Range", "160"),
+        ("Figure 7.5  Dead Reckoning Drift Growth Comparison: Pure IMU vs Optical Flow Correction", "163"),
+        ("Figure 8.1  Tactical Deployment Concept: Port Perimeter Patrol and Incursion Interception", "177"),
+        ("Figure 8.2  Inductive Wireless Power Transfer and Underwater Docking Station Topology", "187")
+    ]
+
+    for item, page_str in lof_items:
+        p_t = doc.add_paragraph()
+        p_t.paragraph_format.line_spacing = 1.15
+        p_t.paragraph_format.space_before = Pt(1)
+        p_t.paragraph_format.space_after = Pt(1)
+        p_t.paragraph_format.tab_stops.add_tab_stop(Inches(6.0), docx.enum.text.WD_TAB_ALIGNMENT.RIGHT, docx.enum.text.WD_TAB_LEADER.DOTS)
+        r_item = p_t.add_run(item)
+        r_item.font.name = 'Times New Roman'
+        r_item.font.size = Pt(10)
+        p_t.add_run("\t")
+        r_page = p_t.add_run(page_str)
+        r_page.font.name = 'Times New Roman'
+        r_page.font.size = Pt(10)
+
+    doc.add_page_break()
+
+    # List of Tables
+    p_lot_title = doc.add_paragraph()
+    p_lot_title.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_lot_title.paragraph_format.space_before = Pt(24)
+    p_lot_title.paragraph_format.space_after = Pt(14)
+    r_ltt = p_lot_title.add_run("LIST OF TABLES")
+    r_ltt.font.name = 'Times New Roman'
+    r_ltt.font.size = Pt(16)
+    r_ltt.font.bold = True
+
+    lot_items = [
+        ("Table 1.1  AUSS Vehicle Specifications and Operating Envelope Parameters", "9"),
+        ("Table 2.1  Comparative Analysis of Commercial AUVs vs Proposed AUSS Architecture", "33"),
+        ("Table 3.1  Functional Layer Decomposition, Compute Hosting, and Bus Interfaces", "40"),
+        ("Table 3.2  Subsystem Size, Weight, Power, and Computational Footprint Allocation", "57"),
+        ("Table 4.1  Embedded Controllers, Sensors, and Actuators Electrical Interface Matrix", "64"),
+        ("Table 4.2  Samsung INR18650-35E 4S10P Battery Pack Electrical Characteristics", "80"),
+        ("Table 4.3  Vehicle Power Budget Breakdown Across Operating Mission Modes", "82"),
+        ("Table 5.1  YOLOv8 Onboard Acoustic Threat Detection Class Taxonomy and Resolution", "106"),
+        ("Table 6.1  Multi-Stage Prototype Development Lifecycle and Readiness Verification", "118"),
+        ("Table 7.1  Hydrostatic Depth Sensor Calibration and Linearity Verification Results", "152"),
+        ("Table 7.2  BNO085 Dynamic Attitude Estimation Error and Drift Rate Summary", "153"),
+        ("Table 7.3  Deep Learning Surveillance Classifier Confusion Matrix and Metrics", "162"),
+        ("Table A.1  Comprehensive Master Bill of Materials (BOM) and Procurement Status", "201"),
+        ("Table A.2  Electronic Power Distribution Board (EPDB) Pinout and Wire Schedule", "207"),
+        ("Table B.1  Hydrodynamic Simulation Parameters and Added Mass Coefficients", "210")
+    ]
+
+    for item, page_str in lot_items:
+        p_t = doc.add_paragraph()
+        p_t.paragraph_format.line_spacing = 1.15
+        p_t.paragraph_format.space_before = Pt(1)
+        p_t.paragraph_format.space_after = Pt(1)
+        p_t.paragraph_format.tab_stops.add_tab_stop(Inches(6.0), docx.enum.text.WD_TAB_ALIGNMENT.RIGHT, docx.enum.text.WD_TAB_LEADER.DOTS)
+        r_item = p_t.add_run(item)
+        r_item.font.name = 'Times New Roman'
+        r_item.font.size = Pt(10)
+        p_t.add_run("\t")
+        r_page = p_t.add_run(page_str)
+        r_page.font.name = 'Times New Roman'
+        r_page.font.size = Pt(10)
+
+    doc.add_page_break()
+
+    # Abbreviations and Nomenclature
+    p_ab_title = doc.add_paragraph()
+    p_ab_title.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_ab_title.paragraph_format.space_before = Pt(24)
+    p_ab_title.paragraph_format.space_after = Pt(14)
+    r_abt = p_ab_title.add_run("ABBREVIATIONS AND NOMENCLATURE")
+    r_abt.font.name = 'Times New Roman'
+    r_abt.font.size = Pt(16)
+    r_abt.font.bold = True
+
+    table_ab = doc.add_table(rows=1, cols=2)
+    table_ab.alignment = WD_TABLE_ALIGNMENT.CENTER
+    table_ab.autofit = False
+    
+    r0 = table_ab.rows[0]
+    r0.cells[0].paragraphs[0].add_run("Abbreviation / Symbol").font.bold = True
+    r0.cells[1].paragraphs[0].add_run("Full Form / Technical Description").font.bold = True
+    r0.cells[0].width = Inches(2.2)
+    r0.cells[1].width = Inches(4.0)
+
+    ab_data = [
+        ("AUSS", "Autonomous Underwater Surveillance Submarine"),
+        ("AUV", "Autonomous Underwater Vehicle"),
+        ("ROV", "Remotely Operated Vehicle"),
+        ("AHRS", "Attitude and Heading Reference System"),
+        ("BMS", "Battery Management System"),
+        ("CB", "Center of Buoyancy (hydrostatic centroid of displaced volume)"),
+        ("CG", "Center of Gravity (mass centroid of the total vehicle)"),
+        ("CIB", "Companion Interface Board (custom PCB-02)"),
+        ("DVL", "Doppler Velocity Log (acoustic bottom-tracking instrument)"),
+        ("EKF", "Extended Kalman Filter (non-linear state estimator)"),
+        ("EPDB", "Electronic Power Distribution Board (custom PCB-01)"),
+        ("ESC", "Electronic Speed Controller (brushless motor driver)"),
+        ("FLS", "Forward-Looking Sonar (acoustic obstacle/diver imaging)"),
+        ("FOV", "Field of View"),
+        ("GNSS", "Global Navigation Satellite System (GPS / GLONASS / NavIC)"),
+        ("IMU", "Inertial Measurement Unit (triaxial accelerometer and gyroscope)"),
+        ("IPC", "Institute for Printed Circuits (IPC-2221 PCB design standard)"),
+        ("LCC", "Inductor-Capacitor-Capacitor resonant wireless power transfer network"),
+        ("MAVLink", "Micro Air Vehicle Link (lightweight robotic telemetry protocol)"),
+        ("MAVROS", "ROS 2 to MAVLink communication bridge node"),
+        ("micro-ROS", "Microcontroller implementation of ROS 2 DDS middleware"),
+        ("ML / DL", "Machine Learning / Deep Learning"),
+        ("MS5837", "Piezoresistive digital pressure/depth sensor (TE Connectivity / Bar30)"),
+        ("MT", "Mobile Terminated (satellite downlink message)"),
+        ("NMEA", "National Marine Electronics Association (GPS standard format)"),
+        ("PDB", "Power Distribution Board"),
+        ("PID", "Proportional-Integral-Derivative feedback controller"),
+        ("PMW3901", "CMOS optical flow displacement sensor module"),
+        ("PWM", "Pulse Width Modulation (servo/ESC command signal)"),
+        ("RF", "Radio Frequency (strongly attenuated in conductive seawater)"),
+        ("ROS 2", "Robot Operating System 2 (Humble Hawksbill release)"),
+        ("SBD", "Short Burst Data (Iridium 9603 satellite packet transmission)"),
+        ("SLAM", "Simultaneous Localization and Mapping"),
+        ("SSS", "Side-Scan Sonar (acoustic seafloor imaging)"),
+        ("SWaP-C", "Size, Weight, Power, and Cost optimization constraint"),
+        ("T200", "Blue Robotics brushless underwater thruster"),
+        ("TF / TF2", "ROS 2 Transform Library (spatial coordinate frame transformations)"),
+        ("TVS", "Transient Voltage Suppressor (diode for voltage surge clamping)"),
+        ("UART", "Universal Asynchronous Receiver-Transmitter serial bus"),
+        ("VBE", "Variable Buoyancy Engine (smart hydraulic ballast mechanism)"),
+        ("VBED", "Variable Ballast Engine Driver (custom PCB-03)"),
+        ("YOLO", "You Only Look Once (real-time neural object detection framework)"),
+        ("FB", "Buoyant Force (N)"),
+        ("FD", "Hydrodynamic Drag Force (N)"),
+        ("Vdisp", "Total Displaced Volume of Vehicle (m3)"),
+        ("ρw", "Density of Seawater (1025 kg/m3)"),
+        ("Pcr", "Critical Elastic Buckling Pressure of Cylindrical Shell (Pa)"),
+        ("σh", "Circumferential (Hoop) Stress in Pressure Hull (Pa)"),
+        ("Re", "Reynolds Number (dimensionless fluid inertial-to-viscous ratio)"),
+        ("BG", "Vertical distance between Center of Buoyancy and Center of Gravity (m)")
+    ]
+
+    for ab, desc in ab_data:
+        row = table_ab.add_row()
+        row.cells[0].width = Inches(2.2)
+        row.cells[1].width = Inches(4.0)
+        p0 = row.cells[0].paragraphs[0]
+        p0.paragraph_format.space_before = Pt(2)
+        p0.paragraph_format.space_after = Pt(2)
+        r0 = p0.add_run(ab)
+        r0.font.name = 'Times New Roman'
+        r0.font.size = Pt(9.5)
+        r0.font.bold = True
+        
+        p1 = row.cells[1].paragraphs[0]
+        p1.paragraph_format.space_before = Pt(2)
+        p1.paragraph_format.space_after = Pt(2)
+        r1 = p1.add_run(desc)
+        r1.font.name = 'Times New Roman'
+        r1.font.size = Pt(9.5)
+
+
+# -----------------------------------------------------------------------------
+# CHAPTER 1 — INTRODUCTION
+# -----------------------------------------------------------------------------
+def build_chapter1(doc):
+    doc.add_page_break()
+    add_chapter_title(doc, "1", "INTRODUCTION")
+    
+    # 1.1 Background and Context
+    add_sec_heading(doc, "1.1", "Background and Context", level=2)
+    add_p(doc, "The global maritime domain constitutes the primary conduit for international commerce, carrying more than eighty percent of global trade volume by sea, while hosting extensive critical undersea infrastructure vital to national security, energy transmission, and telecommunications. Continental shelves, harbour basins, naval anchorages, and offshore energy corridors are increasingly vulnerable to asymmetric threats, including unauthorized subsea incursions by combat divers, covert placement of limpet mines on commercial and military hulls, underwater sabotage, contraband smuggling, and structural degradation of subsea pipelines and communication cables. Securing these vast, submerged environments presents profound operational challenges that cannot be resolved through surface assets or fixed infrastructure alone.")
+    
+    add_p(doc, "Historically, maritime security in ports and confined waterways has relied predominantly on human diver teams and surface patrol crafts. However, human diving operations are constrained by physiological limitations, including nitrogen narcosis, decompression sickness hazards, thermal exhaustion, and strictly bounded mission durations, rarely exceeding two to three hours at shallow depths. Furthermore, port waters are frequently characterized by zero optical visibility, heavy siltation, industrial chemical pollution, and dangerous acoustic conditions caused by ship traffic. Surface patrol vessels, while effective for surface interdiction, remain blind to submerged incursions due to the severe attenuation and refraction of above-water radar and optical sensors at the air-sea boundary.")
+    
+    add_p(doc, "To overcome these vulnerabilities, maritime forces and port authorities have increasingly deployed unmanned underwater systems. These systems broadly fall into two engineering paradigms: Remotely Operated Vehicles (ROVs) and Autonomous Underwater Vehicles (AUVs). Conventional ROVs require a continuous, heavy physical umbilical tether to an accompanying surface support vessel, supplying electrical power and fiber-optic communication. While well-suited for localized high-power subsea intervention, the umbilical tether severely limits operational radius, introduces severe entanglement hazards around vessel mooring lines and harbour pilings, and incurs exorbitant operational expenditures driven by vessel charter costs and specialized crew requirements. Conversely, AUVs operate untethered, executing programmed or adaptive survey trajectories using internal energy storage and onboard intelligence.")
+    
+    add_p(doc, "Despite these advantages, contemporary military-grade AUVs — such as the REMUS 100 or Bluefin-9 platforms — remain economically prohibitive for widespread coastal and port protection, routinely costing between fifty lakhs and over one crore rupees per unit. A substantial fraction of this cost is driven by high-end acoustic Doppler Velocity Logs (DVL) and ring-laser or fiber-optic Inertial Navigation Systems (INS) required to maintain dead-reckoning accuracy in GPS-denied submerged environments. There exists a pressing technological and national security need for an indigenous, low-cost, highly maneuverable cyber-physical platform capable of persistent, autonomous surveillance in shallow littoral waters.")
+
+    fig1_path = '/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Images_and_Media/AUSS_3D_Underwater_Concept_Render.png'
+    add_fig_block(doc, fig1_path, "1.1", "Conceptual 3D Rendering of AUSS Submerged in Operational Waters", "High-agility submarine form factor designed for persistent littoral surveillance, showing forward acoustic sensor payload, external fairing, and vectored propulsion thrusters.", width_in=5.5)
+
+    add_p(doc, "In response to this critical challenge, this research presents the Autonomous Underwater Surveillance Submarine (AUSS) — an autonomous robotic submarine engineered and developed at JIS College of Engineering, Kalyani, in association with the AICTE IDEA Lab. AUSS introduces a cost-effective, high-agility cyber-physical vehicle architecture combining an aluminum pressure hull, 6-degree-of-freedom (6-DOF) vectored thruster propulsion, hybrid depth regulation via a Variable Buoyancy Engine (VBE), low-cost optical flow dead reckoning, multi-modal acoustic/optical surveillance payloads, edge deep-learning threat detection, and bimodal satellite communications.")
+
+    # 1.2 Motivation of the Work
+    add_sec_heading(doc, "1.2", "Motivation of the Work", level=2)
+    add_p(doc, "The primary motivation driving the development of AUSS stems from the critical operational vulnerability of littoral infrastructure in the Indo-Pacific and Indian coastal regions. Major commercial ports such as Kolkata, Paradip, Visakhapatnam, and Mumbai handle millions of metric tons of cargo annually adjacent to critical naval establishments. Shallow harbour basins, typically ranging from 8 m to 30 m in depth, are characterized by high acoustic multipath reverberation from sea-surface boundaries and vertical concrete quays, severe optical turbidity from riverine sediment discharges, and heavy commercial vessel traffic. In this challenging acoustic-optical theatre, stationary underwater listening hydrophones frequently suffer from high false-alarm rates, while towed-sonar surface vessels cannot inspect constricted dock berths.")
+
+    add_p(doc, "A second powerful motivator is technological sovereignty and cost democratization. High-precision navigation sensors such as acoustic DVLs and navigation-grade IMUs are subject to stringent export control regimes (e.g., ITAR and dual-use Wassenaar Arrangement guidelines) and command prohibitive procurement prices. By exploring whether low-cost commercial-off-the-shelf (COTS) optical flow sensors, single-beam acoustic altimeters, piezoresistive pressure transducers, and MEMS AHRS units can be fused within an optimal Extended Kalman Filter (EKF) to achieve acceptable dead-reckoning accuracy for littoral surveillance sweeps, this research aims to provide an accessible technical blueprint for sovereign maritime defense robotics.")
+
+    add_p(doc, "Furthermore, conventional submersibles lack onboard computational intelligence to classify threats in real time. Standard AUV operational protocols involve logging side-scan sonar or video data onto internal flash storage throughout a multi-hour mission, requiring post-recovery data extraction and human expert interpretation. In tactical perimeter defense, this multi-hour intelligence latency is catastrophic: an incursion diver or limpet mine must be detected, classified, and alerted to shore command within seconds. The motivation of AUSS is to bridge this critical latency gap by deploying edge deep learning directly on an embedded neural accelerator within the submerged vehicle, executing automated acoustic and visual inference.")
+
+    fig2_path = '/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Images_and_Media/AUSS_3D_Hull_Concept_Render_01.png'
+    add_fig_block(doc, fig2_path, "1.2", "Hydrodynamic Submarine Hull and External Sensor Fairing CAD Concept", "CAD model illustrating streamlined outer hull, forward optical and acoustic sensor windows, and modular electronics chassis bay.", width_in=5.2)
+
+    # 1.3 Problem Statement
+    add_sec_heading(doc, "1.3", "Problem Statement", level=2)
+    add_p(doc, "The formal engineering problem addressed in this thesis is formulated as follows:")
+    add_p(doc, "To design, analytically model, fabricate, program, and experimentally validate an Autonomous Underwater Surveillance Submarine (AUSS) capable of autonomous station-keeping, 6-DOF hovering, and trajectory tracking in shallow littoral and harbour environments (operating depth 0–100 m), providing real-time multi-sensor surveillance and edge deep-learning acoustic threat classification, while maintaining bounded dead-reckoning drift in GPS-denied waters and executing autonomous fail-safe surfaced satellite emergency alerting under strict SWaP-C (Size, Weight, Power, and Cost) boundaries.")
+
+    add_p(doc, "Mathematically, the submerged vehicle must operate within an environment governed by hydrostatic pressure gradients:")
+    add_equation_block(doc, "P(z) = P_{atm} + \\rho_w g z", "1.1")
+    add_p(doc, "where P_{atm} = 101.325\\,\\text{kPa} is ambient atmospheric pressure, \\rho_w = 1025\\,\\text{kg/m}^3 is coastal seawater density, g = 9.81\\,\\text{m/s}^2 is gravitational acceleration, and z is the operational depth (m). At the maximum rated design depth of z = 100\\,\\text{m}, the vehicle must withstand an external hydrostatic pressure of approximately P(100) \\approx 1.107\\,\\text{MPa} (1.006\\,\\text{MPa} gauge pressure) without mechanical yielding, seal extrusion, or shell buckling.")
+
+    add_p(doc, "Simultaneously, the navigation system must estimate the vehicle state vector \\mathbf{x} \\in \\mathbb{R}^{15}:")
+    add_equation_block(doc, "\\mathbf{x} = [x, y, z, \\phi, \\theta, \\psi, \\dot{x}, \\dot{y}, \\dot{z}, \\dot{\\phi}, \\dot{\\theta}, \\dot{\\psi}, \\ddot{x}, \\ddot{y}, \\ddot{z}]^T", "1.2")
+    add_p(doc, "without access to satellite GNSS signals, which suffer exponential attenuation in seawater governed by electromagnetic skin depth \\delta = \\sqrt{2/(\\omega \\mu \\sigma)} < 10\\,\\text{cm} at GPS frequencies (1.575 GHz). Finally, total energy consumption E_{total} = \\int_0^{T_{mission}} P_{vehicle}(t) dt must remain strictly within the usable battery pack capacity (E_{batt} \\approx 518\\,\\text{Wh}) while preventing high-current propulsion surges from collapsing the digital logic voltage rails.")
+
+    # 1.4 Objectives of the Project
+    add_sec_heading(doc, "1.4", "Objectives of the Project", level=2)
+    add_p(doc, "To achieve a complete, closure-driven engineering realization, the research establishes six specific, measurable technological objectives:")
+    
+    add_bullet_item(doc, "1. Mechanical & Pressure Hull Integrity", "Design, model, and structural-mechanics analyze an aluminum 6061-T6 cylindrical pressure vessel with dual O-ring sealing end-caps and an RF-transparent radome capable of withstanding 100 m depth (1.006 MPa gauge pressure) with a safety factor > 3.0 against hoop yielding and > 4.0 against elastic shell buckling, ensuring passive hydrostatic stability (BG > 18 mm).")
+    add_bullet_item(doc, "2. 6-DOF Propulsion & Hybrid Depth Regulation", "Formulate kinematic thruster allocation algorithms for six Blue Robotics T200 thrusters in a vectored arrangement, implement discrete-time PID attitude and position control loops, and integrate an electromechanical Variable Buoyancy Engine (VBE) to decouple depth maintenance from continuous vertical thruster energy expenditure.")
+    add_bullet_item(doc, "3. Low-Cost Navigation & State Estimation", "Develop a sensor fusion framework implementing a 15-state Extended Kalman Filter (EKF) in ROS 2 (robot_localization), fusing a 9-DOF BNO085 AHRS, MS5837-30BA pressure sensor, downward-facing PMW3901 optical flow sensor, and Ping2 acoustic altimeter as a viable low-cost dead-reckoning substitute for Doppler Velocity Logs.")
+    add_bullet_item(doc, "4. Dual-Compute Embedded Architecture & Custom Power Electronics", "Architect a real-time partitioned computing stack isolating high-level ROS 2 perception (NVIDIA Jetson Orin Nano / Jetson Nano) from deterministic motor control (Holybro Pixhawk 6C / Teensy 4.1 companion), and design three custom 4-layer PCBs (EPDB, CIB, VBED) supporting 60 A continuous current with galvanic domain isolation.")
+    add_bullet_item(doc, "5. Surveillance Payload & Edge Deep-Learning Perception", "Integrate forward-looking scanning sonar (Ping360 development unit / Oculus M750d candidate) and low-light optical video with an onboard YOLOv8 deep learning convolutional neural network optimized via NVIDIA TensorRT, achieving > 30 FPS inference for real-time diver, mine, and obstacle classification.")
+    add_bullet_item(doc, "6. Bimodal Communication & Failsafe Recovery State Machine", "Implement an autonomous fail-safe recovery protocol that continuously monitors battery state-of-charge (SOC) and hull moisture, automatically aborting the mission at SOC <= 20% to execute positive buoyancy purging, surfacing, and emergency 64-bit Short Burst Data (SBD) transmission via a RockBLOCK 9603 Iridium satellite modem (Topology B) to a cloud mission-control dashboard.")
+
+    # 1.5 Scope of the Project
+    add_sec_heading(doc, "1.5", "Scope of the Project", level=2)
+    add_p(doc, "The technological boundaries, operational envelope, and methodological scope of this B.Tech thesis are explicitly defined as follows:")
+    
+    add_p(doc, "Operational Envelope: The vehicle hydrodynamics, pressure hull sizing, and sensor configurations are targeted specifically for coastal harbours, commercial ports, naval anchorages, and sheltered bays up to 100 m depth. Wave and current conditions are bounded to Sea State 3 (significant wave height up to 1.25 m) for surfaced recovery and calm-to-moderate currents (v_{current} \\le 0.5\\,\\text{m/s}) during submerged survey sweeps.")
+    
+    add_p(doc, "Computational & Sensor Scope: The primary flight controller is the Holybro Pixhawk 6C running ArduSub 4.7.x firmware, while high-level perception, sensor fusion, and neural network inference execute under ROS 2 Humble Hawksbill on an NVIDIA Jetson Orin Nano (with architecture compatibility verified on the Jetson Nano developer kit). The low-level companion controller is the PJRC Teensy 4.1 running micro-ROS client code. The navigation sensor suite is evaluated based on the PMW3901 optical flow sensor, Ping2 sonar altimeter, MS5837 pressure sensor, and BNO085 AHRS. Commercial Doppler Velocity Logs (DVL) are analyzed analytically as performance benchmarks but are excluded from the physical prototype BOM due to budget constraints.")
+    
+    add_p(doc, "Evidentiary Boundaries: In strict compliance with academic integrity, every claim in this thesis is classified by its highest validated development stage: Analytical Model, Numerical Simulation, Fabricated Circuit/CAD, Benchtop Hardware Test, or Full System Wet-Tank Validation. Where physical tank trials were constrained by laboratory closures or component procurement lead times, results are reported from comprehensive physics-based MATLAB/Gazebo simulations, and the remaining validation gaps are rigorously identified.")
+
+    table1_headers = ["System Parameter", "Design Value / Specification", "Evidentiary Status"]
+    table1_rows = [
+        ["Maximum Operating Depth", "100 m (1.006 MPa gauge pressure)", "Analytically & FEA Validated"],
+        ["Pressure Hull Geometry", "Aluminum 6061-T6, OD 130 mm, ID 120 mm, L 400 mm", "CAD & Procured Material"],
+        ["Vehicle Total Mass (Air)", "14.2 kg (Neutral Buoyancy Balanced)", "CAD Mass Budget & Analytical"],
+        ["Operating Speed", "Cruising: 1.0 m/s; Maximum Sprint: 1.5 m/s", "Hydrodynamic Simulation"],
+        ["Propulsion Actuators", "6 × Blue Robotics T200 Brushless Thrusters", "Procured & Benchtop Tested"],
+        ["Primary Autopilot", "Holybro Pixhawk 6C (FMUv6C) running ArduSub 4.7.x", "Procured & Flashed/Benchtop"],
+        ["Companion & Safety MCU", "PJRC Teensy 4.1 (600 MHz Cortex-M7) micro-ROS", "Programmed & Bench Tested"],
+        ["Edge AI Compute Module", "NVIDIA Jetson Orin Nano 8GB / Jetson Nano", "Benchtop Coded & Benchmarked"],
+        ["Attitude & Heading Sensor", "BNO085 9-DOF AHRS (Hillcrest SH-2 sensor hub)", "Procured & Calibrated"],
+        ["Depth Sensor", "Bar30 / TE Connectivity MS5837-30BA (I2C)", "Procured & Calibrated"],
+        ["Optical Flow Odometry", "PMW3901 CMOS Optical Tracking Engine", "Procured & Bench Tested"],
+        ["Range & Bottom Altimeter", "Blue Robotics Ping2 (115 kHz acoustic)", "Procured & Interfaced"],
+        ["Surveillance Sonar Payload", "Ping360 Scanning Sonar (Interim) / Oculus M750d (Design)", "Candidate / Lab Integrated"],
+        ["Optical Surveillance Camera", "DeepWater exploreHD 3.0 / Sony IMX322 Low-Light", "Procured & Coded"],
+        ["Satellite Telemetry (SATCOM)", "RockBLOCK 9603 Iridium SBD (Topology B Surfacing Mast)", "Procured & Desk-Checked"],
+        ["Battery Energy Storage", "Samsung 35E Li-ion 4S10P (14.8 V nom, 35 Ah, 518 Wh)", "Specified & Analytically Sized"]
+    ]
+    add_table_block(doc, "1.1", "AUSS Vehicle Specifications and Operating Envelope Parameters", table1_headers, table1_rows, [Inches(1.8), Inches(3.0), Inches(1.4)])
+
+    # 1.6 Research Significance
+    add_sec_heading(doc, "1.6", "Research Significance", level=2)
+    add_p(doc, "The research presented in this thesis offers several significant academic, defense, and engineering contributions to the domain of underwater robotics and embedded systems:")
+    
+    add_bullet_item(doc, "Democratization of Littoral Subsea Navigation", "Demonstrates an empirical, low-cost sensor fusion architecture that achieves bounded dead-reckoning state estimation in GPS-denied harbour waters by coupling optical flow, acoustic altimetry, and AHRS quaternions within a 15-state EKF, establishing a viable alternative to commercial DVL systems costing twenty times more.")
+    add_bullet_item(doc, "Dual-Compute Real-Time Isolation Architecture", "Provides a fully documented, open-architecture integration blueprint that cleanly isolates non-deterministic, compute-heavy robotic vision pipelines (ROS 2 on Linux) from safety-critical, deterministic flight control loops (Pixhawk and Teensy), preventing OS latency spikes from inducing thruster instability.")
+    add_bullet_item(doc, "Coordinated Propulsion-Power Management", "Resolves the severe electrical conflict between peak thruster current demand (144 A theoretical spike) and compact battery discharge envelopes by introducing a firmware-enforced motor current limiting ceiling (MOT_BAT_CURR_MAX) combined with custom 4-layer copper power distribution boards.")
+    add_bullet_item(doc, "Real-Time Edge AI for Underwater Acoustic Classification", "Implements an edge-optimized YOLOv8 neural network running under NVIDIA TensorRT on a compact embedded accelerator, enabling automated, sub-second classification of subsea threats directly on an untethered submersible.")
+    add_bullet_item(doc, "Institutional Platform for Academic & Defense R&D", "Establishes an indigenous, open-architecture marine robotics research testbed at JIS College of Engineering, supporting future student research, patent development, and national self-reliance initiatives in autonomous defense technologies.")
+
+
+# -----------------------------------------------------------------------------
+# CHAPTER 2 — LITERATURE REVIEW
+# -----------------------------------------------------------------------------
+def build_chapter2(doc):
+    doc.add_page_break()
+    add_chapter_title(doc, "2", "LITERATURE REVIEW")
+    
+    # 2.1 Introduction
+    add_sec_heading(doc, "2.1", "Introduction", level=2)
+    add_p(doc, "This chapter presents a comprehensive and rigorous review of published literature, academic research, and industrial standards across the foundational disciplines underpinning autonomous underwater robotics. The review investigates vehicle hydrodynamics, 6-DOF propulsion, buoyancy mechanisms, underwater sensing, dead-reckoning navigation in GPS-denied regimes, AHRS sensor fusion, underwater acoustic imaging, edge machine learning, and maritime communication topologies. By critically examining state-of-the-art implementations, this chapter identifies key technological gaps and provides the formal academic justification for the architectural choices realized in the AUSS platform.")
+
+    # 2.2 Autonomous Underwater Vehicles and Surveillance Platforms
+    add_sec_heading(doc, "2.2", "Autonomous Underwater Vehicles and Surveillance Platforms", level=2)
+    add_p(doc, "The evolution of Autonomous Underwater Vehicles (AUVs) over the past four decades reflects a transition from bulky, deep-diving oceanographic survey platforms to compact, highly agile littoral vehicles. Early pioneered architectures, such as the Woods Hole Oceanographic Institution (WHOI) REMUS 100 [Hydroid / Huntington Ingalls] and the MIT Odyssey series, established the classic torpedo-shaped axisymmetric hull configuration. These torpedo-style cruisers maximize laminar hydrodynamic efficiency during long-distance forward transit, typically operating at 1.5 to 2.5 m/s with single rear thrusters and actuated control rudders [Fossen, 2011]. However, their reliance on hydrodynamic lift over control fins renders them fundamentally incapable of low-speed hovering, zero-speed station-keeping, or lateral translation in confined port berths.")
+    
+    add_p(doc, "In response to inspection requirements for offshore oil and gas jackets, ship hulls, and marine archaeology, hovering AUVs (HAUVs) and hybrid ROV/AUVs emerged, exemplified by the Bluefin Robotics Bluefin-9/21, the University of Girona Girona 500, and the Blue Robotics BlueROV2 platform. Hovering platforms sacrifice pure hydrodynamic streamlining in exchange for multi-axis thruster configurations (typically 6 to 8 thrusters), enabling independent control over surge, sway, heave, and yaw. While hovering platforms excel at precision visual and acoustic inspection, their high form drag and continuous multi-motor power consumption have historically constrained mission endurance to 2 to 4 hours, demanding advanced energy management architectures.")
+
+    # 2.3 Underwater Propulsion, Stability, and Motion Control
+    add_sec_heading(doc, "2.3", "Underwater Propulsion, Stability, and Motion Control", level=2)
+    add_p(doc, "The mathematical modeling of submerged rigid-body dynamics is formalized under the Society of Naval Architects and Marine Engineers (SNAME) 6-DOF framework, extensively codified by Fossen [2011]. The kinematic and kinetic equations of motion in the body-fixed reference frame are expressed as:")
+    add_equation_block(doc, "\\mathbf{M} \\dot{\\boldsymbol{\\nu}} + \\mathbf{C}(\\boldsymbol{\\nu})\\boldsymbol{\\nu} + \\mathbf{D}(\\boldsymbol{\\nu})\\boldsymbol{\\nu} + \\mathbf{g}(\\boldsymbol{\\eta}) = \\boldsymbol{\\tau}", "2.1")
+    add_p(doc, "where \\boldsymbol{\\nu} = [u, v, w, p, q, r]^T represents the linear and angular velocity vectors in surge, sway, heave, roll, pitch, and yaw; \\boldsymbol{\\eta} = [x, y, z, \\phi, \\theta, \\psi]^T represents the Earth-fixed position and Euler orientation; \\mathbf{M} = \\mathbf{M}_{RB} + \\mathbf{M}_A is the total inertia matrix combining rigid-body inertia and hydrodynamic added mass \\mathbf{M}_A; \\mathbf{C}(\\boldsymbol{\\nu}) is the Coriolis and centripetal matrix; \\mathbf{D}(\\boldsymbol{\\nu}) is the non-linear hydrodynamic damping matrix dominated by quadratic skin friction and form drag; \\mathbf{g}(\\boldsymbol{\\eta}) represents hydrostatic restoring forces; and \\boldsymbol{\\tau} is the vector of generalized control forces and moments generated by the thrusters.")
+
+    fig_fbd_path = '/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch02/Fig_2-1_fbd_cb_cg.png'
+    add_fig_block(doc, fig_fbd_path, "2.1", "Free Body Diagram of Submerged Submarine: Center of Buoyancy vs Center of Gravity", "Illustration of hydrostatic equilibrium showing vertical separation BG between Center of Buoyancy CB (centroid of displaced fluid) and Center of Gravity CG (mass centroid), producing self-righting moments in pitch and roll.", width_in=5.2)
+
+    add_p(doc, "Hydrostatic stability in a submerged submarine is fundamentally distinct from surface vessels, as there is no shifting waterplane area. In submerged equilibrium, passive stability depends entirely on the vertical separation \\overline{BG} between the Center of Buoyancy \\mathbf{r}_B = [x_B, y_B, z_B]^T and the Center of Gravity \\mathbf{r}_G = [x_G, y_G, z_G]^T:")
+    add_equation_block(doc, "\\overline{BG} = z_G - z_B > 0", "2.2")
+    add_p(doc, "When tilted by an external disturbance through pitch angle \\theta or roll angle \\phi, a restoring righting moment M_R is generated:")
+    add_equation_block(doc, "M_R = F_B \\cdot \\overline{BG} \\cdot \\sin\\theta = \\rho_w V_{disp} g \\cdot (z_G - z_B) \\sin\\theta", "2.3")
+    add_p(doc, "Ensuring a positive and sufficiently large \\overline{BG} (typically > 15 mm in compact AUVs) guarantees that the submarine passively rights itself in roll and pitch without expending thruster electrical power. For depth regulation, modern literature highlights the significant energy advantage of Variable Buoyancy Engines (VBEs) over thruster-only heave control: pumping a small volume of ballast water or hydraulic oil alters displaced volume \\Delta V_{disp}, enabling static neutral buoyancy hovering with zero continuous electrical dissipation.")
+
+    # 2.4 Underwater Sensing and Environmental Monitoring Systems
+    add_sec_heading(doc, "2.4", "Underwater Sensing and Environmental Monitoring Systems", level=2)
+    add_p(doc, "Underwater environmental perception is severely constrained by the physical properties of seawater. The high electrical conductivity of saline water (typically \\sigma \\approx 4\\,\\text{S/m}) induces rapid dissipation of electromagnetic energy through eddy currents. According to Maxwell's equations, the attenuation coefficient \\alpha for plane electromagnetic waves in a conductive medium is:")
+    add_equation_block(doc, "\\alpha = \\omega \\sqrt{\\frac{\\mu \\epsilon}{2} \\left( \\sqrt{1 + \\left(\\frac{\\sigma}{\\omega \\epsilon}\\right)^2} - 1 \\right)} \\approx \\sqrt{\\pi f \\mu \\sigma}", "2.4")
+    add_p(doc, "Consequently, standard high-frequency radio and microwave communications (Wi-Fi, Bluetooth, cellular, and GNSS) exhibit skin depths \\delta = 1/\\alpha of less than 10 cm in coastal seawater, rendering them completely inoperable while submerged. This physical reality forces underwater systems to rely exclusively on acoustic sensing, optical vision at short range, and direct hydrostatic pressure sensing.")
+
+    fig_rf_path = '/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch02/Fig_2-4_rf_attenuation_seawater.png'
+    add_fig_block(doc, fig_rf_path, "2.2", "Electromagnetic Attenuation in Seawater as a Function of Carrier Frequency", "Logarithmic plot showing rapid surge in attenuation (dB/m) from VLF through acoustic, optical, and microwave bands, illustrating why subsea RF communication is impossible.", width_in=5.2)
+
+    add_p(doc, "For depth measurement, literature universally adopts silicon piezoresistive pressure transducers. Sensors such as the TE Connectivity MS5837-30BA incorporate a micromachined silicon diaphragm with ion-implanted piezoresistors arranged in a Wheatstone bridge, coupled to a 24-bit delta-sigma ADC. By measuring absolute hydrostatic pressure P and measuring local temperature for thermal drift compensation, water depth z is derived using the hydrostatic gradient equation with sub-centimeter precision (0.2 mbar resolution \\approx 2 mm depth equivalent).")
+
+    # 2.5 Underwater Navigation and Localization
+    add_sec_heading(doc, "2.5", "Underwater Navigation and Localization", level=2)
+    add_p(doc, "Because GNSS satellite signals are unavailable underwater, AUV navigation has historically relied on dead reckoning (DR) combined with acoustic positioning infrastructure. Acoustic methods include Long Baseline (LBL), where sea-bottom transponder arrays triangulate vehicle position via time-of-flight; Short Baseline (SBL); and Ultra-Short Baseline (USBL), which uses a multi-element phase-measuring transceiver mounted beneath a surface vessel. While highly accurate, acoustic transponder networks require complex prior seabed deployment, rigorous calibration, and surface support, making them unsuitable for covert surveillance or rapid tactical deployment.")
+    
+    add_p(doc, "For autonomous dead reckoning, commercial AUVs universally depend on Doppler Velocity Logs (DVL). A DVL transmits high-frequency acoustic pulses (typically 300 kHz to 1.2 MHz) along four angled acoustic beams arranged in a Janus configuration. By measuring the Doppler shift \\Delta f of acoustic reverberations scattered from the seabed, the DVL computes true 3-axis ground velocity \\mathbf{v} = [v_x, v_y, v_z]^T with errors as low as 0.1% of distance traveled. However, commercial DVL units (such as the Teledyne RDI Pathfinder or Water Linked DVL A50) are prohibitively expensive for university or low-cost defense projects, often exceeding 8 to 15 lakhs of rupees.")
+    
+    add_p(doc, "Recent literature has explored optical flow as a lightweight, low-cost alternative for ground-relative velocity estimation. Optical flow sensors, originally developed for optical computer mice and aerial micro-drones (e.g., the PixArt PMW3901 CMOS tracking sensor), measure the spatio-temporal gradient of pixel intensities across successive micro-frames. By scaling measured angular pixel velocities (\\Delta p_x, \\Delta p_y) with true ground altitude h measured by a single-beam acoustic altimeter, linear ground velocities are obtained:")
+    add_equation_block(doc, "v_x = \\frac{\\Delta p_x \\cdot h}{f_c \\cdot \\Delta t}, \\quad v_y = \\frac{\\Delta p_y \\cdot h}{f_c \\cdot \\Delta t}", "2.5")
+    add_p(doc, "where f_c is the focal length in pixels and \\Delta t is the frame period. While promising, optical flow has well-documented physical limitations in underwater operations: it requires sufficient bottom visual texture, clean optical viewport maintenance, external artificial illumination in dark waters, and fails completely when vehicle altitude exceeds the optical sensor range ceiling (typically 1.5 to 2.0 m for miniature lenses) or when water turbidity obscures the seabed.")
+
+    # 2.6 Sensor Fusion and AHRS-Based State Estimation
+    add_sec_heading(doc, "2.6", "Sensor Fusion and AHRS-Based State Estimation", level=2)
+    add_p(doc, "State estimation in underwater vehicles requires fusing heterogeneous, asynchronous sensor streams into a coherent kinematic state. Attitude and Heading Reference Systems (AHRS) combine MEMS triaxial accelerometers, rate gyroscopes, and magnetometers. In marine robotics, MEMS IMUs are susceptible to two dominant error modes: gyroscope bias drift, which accumulates unbounded orientation error over time during open-loop integration, and severe magnetic field distortion. The BNO085 system-in-package (SiP) developed by Hillcrest Labs / CEVA addresses this by embedding a 32-bit ARM Cortex-M0+ running specialized SH-2 sensor hub software, executing continuous dynamic hard-iron and soft-iron calibration and reporting orientation directly as a stabilized unit quaternion \\mathbf{q} = [q_w, q_x, q_y, q_z]^T.")
+    
+    add_p(doc, "However, inside a compact metallic submarine hull, high-current DC cables feeding thrusters emit substantial, time-varying electromagnetic fields that can corrupt even advanced magnetometers. Consequently, modern state estimation architectures employ an Extended Kalman Filter (EKF), such as the ROS 2 robot_localization package [Moore and Stouch, 2014]. The 15-state EKF models process dynamics, fuses high-rate IMU angular velocities and linear accelerations, and corrects states using lower-rate absolute measurements from the depth sensor, optical flow odometry, and periodic GNSS fixes acquired during surfaced mast exposure.")
+
+    # 2.7 Sonar, Underwater Imaging, and Surveillance Technologies
+    add_sec_heading(doc, "2.7", "Sonar, Underwater Imaging, and Surveillance Technologies", level=2)
+    add_p(doc, "Because light is rapidly attenuated and scattered by suspended organic and mineral particles (attenuation coefficient c(\\lambda) = a(\\lambda) + b(\\lambda)), optical cameras are restricted to visual ranges of 1 to 5 meters in typical coastal waters. Acoustic sonar therefore represents the primary long-range surveillance modality underwater. The acoustic performance of active sonar is governed by the classical active sonar equation [Urick, 1983]:")
+    add_equation_block(doc, "SNR = SL - 2TL + TS - (NL - DI) \\ge DT", "2.6")
+    add_p(doc, "where SL is Source Level (dB re 1 \\mu\\text{Pa at 1 m}), TL is one-way Transmission Loss incorporating geometric spherical spreading and Thorp absorption loss, TS is Target Strength of the object, NL is Ambient Noise Level, DI is Directivity Index of the acoustic receiver array, and DT is the Detection Threshold required for a given probability of detection.")
+
+    add_p(doc, "Modern underwater surveillance relies on two distinct sonar configurations: Forward-Looking Multibeam Sonar (FLS) and Side-Scan Sonar (SSS). FLS platforms (such as the Blueprint Subsea Oculus M750d / M1200d) utilize wide-aperture 2D acoustic arrays operating between 750 kHz and 1.2 MHz, generating high-frame-rate (10–40 Hz) acoustic imagery across a 120° horizontal field-of-view, ideal for detecting moving combat divers and dynamic obstacle avoidance. Conversely, Side-Scan Sonars (such as the Cerulean Omniscan 450) emit narrow along-track fan beams, generating detailed acoustic backscatter shadow maps of the seafloor for detecting static naval mines, shipwrecks, and pipeline fractures. For low-cost development, mechanical scanning sonars like the Blue Robotics Ping360 offer single-transducer rotating acoustic profiling, trading azimuthal scan speed for accessible hardware costs.")
+
+    # 2.8 Machine Learning in Underwater Surveillance Systems
+    add_sec_heading(doc, "2.8", "Machine Learning in Underwater Surveillance Systems", level=2)
+    add_p(doc, "In traditional underwater robotics, recorded sonar and optical data are manually analyzed post-mission. Recent advancements in deep learning have catalyzed the transition toward real-time automated target recognition (ATR) directly on onboard edge processors. Convolutional Neural Networks (CNNs) and transformer-based visual detectors, specifically the You Only Look Once (YOLO) family [Redmon et al., 2016; Jocher et al., 2023], have established the benchmark for real-time edge object detection. YOLOv8 models the detection task as a direct regression problem, predicting bounding box coordinates and class probabilities simultaneously via a single-stage anchor-free decoupled head.")
+    
+    add_p(doc, "However, applying deep learning to underwater surveillance introduces severe domain-specific challenges: training data scarcity in acoustic sonar modalities, high acoustic speckle noise, non-uniform acoustic beam illumination, and stringent computational power constraints. Running unoptimized PyTorch models on battery-powered embedded computers causes severe thermal throttling and battery drain. Modern literature emphasizes hardware acceleration via tensor compilers, such as NVIDIA TensorRT, which perform layer fusion, kernel tuning, and FP16 / INT8 quantization, enabling real-time neural inference (> 30 FPS) at power envelopes below 15 W on embedded SoCs like the NVIDIA Jetson Orin Nano.")
+
+    # 2.9 Comparative Analysis of Existing Systems
+    add_sec_heading(doc, "2.9", "Comparative Analysis of Existing Systems", level=2)
+    add_p(doc, "To contextualize the technical positioning of AUSS, Table 2.1 presents a comprehensive comparative evaluation against prominent academic and commercial underwater platforms across mechanical design, propulsion agility, navigation sensing, compute architecture, intelligence capabilities, communication methods, and estimated platform cost.")
+
+    comp_headers = ["Vehicle / Platform", "Form Factor / DOF", "Navigation Suite", "Onboard Compute & OS", "Surveillance / AI", "Estimated Cost"]
+    comp_rows = [
+        ["REMUS 100 (Hydroid)", "Torpedo / 3-DOF (Cruiser)", "Kearfott INS + Teledyne DVL + GPS", "Custom Embedded RTOS", "Side-scan sonar (Post-mission manual)", "₹75,00,000+"],
+        ["Bluefin-9 (General Dynamics)", "Torpedo / 3-DOF (Cruiser)", "Fiber-Optic Gyro INS + DVL + GPS", "Proprietary Embedded Linux", "SSS + Bathymetry (Post-mission analysis)", "₹1,20,00,000+"],
+        ["Girona 500 (Univ. of Girona)", "Hovering / 5-DOF (Tri-hull)", "Phins INS + LinkQuest DVL + USBL", "Dual Mini-ITX PC + ROS 1/2", "Multibeam sonar + stereo cameras", "₹60,00,000+"],
+        ["BlueROV2 (Blue Robotics)", "ROV / 6-DOF (Open Frame)", "Tethered / Pixhawk internal IMU", "Raspberry Pi 4 / Companion", "Low-light HD optical video (Tethered)", "₹4,50,000 (Base)"],
+        ["AUSS (Proposed Framework)", "Submarine / 6-DOF Vectored", "BNO085 AHRS + MS5837 + PMW3901 + Ping2", "Jetson Orin Nano + Pixhawk 6C + Teensy", "FLS/SSS + Real-time YOLOv8 TensorRT", "₹5,50,000 (Target)"]
+    ]
+    add_table_block(doc, "2.1", "Comparative Analysis of Commercial AUVs vs Proposed AUSS Architecture", comp_headers, comp_rows, [Inches(1.5), Inches(1.2), Inches(1.6), Inches(1.3), Inches(1.6), Inches(1.1)])
+
+    # 2.10 Research Gap Identification
+    add_sec_heading(doc, "2.10", "Research Gap Identification", level=2)
+    add_p(doc, "From the systematic review of published literature and commercial marine systems, six fundamental engineering and research gaps are identified:")
+    
+    add_bullet_item(doc, "Gap 1: Prohibitive Cost Barrier of Littoral Subsea Navigation", "Commercial AUVs achieve dead reckoning exclusively through multi-lakh-rupee DVLs and navigation-grade INS units. There is an absence of validated, open-architecture frameworks that successfully evaluate whether low-cost optical flow sensors, single-beam acoustic altimeters, and MEMS AHRS can bridge this gap for shallow littoral port surveys.")
+    add_bullet_item(doc, "Gap 2: Decoupled Multi-Modal Perception vs Real-Time Control", "Existing open-source underwater vehicles (such as open-frame ROVs) rely on single-board computers (e.g., Raspberry Pi) running basic companion software, lacking the heterogeneous computational architecture required to execute concurrent 3D SLAM mapping, heavy deep-learning inference, and deterministic 400 Hz motor control without real-time OS preemption failures.")
+    add_bullet_item(doc, "Gap 3: Edge AI Latency in Acoustic Threat Interception", "Current defense AUVs record sonar data for post-mission retrieval. There is a lack of end-to-end deployed architectures executing real-time, onboard deep-learning classification directly on scanning/multibeam sonar streams under strict sub-15 W embedded power envelopes.")
+    add_bullet_item(doc, "Gap 4: Severe Power Conflict in Multi-Thruster Vehicles", "Deploying six or more high-power brushless thrusters creates potential instantaneous current draws exceeding 140 A, which easily collapse compact lithium battery voltages or burn power distribution PCB traces. Literature lacks integrated design methodologies that reconcile high-current motor surges with sensitive embedded digital electronics.")
+    add_bullet_item(doc, "Gap 5: Absence of Bimodal Submerged-to-Surfaced Satellite Telemetry", "Most untethered AUVs are lost if an underwater failure occurs because they lack autonomous surface-detection failsafes and long-range emergency communication. Existing research rarely provides a complete hardware/software implementation connecting low-power Iridium satellite modems (SBD) through a surfacing mast to a live cloud mission-control dashboard.")
+    add_bullet_item(doc, "Gap 6: Scarcity of Open Modular Marine Defense Testbeds", "Most advanced underwater defense research remains proprietary or classified within defense establishments, leaving universities and civilian researchers without an extensible, affordable cyber-physical submarine platform for maritime security research.")
+
+    # 2.11 Chapter Summary
+    add_sec_heading(doc, "2.11", "Chapter Summary", level=2)
+    add_p(doc, "This chapter systematically reviewed the governing hydrodynamics, propulsion, sensor physics, navigation algorithms, acoustic surveillance payloads, edge deep learning, and communication constraints defining autonomous underwater robotics. The comparative analysis against existing platforms highlighted the acute trade-offs between vehicle agility, navigation cost, and onboard intelligence. The six identified research gaps provide clear motivation and technical justification for the proposed AUSS cyber-physical architecture, the detailed design of which is developed in Chapter 3.")
+
+
+# -----------------------------------------------------------------------------
+# CHAPTER 3 — SYSTEM OVERVIEW AND ARCHITECTURE
+# -----------------------------------------------------------------------------
+def build_chapter3(doc):
+    doc.add_page_break()
+    add_chapter_title(doc, "3", "SYSTEM OVERVIEW AND ARCHITECTURE")
+    
+    # 3.1 Introduction
+    add_sec_heading(doc, "3.1", "Introduction", level=2)
+    add_p(doc, "Designing an autonomous underwater surveillance submarine requires an integrated systems engineering approach that harmonizes competing hydro-mechanical, electrical, embedded computational, and algorithmic requirements. Unlike aerial or ground robots, a submerged vehicle must operate across physical domains where high hydrostatic pressure threatens structural integrity, seawater attenuates electromagnetic radiation, acoustic multipath corrupts sensor measurements, and limited battery energy dictates operational endurance. This chapter presents the complete cyber-physical architecture of the Autonomous Underwater Surveillance Submarine (AUSS), detailing its multi-layered functional hierarchy, hardware-software partitioning, end-to-end data workflows, and core design trade-offs.")
+
+    # 3.2 Overall System Description
+    add_sec_heading(doc, "3.2", "Overall System Description", level=2)
+    add_p(doc, "The AUSS platform is an agile, multi-mission autonomous submarine engineered specifically for shallow-water littoral reconnaissance, port basin security, and underwater infrastructure inspection. Mechanically, the vehicle is structured around a central 6061-T6 aluminum dry pressure hull housing the sensitive computational, power regulation, and battery subsystems, enclosed within a lightweight hydrodynamic external fairing manufactured from carbon-reinforced polymers. The fairing houses wet sensor payloads, cable routing harnesses, syntactic buoyancy foam blocks, and six high-performance brushless thrusters.")
+
+    fig_arch_path = '/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d01_architecture.png'
+    add_fig_block(doc, fig_arch_path, "3.1", "Overall System Architecture of the Autonomous Underwater Surveillance Submarine", "Comprehensive block diagram showing the multi-layered cyber-physical architecture across sensing, dual-processor computing, propulsion actuation, and bimodal communications.", width_in=5.5)
+
+    add_p(doc, "The vehicle measures 850 mm in overall length, 320 mm in beam width, and 280 mm in height, displacing approximately 14.2 liters of seawater to achieve exact neutral buoyancy in standard coastal seawater (density \\rho_w = 1025\\,\\text{kg/m}^3). Propulsion is delivered by an array of six Blue Robotics T200 thrusters arranged in a 6-DOF vectored geometry: four horizontal thrusters mounted at 45° angles in the vehicle corners provide coupled control of surge, sway, and yaw, while two vertical thrusters provide heave and active pitch/roll trimming. Depth control is augmented by an internal electromechanical Variable Buoyancy Engine (VBE) capable of shifting up to 450 mL of ballast, enabling long-duration hovering and energy-efficient surfacing without thruster power.")
+
+    # 3.3 System Architecture
+    add_sec_heading(doc, "3.3", "System Architecture", level=2)
+    add_p(doc, "The cyber-physical architecture of AUSS is structured into five distinct, tightly integrated functional layers, organized in a hierarchical top-down topology from low-level environmental interaction to high-level mission intelligence.")
+
+    # 3.3.1 Underwater Sensing Layer
+    add_sec_heading(doc, "3.3.1", "Underwater Sensing Layer", level=3)
+    add_p(doc, "The Underwater Sensing Layer interfaces directly with the harsh subsea environment, acquiring multi-modal physical measurements across environmental, kinematic, and surveillance domains. It encompasses:")
+    add_bullet_item(doc, "Hydrostatic Depth Sensing", "A TE Connectivity MS5837-30BA piezoresistive sensor (packaged as Blue Robotics Bar30) directly exposed to external seawater via an M10 penetrator, sampling ambient pressure at 50 Hz over I2C with 0.2 mbar resolution.")
+    add_bullet_item(doc, "Inertial & Magnetic Sensing", "A BNO085 9-DOF AHRS module incorporating a triaxial 16-bit accelerometer, rate gyroscope, and magnetometer, with onboard sensor fusion running on an ARM Cortex-M0+ coprocessor executing dynamic calibration.")
+    add_bullet_item(doc, "Optical Flow Dead-Reckoning Odometry", "A bottom-facing PixArt PMW3901 CMOS tracking sensor positioned behind an optically clear acrylic viewport, tracking seabed micro-texture displacements at 100 Hz.")
+    add_bullet_item(doc, "Acoustic Bottom Altimetry", "A Blue Robotics Ping2 (115 kHz) single-beam acoustic altimeter measuring altitude above the seabed from 0.5 m to 30 m, used to scale optical flow displacements into true ground velocities.")
+    add_bullet_item(doc, "Acoustic Surveillance Sonar", "A forward-looking scanning sonar (Ping360 mechanical scanning unit for laboratory integration; Oculus M750d multibeam design candidate) and side-scan sonar arrays for long-range target detection.")
+    add_bullet_item(doc, "Optical Imaging & Illumination", "A DeepWater Exploration exploreHD 3.0 / Sony IMX322 low-light USB camera paired with a high-intensity 1500-lumen Blue Robotics Lumen LED subsea light.")
+
+    # 3.3.2 Embedded Processing and Control Layer
+    add_sec_heading(doc, "3.3.2", "Embedded Processing and Control Layer", level=3)
+    add_p(doc, "The Embedded Processing and Control Layer constitutes the computational core of AUSS. To resolve the fundamental architectural incompatibility between non-deterministic, compute-heavy robotic vision pipelines (which can experience multi-millisecond OS scheduling latency) and safety-critical, high-rate thruster control loops (which require hard real-time determinism), the compute architecture is strictly partitioned across two dedicated processors:")
+    
+    add_bullet_item(doc, "High-Level Processing Module", "An NVIDIA Jetson Orin Nano (supported by Jetson Nano developer kit) running 64-bit Ubuntu 22.04 LTS and ROS 2 Humble Hawksbill. It hosts the 15-state EKF localization node, 3D OctoMap point-cloud voxel mapping, the Nav2 trajectory planner, and the TensorRT-optimized YOLOv8 threat detection neural network.")
+    add_bullet_item(doc, "Low-Level Vehicle Flight Controller", "A Holybro Pixhawk 6C (FMUv6C) powered by a 480 MHz STM32H753 processor running ArduSub 4.7.x on the ChibiOS real-time operating system (RTOS). It executes deterministic 400 Hz inner-loop attitude stabilization, sensor health monitoring, and thruster PWM mixing.")
+    add_bullet_item(doc, "Companion & Safety Microcontroller", "A PJRC Teensy 4.1 (600 MHz ARM Cortex-M7) executing micro-ROS client code. It interfaces directly with the RockBLOCK 9603 satellite modem, drives the Variable Buoyancy Engine (VBE) pump and solenoid valves via custom low-side MOSFET drivers, monitors internal hull humidity/leak probes, and supervises an independent hardware failsafe state machine.")
+
+    fig_ctrl_path = '/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d04_controllers.png'
+    add_fig_block(doc, fig_ctrl_path, "3.2", "Layered Cyber-Physical Architecture and Signal Routing Topology", "Detailed block diagram illustrating high-level ROS 2 compute on Jetson Orin Nano, micro-ROS interface on Teensy 4.1, and deterministic ArduSub motor mixing on Pixhawk 6C.", width_in=5.4)
+
+    # 3.3.3 Navigation and Surveillance Intelligence Layer
+    add_sec_heading(doc, "3.3.3", "Navigation and Surveillance Intelligence Layer", level=3)
+    add_p(doc, "This layer processes raw sensor data to construct spatial awareness and tactical threat intelligence. It runs primarily on the Jetson Orin Nano under ROS 2. The navigation pipeline executes the robot_localization 15-state EKF node, continuously estimating vehicle position, velocity, and orientation by fusing high-rate BNO085 IMU data with altitude-scaled PMW3901 optical flow velocities and MS5837 hydrostatic depth. Acoustic sonar returns are transformed from polar coordinates (range and bearing) into Cartesian point clouds, which are inserted into a 3D probabilistic occupancy voxel grid via OctoMap for collision-free path planning.")
+    
+    add_p(doc, "Concurrently, the surveillance intelligence pipeline processes sonar and camera video frames through a convolutional neural network (YOLOv8) accelerated by NVIDIA TensorRT. The network classifies detected targets into five tactical classes (diver, naval mine, unmanned submersible, pipeline crack, debris), extracts 3D spatial target coordinates, and generates actionable threat telemetry packets.")
+
+    # 3.3.4 Propulsion and Actuation Layer
+    add_sec_heading(doc, "3.3.4", "Propulsion and Actuation Layer", level=3)
+    add_p(doc, "The Propulsion and Actuation Layer converts digital velocity and attitude commands into physical hydrodynamic thrust forces. It comprises six Blue Robotics T200 brushless thrusters, six 30 A Basic ESCs, and the electromechanical Variable Buoyancy Engine (VBE). The thrusters are commanded via standard 1100–1900 \\mu\\text{s} PWM signals generated by the Pixhawk PWM breakout at 400 Hz.")
+
+    fig_th_path = '/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d05_thrusters.png'
+    add_fig_block(doc, fig_th_path, "3.3", "6-DOF Vectored Thruster Placement and Directional Thrust Vectors", "Kinematic thruster configuration showing 4 horizontal vectored thrusters mounted at 45° for surge/sway/yaw and 2 vertical thrusters for heave and pitch/roll stabilization.", width_in=3.8)
+
+    add_p(doc, "The horizontal thrusters (Thrusters 1–4) are oriented at 45° to the longitudinal vehicle centerline in the horizontal plane, creating a symmetric vectored drive capable of omnidirectional planar motion: pure surge thrust without pitch disturbance, pure sway translation without yaw rotation, or pure yaw moment. The vertical thrusters (Thrusters 5–6) are oriented vertically, providing direct heave control and pitch/roll leveling trim.")
+
+    # 3.3.5 Communication and Mission-Control Layer
+    add_sec_heading(doc, "3.3.5", "Communication and Mission-Control Layer", level=3)
+    add_p(doc, "Because radio frequencies cannot penetrate seawater, AUSS implements a resilient bimodal communication architecture:")
+    add_bullet_item(doc, "Submerged Telemetry (Acoustic Regime)", "While submerged, the vehicle communicates with a surface buoy or mother vessel via a low-frequency acoustic modem link (candidate 100–500 bit/s, 25 kHz carrier frequency), transmitting compact periodic health beacons and mission status heartbeats.")
+    add_bullet_item(doc, "Surfaced Telemetry (Satellite SATCOM Regime — Topology B)", "When surfacing for mission reporting or executing an emergency abort, AUSS exposes a surface-breaking mast (Topology B) housing a RockBLOCK 9603 Iridium satellite transceiver and active GNSS patch antenna inside an RF-transparent radome. The modem transmits 64-bit compact Short Burst Data (SBD) packets directly through the Iridium low-Earth-orbit (LEO) satellite constellation to a cloud webhook server.")
+    add_bullet_item(doc, "Shore-Side Mission Control Center (C2)", "A web-based Command and Control dashboard built on FastAPI, React, and Leaflet/Cesium, rendering real-time vehicle geographic tracks, depth profiles, battery state, threat classification bounding boxes, and mission command uplinks.")
+    add_bullet_item(doc, "Development & Bench Tether", "During laboratory testing and tethered pool trials, a Fathom-X HomePlug AV tether board set provides an 80 Mbps Ethernet-over-twisted-pair link for real-time sensor debugging, parameter tuning via QGroundControl, and raw video streaming.")
+
+    # 3.4 Functional Modules of the System
+    add_sec_heading(doc, "3.4", "Functional Modules of the System", level=2)
+    add_p(doc, "The physical hardware and software layers are organized into four dedicated operational modules that execute concurrently within the vehicle computing stack.")
+
+    # 3.4.1 Depth and Attitude Monitoring Module
+    add_sec_heading(doc, "3.4.1", "Depth and Attitude Monitoring Module", level=3)
+    add_p(doc, "This module is responsible for continuous, high-rate tracking of the vehicle's vertical position and spatial orientation. It continuously polls the MS5837 pressure sensor at 50 Hz over I2C, applying second-order polynomial temperature compensation to eliminate sensor drift caused by thermoclines (rapid temperature drops from surface to deep water). Ambient pressure is converted to depth z via Equation (1.1). Simultaneously, the BNO085 AHRS outputs orientation quaternions \\mathbf{q} and 3-axis angular rates \\boldsymbol{\\omega} at 100 Hz. A low-pass Butterworth digital filter attenuates high-frequency vibration noise induced by thruster rotation, ensuring clean state inputs for the flight controller.")
+
+    # 3.4.2 Navigation and Motion-Control Module
+    add_sec_heading(doc, "3.4.2", "Navigation and Motion-Control Module", level=3)
+    add_p(doc, "The Navigation and Motion-Control Module closes the feedback loop between desired mission trajectories and physical thruster outputs. It computes the navigation state error \\mathbf{e}(t) = \\mathbf{x}_{desired}(t) - \\hat{\\mathbf{x}}(t) and executes discrete-time Proportional-Integral-Derivative (PID) control algorithms across surge, sway, heave, and yaw degrees of freedom. The resulting generalized control force vector \\boldsymbol{\\tau} = [F_x, F_y, F_z, \\tau_x, \\tau_y, \\tau_z]^T is mapped through the vehicle thruster allocation matrix into individual thruster PWM pulse widths (1100–1900 \\mu\\text{s}), accounting for thruster deadbands and motor saturation limits.")
+
+    # 3.4.3 Surveillance Data Acquisition and Processing Module
+    add_sec_heading(doc, "3.4.3", "Surveillance Data Acquisition and Processing Module", level=3)
+    add_p(doc, "This module orchestrates surveillance sensor capture, image enhancement, and edge intelligence. Acoustic sonar raw data (from the forward-looking Ping360 or Oculus FLS) is acquired over high-speed serial/Ethernet, converted from polar range-bearing bins to Cartesian grid frames, and enhanced using adaptive median filtering. Concurrently, 1080p video from the exploreHD camera is captured via a hardware-accelerated GStreamer pipeline and preprocessed with Contrast Limited Adaptive Histogram Equalization (CLAHE) to mitigate underwater light scatter. The synchronized frames are fed into the YOLOv8 TensorRT inference engine at 30 FPS, generating real-time target bounding boxes, confidence scores, and tactical alarm flags.")
+
+    # 3.4.4 Communication and Mission-Control Module
+    add_sec_heading(doc, "3.4.4", "Communication and Mission-Control Module", level=3)
+    add_p(doc, "This module manages all bidirectional data links and protocol encoding. It assembles vehicle status telemetry into compact binary structures to respect bandwidth limits. For surfaced satellite uplinks, it encodes a 64-bit binary SBD packet containing epoch timestamp (32 bits), compressed latitude/longitude coordinates (16 bits each), depth (8 bits), battery state-of-charge (8 bits), and detected threat class ID (8 bits). It sequences the RockBLOCK AT commands, verifies transmission acknowledge packets from the Iridium satellite network, and handles fallback retries in rough seas.")
+
+    # 3.5 Hardware Architecture
+    add_sec_heading(doc, "3.5", "Hardware Architecture", level=2)
+    add_p(doc, "The hardware architecture interconnects all computing, sensing, actuation, and power regulation components across robust physical interfaces designed to resist severe electromagnetic interference (EMI) and mechanical vibration. The physical interconnection encompasses three custom printed circuit boards developed specifically for AUSS:")
+    
+    add_bullet_item(doc, "PCB-01: Electronic Power Distribution Board (EPDB)", "A 4-layer, 2 oz copper PCB that receives raw 14.8 V battery power from the Samsung 35E 4S10P pack through an XT90 connector, provides reverse-polarity protection, transient TVS surge suppression, distributes fused high-current rails to the six ESCs, and steps down battery voltage via a high-efficiency buck regulator to generate a stable 5.1 V / 5 A rail for the Raspberry Pi and flight controller.")
+    add_bullet_item(doc, "PCB-02: Companion Interface Board (CIB)", "Carries the PJRC Teensy 4.1 microcontroller, houses the RockBLOCK 9603 supercapacitor power conditioning circuit, provides level-shifting and ESD protection for serial buses, and integrates the waterline optical detection probe.")
+    add_bullet_item(doc, "PCB-03: Variable Ballast Engine Driver (VBED)", "Houses high-current low-side N-channel MOSFET switches (AOD4184A) with optocoupled gate drive and inductive flyback clamping to switch the 12 V VBE micro-gear pump and latching solenoid valves.")
+
+    # 3.6 Software Architecture
+    add_sec_heading(doc, "3.6", "Software Architecture", level=2)
+    add_p(doc, "The software architecture is established on a modular, publish-subscribe middleware topology utilizing ROS 2 Humble Hawksbill on the Jetson Orin Nano and micro-ROS on the Teensy 4.1 microcontroller. Inter-node communication is executed over the Data Distribution Service (DDS) standard. Key ROS 2 nodes include:")
+    add_bullet_item(doc, "/bno08x_imu_node", "Polls the BNO085 AHRS, unpacks SHTP packets, and publishes calibrated sensor_msgs/Imu at 100 Hz.")
+    add_bullet_item(doc, "/ms5837_depth_node", "Reads pressure and temperature, publishing geometry_msgs/PoseWithCovarianceStamped for depth at 50 Hz.")
+    add_bullet_item(doc, "/optical_flow_odometry_node", "Combines PMW3901 pixel velocities with Ping2 acoustic altitude, publishing nav_msgs/Odometry at 50 Hz.")
+    add_bullet_item(doc, "/ekf_filter_node", "Executes the robot_localization 15-state EKF, publishing the estimated odometry /odometry/filtered at 50 Hz.")
+    add_bullet_item(doc, "/yolov8_threat_classifier_node", "Consumes sonar and optical frames, executes TensorRT inference, and publishes custom surveillance_msgs/ThreatAlert.")
+    add_bullet_item(doc, "/mavros_bridge_node", "Bridges ROS 2 topics with the Pixhawk ArduSub controller over MAVLink at 921,600 baud.")
+
+    # 3.7 Data Flow and Operational Workflow
+    add_sec_heading(doc, "3.7", "Data Flow and Operational Workflow", level=2)
+    add_p(doc, "Figure 3.4 illustrates the end-to-end operational data flow during an active surveillance sortie. The mission sequence follows a closed-loop execution pipeline:")
+
+    fig_flow_path = '/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d10_mission.png'
+    add_fig_block(doc, fig_flow_path, "3.4", "System Data Flow and Operational Workflow Execution Pipeline", "End-to-end signal and data flow diagram from physical sensor acquisition through EKF state estimation, deep learning inference, thruster control allocation, and bimodal satellite alerting.", width_in=5.4)
+
+    add_p(doc, "1. Sensor Acquisition & Conditioning: Environmental pressure, IMU accelerations, and optical flow micro-displacements are sampled at high rate by dedicated low-level drivers, timestamped, and published to micro-ROS/ROS 2 topics.")
+    add_p(doc, "2. State Estimation & Odometry: The EKF filter continuously fuses inertial, depth, and optical flow data, maintaining an accurate 15-state vehicle pose and velocity estimate in the local world frame.")
+    add_p(doc, "3. Perception & Anomaly Detection: Sonar and optical video streams are concurrently preprocessed and evaluated by the YOLOv8 neural network. When a candidate object exceeds a detection threshold (confidence > 0.75), an alarm event is raised.")
+    add_p(doc, "4. Trajectory Generation & Control: The mission supervisor evaluates whether to hold station for closer target inspection or continue the pre-programmed survey sweep, outputting target twist velocities to the ArduSub PID controllers.")
+    add_p(doc, "5. Motor Mixing: ArduSub maps velocity setpoints into individual thruster PWM commands at 400 Hz, subject to motor current limiting constraints.")
+    add_p(doc, "6. Failsafe & Telemetry Uplink: The safety supervisor continuously checks battery state-of-charge (SOC) and hull moisture. If SOC <= 20% or a leak is detected, an emergency abort triggers buoyant ascent, mast extension, and RockBLOCK satellite alerting.")
+
+    # 3.8 Design Considerations
+    add_sec_heading(doc, "3.8", "Design Considerations", level=2)
+    add_p(doc, "The physical and computational design of AUSS is governed by strict SWaP-C (Size, Weight, Power, and Cost) trade-offs:")
+    add_bullet_item(doc, "Size & Hydrodynamic Form Drag", "The outer hull diameter (130 mm OD) is minimized to reduce frontal area and total hydrodynamic form drag, enabling efficient forward transit, while maintaining sufficient internal volume (4.52 L) to package the battery pack, electronics chassis, and VBE mechanism.")
+    add_bullet_item(doc, "Weight & Neutral Buoyancy Balance", "Vehicle total mass (14.2 kg) is precisely matched to displaced seawater volume (14.2 L) by placing high-density syntactic foam blocks in the upper fairing and heavy battery packs in the lower keel, ensuring a positive metacentric height (BG = 22.4 mm) for passive roll/pitch righting stability.")
+    add_bullet_item(doc, "Power Reconciliation", "Theoretical simultaneous thruster stall current reaches 144 A (6 × 24 A). Direct unconstrained operation would collapse the 4S10P battery voltage and trigger thermal failure. Sizing is reconciled by enforcing a software current ceiling (MOT_BAT_CURR_MAX = 50 A) in ArduSub, sizing 4-layer PCB power traces for 60 A continuous, and protecting digital computing rails via electronic fuses and star grounding.")
+    add_bullet_item(doc, "Thermal Management in Sealed Hulls", "Sealed aluminum pressure hulls offer zero convective airflow. Heat generated by the NVIDIA Jetson (up to 15 W) and motor ESCs is conducted directly to the aluminum hull cylinder via thermal interface pads and CNC-machined aluminum mounting brackets, utilizing external seawater as an infinite thermal heatsink.")
+
+    table3_headers = ["Subsystem Layer", "Component / Module", "Physical Interface", "Hosting Processor", "Power Demand"]
+    table3_rows = [
+        ["Sensing", "MS5837-30BA (Bar30)", "I2C (400 kHz)", "Pixhawk 6C / Jetson", "1.5 mW (0.5 mA @ 3.3 V)"],
+        ["Sensing", "BNO085 9-DOF AHRS", "I2C / UART (115200)", "Jetson / Teensy", "16.5 mW (5.0 mA @ 3.3 V)"],
+        ["Sensing", "PMW3901 Optical Flow", "SPI / UART", "Teensy 4.1 / Jetson", "29.7 mW (9.0 mA @ 3.3 V)"],
+        ["Sensing", "Ping2 Sonar Altimeter", "UART (115200)", "Jetson Orin Nano", "0.65 W (130 mA @ 5 V)"],
+        ["Surveillance", "Ping360 Scanning Sonar", "RS-485 / USB", "Jetson Orin Nano", "5.0 W (Peak 20 W)"],
+        ["Surveillance", "exploreHD 3.0 Camera", "USB 2.0 (High-Speed)", "Jetson Orin Nano", "1.2 W (240 mA @ 5 V)"],
+        ["Compute", "Jetson Orin Nano 8GB", "PCIe / USB / UART", "Ubuntu 22.04 LTS (ROS 2)", "10.0–15.0 W (Configurable)"],
+        ["Compute", "Pixhawk 6C Autopilot", "CAN / SPI / UART", "STM32H753 (ArduSub)", "2.5 W (500 mA @ 5 V)"],
+        ["Compute", "Teensy 4.1 Companion", "USB / Serial / micro-ROS", "Cortex-M7 (Bare Metal)", "0.5 W (100 mA @ 5 V)"],
+        ["Actuation", "6 × Blue Robotics T200", "PWM (1100–1900 µs)", "6 × Basic ESC (16 V)", "60 W (Cruise) / 450 W (Peak)"],
+        ["Actuation", "Variable Buoyancy Engine", "Low-Side MOSFET (PWM)", "Teensy 4.1 / PCB-03", "18 W (Active Pumping)"],
+        ["Telemetry", "RockBLOCK 9603 SBD", "UART (19200 baud)", "Teensy 4.1 / PCB-02", "0.1 W (Idle) / 2.25 W (Burst)"]
+    ]
+    add_table_block(doc, "3.1", "Functional Layer Decomposition, Compute Hosting, and Bus Interfaces", table3_headers, table3_rows, [Inches(1.1), Inches(1.8), Inches(1.4), Inches(1.4), Inches(1.5)])
+
+    # 3.9 Chapter Summary
+    add_sec_heading(doc, "3.9", "Chapter Summary", level=2)
+    add_p(doc, "This chapter presented the comprehensive cyber-physical architecture of AUSS. The vehicle achieves balanced performance by strictly partitioning non-deterministic robotic perception (ROS 2 on Jetson) from deterministic flight control (ArduSub on Pixhawk) and safety monitoring (micro-ROS on Teensy). The integration of multi-modal sensing, 6-DOF vectored propulsion, VBE hybrid depth regulation, and bimodal satellite communications provides the complete foundation for the physical hardware design detailed in Chapter 4.")

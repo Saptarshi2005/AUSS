@@ -1,0 +1,78 @@
+Created At: 2026-11-30T17:28:44+05:30
+Completed At: 2026-11-30T17:28:45+05:30
+Command exited with code 0.
+
+Command output:
+Row 2 [A-01]: Pixhawk 6C (FMUv6C) flight controller with PM02 V3 power module | STM32H743, 2 MB flash, IOMCU, JST-GH ports; ArduSub 4.7.x; PM02 V3 analog V/I se | 1
+Row 3 [N-01]: Pixhawk PWM breakout board (10-pin I/O PWM OUT → 3-pin headers) | JST-GH 10-pin to 8 × 3-pin S/+/− headers | 1
+Row 4 [A-02.1]: Raspberry Pi 4 Model B (BlueOS tether companion) | USB 2.0 to Pixhawk; 10/100 Ethernet to Fathom-X; 5 V ≥ 3 A from U2 | 1
+Row 6 [A-03]: Jetson Orin Nano Super Developer Kit 8 GB | 7–25 W; DC 9–20 V (forum-reported — verify on P3768); GbE, USB 3.2, 2 × MIPI CSI | 1
+Row 16 [B-27.1]: USB-C ↔ USB-A data cable (Pixhawk–Pi) | USB 2.0 data | 1
+Row 18 [A-10]: T200 thruster with penetrator (CW / CCW variants) | 7–20 V; 17 A @12 V, 24 A / 390 W @16 V, 32 A @20 V full throttle; 3 × 16 AWG PUR | 6
+Row 20 [B-20]: Thruster mounting brackets | Vectored layout | 6
+Row 28 [A-09]: BNO085 9-DOF AHRS breakout | On-chip fusion; I²C / SPI / UART-RVC; supply, address, INT/RST pins TBD | 1
+Row 29 [N-02]: BNO085 interconnect cable | Short, shielded if > 15 cm | 1
+Row 66 [B-17]: Internal sliding rack | Electronics / battery / VBE mounting | 1
+Row 68 [A-12]: 4S battery pack — CANDIDATE 4S10P Samsung INR18650-35E | 4S (≤ 16.8 V); candidate 14.4 V nom, 35 Ah, ≈ 504 Wh; cell 8 A continuous (listi | 44
+Row 69 [A-13]: 4S Li-ion protection BMS | ≥ 60 A continuous, balance, OVP 4.25 V, UVP ≈ 2.8 V, short-circuit protection | 1
+Row 70 [A-14]: Power distribution board (PDB) | Rated above chosen current limit; ≥ 6 ESC outputs + AUX | 1
+Row 71 [A-15]: 5 V buck regulator U2 (Raspberry Pi) | 7–28 V in; 5.1 V ≥ 3 A | 1
+Row 72 [A-16.1]: Main switch SW1 | Switch set (Rev A estimate) | 1
+Row 73 [A-16.2]: Main fuse F1 + holder | Rev A 70 A MIDI sizing superseded | 1
+Row 74 [A-17]: Fuse F2 (Fathom-X feed) | Fathom-X ≤ 2.5 W | 1
+Row 75 [B-37]: Power-monitor ICs (INA228 pack + INA226 branches) | I²C | 3
+Row 76 [B-38]: Pack current shunt |  | 1
+Row 77 [B-39]: Pack build materials + assembly service | Spot-welded | 1
+Row 78 [B-40]: Balance charger + PSU | Mode must match chemistry | 1
+Row 79 [B-41]: Balance lead + charge port |  | 1
+Row 80 [B-42]: Branch fuse block + blade fuses | Ratings re-derived for selected loads | 1
+Row 81 [B-43.1]: XT90 connector pairs | Battery / ESC 500 power | 4
+Row 82 [B-43.2]: XT60 connector pairs | PM02 in/out, branch power | 4
+Row 83 [B-45.1]: Silicone wire 10 AWG (red + black) | Main path — gauge re-size to current limit | 1
+Row 84 [B-45.2]: Silicone wire 12 AWG (red + black) | ESC feeds | 1
+Row 85 [B-45.3]: Silicone wire 16–20 AWG assorted | Branch power | 1
+Row 86 [B-45.4]: Shielded twisted pair + 26 AWG signal wire | Signals | 1
+Row 87 [B-46.1]: Molex Micro-Fit + Dupont / servo kits | Board-to-wire | 1
+Row 88 [B-46.2]: 5.08 mm pluggable terminal blocks |  | 20
+Row 89 [B-46.3]: Ferrules + crimp terminals |  | 1
+Row 90 [B-47.1]: Heat-shrink (dual-wall + standard) |  | 1
+Row 91 [B-47.2]: Cable ties, spiral wrap, mounting pads | Cable protection | 1
+Row 92 [C-11]: TVS diodes (re-select for 4S) | Stand-off ≥ 17 V | 6
+Row 93 [C-12]: Ideal-diode controller + N-MOSFETs | 60 V ≤ 2 mΩ | 2
+Row 94 [C-13]: 5 V synchronous buck (TPS54560) + passives | 4.5–60 V in, 5 A | 2
+Row 95 [C-14]: LC π-filter parts |  | 1
+Row 96 [C-15]: 3.3 V LDO | 500 mA low noise | 2
+Row 97 [C-16]: Isolated DC-DC 1 W |  | 2
+Row 98 [C-17]: Digital isolators | Teensy-generated PWM only | 2
+Row 99 [C-18]: ESC bulk capacitors | Qty for 6 ESCs VERIFY | 6
+Row 100 [C-19]: Custom 4-layer motherboard fabrication |  | 1
+Row 101 [C-20.1]: Passive component kit (incl. pull-ups, 0 Ω net-tie) |  | 1
+Row 102 [C-20.2]: Conformal coating MG 422B | Acrylic | 1
+Row 103 [A-32]: Hull tube 6061-T6 | ID 120.00 mm (bored), OD 130 mm, 420 mm stock → 400 mm internal | 1
+Row 104 [A-33]: End-cap bar stock 6061-T6 |  | 2
+Row 105 [B-01]: CNC machining of hull + end-caps (SERVICE) |  | 1
+Row 106 [B-02]: Hard anodising Type III (SERVICE) |  | 1
+Row 107 [B-03]: Radial O-rings (end-caps) | 2–5 % stretch on 114.24 mm root | 4
+Row 108 [B-04]: 316L threaded tie-rods | ≈ 550 mm | 4
+Row 109 [B-05]: 316 nuts, washers + PTFE/nylon isolating washers |  | 1
+Row 110 [B-06]: Galvanic isolation compound |  | 1
+Row 111 [B-07]: O-ring grease |  | 1
+Row 112 [B-08]: Potted penetrator bolts (custom) | Face-seal groove | 8
+Row 113 [B-09]: Face-seal O-rings for M10 ports | Incl. spares | 30
+Row 114 [B-10]: Potting epoxy |  | 2
+Row 115 [B-11]: WetLink penetrators (M10) | Rating cable-dependent (100–950 msw) | 4
+Row 116 [B-12]: Vent & plug (M10) | Double O-ring | 1
+Row 117 [B-13]: M10 blanking plugs |  | 4
+Row 118 [B-18]: Flooded fairing materials |  | 1
+Row 119 [B-19]: External frame + 316 hardware |  | 1
+Row 120 [B-21]: Syntactic buoyancy foam (≥ 150 m) | Quantity from CAD | 6
+Row 121 [B-22]: Trim ballast |  | 1
+Row 122 [B-23]: Desiccant packs with humidity indicator |  | 1
+Row 123 [B-50]: 3-D printing filament (ASA / PETG — not PLA) |  | 2
+Row 124 [B-51]: Shop consumables |  | 1
+Row 136 [B-59]: Internal hull sensor BME280 (SAFETY) | P/T/RH, I²C 0x77 | 1
+Row 137 [B-60]: Hull pressure-relief valve |  | 1
+Row 139 [B-62]: Battery fire-safety storage (SAFETY) |  | 1
+Row 145 [D-04]: Emergency drop-weight release |  | 1
+Row 148 [D-03]: USB NVMe enclosure |  | 1
+Row 163 [D-07.1]: WPT secondary coil (outside Al hull) | Topology only (LCC-LCC) | 1

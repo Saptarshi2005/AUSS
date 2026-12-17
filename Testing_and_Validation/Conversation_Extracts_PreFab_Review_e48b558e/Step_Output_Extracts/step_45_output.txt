@@ -1,0 +1,18 @@
+Created At: 2026-11-30T17:29:56+05:30
+Completed At: 2026-11-30T17:29:56+05:30
+Command exited with code 0.
+
+Command output:
+total 65864
+drwxr-xr-x  12 saptarshimajumder  staff       384 Nov  1 23:52 .
+drwxr-xr-x@ 26 saptarshimajumder  staff       832 Nov 30 17:14 ..
+-rw-r--r--@  1 saptarshimajumder  staff      8196 Nov  1 23:51 .DS_Store
+drwxr-xr-x@ 20 saptarshimajumder  staff       640 Nov  1 23:52 AUSS_Engineering_Diagrams_Source
+-rw-r--r--@  1 saptarshimajumder  staff  17215125 Nov  1 23:47 AUSS_Engineering_Diagrams_Source.zip
+-rw-r--r--@  1 saptarshimajumder  staff   1268359 Oct  2 23:30 Analytical Power and Endurance Results.png
+-rw-r--r--@  1 saptarshimajumder  staff   1844862 Sep  8 11:58 ChatGPT Image Sep 8, 2026, 11_58_34 AM (1).png
+-rw-r--r--@  1 saptarshimajumder  staff   1854093 Sep  8 11:58 ChatGPT Image Sep 8, 2026, 11_58_35 AM (2).png
+-rw-r--r--@  1 saptarshimajumder  staff   7333589 Sep  8 21:00 Gemini_Generated_Image_qsrbkcqsrbkcqsrb.png
+-rw-r--r--@  1 saptarshimajumder  staff   1974063 Sep  8 18:18 Integrating satellite communication.png
+-rw-r--r--@  1 saptarshimajumder  staff   1782968 Sep  8 23:35 UPDATED_MASTER_ENGINEERING_REFERENCE_HANDBOOK.docx
+-rw-r--r--@  1 saptarshimajumder  staff    423107 Sep  8 19:18 Untitled document - Google Docs.pdf

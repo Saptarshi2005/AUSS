@@ -1,0 +1,33 @@
+Command exited with code 0.
+
+Command output:
+# AUSS Repository Migration & File Traceability Manifest
+
+This document provides complete traceability of all tracked project materials across the organized GitHub repository structure.
+
+- **Total Approved Files:** 514
+- **Total Repository Size:** 172.31 MB
+- **Excluded Files (Security / Privacy / Cleanliness):**
+  - `offical document for  clg /Invoice-P1MN3DUS-0001.pdf` (Personal Anthropic payment receipt containing home address, tax details, and financial identifiers)
+  - `~$STER ENGINEERING REFERENCE HANDBOOK.docx` and other `~$*.pptx` lock files (Temporary Microsoft Office lock files)
+  - All `.DS_Store` metadata files
+  - Ephemeral build/runtime dependencies (`node_modules/`, `backend/venv/`, `dist/`, `.pytest_cache/`)
+
+## Repository Inventory
+
+| # | Repository Path | Size (KB) |
+|---|---|---:|
+| 1 | `.gitattributes` | 0.95 |
+| 2 | `.gitignore` | 1.02 |
+| 3 | `Documentation/Grant_Proposals_and_Pitch/AUSS_Meeting_Preparation.docx` | 42.14 |
+| 4 | `Documentation/Grant_Proposals_and_Pitch/AUSS_Pitch_Script.docx` | 13.68 |
+| 5 | `Documentation/Grant_Proposals_and_Pitch/Annexure2_Technical_Solution_AUSS.pdf` | 64.93 |
+| 6 | `Documentation/Grant_Proposals_and_Pitch/Annexure3_Advantages_Capabilities_AUSS.pdf` | 53.75 |
+| 7 | `Documentation/Grant_Proposals_and_Pitch/Challenge_Templates/Annexure1_Blank_Template.pdf` | 106.12 |
+| 8 | `Documentation/Grant_Proposals_and_Pitch/Challenge_Templates/Annexure2_Blank_Template.pdf` | 125.94 |
+| 9 | `Documentation/Grant_Proposals_and_Pitch/Challenge_Templates/Annexure3_Blank_Template.pdf` | 120.73 |
+| 10 | `Documentation/Grant_Proposals_and_Pitch/Corporate_CSR_Sponsorship_Proposal/AUSS_Budget_BOM.docx` | 32.91 |
+| 11 | `Documentation/Grant_Proposals_and_Pitch/Corporate_CSR_Sponsorship_Proposal/AUSS_Engineering_Concept_Diagrams.docx` | 1649.71 |
+| 12 | `Documentation/Grant_Proposals_and_Pitch/Corporate_CSR_Sponsorship_Proposal/ProjectOverview.docx` | 20.83 |
+| 13 | `Documentation/Grant_Proposals_and_Pitch/Corporate_CSR_Sponsorship_Proposal/mail body .docx` | 18.57 |
+| 14 | `Documentation/Grant_Proposals_and_Pitch/Proposed_Solution_AUSS.pdf` | 132.50 |

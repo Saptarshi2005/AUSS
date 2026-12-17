@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+/Users/saptarshimajumder/.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /var/folders/k5/wgd1b9jj0njbslrj9ft3qr3c0000gn/T/matplotlib-9yucd4_l because there was an issue with the default path ({configdir}); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Matplotlib is building the font cache; this may take a moment.
+Matplotlib: 3.11.0
+ReportLab: 5.1.0

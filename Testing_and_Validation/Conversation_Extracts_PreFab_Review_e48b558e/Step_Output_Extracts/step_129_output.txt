@@ -1,0 +1,17 @@
+Created At: 2026-11-30T17:43:27+05:30
+Completed At: 2026-11-30T17:43:27+05:30
+Command exited with code 0.
+
+Command output:
+=== HYDROSTATIC PRESSURE & BUCKLING VALIDATION ===
+Hoop Stress at 150 m proof: 18.86 MPa
+Safety Factor against yield: 14.63
+Windenburg-Trilling Critical Buckling Pressure P_cr: 17.65 MPa (176.5 bar / 1799.5 msw)
+Safety Factor against buckling at 100 m design depth: 17.54
+Safety Factor against buckling at 150 m proof depth: 11.69
+
+=== THRUSTER KINEMATICS & CONTROL AUTHORITY ===
+Max Surge Thrust (Forward): 145.7 N (14.85 kgf)
+Max Sway Thrust (Lateral):  145.7 N (14.85 kgf)
+Max Heave Thrust (Vertical):103.0 N (10.50 kgf)
+Max Yaw Torque:             18.21 N*m

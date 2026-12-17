@@ -1,0 +1,128 @@
+Created At: 2026-11-30T17:29:35+05:30
+Completed At: 2026-11-30T17:29:35+05:30
+Command exited with code 0.
+
+Command output:
+=== PAGE 62 ===
+AUSS — Master Engineering Reference Handbook
+AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+Figure 6.1 — Controller communication flow between Pixhawk 6C, Raspberry Pi 4, Jetson Orin Nano and Teensy 4.1
+(documented links solid; unspecified links dashed)
+6.2 Vehicle kinematics and the Vectored frame
+6.2.1 Rev 7 dual-thrust mixing (superseded)
+Rev 7 translated a ROS 2 geometry_msgs/Twist on /cmd_vel into thrust on the Teensy. For a hover-
+capable submarine the critical axes were linear X (v x, surge, m/s), linear Z (v z, heave) and angular Z (ωz, yaw
+rate, rad/s). With D the distance between the left and right thrusters, the thrust effort per motor was:
+El e f t=v x−ωz⋅D
+2
+ 
+(6.1)
+Er i ght=v x+ ωz⋅D
+2
+ 
+(6.2)
+Pure forward motion (v x>0, ωz=0) spins both thrusters equally; a pivot (v x=0, ωz>0) gives a zero-radius
+turn. The BOM audit (C13) observed that two fixed horizontal thrusters control only surge and yaw. This law is
+retained as background; it is superseded for implementation by the six-thruster Vectored frame (MH-EVR-01).
+6.2.2 Selected Vectored frame (FRAME_CONFIG = 1)
+AUSS uses the BlueROV2-style Vectored configuration: four horizontal thrusters mounted at 45° provide surge,
+sway and yaw; two vertical thrusters provide heave and roll. ArduSub’s AP_Motors6DOF mixer converts roll,
+yaw, throttle, forward and lateral demands into six outputs. Select Vectored, not Vectored 6DOF (the eight-
+thruster layout) [S2 §9.5].
+JIS College of Engineering · Department of ECE · Prepared by the Ambassador of the AICTE IDEA Lab JISCE
+Page 62
+
+=== PAGE 63 ===
+AUSS — Master Engineering Reference Handbook
+AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+Table 6.2 — Motor factors in AP_Motors6DOF for SUB_FRAME_VECTORED (pitch factor 0 for all six motors) [S2 Fig. 10.1]
+Motor
+Position
+Roll
+Yaw
+Throttle
+Forward
+Lateral
+Output
+1
+front-right, horizontal
+0
++1
+0
+−1
++1
+SERVO1
+2
+front-left, horizontal
+0
+−1
+0
+−1
+−1
+SERVO2
+3
+rear-right, horizontal
+0
+−1
+0
++1
++1
+SERVO3
+4
+rear-left, horizontal
+0
++1
+0
++1
+−1
+SERVO4
+5
+left, vertical
++1
+0
+−1
+0
+0
+SERVO5
+6
+right, vertical
+−1
+0
+−1
+0
+0
+SERVO6
+VERIFY — MH-EVR-35 (propeller handedness). The source PDF extraction of the motor-2 row was garbled; Table 6.2 is 
+reproduced from the figure layout of [S2 Fig. 10.1] — confirm every factor against AP_Motors6DOF.cpp 
+(SUB_FRAME_VECTORED) for the flashed firmware before the first wet test. The BOM bought one CW and one CCW 
+T200 for two thrusters; the six-thruster layout needs a CW / CCW allocation per position. Thrust direction is set in 
+software (MOT_n_DIRECTION) after the motor test of §6.4.6, never by swapping ESC signal leads.
+Figure 6.2 — Vectored frame (FRAME_CONFIG = 1): thruster positions, motor numbering and AP_Motors6DOF motor factors
+6.3 ESC interface and PWM
+Marine ESCs expect a standard RC PWM signal [master §4.4; S2 §7.3]:
+•
+Pulse width: 1500 µs neutral (motor stopped), 1100 µs maximum reverse, 1900 µs maximum forward.
+•
+Deadband: ±25 µs around neutral (1475–1525 µs) to prevent jitter.
+•
+Frequency: 50–400 Hz (master); the Pixhawk IOMCU generates the pulses.
+•
+Level: 3.3 V pulses from the Pixhawk; the Basic ESC accepts 3.3–5 V.
+ArduSub hard-codes the 1500 µs neutral in AP_Motors6DOF and scales thrust between MOT_PWM_MIN and
+MOT_PWM_MAX. For the Vectored frame, motor n is driven by output n (SERVOn, IO_CHn): connect ESCn to
+breakout channel n (Appendix C, Table C.4). The servo rail (pin 1, VDD_SERVO) stays unpowered; the Basic ESC
+needs signal and ground only. ESC power: 7–26 V (2–6S), 30 A.
+VERIFY — MH-EVR-25 (ESC variant). The ArduSub handbook specifies the Blue Robotics Basic ESC, 30 A, 7–26 V; the 
+BOM lists the Basic ESC 500 (7–26 V, 50 A continuous, cooling-dependent, XT90 input, 4.5 mm bullets). Both use 1100–
+1500–1900 µs. Confirm the variant purchased, its neutral pulse width and connector set before building the harness 
+(SAT-EVR-16 also requires the neutral pulse to be confirmed from the ESC datasheet).
+JIS College of Engineering · Department of ECE · Prepared by the Ambassador of the AICTE IDEA Lab JISCE
+Page 63
+
+=== PAGE 64 ===
+AUSS — Master Engineering Reference Handbook
+AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+Figure 6.3 — Pixhawk 6C I/O PWM OUT to PWM breakout, six Basic ESCs and six T200 thrusters (pin-level)
+JIS College of Engineering · Department of ECE · Prepared by the Ambassador of the AICTE IDEA Lab JISCE
+Page 64
+

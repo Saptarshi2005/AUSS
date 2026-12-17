@@ -1,0 +1,37 @@
+Created At: 2026-11-30T17:29:45+05:30
+Completed At: 2026-11-30T17:29:46+05:30
+Command exited with code 0.
+
+Command output:
+P13: Figure 6.3 — Pixhawk 6C I/O PWM OUT to PWM breakout, six Basic ESCs and six T200 thrusters (pin-leve
+P13: Figure 7.8 — Blue Robotics Ping2 sonar to Pixhawk 6C TELEM3 via BR-100112 adapter (OPTIONAL, 
+P22: STM32H743, 2 MB flash, IOMCU, 
+P22: 6 × Blue Robotics T200 + 6 × 
+P41: STM32H743, 2 MB; USB-C, 
+P41: 6 × Blue Robotics T200 
+P41: Vectored frame: M1–M4 horizontal 
+P41: TELEM3, 115 200 Bd; 4.5–5.5 V, 0.9
+P158: superseded configuration (VN-100, DVL A50, two T200s) and are not valid for the selected hardware. R
+P158: STM32H743, 2 MB, IOMCU, JST-
+P158: Blue Robotics T200 
+P161: Jetson thermal bracket + 
+P161: Standoff kit M2.5 / M3
+P161: T200 phases
+P161: Brackets
+P166: microSD; A-15 U2; A-06 Bar30; A-10 / A-11 one T200 + 
+P166: (a) Bus voltage frozen at 4S (T200 maximum 20 V); 
+P166: Remaining 5 × T200 and 5 × Basic ESC (A-10 / A-11) with 
+P166: brackets; B-21 foam; B-22 ballast; B-02 anodising; B-30 
+P166: bracket; B-42 – B-48 wiring
+P166: micro-ROS; ESC + T200 spin test; Bar30 read). Foam 
+P166: brackets / pigtail
+P166: C-01 / C-02 FLS; C-03 SSS; C-04 brackets; C-05 / C-06 
+P167: Bus voltage frozen at 4S; every load’s input range re-checked (T200 7–20 V, Basic ESC 7–26 
+P167: Look-alike parts separated: T200 CW vs CCW (6-position split, MH-EVR-35); Basic ESC 30 A 
+P173: Fixed by [S2]: Ping2 on Pixhawk TELEM3, 115 200 Bd
+P173: Fixed by [S2]: 6 × T200 / Basic ESC, Vectored frame, I/O 
+P174: TELEM2 / TELEM3
+P174: Basic ESC ↔ T200
+P174: T200 phase leads
+P174: TELEM3
+P174: Potted M10 × 1.5 bolts; 

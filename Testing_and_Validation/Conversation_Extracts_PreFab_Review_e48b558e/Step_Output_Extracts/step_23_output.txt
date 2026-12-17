@@ -1,0 +1,160 @@
+Created At: 2026-11-30T17:28:27+05:30
+Completed At: 2026-11-30T17:28:27+05:30
+Command exited with code 0.
+
+Command output:
+/Users/saptarshimajumder/Desktop/AUSS
+/Users/saptarshimajumder/Desktop/AUSS/paper
+/Users/saptarshimajumder/Desktop/AUSS/paper/IEEE-Transactions-LaTeX2e-templates-and-instructions
+/Users/saptarshimajumder/Desktop/AUSS/paper/AUSS final paper.docx
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss
+/Users/saptarshimajumder/Desktop/AUSS/paper/AUSS_Final_Conference_Revised.docx
+/Users/saptarshimajumder/Desktop/AUSS/paper/AUSS_Manuscript_Quality_Audit.pdf
+/Users/saptarshimajumder/Desktop/AUSS/paper/ACCESS_latex_template_20260513 (1).zip
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss_IEEE_manuscript.pdf
+/Users/saptarshimajumder/Desktop/AUSS/paper/AUSS Final draft.docx
+/Users/saptarshimajumder/Desktop/AUSS/paper/Transactions-template-and-instructions-on-how-to-create-your-article-formatted (4).docx
+/Users/saptarshimajumder/Desktop/AUSS/paper/AUSS_Research_Verification_Report.pdf
+/Users/saptarshimajumder/Desktop/AUSS/paper/Transactions-template-and-instructions-on-how-to-create-your-article-formatted (4) 2.docx
+/Users/saptarshimajumder/Desktop/AUSS/paper/IEEE-Transactions-Word-templates-and-instructions.zip
+/Users/saptarshimajumder/Desktop/AUSS/paper/AUSS_Source_Project.zip
+/Users/saptarshimajumder/Desktop/AUSS/paper/Access_Word_Template.docx
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_Official_MoM_Dr_Neeraj_Saxena_16_Nov_2026-v2.docx
+/Users/saptarshimajumder/Desktop/AUSS/AUSD_Patent.doc
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_Official_Procurement_BOM.pdf
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_Internal_Follow_Up_Contact_Tracker_16_Nov_2026-v2.docx
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_Corporate_Funding_DPR
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_Corporate_Funding_DPR/AUSS_Internal_Review_Notes.docx
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_Corporate_Funding_DPR/AUSS_Detailed_Project_Report.docx
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_Corporate_Funding_DPR/AUSS_Detailed_Project_Report.pdf
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_Corporate_Funding_DPR/AUSS_Executive_Summary.pdf
+/Users/saptarshimajumder/Desktop/AUSS/offical document for  clg 
+/Users/saptarshimajumder/Desktop/AUSS/offical document for  clg /HOD_Application_AUSS.docx
+/Users/saptarshimajumder/Desktop/AUSS/offical document for  clg /AUSS_Phase1_Progress_Report_Final.docx
+/Users/saptarshimajumder/Desktop/AUSS/offical document for  clg /AUSS_Official_MoM_16_Nov_2026_Revised.pdf
+/Users/saptarshimajumder/Desktop/AUSS/offical document for  clg /Invoice-P1MN3DUS-0001.pdf
+/Users/saptarshimajumder/Desktop/AUSS/offical document for  clg /AUSS_Internal_Follow_Up_Contact_Tracker_16_Nov_2026_Revised.pdf
+/Users/saptarshimajumder/Desktop/AUSS/offical document for  clg /AUSS_Phase1_Summary_and_Viva_Points.docx
+/Users/saptarshimajumder/Desktop/AUSS/offical document for  clg /AUSS_Final_BTech_Thesis.pdf
+/Users/saptarshimajumder/Desktop/AUSS/offical document for  clg /AUSS_Internal_Follow_Up_Contact_Tracker_16_Nov_2026_Revised.docx
+/Users/saptarshimajumder/Desktop/AUSS/offical document for  clg /AUSS_Official_MoM_16_Nov_2026_Revised.docx
+/Users/saptarshimajumder/Desktop/AUSS/offical document for  clg /AUSS_Phase1_Progress_Report_Final.pdf
+/Users/saptarshimajumder/Desktop/AUSS/offical document for  clg /AUSS_Application.docx
+/Users/saptarshimajumder/Desktop/AUSS/offical document for  clg /AUSS_Final_BTech_Thesis.docx
+/Users/saptarshimajumder/Desktop/AUSS/~$STER ENGINEERING REFERENCE HANDBOOK.docx
+/Users/saptarshimajumder/Desktop/AUSS/PCB
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Design_Fabrication_Assembly_BringUp_Package_RevA.pdf
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development.zip
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Design_Fabrication_Assembly_BringUp_Package_RevA.docx
+/Users/saptarshimajumder/Desktop/AUSS/handbook
+/Users/saptarshimajumder/Desktop/AUSS/handbook/Complete ArduSub Installation Guide — FINAL.pdf
+/Users/saptarshimajumder/Desktop/AUSS/handbook/AUSS_BNO085_ROS2_Integration_Handbook.pdf
+/Users/saptarshimajumder/Desktop/AUSS/handbook/AUSS_Custom_PCB_Handbook_RevA.pdf
+/Users/saptarshimajumder/Desktop/AUSS/handbook/AUSS_SATCOM_Integration_Handbook.pdf
+/Users/saptarshimajumder/Desktop/AUSS/handbook/AUSS_Final_Master_Engineering_Handbook.pdf
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_R2_CAD_STL_Package
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_R2_CAD_STL_Package/AUSS_R2_README.md
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_R2_CAD_STL_Package/AUSS_R2_parametric.scad
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_R2_CAD_STL_Package/AUSS_R2_STL
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_Meeting_Preparation.docx
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/part2_hw_sw_proto.py
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/build_full_thesis.py
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/part3_results_end.py
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/part1_front_matter_and_ch1_3.py
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/AUSS_Final_BTech_Thesis.pdf
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/make_part2.py
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/make_part3.py
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/__pycache__
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/part1_intro_and_arch.py
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/AUSS_Thesis_Gaps_and_Conflicts.md
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/styles_and_helpers.py
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/make_part1.py
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/AUSS_Final_BTech_Thesis.docx
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/AUSS_Validation_Gaps_and_Discrepancies.md
+/Users/saptarshimajumder/Desktop/AUSS/meaga_code_for_AUSD
+/Users/saptarshimajumder/Desktop/AUSS/meaga_code_for_AUSD/Autonomous-Underwater-Surveillance-Drone.pptx
+/Users/saptarshimajumder/Desktop/AUSS/meaga_code_for_AUSD/ckt diagram AUSD.xlsx
+/Users/saptarshimajumder/Desktop/AUSS/meaga_code_for_AUSD/meaga_code_for_AUSD.ino
+/Users/saptarshimajumder/Desktop/AUSS/meaga_code_for_AUSD/01_Arduino_LED_Blink.ino
+/Users/saptarshimajumder/Desktop/AUSS/PPT 
+/Users/saptarshimajumder/Desktop/AUSS/PPT /AUSS — Final-Year Project Evaluation.pptx
+/Users/saptarshimajumder/Desktop/AUSS/PPT /AUSS-Master-Engineering-Reference-Handbook.pptx
+/Users/saptarshimajumder/Desktop/AUSS/PPT /AUSS_Technical_Presentation.pptx
+/Users/saptarshimajumder/Desktop/AUSS/PPT /AUSS_Institutional_Proposal_Dr. Neeraj Saxsena.pptx
+/Users/saptarshimajumder/Desktop/AUSS/reference 
+/Users/saptarshimajumder/Desktop/AUSS/reference /AUSS_Supporting_Deliverables.pdf
+/Users/saptarshimajumder/Desktop/AUSS/reference /What is a Face Seal.docx
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard .
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./reference_docs
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./tsconfig.node.json
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./START_AUSS.sh
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./index.source.html
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./index.html
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./tailwind.config.js
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./netlify.toml
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./vercel.json
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./requirements.txt
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./dist
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./config
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./STOP_AUSS.bat
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./server.js
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./Dockerfile
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./node_modules
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./tests
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./backend
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./storage
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./README.md
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./START_AUSS.command
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./public
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./package-lock.json
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./package.json
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./deployment
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./tsconfig.json
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./docker-compose.yml
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./handbook_extracted_text.txt
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./START_AUSS.bat
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./nginx.conf
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./vite.config.ts
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./postcss.config.js
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./AUSS_Mission_Control_Center.html
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./HOSTING_GUIDE.md
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./STOP_AUSS.sh
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./src
+/Users/saptarshimajumder/Desktop/AUSS/diagram 
+/Users/saptarshimajumder/Desktop/AUSS/diagram /Integrating satellite communication.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /ChatGPT Image Sep 8, 2026, 11_58_35 AM (2).png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /Analytical Power and Endurance Results.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /ChatGPT Image Sep 8, 2026, 11_58_34 AM (1).png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /Gemini_Generated_Image_qsrbkcqsrbkcqsrb.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source.zip
+/Users/saptarshimajumder/Desktop/AUSS/diagram /UPDATED_MASTER_ENGINEERING_REFERENCE_HANDBOOK.docx
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source
+/Users/saptarshimajumder/Desktop/AUSS/diagram /Untitled document - Google Docs.pdf
+/Users/saptarshimajumder/Desktop/AUSS/Funds
+/Users/saptarshimajumder/Desktop/AUSS/Funds/AUSS_Hardware_BOM_and_Procurement_Checklist.pdf
+/Users/saptarshimajumder/Desktop/AUSS/Funds/1774870079_b7a6c1f2ffd5f03d5c09.pdf
+/Users/saptarshimajumder/Desktop/AUSS/Funds/1771845539_8204290bd46c0ff06574.pdf
+/Users/saptarshimajumder/Desktop/AUSS/Funds/AUSS_Pitch_Script.docx
+/Users/saptarshimajumder/Desktop/AUSS/Funds/1771845565_de33bb43d7022d607c8e.pdf
+/Users/saptarshimajumder/Desktop/AUSS/Funds/fund doc for IT companies 
+/Users/saptarshimajumder/Desktop/AUSS/Funds/Annexure3_Advantages_Capabilities_AUSS.pdf
+/Users/saptarshimajumder/Desktop/AUSS/Funds/Annexure2_Technical_Solution_AUSS.pdf
+/Users/saptarshimajumder/Desktop/AUSS/Funds/Proposed_Solution_Template_AUSS.docx
+/Users/saptarshimajumder/Desktop/AUSS/Funds/AUSS_Pro_Chancellor_Pitch.pptx
+/Users/saptarshimajumder/Desktop/AUSS/Funds/Proposed_Solution_AUSS.pdf
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_R2_CAD_STL_Package.zip
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Images_and_Media
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Hardware
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/References
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Simulation
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Software
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/README.md
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/MIGRATION_MANIFEST.md
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_BOM_Verification_Report.pdf
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_Final_Master_BOM.xlsx

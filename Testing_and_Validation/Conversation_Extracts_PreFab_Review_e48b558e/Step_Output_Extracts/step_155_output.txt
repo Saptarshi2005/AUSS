@@ -1,0 +1,89 @@
+Created At: 2026-11-30T17:47:39+05:30
+Completed At: 2026-11-30T17:47:40+05:30
+Command exited with code 0.
+
+Command output:
+total 24
+drwxr-xr-x@ 16 saptarshimajumder  staff    512 Nov 30 17:47 .
+drwxr-xr-x@ 27 saptarshimajumder  staff    864 Nov 30 17:47 ..
+drwxr-xr-x@  5 saptarshimajumder  staff    160 Nov 30 17:37 01_Master_3D_Assembly
+drwxr-xr-x@ 17 saptarshimajumder  staff    544 Nov 30 17:37 02_Individual_CAD_Parts
+drwxr-xr-x@ 18 saptarshimajumder  staff    576 Nov 30 17:39 03_STL_3D_Printing_Files
+drwxr-xr-x@ 18 saptarshimajumder  staff    576 Nov 30 17:39 04_STEP_Manufacturing_Files
+drwxr-xr-x@ 12 saptarshimajumder  staff    384 Nov 30 17:41 05_Dimensioned_Engineering_Drawings
+drwxr-xr-x@  5 saptarshimajumder  staff    160 Nov 30 17:42 06_Exploded_Assembly_Diagrams
+drwxr-xr-x@  5 saptarshimajumder  staff    160 Nov 30 17:39 07_Internal_Electronics_Mounts
+drwxr-xr-x@  6 saptarshimajumder  staff    192 Nov 30 17:39 08_Thruster_and_Sensor_Mounts
+drwxr-xr-x@  4 saptarshimajumder  staff    128 Nov 30 17:45 09_Mechanical_BOM
+drwxr-xr-x@  3 saptarshimajumder  staff     96 Nov 30 17:46 10_3D_Printing_Instructions
+drwxr-xr-x@  4 saptarshimajumder  staff    128 Nov 30 17:44 11_Design_Validation_Reports
+drwxr-xr-x@ 17 saptarshimajumder  staff    544 Nov 30 17:47 12_Final_Production_Release
+drwxr-xr-x@ 14 saptarshimajumder  staff    448 Nov 30 17:46 AUSS_REV3_MANUFACTURING
+-rw-r--r--@  1 saptarshimajumder  staff  10425 Nov 30 17:47 README.md
+=== 01_Master_3D_Assembly (       3 files) ===
+AUSS_R3_FreeCAD_Model.FCMacro
+AUSS_R3_FreeCAD_Model.py
+AUSS_R3_Master_Assembly.scad
+=== 02_Individual_CAD_Parts (      15 files) ===
+AUSS_R3_01_Fairing_Nose_Cone.scad
+AUSS_R3_02_Fairing_Forward_Body.scad
+AUSS_R3_03_Fairing_Mid_Body.scad
+AUSS_R3_04_Fairing_Aft_Body.scad
+AUSS_R3_05_Fairing_Tail_Cone.scad
+AUSS_R3_06_Pressure_Hull_Tube.scad
+=== 03_STL_3D_Printing_Files (      16 files) ===
+AUSS_R3_01_Fairing_Nose_Cone.stl
+AUSS_R3_02_Fairing_Forward_Body.stl
+AUSS_R3_03_Fairing_Mid_Body.stl
+AUSS_R3_04_Fairing_Aft_Body.stl
+AUSS_R3_05_Fairing_Tail_Cone.stl
+AUSS_R3_06_Pressure_Hull_Tube.stl
+=== 04_STEP_Manufacturing_Files (      16 files) ===
+AUSS_R3_01_Fairing_Nose_Cone.step
+AUSS_R3_02_Fairing_Forward_Body.step
+AUSS_R3_03_Fairing_Mid_Body.step
+AUSS_R3_04_Fairing_Aft_Body.step
+AUSS_R3_05_Fairing_Tail_Cone.step
+AUSS_R3_06_Pressure_Hull_Tube.step
+=== 05_Dimensioned_Engineering_Drawings (      10 files) ===
+DWG-AUSS-R3-001_Master_General_Arrangement.pdf
+DWG-AUSS-R3-002_Fairing_Nose_Cone.pdf
+DWG-AUSS-R3-003_Fairing_Forward_Body.pdf
+DWG-AUSS-R3-004_Fairing_Mid_Body.pdf
+DWG-AUSS-R3-005_Fairing_Aft_Body.pdf
+DWG-AUSS-R3-006_Fairing_Tail_Cone.pdf
+=== 06_Exploded_Assembly_Diagrams (       3 files) ===
+AUSS_R3_Exploded_Assembly_Diagram.pdf
+AUSS_R3_Exploded_Assembly_Diagram.svg
+AUSS_R3_Mechanical_Assembly_Procedure.md
+=== 07_Internal_Electronics_Mounts (       3 files) ===
+AUSS_R3_09_Chassis_Battery_Cradle.stl
+AUSS_R3_10_Chassis_ESC_Tray.stl
+AUSS_R3_11_Chassis_Avionics_Tray.stl
+=== 08_Thruster_and_Sensor_Mounts (       4 files) ===
+AUSS_R3_12_Thruster_Bracket_Horizontal.stl
+AUSS_R3_13_Thruster_Bracket_Vertical.stl
+AUSS_R3_14_Camera_Light_Rig.stl
+AUSS_R3_15_SATCOM_Mast_Radome.stl
+=== 09_Mechanical_BOM (       2 files) ===
+AUSS_R3_Mechanical_BOM.md
+AUSS_R3_Mechanical_BOM.xlsx
+=== 10_3D_Printing_Instructions (       1 files) ===
+AUSS_R3_3D_Printing_Instructions.md
+=== 11_Design_Validation_Reports (       2 files) ===
+AUSS_R2_CAD_Inspection_and_Issue_Register.md
+AUSS_R3_Mechanical_Design_Validation_Report.md
+=== 12_Final_Production_Release (      15 files) ===
+AUSS_R3_06_Pressure_Hull_Tube.step
+AUSS_R3_06_Pressure_Hull_Tube.stl
+AUSS_R3_07_EndCap_Forward.step
+AUSS_R3_07_EndCap_Forward.stl
+AUSS_R3_08_EndCap_Aft.step
+AUSS_R3_08_EndCap_Aft.stl
+=== AUSS_REV3_MANUFACTURING (      12 files) ===
+ELECTRONICS_MOUNTS
+EXPLODED_ASSEMBLY
+HARDWARE_BOM
+INDIVIDUAL_STEP
+INDIVIDUAL_STL
+MANUFACTURING_DRAWINGS

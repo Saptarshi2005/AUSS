@@ -1,0 +1,73 @@
+Command exited with code 0.
+
+Command output:
+=== HOD_Application_AUSS.docx ===
+Date: 20th July 2026
+To,
+Dr. Moumita Pal,
+Head of the Department,
+Department of Electronics and Communication Engineering,
+JIS College of Engineering, Kalyani.
+Subject: Application for approval of Final Year Project topic and team, under your supervision
+Respected Ma'am,
+With due respect, I, Saptarshi Majumder, a student of B.Tech in Electronics and Communication Engineering (Roll No. 123231202072), am writing on behalf of my project team to formally seek your kind approval for our Final Year Pr
+
+---
+
+=== AUSS_Application.docx ===
+Date: 20th July 2026
+To,
+Dr. Moumita Pal
+Head of the Department
+Department of Electronics and Communication Engineering
+JIS College of Engineering, Kalyani
+Subject: Request for consent as Project Guide and approval of Final Year Project topic
+Respected Ma'am,
+I, Saptarshi Majumder, a student of B.Tech in Electronics and Communication Engineering (Roll No. 123231202072), am writing on behalf of my project team, listed below, to request you to act as our Project Guide, approve our Final Year Proje
+
+---
+
+=== AUSS_Meeting_Preparation.docx ===
+AUSS: Meeting Preparation Notes
+Meeting with Dr. Neeraj Saxena, Pro Chancellor, JIS University and JIS Group · Google Meet · about 10–15 minutes
+Sources: AUSS Master Engineering Handbook Rev. 8.0 (01 Nov 2026) and Official Procurement BOM Rev. B (02 Nov 2026). Every figure below comes from these two documents. Where they do not answer a question, this document says so.
+1. The proposal in 60 seconds
+Request: an initial institutional project grant of ₹2,00,000–₹2,50,000 from JIS University/JIS Gro
+
+---
+
+=== AUSS_Pitch_Script.docx ===
+AUSS Pitch — Speaking Script
+For your Google Meet with Dr. Neeraj Saxena, Pro Chancellor, JIS Group
+Target: ~11–12 minutes of talking, leaving 3–4 minutes for questions inside a 15-minute slot.
+Read this once out loud before the call — not to memorize word-for-word, but so the honest framing (design complete, no build yet) comes out naturally instead of sounding rehearsed or evasive.
+Opening
+0:30 — before Slide 1, while he's still settling in
+"Thank you for making the time, Sir. I'll keep this t
+
+---
+
+=== Proposed_Solution_Template_AUSS.docx ===
+Preferably on Company's letterhead (if available)
+Annexure -1
+Proposed Solution Template (Open Challenge)
+1
+Applicant Name
+Saptarshi Majumder
+2
+Startup/ MSME Name (NA for Individual Innovator)
+NA (Individual/Academic Innovator)
+3
+Challenge Title
+Autonomous Underwater Surveillance Submarine (AUSS)
+4
+Proposed duration (in months)
+12
+5
+Contact & Email Id
+Saptarshimajumder2025@gmail.com / 9064510319
+1. Brief Summary of the proposed Solution (upto 250 words)
+The Autonomous Underwater Surveillance Sub
+
+---
+

@@ -1,0 +1,26 @@
+Command exited with code 0.
+
+Command output:
+[main 0121aba] feat: integrate native XAMPP PHP backend, real-time SSE streaming, and update technical research documentation
+ 29 files changed, 1676 insertions(+), 845 deletions(-)
+ create mode 100644 Documentation/Master_Handbook/AUSS_Master_Engineering_Handbook_Illustrated.docx
+ create mode 100644 Documentation/Master_Handbook/Addendum_Dual_Modal_Threat_Classification.docx
+ create mode 100644 Documentation/Research_Papers/AUSS_IEEE_Transactions_Manuscript.docx
+ create mode 100644 Documentation/Research_Papers/AUSS_IEEE_Transactions_Manuscript_preview.pdf
+ create mode 100644 Documentation/Research_Papers/AUSS_Methodology_and_References.docx
+ create mode 100644 Documentation/Research_Papers/Author_Biographies_and_Details.docx
+ create mode 100644 References/Doppler_Velocity_Log_DVL_Technical_Guide.docx
+ create mode 100644 References/jmse-07-00382-with-cover.pdf
+ create mode 100644 Software/Mission_Control_Dashboard/.htaccess
+ create mode 100644 Software/Mission_Control_Dashboard/DEPLOY_TO_XAMPP.bat
+ create mode 100755 Software/Mission_Control_Dashboard/DEPLOY_TO_XAMPP.sh
+ create mode 100644 Software/Mission_Control_Dashboard/api/.htaccess
+ create mode 100644 Software/Mission_Control_Dashboard/api/alerts.php
+ create mode 100644 Software/Mission_Control_Dashboard/api/db.php
+ create mode 100644 Software/Mission_Control_Dashboard/api/documents.php
+ create mode 100644 Software/Mission_Control_Dashboard/api/health.php
+ create mode 100644 Software/Mission_Control_Dashboard/api/index.php
+ create mode 100644 Software/Mission_Control_Dashboard/api/simulation.php
+ create mode 100644 Software/Mission_Control_Dashboard/api/telemetry.php
+ create mode 100644 Software/Mission_Control_Dashboard/api/threats.php
+ create mode 100644 Software/Mission_Control_Dashboard/storage/auss_mysql_schema.sql

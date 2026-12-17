@@ -1,0 +1,32 @@
+Command exited with code 0.
+
+Command output:
+Synced: .htaccess
+Synced: DEPLOY_TO_XAMPP.bat
+Synced: DEPLOY_TO_XAMPP.sh
+Synced: HOSTING_GUIDE.md
+Synced: AUSS_Mission_Control_Center.html
+Synced: index.html
+Synced: storage/auss_mysql_schema.sql
+Synced: storage/auss_control.db
+Synced: src/components/layout/Header.tsx
+Synced: src/context/TelemetryContext.tsx
+Synced: src/index.css
+Synced api/telemetry.php
+Synced api/index.php
+Synced api/simulation.php
+Synced api/health.php
+Synced api/alerts.php
+Synced api/documents.php
+Synced api/db.php
+Synced api/threats.php
+Synced api/.htaccess
+Synced doc: Documentation/Master_Handbook/Addendum_Dual_Modal_Threat_Classification.docx
+Synced doc: Documentation/Master_Handbook/AUSS_Master_Engineering_Handbook_Illustrated.docx
+Synced doc: Documentation/Research_Papers/AUSS_IEEE_Transactions_Manuscript.docx
+Synced doc: Documentation/Research_Papers/AUSS_IEEE_Transactions_Manuscript_preview.pdf
+Synced doc: Documentation/Research_Papers/AUSS_Methodology_and_References.docx
+Synced doc: Documentation/Research_Papers/Author_Biographies_and_Details.docx
+Synced doc: References/jmse-07-00382-with-cover.pdf
+Synced doc: References/Doppler_Velocity_Log_DVL_Technical_Guide.docx
+Sync complete.

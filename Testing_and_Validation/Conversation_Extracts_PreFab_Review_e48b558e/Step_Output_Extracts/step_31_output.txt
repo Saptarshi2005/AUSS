@@ -1,0 +1,237 @@
+Created At: 2026-11-30T17:29:05+05:30
+Completed At: 2026-11-30T17:29:05+05:30
+Command exited with code 0.
+
+Command output:
+=== Searching pages 33 to 41 ===
+--- PAGE 33 ---
+AUSS — Master Engineering Reference Handbook
+AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+3 Mechanical Design and Pressure-Hull Engineering
+The ocean will exploit any mechanical weakness. Tackling the mechanical subsystems together is how the loop is
+closed on the AUSS physical architecture; if any of them fails, the submarine either floods, sinks, or blows apart
+on the deck.
+3.1 Pressure-hull sizing and mathematics
+At a depth of 50 m the external pressure is roughly 500 kPa (≈ 5 atm) higher than the internal pressure; at the
+100 m design depth it is roughly 1 MPa. A cylinder is the mathematically optimal shape for this environment.
+ENGINEERING VALIDATION REQUIRED — MH-EVR-20 (design depth). Rev 7 quotes 50 m in §2.1 / §2.3 and 100 m in 
+§2.1.1, §2.5 and §2.6. The wall-thickness, radome and penetrator calculations are all sized for 100 m, and the BOM audit
+(conflict C1) adopts 100 m with a 1.5 × proof test at 150 m (≈ 1.51 MPa gauge). This handbook uses 100 m design / 150 
+m proof — CONDITIONAL on team confirmation (BOM open question 1). Every wetted component must carry a 
+published depth rating ≥ 150 m; an IP67 / IP68 rating is not evidence.
+Material selection. Use aluminium 6061-T6 or 7075-T6, which possesses an excellent strength-to-weight ratio.
+The aluminium MUST be hard-anodised to prevent galvanic corrosion in salt water.
+To design the pressure hull and calculate buoyancy, the team cannot rely on guesswork. In marine engineering,
+if the centre of gravity (CG) and centre of b
+--- PAGE 34 ---
+AUSS — Master Engineering Reference Handbook
+AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+Figure 3.1 — Main pressure-hull cross-section and longitudinal section (Al 6061-T6, hard-anodised)
+3.1.2 The physics of displacement and buoyancy
+For neutral buoyancy, the total mass of the submarine (M t ot al) must exactly equal the mass of the water it
+displaces. First, calculate the volume of the main cylindrical hull:
+V hull=π ⋅rout er
+2
+⋅L=π ⋅(0.065m )
+2⋅0.4 m=0.0053m
+3 
+(3.3)
+Next, calculate the buoyant force according to Archimedes’ principle, assuming seawater density
+ρw at er=1025 kg/m
+3:
+F B=ρw at er⋅V hull⋅g=1025⋅0.0053⋅9.81=53.3N 
+(3.4)
+This equates to 5.44 kg of displaced water. The bare hull therefore provides 5.44 kg of flotation: if the internal
+electronics and the aluminium hull weigh less than 5.44 kg the vehicle floats; if they weigh more it sinks. The
+BOM audit (conflict C12) notes that a fully equipped vehicle will be far heavier than 5.44 kg, so the difference
+must come from fairing volume and syntactic foam; the foam quantity is TBD from CAD (MH-EVR-24).
+3.1.3 The SolidWorks workflow
+The AUSS is not just a cylinder; it has external thrusters, fairings, sonar arrays, a camera and the SATCOM mast.
+Calculating the displaced volume of these shapes by hand is impractical, so use the “dummy water body”
+technique in SolidWorks:
+1.
+Assign accurate materials to the assembly. Assign a precise material to every part (e.g. aluminium 6061
+to the hull, FR4 to the PCBs, copper to the w
+--- PAGE 35 ---
+AUSS — Master Engineering Reference Handbook
+AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+Figure 3.2 — SolidWorks mass-properties and dummy-water-body workflow for CG, CB and trim
+Revision note. Rev 7 Figure 2.1 showed a mass-properties panel with specific values (assembly mass 18.42 kg, CG / CB 
+coordinates). Those values were not derived from an AUSS CAD model and are removed; Figure 3.2 shows the workflow 
+only. Mass properties are TBD (MH-EVR-24).
+3.1.4 Trimming the submarine
+Once the CG and CB coordinates are known, evaluate the stability matrix.
+•
+Mass trimming. Subtract the AUSS assembly mass from the displaced-water mass. If the result is
+positive, the vehicle is too light, and the difference is the exact amount of brass or lead ballast to add. If
+the result is negative, the vehicle sinks, and syntactic foam must be added to the exterior to increase
+displacement without adding significant mass.
+•
+Pitch and roll stability. The CB must be above the CG (ZC B>ZC G). If the CG is higher than the CB on the
+Z-axis, the AUSS will immediately flip upside down when placed in the water. Fix this in CAD by moving
+heavy components (batteries) to the bottom of the hull and buoyant foam to the top. Include the mast
+and radome mass (§2.1) and the inflated-bladder case (§2.2).
+3.2 Radial sealing and O-ring gland design
+To protect the battery-based power system and ensure the target endurance, mechanical sealing must be
+flawless. A single drop of salt water reaching the power distribution wil
+--- PAGE 36 ---
+AUSS — Master Engineering Reference Handbook
+AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+•
+Pressure activation: as the AUSS dives, external hydrostatic pressure enters the gap between end-cap
+and hull, pushing the O-ring to the back wall of the groove and flattening it tighter against the metal.
+The deeper the dive, the tighter the seal.
+•
+The extrusion danger: if the diametral clearance is too large, high-pressure water forces the rubber
+through the gap, shredding the O-ring. Extrusion is the primary cause of deep-water robotic failures.
+3.2.2 The mathematics of the gland
+Do not guess groove dimensions; calculate them from the chosen O-ring cross-section (CS). For a 120 mm ID hull,
+a standard metric 3.53 mm CS O-ring (Buna-N, 70 Shore A) is used. For a static radial seal, 15–25 % compression
+is required; targeting ≈ 20 %:
+Squeeze=3.53mm×0.20=0.70mm 
+(3.5)
+Gland depth=C S−Squeeze=3.53mm−0.70mm=2.83mm 
+(3.6)
+•
+Gland width: the groove must be wider than the O-ring so the rubber can expand when squeezed; for
+3.53 mm CS the standard gland width is 4.75 mm.
+•
+Clearance gap: maximum diametral clearance between end-cap and tube 0.10 mm — tube ID 120.00
+mm, end-cap OD 119.90 mm.
+BOM audit gland check [S5 §7]. Groove root 114.24 mm, radial gap 2.88 mm → squeeze 18.4 % (within 15–25 %), gland 
+fill ≈ 72 % (OK). O-ring ID to be selected from the Parker chart for 2–5 % stretch on the 114.24 mm groove root (≈ 108.8–
+112.0 mm, nearest standard size — VERIFY).
+Figure 3.3 — Radial O-ring gland geo
+--- PAGE 37 ---
+AUSS — Master Engineering Reference Handbook
+AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+4.
+Lead-in chamfer. On the inner edge of the main tube where the end-cap is inserted, apply a 15–20°
+chamfer about 3 mm long. Without it the sharp edge acts like a guillotine and shears the O-ring during
+insertion.
+3.2.4 Assembly and implementation notes
+Never insert dry rubber into dry aluminium: friction twists the O-ring in the groove and creates microscopic leak
+paths. Always coat the O-rings and the inside of the tube with a thin film of silicone grease (Molykote 111 or
+Parker O-Lube) before insertion.
+3.3 Securing the end-caps
+While diving, fasteners are technically not needed to hold the end-caps in place: at depth the external
+hydrostatic pressure exerts hundreds of kilograms of inward force. The danger occurs on the surface. If the
+electronics generate excessive heat, or the lithium cells off-gas, the internal air pressure rises; without fasteners
+this internal pressure will blow the end-caps off.
+The solution: flanges and tie-rods. Do not drill screws radially through the thin wall of the main tube — this
+creates stress concentrations that lead to buckling. Machine a flange (a lip extending past the tube OD) onto
+both end-caps and run 3–4 stainless-steel (316L) threaded rods along the outside of the hull, bolting the front
+and rear end-caps together. This clamps the tube between the caps, making it impossible for them to slide
+outward under internal pressure. Tie-rod diameter is to be
+--- PAGE 38 ---
+AUSS — Master Engineering Reference Handbook
+AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+•
+A high-pressure micro-gear pump to move oil, switched by the Teensy 4.1 through a MOSFET driver (Fig.
+11.2).
+•
+To rise: pump oil from the internal tank into the external bladder, expanding it and creating positive
+buoyancy.
+•
+To sink: open the solenoid valve; external pressure crushes the bladder and forces the oil back into the
+tank, decreasing the volume. At the surface this driving pressure is small (SAT-EVR-08, §11.4).
+The oil line crosses the pressure boundary through a hydraulic bulkhead fitting rated ≥ 20 bar (Appendix A item
+B-14), with high-pressure tubing and an inline check valve (item B-15). The control, pressure relationships,
+drivers and failure modes are in Chapter 11.
+Figure 3.5 — Variable Buoyancy Engine hydraulic architecture: reservoir, pump, check valve, solenoid valve, bulkhead fitting
+and external bladder
+3.5 Waterproof electrical connectors (penetrators)
+Power and signal conductors must be routed from inside the hull to the external thrusters, sensors, lights, tether
+and SATCOM mast. A wire cannot simply be passed through a hole and covered in silicone; high-pressure water
+wicks through the microscopic gaps between copper strands and floods the hull.
+The solution: potted cable penetrators. Professional marine robotics uses hollow, anodised aluminium bolts as
+penetrators.
+•
+Mechanical seal: the penetrator bolt threads into a tapped hole in the aluminium end-cap and seals
+--- PAGE 39 ---
+AUSS — Master Engineering Reference Handbook
+AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+ENGINEERING VALIDATION REQUIRED — SAT-EVR-05 (potting compound). The Blue Robotics potting guide specifies a 
+different compound (WetLink Thixotropic 80A) and procedure. Use the compound specified by the penetrator 
+manufacturer, or confirm E-30CL immersion and adhesion properties from its datasheet; follow the cleaning and cure 
+procedure and leak-test every potted penetrator before installation. WetLink ratings are cable- and temperature-
+dependent (T200 cable: 300 msw at 20 °C / 100 msw at 40 °C) — marginal for a 150 m proof test in warm water [S5 §7].
+Figure 3.6 — Cross-section of a potted cable penetrator (hollow anodised-aluminium bolt, face-seal O-ring, epoxy plug)
+Application to the SATCOM feedline. The SATCOM module of §10.5 requires low-voltage conductors from the
+Teensy UART header, through the pressure hull, to the radome. This reuses the identical potted-bolt method: a
+smaller-diameter anodised bolt sized for the cable jacket, potted with the same epoxy, as a second penetrator
+on the aft end-cap.
+ENGINEERING VALIDATION REQUIRED — MH-EVR-18 (feedline conductor count). Rev 7 specifies four conductors (TX, 
+RX, VCC, GND). The master also co-locates a GNSS receiver in the radome (spare UART, §7.7) and a conductivity probe at
+the radome base (§10.5), and the SATCOM handbook recommends the RockBLOCK OnOff line (SAT-EVR-02). Four wires 
+carry one UART plus power. The BOM (conflict C7) rec
+--- PAGE 40 ---
+AUSS — Master Engineering Reference Handbook
+AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+Material selection. Use hand-laid E-glass / epoxy laminate (GRP), the same class of material already permitted
+for the fairing, rather than cast acrylic. GRP does not exhibit the creep mode of acrylic and is the more defensible
+choice for a permanently mounted, non-inspectable housing.
+Preliminary wall-thickness sizing. Treat the radome as an independently sealed pressure housing with internal
+radius r ≈ 22.5 mm. Reapplying Eq. 3.1 at the 100 m design depth (Pe x t ≈ 1 MPa) and a conservative marine-
+grade GRP design allowable σ all o w ≈ 70 MPa — well below coupon ultimate strength, consistent with standard
+knock-down factors for immersion, fatigue and hand-lay defects — the minimum theoretical wall thickness is:
+tmin=1MPa⋅22.5mm
+70MPa
+=0.32mm 
+(3.7)
+Crucial engineering correction. As in §3.1.1, this result governs yield only. Thin shells fail by buckling long before they 
+yield, and composite laminates are more buckling-critical than aluminium because their elastic modulus is roughly one-
+third as high. Specify a minimum wall thickness of 6 mm or, preferably, procure a pre-qualified, commercially pressure-
+tested GRP antenna housing. Pressure-test the completed radome to 1.5 × the rated depth before flight qualification, 
+following the dry-pressure-test protocol of §15.3.
+ENGINEERING VALIDATION REQUIRED — MH-EVR-17 (radome size). A 22.5 mm internal radius gives a 45 mm ID, but 
+the RockBLOCK 
+--- PAGE 41 ---
+AUSS — Master Engineering Reference Handbook
+AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+4 Hardware Architecture, Component Selection and Electrical 
+Design
+Integrating high-current, switching-noise-heavy electronic speed controllers (ESCs) alongside sensitive 3.3 V / 1.8
+V high-speed digital lines (Jetson Orin Nano, Pixhawk 6C, Raspberry Pi 4, Teensy 4.1) is one of the most
+challenging tasks in the vehicle. If motor switching noise or back-EMF transients bleed into a compute supply
+rail, the high-level compute browns out, wiping out the ROS 2 nodes and YOLOv8 inference mid-mission.
+4.1 Subsystem component matrix
+Rev 7 specified a master / slave dual-processor architecture (Jetson + Teensy). The selected configuration
+distributes the work across four processors with distinct, non-overlapping responsibilities (Table 4.1). The
+selection rationale for each processor is retained from its governing handbook.
+Table 4.1 — AUSS subsystem component matrix (selected configuration)
+Subsystem
+Component
+Purpose
+Interface / specification
+Source / status
+Autopilot
+Holybro Pixhawk 6C 
+running ArduSub 4.7.x
+Attitude estimation (EKF3), depth 
+control, Depth Hold, motor mixing 
+(AP_Motors6DOF), failsafes
+STM32H743, 2 MB; USB-C, 
+TELEM1–3, I2C, GPS1/2, POWER1, 
+I/O PWM OUT (JST-GH); 3.3 V logic
+[S2] CONFIRMED
+Tether 
+companion
+Raspberry Pi 4 Model B 
++ BlueOS
+MAVLink router between Pixhawk 
+(USB) and Fathom-X (Ethernet); 
+BlueOS web UI; firmware updates
+USB 2.0 to Pixhawk; 10/100 
+Ethernet; 5 V ≥ 3 A 
+--- PAGE 42 ---
+AUSS — Master Engineering Reference Handbook
+AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+4.2 Complete electrical architecture
+Figure 4.1 is the complete electrical architecture at system level: power domains, processors, buses and
+connectors, with supply connections shown by net labels (pentagon flags; the same name means the same net).
+It is the index to the pin-level drawings: power and propulsion in Figure 5.1, sensors and tether in Figure 6.5,
+SATCOM in Figure 10.4 and the VBE drivers in Figures 11.2–11.3.
+JIS College of Engineering · Department of ECE · Prepared by the Ambassador of the AICTE IDEA Lab JISCE
+Page 42
+

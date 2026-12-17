@@ -1,0 +1,14 @@
+Created At: 2026-11-30T19:44:41+05:30
+Completed At: 2026-11-30T19:44:41+05:30
+Command exited with code 0.
+
+Command output:
+total 160
+-rw-r--r--@ 1 saptarshimajumder  staff   4.8K Nov 30 19:44 Assembly Interference Report.pdf
+-rw-r--r--@ 1 saptarshimajumder  staff   8.5K Nov 30 19:44 CAD Engineering Audit Report.pdf
+-rw-r--r--@ 1 saptarshimajumder  staff   8.1K Nov 30 19:42 CAD Issues and Corrections.xlsx
+-rw-r--r--@ 1 saptarshimajumder  staff   6.0K Nov 30 19:44 Dimensional Verification Report.pdf
+-rw-r--r--@ 1 saptarshimajumder  staff   8.0K Nov 30 19:42 Hardware Compatibility Checklist.xlsx
+-rw-r--r--@ 1 saptarshimajumder  staff   4.7K Nov 30 19:44 Manufacturing Readiness Summary.pdf
+-rw-r--r--@ 1 saptarshimajumder  staff   8.1K Nov 30 19:42 Pre-Fabrication BOM.xlsx
+-rw-r--r--@ 1 saptarshimajumder  staff   4.5K Nov 30 19:44 Test Printing Plan.pdf

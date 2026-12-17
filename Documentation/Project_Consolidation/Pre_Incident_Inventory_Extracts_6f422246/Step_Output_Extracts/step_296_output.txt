@@ -1,0 +1,51 @@
+Command exited with code 0.
+
+Command output:
+total 11456
+drwxr-xr-x@  47 saptarshimajumder  staff     1504 Nov 16 16:35 .
+drwx------@  63 saptarshimajumder  staff     2016 Nov 16 16:35 ..
+drwxr-xr-x@  12 saptarshimajumder  staff      384 Nov 16 16:35 .git
+drwxr-xr-x@   9 saptarshimajumder  staff      288 Nov 16 16:34 storage
+-rw-r--r--@   1 saptarshimajumder  staff     8183 Nov 16 16:33 HOSTING_GUIDE.md
+-rw-r--r--@   1 saptarshimajumder  staff     1132 Nov 16 16:33 DEPLOY_TO_XAMPP.bat
+-rwxr-xr-x@   1 saptarshimajumder  staff     1854 Nov 16 16:32 DEPLOY_TO_XAMPP.sh
+drwxr-xr-x@   4 saptarshimajumder  staff      128 Nov 16 15:19 backend
+drwxr-xr-x@   6 saptarshimajumder  staff      192 Nov 16 15:19 dist
+drwxr-xr-x@ 136 saptarshimajumder  staff     4352 Nov 16 15:19 node_modules
+drwxr-xr-x@  19 saptarshimajumder  staff      608 Nov 16 15:19 reference_docs
+drwxr-xr-x@   4 saptarshimajumder  staff      128 Nov 16 15:19 public
+drwxr-xr-x@  11 saptarshimajumder  staff      352 Nov 16 15:19 src
+drwxr-xr-x@   6 saptarshimajumder  staff      192 Nov 16 15:17 .pytest_cache
+drwxr-xr-x@   4 saptarshimajumder  staff      128 Nov 16 15:16 tests
+drwxr-xr-x@  11 saptarshimajumder  staff      352 Nov 16 15:14 api
+drwxr-xr-x@   3 saptarshimajumder  staff       96 Nov 16 15:13 .github
+-rw-r--r--@   1 saptarshimajumder  staff  2754867 Nov 16 15:00 AUSS_Mission_Control_Center.html
+-rw-r--r--@   1 saptarshimajumder  staff  2754867 Nov 16 15:00 index.html
+drwxr-xr-x@   5 saptarshimajumder  staff      160 Nov 16 14:54 deployment
+-rw-r--r--@   1 saptarshimajumder  staff      352 Nov 16 14:50 .htaccess
+drwxr-xr-x@   2 saptarshimajumder  staff       64 Nov 16 14:46 config
+-rw-r--r--@   1 saptarshimajumder  staff     1235 Oct 30 13:31 index.source.html
+-rw-r--r--@   1 saptarshimajumder  staff      444 Oct 30 13:16 .gitignore
+-rw-r--r--@   1 saptarshimajumder  staff     1049 Oct 30 13:14 package.json
+-rw-r--r--@   1 saptarshimajumder  staff      774 Oct 30 13:13 vite.config.ts
+-rw-r--r--@   1 saptarshimajumder  staff      565 Oct 30 13:11 .env.example
+-rw-r--r--@   1 saptarshimajumder  staff      526 Oct 30 13:11 STOP_AUSS.bat
+-rwxr-xr-x@   1 saptarshimajumder  staff      902 Oct 30 13:10 STOP_AUSS.sh
+-rw-r--r--@   1 saptarshimajumder  staff     2063 Oct 30 13:10 START_AUSS.bat
+-rwxr-xr-x@   1 saptarshimajumder  staff     2344 Oct 30 13:10 START_AUSS.sh
+-rwxr-xr-x@   1 saptarshimajumder  staff     2919 Oct 30 13:10 START_AUSS.command
+-rw-r--r--@   1 saptarshimajumder  staff      213 Oct 30 12:30 requirements.txt
+-rw-r--r--@   1 saptarshimajumder  staff   108364 Oct 30 11:56 package-lock.json
+-rw-r--r--@   1 saptarshimajumder  staff      213 Oct 29 18:32 docker-compose.yml
+-rw-r--r--@   1 saptarshimajumder  staff      332 Oct 29 18:32 Dockerfile
+-rw-r--r--@   1 saptarshimajumder  staff     1081 Oct 29 18:32 nginx.conf
+-rw-r--r--@   1 saptarshimajumder  staff      230 Oct 29 18:31 netlify.toml
+-rw-r--r--@   1 saptarshimajumder  staff      206 Oct 29 18:31 vercel.json
+-rw-r--r--@   1 saptarshimajumder  staff     3413 Oct 29 18:30 server.js
+-rw-r--r--@   1 saptarshimajumder  staff    10244 Oct 29 14:41 .DS_Store
+-rw-r--r--@   1 saptarshimajumder  staff    11393 Oct 29 13:05 README.md
+-rw-r--r--@   1 saptarshimajumder  staff     1541 Oct 29 12:38 tailwind.config.js
+-rw-r--r--@   1 saptarshimajumder  staff       81 Oct 29 12:38 postcss.config.js
+-rw-r--r--@   1 saptarshimajumder  staff      213 Oct 29 12:38 tsconfig.node.json
+-rw-r--r--@   1 saptarshimajumder  staff      690 Oct 29 12:38 tsconfig.json
+-rw-r--r--@   1 saptarshimajumder  staff   110453 Oct 29 12:25 handbook_extracted_text.txt

@@ -1,0 +1,43 @@
+Command exited with code 0.
+
+Command output:
+warning: in the working copy of 'Software/Mission_Control_Dashboard/DEPLOY_TO_XAMPP.bat', LF will be replaced by CRLF the next time Git touches it
+On branch main
+Objects to be pushed to origin/main:
+
+
+Objects to be committed:
+
+	Documentation/Master_Handbook/AUSS_Master_Engineering_Handbook_Illustrated.docx (Git: c0a29b3)
+	Documentation/Master_Handbook/Addendum_Dual_Modal_Threat_Classification.docx (Git: 8a899fe)
+	Documentation/Research_Papers/AUSS_IEEE_Transactions_Manuscript.docx (Git: 5785fde)
+	Documentation/Research_Papers/AUSS_IEEE_Transactions_Manuscript_preview.pdf (Git: 62bf611)
+	Documentation/Research_Papers/AUSS_Methodology_and_References.docx (Git: e8877f8)
+	Documentation/Research_Papers/Author_Biographies_and_Details.docx (Git: 06f2cf7)
+	MIGRATION_MANIFEST.md (Git: b4a9a03 -> Git: d21aed7)
+	README.md (Git: 4c8e461 -> Git: 754d10a)
+	References/Doppler_Velocity_Log_DVL_Technical_Guide.docx (Git: ed7571d)
+	References/jmse-07-00382-with-cover.pdf (Git: 25cdccf)
+	Software/Mission_Control_Dashboard/.htaccess (Git: 81967be)
+	Software/Mission_Control_Dashboard/AUSS_Mission_Control_Center.html (Git: 8d07b24 -> Git: a52df90)
+	Software/Mission_Control_Dashboard/DEPLOY_TO_XAMPP.bat (Git: ca905a9)
+	Software/Mission_Control_Dashboard/DEPLOY_TO_XAMPP.sh (Git: 526970d)
+	Software/Mission_Control_Dashboard/HOSTING_GUIDE.md (Git: bc58c0f -> Git: 26029ae)
+	Software/Mission_Control_Dashboard/api/.htaccess (Git: 12dc000)
+	Software/Mission_Control_Dashboard/api/alerts.php (Git: 42ed6d7)
+	Software/Mission_Control_Dashboard/api/db.php (Git: 8e9f4ba)
+	Software/Mission_Control_Dashboard/api/documents.php (Git: 6a965d5)
+	Software/Mission_Control_Dashboard/api/health.php (Git: b5fb3f7)
+	Software/Mission_Control_Dashboard/api/index.php (Git: ccc6adc)
+	Software/Mission_Control_Dashboard/api/simulation.php (Git: 4d667e9)
+	Software/Mission_Control_Dashboard/api/telemetry.php (Git: 14c5ce2)
+	Software/Mission_Control_Dashboard/api/threats.php (Git: ecb7843)
+	Software/Mission_Control_Dashboard/index.html (Git: 8d07b24 -> Git: a52df90)
+	Software/Mission_Control_Dashboard/src/components/layout/Header.tsx (Git: 11ebf0b -> Git: 3b017dc)
+	Software/Mission_Control_Dashboard/src/context/TelemetryContext.tsx (Git: de562c3 -> Git: 63897ac)
+	Software/Mission_Control_Dashboard/storage/auss_control.db (LFS: 9703c7d -> LFS: b5e1e17)
+	Software/Mission_Control_Dashboard/storage/auss_mysql_schema.sql (Git: 86c1a9d)
+
+Objects not staged for commit:
+
+

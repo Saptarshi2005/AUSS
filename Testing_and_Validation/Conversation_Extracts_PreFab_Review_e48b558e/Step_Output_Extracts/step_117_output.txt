@@ -1,0 +1,16 @@
+Created At: 2026-11-30T17:41:42+05:30
+Completed At: 2026-11-30T17:41:42+05:30
+Command exited with code 0.
+
+Command output:
+total 712
+-rw-r--r--@ 1 saptarshimajumder  staff    34K Nov 30 17:41 DWG-AUSS-R3-001_Master_General_Arrangement.pdf
+-rw-r--r--@ 1 saptarshimajumder  staff    34K Nov 30 17:41 DWG-AUSS-R3-002_Fairing_Nose_Cone.pdf
+-rw-r--r--@ 1 saptarshimajumder  staff    32K Nov 30 17:41 DWG-AUSS-R3-003_Fairing_Forward_Body.pdf
+-rw-r--r--@ 1 saptarshimajumder  staff    30K Nov 30 17:41 DWG-AUSS-R3-004_Fairing_Mid_Body.pdf
+-rw-r--r--@ 1 saptarshimajumder  staff    30K Nov 30 17:41 DWG-AUSS-R3-005_Fairing_Aft_Body.pdf
+-rw-r--r--@ 1 saptarshimajumder  staff    28K Nov 30 17:41 DWG-AUSS-R3-006_Fairing_Tail_Cone.pdf
+-rw-r--r--@ 1 saptarshimajumder  staff    34K Nov 30 17:41 DWG-AUSS-R3-007_Pressure_Hull_Tube.pdf
+-rw-r--r--@ 1 saptarshimajumder  staff    37K Nov 30 17:41 DWG-AUSS-R3-008_EndCap_Forward.pdf
+-rw-r--r--@ 1 saptarshimajumder  staff    37K Nov 30 17:41 DWG-AUSS-R3-009_EndCap_Aft.pdf
+-rw-r--r--@ 1 saptarshimajumder  staff    38K Nov 30 17:41 DWG-AUSS-R3-010_Internal_Chassis_Assembly.pdf

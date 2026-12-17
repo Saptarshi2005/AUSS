@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+GIT_EDITOR=false
+GIT_PAGER=cat
+ANTIGRAVITY_SOURCE_METADATA={"tool":{"conversationId":"6f422246-4c30-4ace-971a-b70de825f5e5", "stepIndex":24, "toolCall":{"id":"call_885098875515801829", "name":"run_command", "argumentsJson":"{\"BypassSandbox\":true,\"CommandLine\":\"env | grep -i -E \\\"git|token\\\"\",\"WaitMsBeforeAsync\":5000,\"toolSummary\":\"Check environment for git or token variables\"}"}}}
+ANTIGRAVITY_CSRF_TOKEN=f3a2d608-97eb-4458-b257-0a0ae8c09795

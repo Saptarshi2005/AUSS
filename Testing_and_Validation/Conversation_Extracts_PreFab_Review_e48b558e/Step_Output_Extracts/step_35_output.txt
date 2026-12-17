@@ -1,0 +1,327 @@
+Created At: 2026-11-30T17:29:22+05:30
+Completed At: 2026-11-30T17:29:22+05:30
+Command exited with code 0.
+
+Command output:
+/Users/saptarshimajumder/Desktop/AUSS/paper/IEEE-Transactions-LaTeX2e-templates-and-instructions/fig1.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d01_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d09_fsm.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d04_controllers.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d06_navigation.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d10_mission.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d08_satcom.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d07_sonar.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d03_power.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d02_mechanical.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d05_thrusters.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/graphs/g02_drag_power.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/graphs/g03_power_endurance.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/graphs/g08_control_sbdcorr.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/graphs/g05_acoustics.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/graphs/g06_nav_sbd.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/graphs/g01_hull.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/graphs/g07_tornado.png
+/Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/graphs/g04_vbe.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Verification/layer_views/PCB03_B_Cu_copper.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Verification/layer_views/PCB03_In1_Cu_copper.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Verification/layer_views/PCB03_F_Cu_copper.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Verification/layer_views/PCB03_In2_Cu_copper.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Verification/layer_views/PCB03_top_routed_with_silk.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Verification/layer_views/PCB03_placement_top.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Verification/ERC_AUSS_PCB03_VBED_dialog_screenshot.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Verification/gerber_inspection/PCB03_gerber_L4_B_Cu.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Verification/gerber_inspection/PCB03_gerber_L2_In1_Cu.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Verification/gerber_inspection/PCB03_gerber_L3_In2_Cu.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Verification/gerber_inspection/PCB03_gerber_top_composite.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Verification/gerber_inspection/PCB03_gerber_bottom_composite.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Verification/gerber_inspection/PCB03_gerber_F_Paste.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Verification/gerber_inspection/PCB03_gerber_F_Mask.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Verification/gerber_inspection/PCB03_gerber_F_Silkscreen.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Verification/gerber_inspection/PCB03_gerber_L1_F_Cu.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_03_VBED/Fabrication/AUSS_PCB03_VBED-fabrication-drawing.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Verification/layer_views/PCB02_In2_Cu_copper.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Verification/layer_views/PCB02_In1_Cu_copper.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Verification/layer_views/PCB02_top_routed_with_silk.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Verification/layer_views/PCB02_B_Cu_copper.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Verification/layer_views/PCB02_F_Cu_copper.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Verification/layer_views/PCB02_placement_top.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Verification/ERC_AUSS_PCB02_CIB_dialog_screenshot.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Verification/gerber_inspection/PCB02_gerber_top_composite.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Verification/gerber_inspection/PCB02_gerber_L1_F_Cu.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Verification/gerber_inspection/PCB02_gerber_L2_In1_Cu.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Verification/gerber_inspection/PCB02_gerber_L3_In2_Cu.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Verification/gerber_inspection/PCB02_gerber_F_Paste.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Verification/gerber_inspection/PCB02_gerber_F_Silkscreen.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Verification/gerber_inspection/PCB02_gerber_L4_B_Cu.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Verification/gerber_inspection/PCB02_gerber_F_Mask.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Verification/gerber_inspection/PCB02_gerber_bottom_composite.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_02_CIB/Fabrication/AUSS_PCB02_CIB-fabrication-drawing.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Verification/layer_views/PCB01_In1_Cu_copper.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Verification/layer_views/PCB01_In2_Cu_copper.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Verification/layer_views/PCB01_placement_top.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Verification/layer_views/PCB01_F_Cu_copper.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Verification/layer_views/PCB01_B_Cu_copper.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Verification/layer_views/PCB01_top_routed_with_silk.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Verification/ERC_AUSS_PCB01_EPDB_dialog_screenshot.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Verification/gerber_inspection/PCB01_gerber_bottom_composite.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Verification/gerber_inspection/PCB01_gerber_F_Silkscreen.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Verification/gerber_inspection/PCB01_gerber_L1_F_Cu.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Verification/gerber_inspection/PCB01_gerber_F_Paste.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Verification/gerber_inspection/PCB01_gerber_F_Mask.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Verification/gerber_inspection/PCB01_gerber_L4_B_Cu.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Verification/gerber_inspection/PCB01_gerber_top_composite.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Verification/gerber_inspection/PCB01_gerber_L3_In2_Cu.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Verification/gerber_inspection/PCB01_gerber_L2_In1_Cu.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Board_01_EPDB/Fabrication/AUSS_PCB01_EPDB-fabrication-drawing.png
+/Users/saptarshimajumder/Desktop/AUSS/PCB/AUSS_PCB_Development/Bring_Up/Harness_Diagram.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_bar30_i2c.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_mission_flow.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_sbd_handshake.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_power_distribution.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_pcb_stackup.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_nav_sbd.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_controllers.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_drag_power.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_fsm.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_hull_render01.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_electrical_arch.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/jis_logo.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_satcom_topologies.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_vbe.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_fbd_cb_cg.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_underwater_concept.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_power_endurance.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_thrusters.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_hull_section.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_rf_attenuation.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_docking.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_pixhawk_ports.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_thesis/assets/fig_sensor_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./reference_docs/paper/IEEE-Transactions-LaTeX2e-templates-and-instructions/fig1.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./reference_docs/images/ref3_electronics_design_48v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./reference_docs/images/ref1_system_layout_ui.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./reference_docs/images/ref2_schematic_wiring_24v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./reference_docs/diagram /Integrating satellite communication.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./reference_docs/diagram /ChatGPT Image Sep 8, 2026, 11_58_35 AM (2).png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./reference_docs/diagram /Analytical Power and Endurance Results.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./reference_docs/diagram /ChatGPT Image Sep 8, 2026, 11_58_34 AM (1).png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./reference_docs/diagram /Gemini_Generated_Image_qsrbkcqsrbkcqsrb.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./dist/images/ref3_electronics_design_48v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./dist/images/ref1_system_layout_ui.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./dist/images/ref2_schematic_wiring_24v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./node_modules/leaflet/dist/images/layers.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./node_modules/leaflet/dist/images/marker-icon.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./node_modules/leaflet/dist/images/marker-icon-2x.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./node_modules/leaflet/dist/images/marker-shadow.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./node_modules/leaflet/dist/images/layers-2x.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./storage/documents/preloaded_ref1_system_layout_ui.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./storage/documents/preloaded_ref2_schematic_wiring_24v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./storage/documents/preloaded_ref3_electronics_design_48v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./public/images/ref3_electronics_design_48v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./public/images/ref1_system_layout_ui.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./public/images/ref2_schematic_wiring_24v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./src/assets/images/ref3_electronics_design_48v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./src/assets/images/ref1_system_layout_ui.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./src/assets/images/ref2_schematic_wiring_24v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/diagram /Integrating satellite communication.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /ChatGPT Image Sep 8, 2026, 11_58_35 AM (2).png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /Analytical Power and Endurance Results.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /ChatGPT Image Sep 8, 2026, 11_58_34 AM (1).png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /Gemini_Generated_Image_qsrbkcqsrbkcqsrb.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch07/Fig_7-12_covariance_gnss_collapse.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch07/Fig_7-8_ping2_uart.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch07/Fig_7-11_bno085_interface.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch07/Fig_7-3_ms5837_option_b.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch07/Fig_7-5_optical_flow_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch07/Fig_7-7_pmw3901_uart.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch07/Fig_7-6_flat_port_fov.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch07/Fig_7-10_bno085_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch07/Fig_7-1_sensor_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch07/Fig_7-4_depth_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch07/Fig_7-9_ping2_range_reference.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch07/Fig_7-2_bar30_i2c.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch09/Fig_9-2_polar_to_cartesian.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch09/Fig_9-3_octomap_raycasting.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch09/Fig_9-5_yolov8_threat_pipeline.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch09/Fig_9-1_sonar_pipeline.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch09/Fig_9-4_tensorrt_pipeline.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch08/Fig_8-5_nav2_mavros_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch08/Fig_8-3_tf_tree.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch08/Fig_8-4_frame_conventions.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch08/Fig_8-2_ekf_flow_state_vector.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch08/Fig_8-1_ros2_fusion_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch06/Fig_6-4_pwm_pulse_definition.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch06/Fig_6-8_teensy_firmware_arch.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch06/Fig_6-7_microros_client_agent.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch06/Fig_6-1_controller_comm_flow.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch06/Fig_6-6_pid_loop.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch06/Fig_6-3_pwm_to_esc.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch06/Fig_6-5_sensors_companion_tether_sheet2.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch06/Fig_6-2_vectored_frame.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch01/Fig_1-2_mission_control_c2_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch01/Fig_1-1_overall_vehicle_electronics.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch12/Fig_12-3_ingestion_persistence.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch12/Fig_12-4_ack_contract_flow.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch12/Fig_12-1_backend_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch12/Fig_12-6_dashboard_layout.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch12/Fig_12-2_payload_v2_byte_map.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch12/Fig_12-5_mission_replay.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch15/Fig_15-1_build_sequence.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch14/Fig_14-1_staged_integration_flow.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch14/Fig_14-2_gazebo_sitl.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch14/Fig_14-3_bench_validation.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch13/Fig_13-1_software_deployment.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch13/Fig_13-2_network_addressing.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch04/Fig_4-4_esc_signal_isolation.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch04/Fig_4-1_complete_electrical_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch04/Fig_4-2_pixhawk_port_map.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch04/Fig_4-3_grounding_isolation.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch03/Fig_3-5_vbe_hydraulic.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch03/Fig_3-4_endcap_tierod.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch03/Fig_3-3_oring_gland.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch03/Fig_3-1_pressure_hull_section.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch03/Fig_3-7_radome_mast_assembly.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch03/Fig_3-2_mass_properties_workflow.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch03/Fig_3-6_potted_penetrator.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch02/Fig_2-2_surfaced_stability.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch02/Fig_2-3_hydrodynamic_fairing.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch02/Fig_2-1_fbd_cb_cg.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch02/Fig_2-4_rf_attenuation_seawater.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch05/Fig_5-1_power_distribution_propulsion.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch05/Fig_5-3_battery_monitoring.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch05/Fig_5-6_pcb_stackup.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch05/Fig_5-5_satcom_power_distribution.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch05/Fig_5-2_pixhawk_power_detail.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch05/Fig_5-4_power_conditioning.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch11/Fig_11-3_vbe_solenoid_driver.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch11/Fig_11-5_surfacing_fsm.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch11/Fig_11-4_lowbatt_failsafe_fsm.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch11/Fig_11-1_vbe_working_cycle.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch11/Fig_11-2_vbe_pump_driver.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch11/Fig_11-6_surfacing_sequence_timeline.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch10/Fig_10-9_lcc_lcc_wpt.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch10/Fig_10-8_packet_64bit_layout.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch10/Fig_10-1_bimodal_comms.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch10/Fig_10-2_satcom_topologies.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch10/Fig_10-3_mast_surfaced_attitude.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch10/Fig_10-6_sbd_handshake_sequence.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch10/Fig_10-5_satcom_hw_interconnection.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch10/Fig_10-4_teensy_rockblock_uart.png
+/Users/saptarshimajumder/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source/ch10/Fig_10-7_satcom_ack_sequence.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Images_and_Media/AUSS_3D_Hull_Concept_Render_02.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Images_and_Media/AUSS_3D_Hull_Concept_Render_01.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Images_and_Media/AUSS_3D_Underwater_Concept_Render.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/Templates/IEEE-Transactions-LaTeX2e/fig1.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/diagrams/d01_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/diagrams/d09_fsm.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/diagrams/d04_controllers.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/diagrams/d06_navigation.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/diagrams/d10_mission.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/diagrams/d08_satcom.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/diagrams/d07_sonar.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/diagrams/d03_power.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/diagrams/d02_mechanical.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/diagrams/d05_thrusters.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/graphs/g02_drag_power.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/graphs/g03_power_endurance.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/graphs/g08_control_sbdcorr.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/graphs/g05_acoustics.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/graphs/g06_nav_sbd.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/graphs/g01_hull.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/graphs/g07_tornado.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Documentation/Research_Papers/LaTeX_Manuscript_Source/figures/graphs/g04_vbe.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Hardware/Circuit_Diagrams/ref3_electronics_design_48v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Hardware/Circuit_Diagrams/ref1_system_layout_schematic.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Hardware/Circuit_Diagrams/ref2_schematic_wiring_24v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Simulation/Simulation_Results/Analytical_Power_and_Endurance_Results.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Software/Mission_Control_Dashboard/storage/documents/preloaded_ref1_system_layout_ui.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Software/Mission_Control_Dashboard/storage/documents/preloaded_ref2_schematic_wiring_24v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Software/Mission_Control_Dashboard/storage/documents/preloaded_ref3_electronics_design_48v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Software/Mission_Control_Dashboard/public/images/ref3_electronics_design_48v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Software/Mission_Control_Dashboard/public/images/ref1_system_layout_ui.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Software/Mission_Control_Dashboard/public/images/ref2_schematic_wiring_24v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Software/Mission_Control_Dashboard/src/assets/images/ref3_electronics_design_48v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Software/Mission_Control_Dashboard/src/assets/images/ref1_system_layout_ui.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/Software/Mission_Control_Dashboard/src/assets/images/ref2_schematic_wiring_24v.jpg
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/System_Design/Integrating_Satellite_Communication_Architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch07/Fig_7-12_covariance_gnss_collapse.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch07/Fig_7-8_ping2_uart.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch07/Fig_7-11_bno085_interface.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch07/Fig_7-3_ms5837_option_b.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch07/Fig_7-5_optical_flow_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch07/Fig_7-7_pmw3901_uart.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch07/Fig_7-6_flat_port_fov.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch07/Fig_7-10_bno085_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch07/Fig_7-1_sensor_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch07/Fig_7-4_depth_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch07/Fig_7-9_ping2_range_reference.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch07/Fig_7-2_bar30_i2c.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch09/Fig_9-2_polar_to_cartesian.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch09/Fig_9-3_octomap_raycasting.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch09/Fig_9-5_yolov8_threat_pipeline.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch09/Fig_9-1_sonar_pipeline.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch09/Fig_9-4_tensorrt_pipeline.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch08/Fig_8-5_nav2_mavros_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch08/Fig_8-3_tf_tree.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch08/Fig_8-4_frame_conventions.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch08/Fig_8-2_ekf_flow_state_vector.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch08/Fig_8-1_ros2_fusion_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch06/Fig_6-4_pwm_pulse_definition.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch06/Fig_6-8_teensy_firmware_arch.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch06/Fig_6-7_microros_client_agent.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch06/Fig_6-1_controller_comm_flow.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch06/Fig_6-6_pid_loop.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch06/Fig_6-3_pwm_to_esc.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch06/Fig_6-5_sensors_companion_tether_sheet2.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch06/Fig_6-2_vectored_frame.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch01/Fig_1-2_mission_control_c2_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch01/Fig_1-1_overall_vehicle_electronics.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch12/Fig_12-3_ingestion_persistence.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch12/Fig_12-4_ack_contract_flow.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch12/Fig_12-1_backend_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch12/Fig_12-6_dashboard_layout.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch12/Fig_12-2_payload_v2_byte_map.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch12/Fig_12-5_mission_replay.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch15/Fig_15-1_build_sequence.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch14/Fig_14-1_staged_integration_flow.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch14/Fig_14-2_gazebo_sitl.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch14/Fig_14-3_bench_validation.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch13/Fig_13-1_software_deployment.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch13/Fig_13-2_network_addressing.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch04/Fig_4-4_esc_signal_isolation.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch04/Fig_4-1_complete_electrical_architecture.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch04/Fig_4-2_pixhawk_port_map.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch04/Fig_4-3_grounding_isolation.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch03/Fig_3-5_vbe_hydraulic.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch03/Fig_3-4_endcap_tierod.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch03/Fig_3-3_oring_gland.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch03/Fig_3-1_pressure_hull_section.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch03/Fig_3-7_radome_mast_assembly.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch03/Fig_3-2_mass_properties_workflow.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch03/Fig_3-6_potted_penetrator.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch02/Fig_2-2_surfaced_stability.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch02/Fig_2-3_hydrodynamic_fairing.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch02/Fig_2-1_fbd_cb_cg.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch02/Fig_2-4_rf_attenuation_seawater.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch05/Fig_5-1_power_distribution_propulsion.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch05/Fig_5-3_battery_monitoring.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch05/Fig_5-6_pcb_stackup.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch05/Fig_5-5_satcom_power_distribution.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch05/Fig_5-2_pixhawk_power_detail.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch05/Fig_5-4_power_conditioning.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch11/Fig_11-3_vbe_solenoid_driver.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch11/Fig_11-5_surfacing_fsm.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch11/Fig_11-4_lowbatt_failsafe_fsm.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch11/Fig_11-1_vbe_working_cycle.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch11/Fig_11-2_vbe_pump_driver.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch11/Fig_11-6_surfacing_sequence_timeline.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch10/Fig_10-9_lcc_lcc_wpt.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch10/Fig_10-8_packet_64bit_layout.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch10/Fig_10-1_bimodal_comms.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch10/Fig_10-2_satcom_topologies.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch10/Fig_10-3_mast_surfaced_attitude.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch10/Fig_10-6_sbd_handshake_sequence.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch10/Fig_10-5_satcom_hw_interconnection.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch10/Fig_10-4_teensy_rockblock_uart.png
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository/System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/ch10/Fig_10-7_satcom_ack_sequence.png

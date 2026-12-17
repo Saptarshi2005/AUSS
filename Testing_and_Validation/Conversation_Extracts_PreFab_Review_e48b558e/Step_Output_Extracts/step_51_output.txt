@@ -1,0 +1,20 @@
+Created At: 2026-11-30T17:30:15+05:30
+Completed At: 2026-11-30T17:30:15+05:30
+Command exited with code 0.
+
+Command output:
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="430" viewBox="0 0 900 430">
+<title>Figure 2.3 — Hydrodynamic hull and fairing representation: flooded streamlined fairing over cylindrical pressure vessels, with the fixed SATCOM mast contributing frontal area</title>
+<rect x="0" y="0" width="900" height="430" fill="#ffffff"/>
+<defs><marker id="m_arrow_1565c0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker></defs>
+<text font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1f3a5f"><tspan x="450.0" y="26.0" font-weight="bold">SIDE ELEVATION (schematic — dimensions and C_D from CAD/CFD, not yet available)</tspan></text>
+<path d="M30,80 C200,80 220,80 870,80" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,114 C200,114 220,114 870,114" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,148 C200,148 220,148 870,148" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,182 C200,182 220,182 870,182" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,216 C200,216 220,216 870,216" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,250 C200,250 220,250 870,250" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,284 C200,284 220,284 870,284" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,318 C200,318 220,318 870,318" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,352 C200,352 220,352 870,352" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round" />
+<path d="M30,386 C200,386 220,386 870,386" fill="none" stroke="#90caf9" stroke-width="0.9" stroke-linejoin="round

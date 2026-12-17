@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+Documentation/Master_Handbook/AUSD_Patent_Form2_Complete_Specification.doc: exists? True
+Documentation/Grant_Proposals_and_Pitch/Challenge_Templates/Annexure2_Blank_Template.pdf: exists? True
+Documentation/Grant_Proposals_and_Pitch/Challenge_Templates/Annexure3_Blank_Template.pdf: exists? True
+Documentation/Grant_Proposals_and_Pitch/Challenge_Templates/Annexure1_Blank_Template.pdf: exists? True
+Documentation/Presentations/AUSS_Final_Year_Project_Evaluation.pptx: exists? True
+Documentation/Presentations/AUSS_Master_Engineering_Reference_Handbook.pptx: exists? True
+Documentation/Presentations/AUSS_Institutional_Proposal_Leadership.pptx: exists? True
+Simulation/Simulation_Results/Analytical_Power_and_Endurance_Results.png: exists? True
+Images_and_Media/AUSS_3D_Hull_Concept_Render_01.png: exists? True
+Images_and_Media/AUSS_3D_Hull_Concept_Render_02.png: exists? True
+Images_and_Media/AUSS_3D_Underwater_Concept_Render.png: exists? True
+System_Architecture/System_Design/Integrating_Satellite_Communication_Architecture.png: exists? True
+System_Architecture/System_Design/AUSS_Complete_Architecture_Schematic_Notes.pdf: exists? True
+System_Architecture/Integration_Documentation/Complete_ArduSub_Installation_Guide.pdf: exists? True
+Documentation/Presentations/Autonomous_Underwater_Surveillance_Drone_Overview.pptx: exists? True
+Hardware/Circuit_Diagrams/ckt_diagram_AUSD_pinout_matrix.xlsx: exists? True
+Documentation/Research_Papers/Templates/ACCESS_latex_template.zip: exists? True
+Documentation/Research_Papers/AUSS_Final_Paper_Draft.docx: exists? True
+Documentation/Research_Papers/Templates/IEEE_Transactions_Template.docx: exists? True
+Hardware/Mechanical_Design/What_is_a_Face_Seal.docx: exists? True

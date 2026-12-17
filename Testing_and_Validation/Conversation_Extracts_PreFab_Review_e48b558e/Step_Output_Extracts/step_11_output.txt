@@ -1,0 +1,7 @@
+Created At: 2026-11-30T17:27:37+05:30
+Completed At: 2026-11-30T17:27:38+05:30
+Command exited with code 0.
+
+Command output:
+['', '/Library/Frameworks/Python.framework/Versions/3.14/lib/python314.zip', '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14', '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload', '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages', '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/aeosa']
+numpy ok

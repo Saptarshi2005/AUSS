@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+Total significant source files: 552
+Unhandled files count: 20
+  Unhandled: AUSD_Patent.doc
+  Unhandled: Funds/1771845539_8204290bd46c0ff06574.pdf
+  Unhandled: Funds/1771845565_de33bb43d7022d607c8e.pdf
+  Unhandled: Funds/1774870079_b7a6c1f2ffd5f03d5c09.pdf
+  Unhandled: PPT /AUSS — Final-Year Project Evaluation.pptx
+  Unhandled: PPT /AUSS-Master-Engineering-Reference-Handbook.pptx
+  Unhandled: PPT /AUSS_Institutional_Proposal_Dr. Neeraj Saxsena.pptx
+  Unhandled: diagram /Analytical Power and Endurance Results.png
+  Unhandled: diagram /ChatGPT Image Sep 8, 2026, 11_58_34 AM (1).png
+  Unhandled: diagram /ChatGPT Image Sep 8, 2026, 11_58_35 AM (2).png
+  Unhandled: diagram /Gemini_Generated_Image_qsrbkcqsrbkcqsrb.png
+  Unhandled: diagram /Integrating satellite communication.png
+  Unhandled: diagram /Untitled document - Google Docs.pdf
+  Unhandled: handbook/Complete ArduSub Installation Guide — FINAL.pdf
+  Unhandled: meaga_code_for_AUSD/Autonomous-Underwater-Surveillance-Drone.pptx
+  Unhandled: meaga_code_for_AUSD/ckt diagram AUSD.xlsx
+  Unhandled: paper/ACCESS_latex_template_20260513 (1).zip
+  Unhandled: paper/AUSS final paper.docx
+  Unhandled: paper/Transactions-template-and-instructions-on-how-to-create-your-article-formatted (4).docx
+  Unhandled: reference /What is a Face Seal.docx

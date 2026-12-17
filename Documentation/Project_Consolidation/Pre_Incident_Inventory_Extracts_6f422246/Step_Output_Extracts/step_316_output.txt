@@ -1,0 +1,794 @@
+Command exited with code 0.
+
+Command output:
+diff --git a/DEPLOY_TO_XAMPP.bat b/DEPLOY_TO_XAMPP.bat
+new file mode 100644
+index 0000000..6ea1e4f
+--- /dev/null
++++ b/DEPLOY_TO_XAMPP.bat
+@@ -0,0 +1,36 @@
++@echo off
++REM AUSS Mission Control Center - Deploy to XAMPP Script (Windows)
++
++set SCRIPT_DIR=%~dp0
++cd /d "%SCRIPT_DIR%"
++
++echo ================================================================================
++echo AUSS MISSION CONTROL CENTER — DEPLOYING TO XAMPP LOCALHOST
++echo ================================================================================
++
++set HTDOCS=C:\xampp\htdocs
++
++if not exist "%HTDOCS%" (
++    echo Warning: Default C:\xampp\htdocs not found. Please enter your XAMPP htdocs folder path:
++    set /p HTDOCS=Path to htdocs: 
++)
++
++set DEST=%HTDOCS%\auss
++if not exist "%DEST%" mkdir "%DEST%"
++
++echo Deploying files to %DEST%...
++copy /Y index.html "%DEST%\"
++copy /Y AUSS_Mission_Control_Center.html "%DEST%\"
++copy /Y .htaccess "%DEST%\"
++
++xcopy /E /I /Y api "%DEST%\api"
++xcopy /E /I /Y storage "%DEST%\storage"
++
++echo.
++echo ================================================================================
++echo SUCCESS: AUSS Mission Control Center deployed to XAMPP!
++echo ================================================================================
++echo Open in your browser:
++echo http://localhost/auss/
++echo.
++pause
+diff --git a/DEPLOY_TO_XAMPP.sh b/DEPLOY_TO_XAMPP.sh
+new file mode 100755
+index 0000000..f199d0f
+--- /dev/null
++++ b/DEPLOY_TO_XAMPP.sh
+@@ -0,0 +1,48 @@
++#!/usr/bin/env bash
++# AUSS Mission Control Center - Deploy to XAMPP Script (macOS / Linux)
++set -e
++
++SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
++cd "$SCRIPT_DIR"
++
++echo "================================================================================"
++echo "AUSS MISSION CONTROL CENTER — DEPLOYING TO XAMPP LOCALHOST"
++echo "================================================================================"
++
++# Find XAMPP htdocs directory
++HTDOCS=""
++if [ -d "/Applications/XAMPP/xamppfiles/htdocs" ]; then
++    HTDOCS="/Applications/XAMPP/xamppfiles/htdocs"
++elif [ -d "/opt/lampp/htdocs" ]; then
++    HTDOCS="/opt/lampp/htdocs"
++elif [ -n "$1" ] && [ -d "$1" ]; then
++    HTDOCS="$1"
++fi
++
++if [ -z "$HTDOCS" ]; then
++    echo "❌ Error: XAMPP htdocs directory not found automatically."
++    echo "Usage: ./DEPLOY_TO_XAMPP.sh /path/to/xampp/htdocs"
++    exit 1
++fi
++
++DEST="$HTDOCS/auss"
++echo "Target Deployment Directory: $DEST"
++mkdir -p "$DEST"
++
++echo "Syncing production frontend and PHP backend..."
++cp -r index.html AUSS_Mission_Control_Center.html api storage .htaccess "$DEST/"
++
++echo ""
++echo "================================================================================"
++echo "✅ DEPLOYMENT SUCCESSFUL!"
++echo "================================================================================"
++echo "Open the following URL in your web browser:"
++echo "👉 http://localhost/auss/"
++echo "   or: http://localhost/auss/index.html"
++echo ""
++echo "API Endpoints active on XAMPP:"
++echo "• Health check:  http://localhost/auss/api/health.php"
++echo "• Live Telemetry: http://localhost/auss/api/telemetry.php"
++echo "• Live SSE Stream: http://localhost/auss/api/telemetry.php?stream=1"
++echo "• MySQL Schema:   http://localhost/auss/storage/auss_mysql_schema.sql"
++echo "================================================================================"
+diff --git a/HOSTING_GUIDE.md b/HOSTING_GUIDE.md
+index ebdd1d7..dd3bfd0 100644
+--- a/HOSTING_GUIDE.md
++++ b/HOSTING_GUIDE.md
+@@ -43,6 +43,26 @@ To cleanly stop all background processes:
+ 
+ ---
+ 
++## 0.2 Running on XAMPP Server (Apache + PHP + MySQL) on Localhost
++
++The AUSS Mission Control Center includes a native **PHP & MySQL REST backend** (`api/`) with **Server-Sent Events (SSE) real-time streaming** designed specifically for XAMPP!
++
++### How to Run in XAMPP:
++1. Start **Apache** and **MySQL** in your XAMPP Control Panel.
++2. Deploy to your XAMPP `htdocs` directory:
++   * **macOS / Linux**: Run `./DEPLOY_TO_XAMPP.sh` (or copy this folder to `/Applications/XAMPP/xamppfiles/htdocs/auss/`).
++   * **Windows**: Double-click `DEPLOY_TO_XAMPP.bat` (or copy this folder to `C:\xampp\htdocs\auss\`).
++3. Open in your web browser:
++   * **👉 `http://localhost/auss/`** (or `http://localhost/auss/index.html`)
++
++### What Happens Automatically:
++* **Real-time Live Telemetry**: The dashboard establishes an SSE live connection to `http://localhost/auss/api/telemetry.php?stream=1`, streaming live updates (depth, speed, heading, battery discharge, coordinates) at 1 Hz directly from Apache!
++* **Database Connection**: The PHP backend connects automatically to MySQL (`localhost:3306`, user `root`, no password, database `auss_control`). If MySQL is not running, it gracefully falls back to SQLite.
++* **Header Status**: The command header will display `XAMPP PHP` in vibrant green (`ONLINE`).
++* **Database Schema**: To view or import the MySQL schema via phpMyAdmin, open `http://localhost/phpmyadmin` and import `storage/auss_mysql_schema.sql`.
++
++---
++
+ ## 1. Option A: Local & Lab Network Hosting (Easiest & Fastest)
+ 
+ Use this method to demonstrate the dashboard in your lab, classroom, or presentation room. Anyone connected to the same Wi-Fi network can view the dashboard on their phone, tablet, or laptop.
+diff --git a/src/App.tsx b/src/App.tsx
+index 3f0c74d..e6ea833 100644
+--- a/src/App.tsx
++++ b/src/App.tsx
+@@ -1,4 +1,4 @@
+-import React, { useState } from 'react';
++import React, { useState, useEffect } from 'react';
+ import { AuthProvider } from './context/AuthContext';
+ import { TelemetryProvider } from './context/TelemetryContext';
+ import { Header } from './components/layout/Header';
+@@ -58,6 +58,50 @@ const AppContent: React.FC = () => {
+   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+   const [alertsDrawerOpen, setAlertsDrawerOpen] = useState(false);
+ 
++  // Reset scroll position to top whenever user switches module page
++  useEffect(() => {
++    const viewport = document.getElementById('auss-main-viewport');
++    if (viewport) {
++      viewport.scrollTop = 0;
++    }
++  }, [activePage]);
++
++  // Support keyboard navigation and scrolling: PageUp, PageDown, Home, End, Up/Down arrows
++  useEffect(() => {
++    const handleKeyDown = (e: KeyboardEvent) => {
++      const activeEl = document.activeElement;
++      if (activeEl && ['INPUT', 'TEXTAREA', 'SELECT'].includes(activeEl.tagName)) {
++        return;
++      }
++
++      const viewport = document.getElementById('auss-main-viewport');
++      if (!viewport) return;
++
++      if (e.key === 'PageDown' || (e.key === ' ' && !e.shiftKey)) {
++        e.preventDefault();
++        viewport.scrollBy({ top: viewport.clientHeight * 0.8, behavior: 'smooth' });
++      } else if (e.key === 'PageUp' || (e.key === ' ' && e.shiftKey)) {
++        e.preventDefault();
++        viewport.scrollBy({ top: -viewport.clientHeight * 0.8, behavior: 'smooth' });
++      } else if (e.key === 'Home') {
++        e.preventDefault();
++        viewport.scrollTo({ top: 0, behavior: 'smooth' });
++      } else if (e.key === 'End') {
++        e.preventDefault();
++        viewport.scrollTo({ top: viewport.scrollHeight, behavior: 'smooth' });
++      } else if (e.key === 'ArrowDown') {
++        e.preventDefault();
++        viewport.scrollBy({ top: 90, behavior: 'smooth' });
++      } else if (e.key === 'ArrowUp') {
++        e.preventDefault();
++        viewport.scrollBy({ top: -90, behavior: 'smooth' });
++      }
++    };
++
++    window.addEventListener('keydown', handleKeyDown);
++    return () => window.removeEventListener('keydown', handleKeyDown);
++  }, []);
++
+   const renderActivePage = () => {
+     switch (activePage) {
+       // A. OPERATIONS
+@@ -150,12 +194,14 @@ const AppContent: React.FC = () => {
+   };
+ 
+   return (
+-    <div className="min-h-screen bg-naval-950 text-slate-100 flex flex-col font-sans select-none overflow-x-hidden">
+-      {/* Top Fixed Command Header */}
+-      <Header onToggleAlertsDrawer={() => setAlertsDrawerOpen((prev) => !prev)} />
++    <div className="h-screen w-screen bg-naval-950 text-slate-100 flex flex-col font-sans select-none overflow-hidden">
++      {/* Top Fixed Command Header - Always pinned at top, never covered, never scrolls away */}
++      <div className="flex-shrink-0 z-30 shadow-xl">
++        <Header onToggleAlertsDrawer={() => setAlertsDrawerOpen((prev) => !prev)} />
++      </div>
+ 
+-      {/* Main Layout Area: Sidebar + Scrollable Viewport */}
+-      <div className="flex-1 flex overflow-hidden">
++      {/* Main Layout Area: Independent Sidebar + Independent Scrollable Viewport */}
++      <div className="flex-1 min-h-0 w-full flex overflow-hidden relative">
+         <Sidebar
+           activePage={activePage}
+           onSelectPage={setActivePage}
+@@ -163,8 +209,13 @@ const AppContent: React.FC = () => {
+           onToggleCollapse={() => setSidebarCollapsed((prev) => !prev)}
+         />
+ 
+-        <main className="flex-1 overflow-y-auto bg-naval-950/80 naval-grid relative">
+-          <div className="p-3 lg:p-5 max-w-[1920px] mx-auto min-h-[calc(100vh-7rem)]">
++        {/* Main Content Area - Fully scrollable with mouse wheel, trackpad, and keyboard */}
++        <main
++          id="auss-main-viewport"
++          tabIndex={0}
++          className="flex-1 min-h-0 min-w-0 overflow-y-auto overflow-x-hidden bg-naval-950/80 naval-grid relative focus:outline-none scroll-smooth"
++        >
++          <div className="p-3 lg:p-5 max-w-[1920px] mx-auto pb-24">
+             {renderActivePage()}
+           </div>
+         </main>
+diff --git a/src/components/common/TacticalMap.tsx b/src/components/common/TacticalMap.tsx
+index 3e5621a..acd9ede 100644
+--- a/src/components/common/TacticalMap.tsx
++++ b/src/components/common/TacticalMap.tsx
+@@ -57,6 +57,7 @@ export const TacticalMap: React.FC<TacticalMapProps> = ({
+         zoom: 13,
+         zoomControl: false,
+         attributionControl: false,
++        scrollWheelZoom: false, // Prevents map from capturing mouse wheel and blocking main page scroll
+       });
+ 
+       // Default Dark Carto tiles for naval look
+diff --git a/src/components/layout/Header.tsx b/src/components/layout/Header.tsx
+index 299c7fa..e98379d 100644
+--- a/src/components/layout/Header.tsx
++++ b/src/components/layout/Header.tsx
+@@ -30,6 +30,7 @@ export const Header: React.FC<HeaderProps> = ({ onToggleAlertsDrawer }) => {
+     vehicleOperatingMode, 
+     failsafeState,
+     backendConnected,
++    backendType,
+     events, 
+     audioMuted, 
+     setAudioMuted,
+@@ -249,11 +250,11 @@ export const Header: React.FC<HeaderProps> = ({ onToggleAlertsDrawer }) => {
+               )}
+             </div>
+ 
+-            {/* Backend Connectivity Status */}
+-            <div className="hidden md:flex items-center space-x-1 text-[10px] text-slate-400" title={backendConnected ? "Connected to Python FastAPI Backend & SQLite" : "Local Standalone Simulation"}>
++            {/* Backend Connectivity Status (XAMPP PHP / FastAPI WS / Local Simulation) */}
++            <div className="hidden md:flex items-center space-x-1.5 text-[10px] text-slate-400" title={backendConnected ? `Connected to ${backendType === 'XAMPP_PHP' ? 'XAMPP Apache PHP & MySQL' : 'FastAPI ROS 2 WebSocket'}` : "Local Standalone Simulation"}>
+               <Server className={`w-3 h-3 ${backendConnected ? 'text-emerald-400' : 'text-amber-400'}`} />
+-              <span className={backendConnected ? 'text-emerald-300' : 'text-amber-300'}>
+-                {backendConnected ? 'API OK' : 'LOCAL SIM'}
++              <span className={`font-mono text-[10px] ${backendConnected ? 'text-emerald-300 font-bold' : 'text-amber-300'}`}>
++                {backendType === 'XAMPP_PHP' ? 'XAMPP PHP' : backendType === 'FASTAPI_WS' ? 'FASTAPI WS' : 'LOCAL SIM'}
+               </span>
+             </div>
+ 
+diff --git a/src/components/layout/Sidebar.tsx b/src/components/layout/Sidebar.tsx
+index 561e005..34de111 100644
+--- a/src/components/layout/Sidebar.tsx
++++ b/src/components/layout/Sidebar.tsx
+@@ -219,12 +219,12 @@ export const Sidebar: React.FC<SidebarProps> = ({
+ 
+   return (
+     <aside
+-      className={`h-[calc(100vh-7rem)] bg-naval-950 border-r border-naval-700/80 flex flex-col justify-between transition-all duration-300 z-20 select-none ${
++      className={`h-full flex-shrink-0 bg-naval-950 border-r border-naval-700/80 flex flex-col justify-between transition-all duration-300 z-20 select-none ${
+         collapsed ? 'w-16' : 'w-72'
+       }`}
+     >
+       {/* Collapse Toggle Button at Top (Matching Screenshot) */}
+-      <div className="p-2 border-b border-naval-800">
++      <div className="flex-shrink-0 p-2 border-b border-naval-800">
+         <button
+           onClick={onToggleCollapse}
+           className="w-full flex items-center space-x-2 px-3 py-1.5 rounded bg-naval-900 hover:bg-naval-850 text-slate-300 hover:text-white border border-naval-750 text-xs font-mono transition-colors"
+@@ -235,8 +235,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
+         </button>
+       </div>
+ 
+-      {/* Nav Scroll Area */}
+-      <div className="flex-1 overflow-y-auto overflow-x-hidden p-2 space-y-3">
++      {/* Nav Scroll Area - Scrolls independently without moving main dashboard */}
++      <div className="flex-1 min-h-0 overflow-y-auto overflow-x-hidden p-2 space-y-3">
+         {sections.map((section) => {
+           const isExpanded = expandedSections[section.title] ?? true;
+           return (
+@@ -308,8 +308,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
+         })}
+       </div>
+ 
+-      {/* Footer Info */}
+-      <div className="p-2 border-t border-naval-800 bg-naval-950/60 font-mono text-[9px] text-slate-400">
++      {/* Footer Info - Pinned at bottom */}
++      <div className="flex-shrink-0 p-2 border-t border-naval-800 bg-naval-950/60 font-mono text-[9px] text-slate-400">
+         {!collapsed && (
+           <div className="space-y-0.5">
+             <div className="flex justify-between">
+diff --git a/src/components/pages/TechnicalHandbookPage.tsx b/src/components/pages/TechnicalHandbookPage.tsx
+index f1c75f3..ead95a0 100644
+--- a/src/components/pages/TechnicalHandbookPage.tsx
++++ b/src/components/pages/TechnicalHandbookPage.tsx
+@@ -74,7 +74,7 @@ export const TechnicalHandbookPage: React.FC = () => {
+             />
+           </div>
+ 
+-          <div className="space-y-1.5 max-h-[580px] overflow-y-auto pr-1">
++          <div className="space-y-1.5 max-h-[72vh] overflow-y-auto pr-1">
+             {filteredChapters.map((ch, idx) => {
+               const isSelected = ch.id === selectedChapterId;
+               return (
+@@ -104,7 +104,7 @@ export const TechnicalHandbookPage: React.FC = () => {
+         </div>
+ 
+         {/* Chapter Reader Viewport */}
+-        <div className="lg:col-span-8 bg-naval-900 border border-naval-700/80 rounded p-6 font-sans text-xs shadow-md space-y-4 max-h-[660px] overflow-y-auto">
++        <div className="lg:col-span-8 bg-naval-900 border border-naval-700/80 rounded p-6 font-sans text-xs shadow-md space-y-4 max-h-[72vh] overflow-y-auto">
+           {activeChapter && (
+             <div className="space-y-4">
+               <div className="border-b border-naval-750 pb-3">
+diff --git a/src/context/TelemetryContext.tsx b/src/context/TelemetryContext.tsx
+index dd5225c..4146465 100644
+--- a/src/context/TelemetryContext.tsx
++++ b/src/context/TelemetryContext.tsx
+@@ -104,6 +104,7 @@ interface TelemetryContextType {
+   setVehicleOperatingMode: (mode: VehicleOperatingMode) => void;
+   failsafeState: FailsafeState;
+   backendConnected: boolean;
++  backendType: 'FASTAPI_WS' | 'XAMPP_PHP' | 'SIMULATION';
+   
+   // Real-time Telemetry Data
+   navigation: NavigationTelemetry;
+@@ -271,90 +272,153 @@ export const TelemetryProvider: React.FC<{ children: ReactNode }> = ({ children
+     }
+   }, [audioMuted]);
+ 
+-  // Backend Health Polling & WebSocket connection
++  const [backendType, setBackendType] = useState<'FASTAPI_WS' | 'XAMPP_PHP' | 'SIMULATION'>('SIMULATION');
++
++  const applyTelemetryData = useCallback((data: any) => {
++    if (data.navigation) {
++      const depth = Number(data.navigation.depth_m ?? data.navigation.depth ?? 14.0);
++      const speed = Number(data.navigation.speed_mps ?? data.navigation.speed ?? 0.71);
++      const heading = Number(data.navigation.heading_deg ?? data.navigation.heading ?? 88.0);
++      const pitch = Number(data.navigation.pitch_deg ?? data.navigation.pitch ?? 0.0);
++      const roll = Number(data.navigation.roll_deg ?? data.navigation.roll ?? 0.0);
++      const xm = Number(data.navigation.x_m ?? data.navigation.x ?? 0.0);
++      const ym = Number(data.navigation.y_m ?? data.navigation.y ?? 0.0);
++      const uncert = Number(data.navigation.uncertainty_1sigma_m ?? data.navigation.uncertainty ?? 2.0);
++
++      setNavigation((prev) => ({
++        ...prev,
++        depthM: depth,
++        depth: depth,
++        speedMps: speed,
++        speed: speed,
++        headingDeg: heading,
++        heading: heading,
++        pitchDeg: pitch,
++        pitch: pitch,
++        rollDeg: roll,
++        roll: roll,
++        xM: xm,
++        yM: ym,
++        uncertainty1SigmaM: uncert,
++        uncertainty1Sigma: uncert,
++      }));
++    }
++
++    if (data.power) {
++      const soc = Number(data.power.battery_soc_pct ?? data.power.soc ?? 77.3);
++      const v = Number(data.power.battery_v ?? data.power.voltage ?? 16.16);
++      const a = Number(data.power.battery_a ?? data.power.current ?? 3.92);
++      const pwr = Number(data.power.power_w ?? data.power.power ?? 63.8);
++      const endur = Number(data.power.est_endurance_h ?? data.power.enduranceHours ?? 4.1);
++
++      setPower((prev) => ({
++        ...prev,
++        socPct: soc,
++        soc: soc,
++        packVoltageV: v,
++        voltage: v,
++        packCurrentA: a,
++        current: a,
++        powerW: pwr,
++        estimatedEnduranceHours: endur,
++        enduranceHours: endur,
++      }));
++    }
++
++    if (data.playback) {
++      if (data.playback.elapsed_s !== undefined) {
++        setCurrentTimeS(Number(data.playback.elapsed_s));
++      }
++      if (data.playback.is_running !== undefined) {
++        setIsPaused(!data.playback.is_running);
++      }
++    }
++
++    if (data.vehicle) {
++      if (data.vehicle.failsafe_state) {
++        setFailsafeState(data.vehicle.failsafe_state as FailsafeState);
++      }
++    }
++  }, []);
++
++  // Multi-Backend Health Polling & Live Data Streaming
+   useEffect(() => {
+     let ws: WebSocket | null = null;
++    let sse: EventSource | null = null;
+     let pollInterval: NodeJS.Timeout | null = null;
+ 
+-    const checkBackend = async () => {
++    const checkBackends = async () => {
++      // 1. First probe XAMPP Apache PHP backend on current host or relative origin
++      if (window.location.protocol.startsWith('http')) {
++        try {
++          const phpUrl = new URL('api/health.php', window.location.href).href;
++          const resp = await fetch(phpUrl, { signal: AbortSignal.timeout(1200) });
++          if (resp.ok) {
++            const info = await resp.json();
++            if (info.backend === 'xampp_php') {
++              setBackendConnected(true);
++              setBackendType('XAMPP_PHP');
++              if (!sse || sse.readyState === EventSource.CLOSED) {
++                const streamUrl = new URL('api/telemetry.php?stream=1', window.location.href).href;
++                sse = new EventSource(streamUrl);
++                sse.onmessage = (event) => {
++                  try {
++                    const d = JSON.parse(event.data);
++                    applyTelemetryData(d);
++                  } catch {}
++                };
++                sse.onerror = () => {
++                  if (sse) sse.close();
++                  sse = null;
++                };
++              }
++              return;
++            }
++          }
++        } catch {}
++      }
++
++      // 2. Check Python FastAPI on port 8000
+       try {
+         const resp = await fetch('http://localhost:8000/api/v1/health', { signal: AbortSignal.timeout(1200) });
+         if (resp.ok) {
+           setBackendConnected(true);
++          setBackendType('FASTAPI_WS');
+           if (!ws || ws.readyState === WebSocket.CLOSED) {
+-            connectWebSocket();
++            ws = new WebSocket('ws://localhost:8000/ws/telemetry');
++            ws.onmessage = (event) => {
++              try {
++                const d = JSON.parse(event.data);
++                applyTelemetryData(d);
++              } catch {}
++            };
++            ws.onerror = () => {
++              if (ws) ws.close();
++              ws = null;
++            };
+           }
+-        } else {
+-          setBackendConnected(false);
++          return;
+         }
+-      } catch {
+-        setBackendConnected(false);
+-      }
+-    };
++      } catch {}
+ 
+-    const connectWebSocket = () => {
+-      try {
+-        ws = new WebSocket('ws://localhost:8000/ws/telemetry');
+-        ws.onmessage = (event) => {
+-          try {
+-            const data = JSON.parse(event.data);
+-            if (data.navigation) {
+-              setNavigation((prev) => ({
+-                ...prev,
+-                depthM: data.navigation.depth_m ?? prev.depthM,
+-                speedMps: data.navigation.speed_mps ?? prev.speedMps,
+-                headingDeg: data.navigation.heading_deg ?? prev.headingDeg,
+-                pitchDeg: data.navigation.pitch_deg ?? prev.pitchDeg,
+-                rollDeg: data.navigation.roll_deg ?? prev.rollDeg,
+-                xM: data.navigation.x_m ?? prev.xM,
+-                yM: data.navigation.y_m ?? prev.yM,
+-                uncertainty1SigmaM: data.navigation.uncertainty_1sigma_m ?? prev.uncertainty1SigmaM,
+-              }));
+-            }
+-            if (data.power) {
+-              setPower((prev) => ({
+-                ...prev,
+-                socPct: data.power.battery_soc_pct ?? prev.socPct,
+-                packVoltageV: data.power.battery_v ?? prev.packVoltageV,
+-                packCurrentA: data.power.battery_a ?? prev.packCurrentA,
+-                powerW: data.power.power_w ?? prev.powerW,
+-                estimatedEnduranceHours: data.power.est_endurance_h ?? prev.estimatedEnduranceHours,
+-              }));
+-            }
+-            if (data.playback) {
+-              setCurrentTimeS(data.playback.elapsed_s);
+-              setIsPaused(!data.playback.is_running);
+-            }
+-            if (data.vehicle) {
+-              if (data.vehicle.failsafe_state) {
+-                setFailsafeState(data.vehicle.failsafe_state as FailsafeState);
+-              }
+-            }
+-          } catch {
+-            // Ignore malformed WS frames
+-          }
+-        };
+-        ws.onerror = () => {
+-          setBackendConnected(false);
+-        };
+-        ws.onclose = () => {
+-          setBackendConnected(false);
+-        };
+-      } catch {
+-        setBackendConnected(false);
+-      }
++      // 3. Fallback to offline client-side simulation
++      setBackendConnected(false);
++      setBackendType('SIMULATION');
++      if (ws) { ws.close(); ws = null; }
++      if (sse) { sse.close(); sse = null; }
+     };
+ 
+-    checkBackend();
+-    pollInterval = setInterval(checkBackend, 3000);
++    checkBackends();
++    pollInterval = setInterval(checkBackends, 3500);
+ 
+     return () => {
+       if (pollInterval) clearInterval(pollInterval);
+       if (ws) ws.close();
++      if (sse) sse.close();
+     };
+-  }, []);
++  }, [applyTelemetryData]);
+ 
+-  // Client-side physics simulation ticker (runs smoothly whether backend is alive or offline!)
++  // Real-time client-side physics simulation ticker (runs continuously to provide live updating data!)
+   useEffect(() => {
+     if (isPaused) return;
+ 
+@@ -382,26 +446,37 @@ export const TelemetryProvider: React.FC<{ children: ReactNode }> = ({ children
+         const depth = 14.0 + 0.3 * Math.sin(nextTime * 0.08);
+         const speed = 0.71 + 0.05 * Math.sin(nextTime * 0.04);
+         const uncert = 2.0 + 0.0018 * nextTime;
++        const endur = Math.max(0.5, ((currentSoc - 20.0) / 100.0 * 504.0) / pwrW);
+ 
+         setNavigation((p) => ({
+           ...p,
+           depthM: depth,
++          depth: depth,
+           speedMps: speed,
++          speed: speed,
+           headingDeg: heading,
++          heading: heading,
+           pitchDeg: 0.3 * Math.sin(nextTime * 0.15),
++          pitch: 0.3 * Math.sin(nextTime * 0.15),
+           rollDeg: 0.4 * Math.cos(nextTime * 0.12),
++          roll: 0.4 * Math.cos(nextTime * 0.12),
+           xM: xM,
+           yM: yM,
+           uncertainty1SigmaM: uncert,
++          uncertainty1Sigma: uncert,
+         }));
+ 
+         setPower((p) => ({
+           ...p,
+           socPct: currentSoc,
++          soc: currentSoc,
+           packVoltageV: currentV,
++          voltage: currentV,
+           packCurrentA: currentA,
++          current: currentA,
+           powerW: pwrW,
+-          estimatedEnduranceHours: Math.max(0.5, ((currentSoc - 20.0) / 100.0 * 504.0) / pwrW),
++          estimatedEnduranceHours: endur,
++          enduranceHours: endur,
+         }));
+ 
+         setMissionProgress((p: MissionExecutionProgress) => ({
+@@ -411,6 +486,35 @@ export const TelemetryProvider: React.FC<{ children: ReactNode }> = ({ children
+           phase: `mission · WP${Math.min(16, Math.floor(progressPct / 6.25) + 1)}`,
+         }));
+ 
++        // Dynamically update telemetry history so charts crawl across the screen live
++        if (Math.floor(nextTime) % 2 === 0) {
++          const formatTimeStr = (sec: number) => {
++            const h = Math.floor(sec / 3600);
++            const m = Math.floor((sec % 3600) / 60);
++            const s = Math.floor(sec % 60);
++            return `T+${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
++          };
++          const timeStr = formatTimeStr(nextTime);
++          setTelemetryHistory((h) => [
++            ...h.slice(-40),
++            {
++              time: timeStr,
++              timestamp: timeStr,
++              depth: Number(depth.toFixed(1)),
++              battery: Number(currentSoc.toFixed(1)),
++              soc: Number(currentSoc.toFixed(1)),
++              voltage: Number(currentV.toFixed(2)),
++              power: Number(pwrW.toFixed(1)),
++              powerW: Number(pwrW.toFixed(1)),
++              speed: Number(speed.toFixed(2)),
++              heading: Number(heading.toFixed(0)),
++              pitch: 0.1,
++              roll: -0.1,
++              temperature: 24.5,
++            }
++          ]);
++        }
++
+         return nextTime;
+       });
+     }, 1000);
+@@ -418,42 +522,44 @@ export const TelemetryProvider: React.FC<{ children: ReactNode }> = ({ children
+     return () => clearInterval(interval);
+   }, [isPaused, simulationSpeed, totalDurationS]);
+ 
+-  // Simulation Controls
+-  const pauseSimulation = () => {
+-    setIsPaused(true);
++  const sendSimulationCommand = (body: Record<string, any>) => {
++    // 1. Try XAMPP PHP backend
++    if (window.location.protocol.startsWith('http')) {
++      const phpSimUrl = new URL('api/simulation.php', window.location.href).href;
++      fetch(phpSimUrl, {
++        method: 'POST',
++        headers: { 'Content-Type': 'application/json' },
++        body: JSON.stringify(body),
++      }).catch(() => {});
++    }
++    // 2. Try FastAPI backend
+     fetch('http://localhost:8000/api/v1/simulation/control', {
+       method: 'POST',
+       headers: { 'Content-Type': 'application/json' },
+-      body: JSON.stringify({ action: 'pause' }),
++      body: JSON.stringify(body),
+     }).catch(() => {});
+   };
+ 
++  // Simulation Controls
++  const pauseSimulation = () => {
++    setIsPaused(true);
++    sendSimulationCommand({ action: 'pause' });
++  };
++
+   const resumeSimulation = () => {
+     setIsPaused(false);
+-    fetch('http://localhost:8000/api/v1/simulation/control', {
+-      method: 'POST',
+-      headers: { 'Content-Type': 'application/json' },
+-      body: JSON.stringify({ action: 'resume' }),
+-    }).catch(() => {});
++    sendSimulationCommand({ action: 'resume' });
+   };
+ 
+   const restartSimulation = () => {
+     setCurrentTimeS(0);
+     setIsPaused(false);
+-    fetch('http://localhost:8000/api/v1/simulation/control', {
+-      method: 'POST',
+-      headers: { 'Content-Type': 'application/json' },
+-      body: JSON.stringify({ action: 'restart' }),
+-    }).catch(() => {});
++    sendSimulationCommand({ action: 'restart' });
+   };
+ 
+   const setSimulationTime = (timeS: number) => {
+     setCurrentTimeS(timeS);
+-    fetch('http://localhost:8000/api/v1/simulation/control', {
+-      method: 'POST',
+-      headers: { 'Content-Type': 'application/json' },
+-      body: JSON.stringify({ action: 'set_time', time_s: timeS }),
+-    }).catch(() => {});
++    sendSimulationCommand({ action: 'seek', time_s: timeS });
+   };
+ 
+   const setScenario = (scenarioId: string) => {
+@@ -462,13 +568,14 @@ export const TelemetryProvider: React.FC<{ children: ReactNode }> = ({ children
+     if (scen) {
+       setTotalDurationS(scen.duration_s);
+       setCurrentTimeS(0);
+-      setNavigation((p) => ({ ...p, depthM: scen.target_depth_m }));
++      setNavigation((p) => ({ ...p, depthM: scen.target_depth_m, depth: scen.target_depth_m }));
+     }
+-    fetch('http://localhost:8000/api/v1/simulation/control', {
+-      method: 'POST',
+-      headers: { 'Content-Type': 'application/json' },
+-      body: JSON.stringify({ action: 'set_scenario', scenario_id: scenarioId }),
+-    }).catch(() => {});
++    sendSimulationCommand({ action: 'set_scenario', scenario_id: scenarioId, scenario_name: scen?.name });
++  };
++
++  const handleSetSimulationSpeed = (speed: number) => {
++    setSimulationSpeed(speed);
++    sendSimulationCommand({ action: 'set_speed', speed });
+   };
+ 
+   const setOperatingMode = (mode: 'SIMULATION' | 'LIVE_HARDWARE') => {
+@@ -555,6 +662,7 @@ export const TelemetryProvider: React.FC<{ children: ReactNode }> = ({ children
+         setVehicleOperatingMode,
+         failsafeState,
+         backendConnected,
++        backendType,
+ 
+         navigation,
+         power,
+@@ -576,7 +684,7 @@ export const TelemetryProvider: React.FC<{ children: ReactNode }> = ({ children
+         resumeSimulation,
+         restartSimulation,
+         simulationSpeed,
+-        setSimulationSpeed,
++        setSimulationSpeed: handleSetSimulationSpeed,
+         currentTimeS,
+         setSimulationTime,
+         seekToTime: (t: number) => setCurrentTimeS(t),
+diff --git a/src/index.css b/src/index.css
+index 31356ca..eebdd32 100644
+--- a/src/index.css
++++ b/src/index.css
+@@ -3,30 +3,46 @@
+ @tailwind utilities;
+ 
+ @layer base {
+-  body {
++  html, body, #root {
++    height: 100%;
++    width: 100%;
++    margin: 0;
++    padding: 0;
++    overflow: hidden;
+     background-color: #040711;
+     color: #e2e8f0;
+     font-family: 'Inter', system-ui, -apple-system, sans-serif;
+   }
+ }
+ 
+-/* Custom Tactical Scrollbars */
++/* Cross-browser tactical scrollbar specification */
++* {
++  scrollbar-width: thin;
++  scrollbar-color: #1e3056 #060b18;
++}
++
+ ::-webkit-scrollbar {
+-  width: 6px;
+-  height: 6px;
++  width: 7px;
++  height: 7px;
+ }
+ 
+ ::-webkit-scrollbar-track {
+-  background: #090e1c;
++  background: #060b18;
+ }
+ 
+ ::-webkit-scrollbar-thumb {
+   background: #1e3056;
+-  border-radius: 3px;
++  border-radius: 4px;
++  border: 1px solid rgba(0, 240, 255, 0.15);
+ }
+ 
+ ::-webkit-scrollbar-thumb:hover {
+   background: #00f0ff;
++  box-shadow: 0 0 10px rgba(0, 240, 255, 0.4);
++}
++
++::-webkit-scrollbar-corner {
++  background: #060b18;
+ }
+ 
+ /* Technical grid background */

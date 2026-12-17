@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+Files modified in workspace after initial push: 19
+  2026-11-16 16:34:46 | storage/auss_control.db (143360 bytes)
+  2026-11-16 16:33:39 | HOSTING_GUIDE.md (8183 bytes)
+  2026-11-16 16:33:11 | DEPLOY_TO_XAMPP.bat (1132 bytes)
+  2026-11-16 16:32:54 | DEPLOY_TO_XAMPP.sh (1854 bytes)
+  2026-11-16 15:00:58 | AUSS_Mission_Control_Center.html (2754867 bytes)
+  2026-11-16 15:00:58 | index.html (2754867 bytes)
+  2026-11-16 15:00:01 | src/context/TelemetryContext.tsx (24693 bytes)
+  2026-11-16 14:54:58 | src/components/layout/Header.tsx (18424 bytes)
+  2026-11-16 14:52:22 | storage/auss_mysql_schema.sql (3310 bytes)
+  2026-11-16 14:51:31 | api/alerts.php (720 bytes)
+  2026-11-16 14:51:25 | api/threats.php (1088 bytes)
+  2026-11-16 14:51:20 | api/telemetry.php (7038 bytes)
+  2026-11-16 14:51:13 | api/db.php (6073 bytes)
+  2026-11-16 14:50:14 | .htaccess (352 bytes)
+  2026-11-16 14:50:04 | api/.htaccess (121 bytes)
+  2026-11-16 14:49:58 | api/index.php (669 bytes)
+  2026-11-16 14:49:52 | api/documents.php (758 bytes)
+  2026-11-16 14:49:44 | api/simulation.php (1909 bytes)
+  2026-11-16 14:48:49 | api/health.php (463 bytes)

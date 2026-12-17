@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+=== 1. Repository Info ===
+{"defaultBranchRef":{"name":"main"},"description":"Complete engineering documentation, hardware development, embedded software, system architecture, simulations, technical research, and development resources for the Autonomous Underwater Surveillance Submarine (AUSS).","isPrivate":true,"name":"AUSS","owner":{"id":"U_kgDOCkk3RQ","login":"Saptarshi2005"},"url":"https://github.com/Saptarshi2005/AUSS","visibility":"PRIVATE"}
+
+=== 2. Main Branch Latest Commit ===
+{"author":"Saptarshi Majumder","files_count":300,"message":"Initial commit: AUSS - Autonomous Underwater Surveillance Submarine","sha":"dc6347788803901cea4b004f690728eaf4b5df8f"}
+
+=== 3. Root Tree on Remote GitHub ===
+{"path":".gitattributes","sha":"6656ce4ddb0276eaf7f50eabcd8064ed79d1c098","type":"blob"}
+{"path":".gitignore","sha":"57e7fc22e1f41601bdefec49ea79e9d82eb1b1ae","type":"blob"}
+{"path":"Documentation","sha":"ee5d0ed7c85bbec9468b51d13bd2c0f6d82bfbac","type":"tree"}
+{"path":"Hardware","sha":"f59b2b0d6e0f84cc735d493f46e1b4f8f3a22d9e","type":"tree"}
+{"path":"Images_and_Media","sha":"7013a2d1498aa24f7a02a8838fa9d7b2a21be507","type":"tree"}
+{"path":"MIGRATION_MANIFEST.md","sha":"44aad044b990ffa8aaa6fbe33b8517bade696a3a","type":"blob"}
+{"path":"README.md","sha":"f332efed701b81e6c453fbd7bb3c111b04cf13a7","type":"blob"}
+{"path":"References","sha":"3fc8f9359a9e0f4a56e2d607cf4772c71872df5c","type":"tree"}
+{"path":"Simulation","sha":"47e466ad03315c82ff9770bda1febde099be6ac3","type":"tree"}
+{"path":"Software","sha":"83fa6bed28d6525bd45618d6fee2ba37985eb776","type":"tree"}
+{"path":"System_Architecture","sha":"63da6a4c6152be7db7de0e388b9f7c0c33b9c508","type":"tree"}
+
+=== 4. Git LFS Status on Local & Remote ===
+LFS push dry-run (should show 0 objects to push if all already pushed):
+

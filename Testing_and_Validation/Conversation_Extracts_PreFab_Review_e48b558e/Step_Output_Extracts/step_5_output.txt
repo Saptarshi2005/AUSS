@@ -1,0 +1,12 @@
+Created At: 2026-11-30T17:27:12+05:30
+Completed At: 2026-11-30T17:27:12+05:30
+Command exited with code 0.
+
+Command output:
+total 40
+drwx------@  6 saptarshimajumder  staff   192 Nov 30 17:14 .
+drwxr-xr-x@ 26 saptarshimajumder  staff   832 Nov 30 17:14 ..
+-rw-r--r--@  1 saptarshimajumder  staff  6148 Nov 30 17:15 .DS_Store
+-rw-r--r--@  1 saptarshimajumder  staff  5613 Nov 30 17:12 AUSS_R2_README.md
+drwxr-xr-x@ 11 saptarshimajumder  staff   352 Nov 30 17:14 AUSS_R2_STL
+-rw-r--r--@  1 saptarshimajumder  staff  3681 Nov 30 17:12 AUSS_R2_parametric.scad

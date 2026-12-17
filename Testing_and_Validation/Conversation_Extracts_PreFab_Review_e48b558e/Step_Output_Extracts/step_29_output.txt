@@ -1,0 +1,49 @@
+Created At: 2026-11-30T17:28:53+05:30
+Completed At: 2026-11-30T17:28:53+05:30
+Command exited with code 0.
+
+Command output:
+/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+Pages: 225
+TOC entries: 275
+[1, 'Document Control', 2]
+[2, 'Revision history', 2]
+[2, 'Superseded selections (revision record only)', 2]
+[2, 'Source documents', 3]
+[2, 'Status labels', 3]
+[2, 'Critical findings before construction', 4]
+[1, 'Abbreviations', 20]
+[1, '1 Introduction, Scope and Overall AUSS Architecture', 21]
+[2, '1.1 Purpose of this handbook', 21]
+[2, '1.2 Mission and engineering targets', 21]
+[2, '1.3 Documentation hierarchy and conflict resolution', 21]
+[2, '1.4 Final selected hardware configuration', 22]
+[2, '1.5 Integrated component substitutions', 23]
+[2, '1.6 Reconciliation of conflicting information', 23]
+[2, '1.7 Overall AUSS architecture', 24]
+[2, '1.8 Mission Control and end-to-end command and control', 25]
+[2, '1.9 How to use this handbook', 27]
+[1, '2 Applied Physics, Hydrodynamics and Buoyancy', 28]
+[2, '2.1 Archimedes’ principle and stability', 28]
+[2, '2.2 Surfaced stability and passive self-righting', 29]
+[2, '2.3 Fluid drag and propulsion', 30]
+[2, '2.4 Sonar physics and RF attenuation', 31]
+[1, '3 Mechanical Design and Pressure-Hull Engineering', 33]
+[2, '3.1 Pressure-hull sizing and mathematics', 33]
+[3, '3.1.1 Sizing the hull dimensions', 33]
+[3, '3.1.2 The physics of displacement and buoyancy', 34]
+[3, '3.1.3 The SolidWorks workflow', 34]
+[3, '3.1.4 Trimming the submarine', 35]
+[2, '3.2 Radial sealing and O-ring gland design', 35]
+[3, '3.2.1 The physics of a radial O-ring seal', 35]
+[3, '3.2.2 The mathematics of the gland', 36]
+[3, '3.2.3 SolidWorks CAD workflow', 36]
+[3, '3.2.4 Assembly and implementation notes', 37]
+[2, '3.3 Securing the end-caps', 37]
+[2, '3.4 Variable buoyancy system — hydraulic architecture', 37]
+[2, '3.5 Waterproof electrical connectors (penetrators)', 38]
+[2, '3.6 Radome design for RF-transparent housings', 39]
+[1, '4 Hardware Architecture, Component Selection and Electrical Design', 41]
+[2, '4.1 Subsystem component matrix', 41]
+[2, '4.2 Complete electrical architecture', 42]

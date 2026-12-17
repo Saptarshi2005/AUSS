@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+total 24856
+drwxr-xr-x@  4 saptarshimajumder  staff       128 Oct 30 11:53 .
+drwxr-xr-x@ 20 saptarshimajumder  staff       640 Nov 14 00:05 ..
+-rwxr-xr-x@  1 saptarshimajumder  staff       100 Nov 14 00:06 agentapi
+-rwxr-xr-x@  1 saptarshimajumder  staff  12718530 Oct 30 11:53 webm_encoder

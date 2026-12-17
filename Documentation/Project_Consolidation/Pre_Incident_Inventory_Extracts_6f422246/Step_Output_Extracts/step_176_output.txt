@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+Top-level directories in /Users/saptarshimajumder/Desktop/AUSS_GitHub_Repository:
+  [DIR]  Documentation             ( 142 files,  72.62 MB)
+  [DIR]  Hardware                  (  10 files,   1.95 MB)
+  [DIR]  Images_and_Media          (   3 files,  10.52 MB)
+  [DIR]  References                (   1 files,  11.65 MB)
+  [DIR]  Simulation                (   1 files,   1.21 MB)
+  [DIR]  Software                  ( 152 files,  17.39 MB)
+  [DIR]  System_Architecture       ( 181 files,  45.30 MB)

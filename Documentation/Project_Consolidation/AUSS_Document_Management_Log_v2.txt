@@ -1,0 +1,13 @@
+[2026-12-10T12:09:42+05:30] [PHASE_II_INIT] Baseline ZIP verified: AUSS_Master_Project_Archive.zip size=481678257 sha256=bd13f90cbb17494accd326fedb27a60ee4123cd75bd58d2d2556ace7d2e72eb6
+[2026-12-10T12:09:42+05:30] [PHASE_II_INIT] Baseline Desktop/AUSS verified: 1422/1423 hashes matched AUSS_SHA256_Checksums.txt; 1 expected log tail append verified against baseline ZIP
+[2026-12-10T12:09:42+05:30] [PHASE_II_INIT] Affected HDD /Volumes/EXTERNAL HDD disconnected (Volumes=["Macintosh HD", "Recovery"]); free_gib=92.33
+[2026-12-10T12:09:42+05:30] [PHASE_II_LOCAL] ~/Downloads/AUSS Source Documents/ does not exist yet (not provided)
+[2026-12-10T12:09:42+05:30] [PHASE_II_LOCAL] AUSS.docx remains actively open/changing (22049 bytes, Word PID 10915, lock ~$AUSS.docx present) — deferred
+[2026-12-10T12:12:25+05:30] [PHASE_II_GDRIVE] AUTH_REQUIRED: drive.google.com redirected to accounts.google.com; awaiting user interactive browser sign-in
+[2026-12-10T12:23:32+05:30] [PHASE_II_RECONCILE] Created AUSS_Claude_Document_Comparison.xlsx (43 inventory rows reconciled)
+[2026-12-10T12:30:03+05:30] [AUTO_PHASE_II] Created supplementary input directory /Users/saptarshimajumder/Downloads/AUSS Source Documents
+[2026-12-10T12:30:03+05:30] [AUTO_PHASE_II] AUSS.docx reinspect: size=22049, lock=True, word_proc=10915 Microsoft Word
+[2026-12-10T12:36:31+05:30] [AUTO_BROWSER_PASS] Browser check across Drive/Gmail/Claude/ChatGPT/Gemini all returned AUTH_REQUIRED in isolated webview (0 downloaded files)
+[2026-12-10T12:36:31+05:30] [AUTO_LOCAL_CHECK] AUSS Source Documents empty; AUSS.docx remains actively open (22049 bytes, Word PID 10915) and deferred
+[2026-12-10T12:37:37+05:30] [PHASE_II_DOCS] Generated 11 v2/consolidated/manual-action deliverables + AUSS_SHA256_Checksums_v2.txt (1447 checksums recorded)
+[2026-12-10T12:38:04+05:30] [FINAL_ZIP_V2] PRE_ZIP_AUDIT: files=1448, bytes=578690341, free=92.28GiB, dst=/Users/saptarshimajumder/Projects/AUSS_Master_Project_Archive_v2.zip

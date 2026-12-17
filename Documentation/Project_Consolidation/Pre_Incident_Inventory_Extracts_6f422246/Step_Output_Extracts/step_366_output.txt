@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+## 11. Mission Control Dashboard
+
+The repository includes a modern Command and Control (C2) web application located in [`Software/Mission_Control_Dashboard/`](Software/Mission_Control_Dashboard/):
+
+- **Frontend:** React 18, TypeScript, Vite, Tailwind CSS, Lucide icons.
+- **3D Telemetry:** Three.js-powered real-time 3D vehicle attitude indicator (pitch, roll, yaw visualization).
+- **Geospatial Mapping:** Leaflet / OpenStreetMap integration displaying vehicle surface coordinates, planned waypoints, and acoustic tracking vectors.
+- **Backend Server:** FastAPI Python backend serving REST APIs, WebSocket streaming endpoints, and SQLite mission telemetry storage.
+- **Simulation & Testing:** Includes built-in mock telemetry generator (`python -m backend.app.mock_telemetry`) for standalone UI validation without physical hardware.
+
+---
+
+## 12. Repository Directory Structure
+
+```
+AUSS/
+├── README.md                                     # Primary engineering handbook & repository overview
+├── MIGRATION_MANIFEST.md                         # Detailed file inventory and migration traceability
+├── .gitignore                                    # Multi-stack Git ignore rules
+├── .gitattributes                               # Line ending normalization & Git LFS tracking rules
+│
+├── Documentation/                                # Formal technical & academic documentation
+│   ├── Master_Handbook/                          # 225-page Master Reference Handbook (Rev 8.0) & Patent spec
+│   ├── Research_Papers/                          # IEEE journal manuscript, LaTeX sources, audits & templates
+│   ├── Technical_Reports/                        # Phase 1 progress report, viva points & department files
+

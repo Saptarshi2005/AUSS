@@ -1,0 +1,28 @@
+Command exited with code 0.
+
+Command output:
+# AUSS Repository Migration & File Traceability Manifest
+
+This document provides complete traceability between the original  workspace and the organized GitHub repository structure.
+
+- **Total Approved Files:** 490
+- **Total Approved Size:** 160.65 MB
+- **Excluded Files (Security/Cleanliness):**
+  -  (Personal Anthropic payment receipt containing home address, tax details, and financial identifiers)
+  -  (Temporary Microsoft Word lock file, 162 bytes)
+  - All  metadata files
+  - Ephemeral build/runtime dependencies (, , , )
+
+## Repository Inventory
+
+| # | Repository Path | Size (KB) |
+|---|---|---:|
+| 1 |  | 1801.62 |
+| 2 |  | 1810.64 |
+| 3 |  | 7161.71 |
+| 4 |  | 130.00 |
+| 5 |  | 29656.83 |
+| 6 |  | 1741.18 |
+| 7 |  | 1059.63 |
+| 8 |  | 989.27 |
+| 9 |  | 15.54 |

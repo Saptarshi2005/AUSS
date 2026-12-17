@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+Subject: Student R&D Sponsorship Proposal: Autonomous Underwater Surveillance Submarine (AUSS) Prototype
+Dear [Recipient Name or "CSR & Innovation Team"],
+My name is Saptarshi Majumder, and I am a final-year Electronics and Communication Engineering student at JIS College of Engineering, as well as the Student Ambassador for the AICTE IDEA Lab JISCE. I am reaching out to explore potential R&D sponsorship or CSR support from [Company Name] for my final-year engineering prototype: the Autonomous Underwater Surveillance Submarine (AUSS).
+The AUSS is an advanced, student-led autonomous robotics project engineered for GPS-denied underwater environments. Rather than a standard academic submission, this vehicle is being developed with rigorous, defense-grade mechanical and electronic design principles. The system performs real-time artificial intelligence threat detection at the edge using a dual-processor embedded architecture. 
+To ensure robust performance, the architecture integrates several key technologies:
+An NVIDIA Jetson Orin Nano for high-level ROS2 computing and YOLOv8 threat classification. 
+A Teensy 4.1 microcontroller handling discrete-time PID flight control and sensor ingestion. 
+An Extended Kalman Filter (EKF) mathematically fusing Doppler Velocity Log (DVL) and IMU data for precise SLAM navigation. 
+A custom 4-layer power-conditioned PCB featuring strict digital and power domain isolation. 
+A bi-modal communication system utilizing an acoustic modem alongside an Iridium SATCOM uplink. 
+As this is a physical, deep-water prototype, the financial barrier to fabrication is significant. I am seeking financial sponsorship in the range of ₹50,000 to ₹1,00,000 to facilitate the next stage of physical development.
+This funding will be strictly allocated to legitimate Bill of Materials (BOM) requirements, including: 
+High-current Electronic Speed Controllers (ESCs) and BLDC propulsion hardware. 
+Sonar arrays and precise depth-sensing components. 
+PCB fabrication, embedded compute modules, and active transient protection components. 
+Mechanical pressure-hull fabrication, O-ring sealing materials, and waterproof penetrators. 
+Supporting the AUSS project offers [Company Name] an opportunity to directly foster advanced student engineering, applied robotics research, and hardware innovation. Your support can be structured according to your existing CSR, R&D, or university outreach policies.
+I would be honored to share the UPDATED_MASTER_ENGINEERING_REFERENCE_HANDBOOK.docx, which details the complete mechanical physics, electronics matrix, and AI pipeline of the project. I have also prepared a detailed BOM and project proposal for your review.
+Could we schedule a brief 10-minute call next week to discuss how this initiative might align with [Company Name]’s technology support goals?
+Thank you for your time and consideration.
+Sincerely,
+Saptarshi Majumder
+Final-Year B.Tech (ECE) | Ambassador, AICTE IDEA Lab JISCE
+JIS College of Engineering
+[Phone Number] | [Email Address]
+[LinkedIn Profile] | [GitHub Portfolio]

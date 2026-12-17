@@ -1,0 +1,13 @@
+Created At: 2026-11-30T17:30:42+05:30
+Completed At: 2026-11-30T17:30:42+05:30
+Command exited with code 0.
+
+Command output:
+Match in /Users/saptarshimajumder/Desktop/AUSS/paper/auss/manuscript/auss_manuscript.tex
+Match in /Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d04_controllers.tex
+Match in /Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d02_mechanical.tex
+Match in /Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d05_thrusters.tex
+Match in /Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d03_power.tex
+Match in /Users/saptarshimajumder/Desktop/AUSS/paper/auss/figures/diagrams/d08_satcom.tex
+Match in /Users/saptarshimajumder/Desktop/AUSS/paper/auss/reports/AUSS_Research_Verification_Report.md
+Match in /Users/saptarshimajumder/Desktop/AUSS/paper/auss/reports/AUSS_Manuscript_Quality_Audit.md

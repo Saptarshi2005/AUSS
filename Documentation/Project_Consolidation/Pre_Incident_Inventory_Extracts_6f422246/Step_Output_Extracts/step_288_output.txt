@@ -1,0 +1,18 @@
+Command exited with code 0.
+
+Command output:
+total 168
+drwxr-xr-x@ 14 saptarshimajumder  staff    448 Nov 14 07:10 .
+drwxr-xr-x  19 saptarshimajumder  staff    608 Nov 14 07:10 ..
+drwxr-xr-x@ 13 saptarshimajumder  staff    416 Nov 14 01:03 .git
+-rw-r--r--@  1 saptarshimajumder  staff    973 Nov 14 00:26 .gitattributes
+-rw-r--r--@  1 saptarshimajumder  staff   1048 Nov 14 00:26 .gitignore
+drwxr-xr-x@  7 saptarshimajumder  staff    224 Nov 14 00:24 Documentation
+drwxr-xr-x@  5 saptarshimajumder  staff    160 Nov 14 00:23 Hardware
+drwxr-xr-x@  5 saptarshimajumder  staff    160 Nov 14 00:23 Images_and_Media
+-rw-r--r--@  1 saptarshimajumder  staff  51944 Nov 14 00:25 MIGRATION_MANIFEST.md
+-rw-r--r--@  1 saptarshimajumder  staff  20918 Nov 14 00:27 README.md
+drwxr-xr-x@  3 saptarshimajumder  staff     96 Nov 14 00:23 References
+drwxr-xr-x@  3 saptarshimajumder  staff     96 Nov 14 00:23 Simulation
+drwxr-xr-x@  4 saptarshimajumder  staff    128 Nov 14 00:24 Software
+drwxr-xr-x@  5 saptarshimajumder  staff    160 Nov 14 00:24 System_Architecture

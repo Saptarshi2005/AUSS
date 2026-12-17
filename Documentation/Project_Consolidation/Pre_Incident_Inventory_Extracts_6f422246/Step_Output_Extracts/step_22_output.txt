@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+/Users/saptarshimajumder/.gemini/antigravity/bin:/Users/saptarshimajumder/Library/Application Support/Antigravity/bin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin
+total 0
+drwxr-xr-x  20 root  wheel  640 Jan 27  2026 .
+drwxr-xr-x   3 root  wheel   96 Sep  3 22:44 ..
+lrwxr-xr-x   1 root  wheel   68 Jan 27  2026 idle3 -> ../../../Library/Frameworks/Python.framework/Versions/3.14/bin/idle3
+lrwxr-xr-x   1 root  wheel   71 Jan 27  2026 idle3.14 -> ../../../Library/Frameworks/Python.framework/Versions/3.14/bin/idle3.14
+lrwxrwxr-x   1 root  admin   67 Jan 27  2026 pip3 -> ../../../Library/Frameworks/Python.framework/Versions/3.14/bin/pip3
+lrwxrwxr-x   1 root  admin   70 Jan 27  2026 pip3.14 -> ../../../Library/Frameworks/Python.framework/Versions/3.14/bin/pip3.14
+lrwxr-xr-x   1 root  wheel   69 Jan 27  2026 pydoc3 -> ../../../Library/Frameworks/Python.framework/Versions/3.14/bin/pydoc3
+lrwxr-xr-x   1 root  wheel   72 Jan 27  2026 pydoc3.14 -> ../../../Library/Frameworks/Python.framework/Versions/3.14/bin/pydoc3.14
+lrwxr-xr-x   1 root  wheel   70 Jan 27  2026 python3 -> ../../../Library/Frameworks/Python.framework/Versions/3.14/bin/python3
+lrwxr-xr-x   1 root  wheel   77 Jan 27  2026 python3-config -> ../../../Library/Frameworks/Python.framework/Versions/3.14/bin/python3-config
+lrwxr-xr-x   1 root  wheel   78 Jan 27  2026 python3-intel64 -> ../../../Library/Frameworks/Python.framework/Versions/3.14/bin/python3-intel64
+lrwxr-xr-x   1 root  wheel   73 Jan 27  2026 python3.14 -> ../../../Library/Frameworks/Python.framework/Versions/3.14/bin/python3.14
+lrwxr-xr-x   1 root  wheel   80 Jan 27  2026 python3.14-config -> ../../../Library/Frameworks/Python.framework/Versions/3.14/bin/python3.14-config
+lrwxr-xr-x   1 root  wheel   81 Jan 27  2026 python3.14-intel64 -> ../../../Library/Frameworks/Python.framework/Versions/3.14/bin/python3.14-intel64
+lrwxr-xr-x   1 root  wheel   75 Jan 27  2026 python3.14t -> ../../../Library/Frameworks/PythonT.framework/Versions/3.14/bin/python3.14t
+lrwxr-xr-x   1 root  wheel   82 Jan 27  2026 python3.14t-config -> ../../../Library/Frameworks/PythonT.framework/Versions/3.14/bin/python3.14t-config
+lrwxr-xr-x   1 root  wheel   83 Jan 27  2026 python3.14t-intel64 -> ../../../Library/Frameworks/PythonT.framework/Versions/3.14/bin/python3.14t-intel64
+lrwxr-xr-x   1 root  wheel   72 Jan 27  2026 python3t -> ../../../Library/Frameworks/PythonT.framework/Versions/3.14/bin/python3t
+lrwxr-xr-x   1 root  wheel   79 Jan 27  2026 python3t-config -> ../../../Library/Frameworks/PythonT.framework/Versions/3.14/bin/python3t-config
+lrwxr-xr-x   1 root  wheel   80 Jan 27  2026 python3t-intel64 -> ../../../Library/Frameworks/PythonT.framework/Versions/3.14/bin/python3t-intel64

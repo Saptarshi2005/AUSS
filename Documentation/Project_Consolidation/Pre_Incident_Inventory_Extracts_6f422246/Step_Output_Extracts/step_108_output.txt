@@ -1,0 +1,48 @@
+Command exited with code 0.
+
+Command output:
+Master Handbook total pages: 225
+=== Page 1 ===
+JIS COLLEGE OF ENGINEERING, KALYANI · DEPARTMENT OF ELECTRONICS & COMMUNICATION ENGINEERING · 
+B.TECH FINAL-YEAR PROJECT (2023–2027)
+AUSS
+Autonomous Underwater Surveillance Submarine
+Master Engineering Reference 
+Handbook
+Final consolidated edition — construction, wiring, integration, configuration, 
+testing and operation
+Consolidates the primary master handbook (Rev 7) with the ArduSub / Pixhawk 
+=== Page 2 ===
+AUSS — Master Engineering Reference Handbook AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+Document Control
+Revision history
+Table 0.1 — Revision history
+Rev. Date Description Prepared by
+7 — UPDATED_MASTER_ENGINEERING_REFERENCE_HANDBOOK: physics, 
+mechanical, electronics matrix, embedded flight control (Teensy), navigation 
+(VN-100 + DVL A50), SLAM / AI, communication, SATCOM Topology B, testing, 
+C2 bac
+=== Page 3 ===
+AUSS — Master Engineering Reference Handbook AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+Source documents
+Table 0.3 — Source documents consolidated in this handbook
+Ref. Document Revision Governs in this handbook
+[S1] UPDATED_MASTER_ENGINEERING_REFERENC
+E_HANDBOOK (primary master)
+Rev 7 Overall structure and engineering scope: physics, 
+hydrodynamics, mechanical, PCB, SLAM / AI, 
+communication, SATCOM a
+=== Page 4 ===
+AUSS — Master Engineering Reference Handbook AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+Critical findings before construction
+Table 0.5 — Critical findings carried into the build
+ID Finding Effect if ignored Where
+SAT-EVR-01 Source firmware writes 8 raw bytes to the RockBLOCK; 
+the modem only accepts AT commands
+Nothing is ever transmitted §10.6, Listing G.9
+SAT-EVR-08 Passive oil return may not work a
+=== Page 5 ===
+AUSS — Master Engineering Reference Handbook AUSS-MERH-001 · Rev 8.0 · 01 Nov 2026
+Contents
+Document Control......................................................................................................................................................2
+Revision history............................................................................................................................

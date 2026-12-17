@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+IEEE manuscript total pages: 20
+MANUSCRIPT PREPARED FOR SUBMISSION, NOVEMBER 2026 1
+AUSS: Architecture, Quantitative Engineering
+Analysis, and Validation Framework of a
+COTS-Based Autonomous Underwater Surveillance
+Submarine with Vectored Propulsion,
+Variable-Buoyancy Surfacing, and Iridium SBD
+Telemetry
+Saptarshi Majumder
+Abstract—Harbour and coastal surveillance needs underwater
+vehicles that can hover, perceive acoustically and report critical
+events beyond acoustic range. Low-cost hover-capable platforms
+are mostly tethered remotely operated vehicles, whereas long-
+range platforms that report by satellite, such as glider

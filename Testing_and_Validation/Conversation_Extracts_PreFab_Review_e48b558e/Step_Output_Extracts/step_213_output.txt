@@ -1,0 +1,17 @@
+Created At: 2026-12-07T14:31:57+05:30
+Completed At: 2026-12-07T14:32:02+05:30
+The search for ""FreeCAD" "1.0" OR "1.1" stable release version macOS site:freecad.org OR site:github.com/FreeCAD/FreeCAD/releases" returned the following summary:
+For macOS users looking for stable releases of FreeCAD in the **1.0** series, you can access the official builds and installers through the project's documentation and download channels[1]:
+
+* **Official Downloads:** You can find the stable `.dmg` disk images for macOS (supporting both Intel and Apple Silicon/M-series architectures) via the [FreeCAD Download Page](https://wiki.freecad.org/Download)[2].
+* **Release Information & Documentation:** 
+  * The milestone **FreeCAD 1.0** stable release details can be reviewed on the [FreeCAD 1.0 Release Notes Wiki](https://wiki.freecad.org/Release_notes_1.0)[3].
+  * Source code tags, cumulative updates, and alternate installation bundles for the 1.0 series are hosted on the [FreeCAD GitHub Releases Repository](https://github.com/FreeCAD/FreeCAD/releases). 
+* **Installation on macOS:** The standard stable package comes as a `.dmg` file. Once downloaded, you simply open the disk image and drag and drop `FreeCAD.app` into your `Applications` folder[1].
+
+Sources:
+[1] [freecad.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdNmFc6DLrWXgdPdk7ZYTsMY-FJX_V8Rjl6wK6kldMNx4Nbbk_z1vXHHc44ixjIGozthczmNEB-AJ_pwOHla2XYxG3ha3ntfwCu1z14C2hv_aEGT72gs8xiZ5XigsBARc=)
+[2] [freecad.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGycjnNTeKZqxjvCAgtEBHars5EQmXxiwMBF1sXI4Djw9c_kw91wK9MIt3fqLUJ-xaD9Hp_TqIXmgruhtC145HcPHMZocw-yunkXGy5fXILUPmCdI0d__M=)
+[3] [freecad.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAGl80OGeGhiD8vXToahGa71iDNHYplpWt9SWiS3RiaYJ3qxWtqGtAUxHhS9zOYCyMVQ_0r7b1juhP62i-UhZfk0gJsG7h9HwF3XytAsjh3dkkwR3uDN5gRDyCf8nfeF8=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,28 @@
+Command exited with code 0.
+
+Command output:
+bjbjS
+FORM 2
+THE PATENT ACT, 1970
+(39 of 1970)
+COMPLETE SPECIFICATION
+Title
+Autonomous Underwater Surveillance Drone (AUSD)
+Applicants
+JIS COLLEGE OF ENGINEERING
+Block A, Phase III, Dist. Nadia, Kalyani,
+West Bengal- 741235
+India
+An Indian Institute
+The following specification particularly describes and ascertains the nature of this
+invention and the manner in which it is to be performed.
+TITLE OF WORK:  Autonomous Underwater Surveillance Drone (AUSD)
+AUTHOR NAME: Soumojit Dasgupta, Dr. Moumita Pal, Saptarshi Majumder, Arijit Das, Sanjukta Mandal , Sneha Biswas .
+AUTHOR ADDRESS: JIS College of Engineering, Barrackpore
+Kalyani Expressway, Block A5, Block A, Kalyani, West Bengal 741235.
+NATIONALITY: Indian
+WHETHER THE WORK IS PUBLISHED OR UNPUBLISHED (Y/N): N (Unpublished)
+Field of the Invention
+The current invention comprises various underwater vehicles; however, it is more related to the autonomous underwater vehicles (AUVs) that are common in the marine sector for carrying out activities like surveillance, monitoring, and threat detection. Autonomous underwater vehicles carry out all the activities stated above using sonar technology (which helps them locate objects while they are under water), artificial intelligence (which helps them detect threats), and real-time communication technology (which improves safety and situational awareness in coastal and naval areas).
+The intention behind this innovation is to meet the demands of the need for an underwater
+surveillance system that can function independently amid dynamic changes in ocean

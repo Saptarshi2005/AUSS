@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+saptarshimajumder 56225   1.4  0.1 435311152   6784 s001  S+    1:01AM   0:00.07 /Library/Developer/CommandLineTools/usr/libexec/git-core/git-remote-https origin https://github.com/Saptarshi2005/AUSS.git
+saptarshimajumder 56296   0.4  0.1 435304512   4784 s001  S+    1:02AM   0:00.02 /Library/Developer/CommandLineTools/usr/libexec/git-core/git send-pack --stateless-rpc --helper-status --thin --progress https://github.com/Saptarshi2005/AUSS.git/ --stdin
+saptarshimajumder 56297   0.2  0.1 435366128  10288 s001  S+    1:02AM   0:00.02 /Library/Developer/CommandLineTools/usr/libexec/git-core/git pack-objects --all-progress-implied --revs --stdout --thin --delta-base-offset --progress
+saptarshimajumder 56224   0.0  0.0 435303696   1232 s001  S+    1:01AM   0:00.00 /Library/Developer/CommandLineTools/usr/libexec/git-core/git remote-https origin https://github.com/Saptarshi2005/AUSS.git
+saptarshimajumder 56223   0.0  0.0 435304016   2128 s001  Ss+   1:01AM   0:00.06 /Library/Developer/CommandLineTools/usr/bin/git push -u origin main
+saptarshimajumder 56300   0.0  0.0 435300096   1072 s002  R+    1:02AM   0:00.00 grep -E git|lfs
+saptarshimajumder 56298   0.0  0.0 435308128   2336 s002  Ss+   1:02AM   0:00.01 zsh -c ps aux | grep -E "git|lfs"

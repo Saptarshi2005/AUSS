@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+zsh:1: no such file or directory: Desktop/AUSS
+zsh:1: command not found: offical
+zsh:1: permission denied: /Users/saptarshimajumder
+zsh:1: command not found: .DS_Store
+zsh:1: no such file or directory: node_modules/
+zsh:1: no such file or directory: backend/venv/
+zsh:1: no such file or directory: dist/
+zsh:1: no such file or directory: .pytest_cache/
+zsh:1: command not found: rel
+MIGRATION_MANIFEST.md created with 490 entries.

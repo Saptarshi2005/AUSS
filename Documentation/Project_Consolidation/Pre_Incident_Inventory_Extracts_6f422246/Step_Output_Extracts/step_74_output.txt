@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+Found CAD/3D/PCB files: 2
+   /Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./backend/venv/lib/python3.14/site-packages/greenlet/platform/switch_x64_masm.obj
+   /Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard ./backend/venv/lib/python3.14/site-packages/greenlet/platform/switch_arm64_masm.obj

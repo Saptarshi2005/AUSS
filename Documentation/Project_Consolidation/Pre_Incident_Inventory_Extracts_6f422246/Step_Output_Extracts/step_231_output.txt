@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+{
+  "description": "Complete engineering documentation, hardware development, embedded software, system architecture, simulations, technical research, and development resources for the Autonomous Underwater Surveillance Submarine (AUSS).",
+  "name": "AUSS",
+  "url": "https://github.com/Saptarshi2005/AUSS",
+  "visibility": "PRIVATE"
+}

@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+commit eafe826c22e5172689af952c4bffb2aa12759160 (HEAD -> main)
+Author: Saptarshi Majumder <saptarshimajumder2025@gmail.com>
+Date:   Sun Sep 6 18:30:42 2026 +0530
+
+    Initial commit: Professional ECE Portfolio Website for Saptarshi Majumder
+
+ Saptarshi_Majumder_CV_updated.pdf |  Bin 0 -> 62936 bytes
+ index.html                        | 2826 +++++++++++++++++++++++++++++++++++++
+ 2 files changed, 2826 insertions(+)

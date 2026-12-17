@@ -1,0 +1,22 @@
+Created At: 2026-11-30T19:39:56+05:30
+Completed At: 2026-11-30T19:39:57+05:30
+Command exited with code 0.
+
+Command output:
+=== INSPECTING ALL STLS IN 03_STL_3D_Printing_Files ===
+AUSS_R3_01_Fairing_Nose_Cone.stl           |  220.4 KB |   4512 tris | BBox: [160.00 x 160.00 x 140.00] mm | X:[ -80.0,  80.0] Y:[ -80.0,  80.0] Z:[   0.0, 140.0]
+AUSS_R3_02_Fairing_Forward_Body.stl        |   20.0 KB |    408 tris | BBox: [165.00 x 160.00 x 205.00] mm | X:[ -82.5,  82.5] Y:[ -80.0,  80.0] Z:[   0.0, 205.0]
+AUSS_R3_03_Fairing_Mid_Body.stl            |   20.0 KB |    408 tris | BBox: [206.00 x 160.00 x 205.00] mm | X:[-103.0, 103.0] Y:[ -80.0,  80.0] Z:[   0.0, 205.0]
+AUSS_R3_04_Fairing_Aft_Body.stl            |   20.6 KB |    420 tris | BBox: [165.00 x 177.00 x 205.00] mm | X:[ -82.5,  82.5] Y:[ -80.0,  97.0] Z:[   0.0, 205.0]
+AUSS_R3_05_Fairing_Tail_Cone.stl           |   18.8 KB |    384 tris | BBox: [160.00 x 160.00 x 145.00] mm | X:[ -80.0,  80.0] Y:[ -80.0,  80.0] Z:[   0.0, 145.0]
+AUSS_R3_06_Pressure_Hull_Tube.stl          |   18.8 KB |    384 tris | BBox: [130.00 x 130.00 x 400.00] mm | X:[ -65.0,  65.0] Y:[ -65.0,  65.0] Z:[   0.0, 400.0]
+AUSS_R3_07_EndCap_Forward.stl              |   18.8 KB |    384 tris | BBox: [136.00 x 136.00 x  30.00] mm | X:[ -68.0,  68.0] Y:[ -68.0,  68.0] Z:[   0.0,  30.0]
+AUSS_R3_08_EndCap_Aft.stl                  |   18.8 KB |    384 tris | BBox: [136.00 x 136.00 x  30.00] mm | X:[ -68.0,  68.0] Y:[ -68.0,  68.0] Z:[   0.0,  30.0]
+AUSS_R3_09_Chassis_Battery_Cradle.stl      |    0.7 KB |     12 tris | BBox: [ 82.00 x  36.00 x 200.00] mm | X:[ -41.0,  41.0] Y:[ -53.0, -17.0] Z:[   0.0, 200.0]
+AUSS_R3_10_Chassis_ESC_Tray.stl            |    0.7 KB |     12 tris | BBox: [ 98.00 x   8.00 x 240.00] mm | X:[ -49.0,  49.0] Y:[  -4.0,   4.0] Z:[   0.0, 240.0]
+AUSS_R3_11_Chassis_Avionics_Tray.stl       |    0.7 KB |     12 tris | BBox: [106.00 x   8.00 x 280.00] mm | X:[ -53.0,  53.0] Y:[  24.0,  32.0] Z:[   0.0, 280.0]
+AUSS_R3_12_Thruster_Bracket_Horizontal.stl |    0.7 KB |     12 tris | BBox: [ 42.00 x  22.00 x  48.00] mm | X:[ -21.0,  21.0] Y:[ -11.0,  11.0] Z:[ -24.0,  24.0]
+AUSS_R3_13_Thruster_Bracket_Vertical.stl   |    0.7 KB |     12 tris | BBox: [ 24.00 x  48.00 x  42.00] mm | X:[ -12.0,  12.0] Y:[ -24.0,  24.0] Z:[ -21.0,  21.0]
+AUSS_R3_14_Camera_Light_Rig.stl            |    0.7 KB |     12 tris | BBox: [ 62.00 x  40.00 x  25.00] mm | X:[ -31.0,  31.0] Y:[  -5.0,  35.0] Z:[   2.5,  27.5]
+AUSS_R3_15_SATCOM_Mast_Radome.stl          |   28.2 KB |    576 tris | BBox: [ 65.00 x  65.00 x 400.00] mm | X:[ -32.5,  32.5] Y:[ -32.5,  32.5] Z:[   0.0, 400.0]
+AUSS_R3_Master_Assembly.stl                |  318.2 KB |   6516 tris | BBox: [206.00 x 177.00 x 400.00] mm | X:[-103.0, 103.0] Y:[ -80.0,  97.0] Z:[   0.0, 400.0]

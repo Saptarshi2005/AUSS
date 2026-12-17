@@ -1,0 +1,32 @@
+Created At: 2026-11-30T17:27:07+05:30
+Completed At: 2026-11-30T17:27:07+05:30
+Command exited with code 0.
+
+Command output:
+total 2096
+drwxr-xr-x@ 26 saptarshimajumder  staff     832 Nov 30 17:14 .
+drwx------@ 66 saptarshimajumder  staff    2112 Nov 30 17:14 ..
+-rw-r--r--@  1 saptarshimajumder  staff   20484 Nov 30 17:14 .DS_Store
+-rw-r--r--@  1 saptarshimajumder  staff  133120 May  2  2026 AUSD_Patent.doc
+drwxr-xr-x@ 43 saptarshimajumder  staff    1376 Nov  1 13:31 AUSS Mission Control Center Dashboard .
+-rw-r--r--@  1 saptarshimajumder  staff   62568 Nov  2 00:22 AUSS_BOM_Verification_Report.pdf
+drwxr-xr-x@  6 saptarshimajumder  staff     192 Nov 23 12:04 AUSS_Corporate_Funding_DPR
+-rw-r--r--@  1 saptarshimajumder  staff  189601 Nov  2 00:21 AUSS_Final_Master_BOM.xlsx
+drwxr-xr-x@ 14 saptarshimajumder  staff     448 Nov 16 17:12 AUSS_GitHub_Repository
+-rw-r--r--@  1 saptarshimajumder  staff   40129 Nov 17 06:54 AUSS_Internal_Follow_Up_Contact_Tracker_16_Nov_2026-v2.docx
+-rw-r--r--@  1 saptarshimajumder  staff   43156 Nov  9 11:51 AUSS_Meeting_Preparation.docx
+-rw-r--r--@  1 saptarshimajumder  staff   29965 Nov 17 07:09 AUSS_Official_MoM_Dr_Neeraj_Saxena_16_Nov_2026-v2.docx
+-rw-r--r--@  1 saptarshimajumder  staff  150604 Nov  2 00:22 AUSS_Official_Procurement_BOM.pdf
+drwx------@  6 saptarshimajumder  staff     192 Nov 30 17:14 AUSS_R2_CAD_STL_Package
+-rw-r--r--@  1 saptarshimajumder  staff  378509 Nov 30 17:14 AUSS_R2_CAD_STL_Package.zip
+drwxr-xr-x@ 18 saptarshimajumder  staff     576 Nov 18 11:53 AUSS_thesis
+drwxr-xr-x  14 saptarshimajumder  staff     448 Oct 31 08:53 Funds
+drwxr-xr-x@  7 saptarshimajumder  staff     224 Nov 18 08:15 PCB
+drwxr-xr-x   6 saptarshimajumder  staff     192 Nov 16 17:19 PPT 
+drwxr-xr-x  12 saptarshimajumder  staff     384 Nov  1 23:52 diagram 
+drwxr-xr-x   8 saptarshimajumder  staff     256 Nov 18 08:16 handbook
+drwxr-xr-x@  6 saptarshimajumder  staff     192 Sep  9 11:48 meaga_code_for_AUSD
+drwxr-xr-x  15 saptarshimajumder  staff     480 Nov 18 11:52 offical document for  clg 
+drwxr-xr-x  17 saptarshimajumder  staff     544 Nov 29 18:29 paper
+drwxr-xr-x   5 saptarshimajumder  staff     160 Nov  2 08:23 reference 
+-rw-r--r--@  1 saptarshimajumder  staff     162 Jul 28 20:37 ~$STER ENGINEERING REFERENCE HANDBOOK.docx

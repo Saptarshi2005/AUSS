@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+total 184688
+drwxr-xr-x@  6 saptarshimajumder  staff       192 Oct  3  2024 .
+drwxr-xr-x@ 10 saptarshimajumder  staff       320 Nov 14 00:09 ..
+lrwxr-xr-x@  1 saptarshimajumder  staff        45 Oct  3  2024 corepack -> ../lib/node_modules/corepack/dist/corepack.js
+-rwxr-xr-x@  1 saptarshimajumder  staff  94556304 Oct  3  2024 node
+lrwxr-xr-x@  1 saptarshimajumder  staff        38 Oct  3  2024 npm -> ../lib/node_modules/npm/bin/npm-cli.js
+lrwxr-xr-x@  1 saptarshimajumder  staff        38 Oct  3  2024 npx -> ../lib/node_modules/npm/bin/npx-cli.js

@@ -1,0 +1,501 @@
+AUSS Project Directory Structure v2 (/Users/saptarshimajumder/Desktop/AUSS)
+Generated: 2026-12-10T12:37:36+05:30
+
+AUSS/ (0 files)
+  3D Printing/ (0 files)
+    Desktop_3D_Printing_2/ (10 files)
+      Batery support.stl
+      Bracket.stl
+      Element1.stl
+      Element2.stl
+      RPi 5 case.stl
+      ReadMe.txt
+      Sensor support.stl
+      c4ba59df-ab46-41a1-b1c1-b1ae1d430dd6.zip
+      project - 2026-03-31_10_16_22.3mf
+      raspberrypi5.stl
+      STL new/ (11 files)
+    Extracted_STL_new_8c499bd6/ (0 files)
+      STL new/ (7 files)
+    Extracted_c4ba59df/ (0 files)
+      3D printing/ (6 files)
+  Audio and Voice Suggestions/ (0 files)
+  BOM/ (1 files)
+    AUSS_Budget_BOM.docx
+    Candidate_3D_Printing_Budget/ (1 files)
+      3D Printing Budget Statement.docx
+    GitHub_BOM_and_Procurement/ (5 files)
+      AUSS_BOM_Verification_Report.pdf
+      AUSS_Final_Master_BOM.xlsx
+      AUSS_Hardware_BOM_and_Procurement_Checklist.pdf
+      AUSS_Hardware_Component_List.xlsx
+      AUSS_Official_Procurement_BOM.pdf
+    Invoices/ (1 files)
+      Invoice-P1MN3DUS-0001.pdf
+  CAD Design/ (0 files)
+    Blender_Concept_Source/ (1 files)
+      Untitled.blend
+    Conversation_Extracts_Blender_28619811/ (1 files)
+      2026-07-31_AUSS_Blender_Concept_Model_Conversation_Transcript_Extract.md
+    Conversation_Extracts_Rev3_CAD_e48b558e/ (0 files)
+      Conversation_Extracts/ (1 files)
+        write_file_extracts/ (8 files)
+      Tool_Payload_Extracts/ (1 files)
+        write_file_extracts/ (8 files)
+    Mechanical_Design_References/ (1 files)
+      What_is_a_Face_Seal.docx
+  DPR and Funding/ (9 files)
+    AUSS_Detailed_Project_Report.docx
+    AUSS_Executive_Summary.pdf
+    AUSS_Internal_Review_Notes.docx
+    AUSS_Pitch_Script.docx
+    Annexure2_Technical_Solution_AUSS.pdf
+    Annexure3_Advantages_Capabilities_AUSS.pdf
+    Corporate_CSR_ProjectOverview.docx
+    Proposed_Solution_AUSS.pdf
+    Proposed_Solution_Template_AUSS.docx
+    Challenge_Templates/ (3 files)
+      Annexure1_Blank_Template.pdf
+      Annexure2_Blank_Template.pdf
+      Annexure3_Blank_Template.pdf
+    Conversation_Extracts_4fabb962/ (1 files)
+      2026-11-22_AUSS_Corporate_Funding_DPR_Conversation_Transcript_Extract.md
+  Diagram/ (1 files)
+    AUSS_Engineering_Concept_Diagrams.docx
+    Block_Diagrams/ (1 files)
+      AUSS_Engineering_Diagrams_Source.zip
+      AUSS_Engineering_Diagrams_Source/ (1 files)
+        ch01/ (4 files)
+        ch02/ (8 files)
+        ch03/ (14 files)
+        ch04/ (8 files)
+        ch05/ (12 files)
+        ch06/ (16 files)
+        ch07/ (24 files)
+        ch08/ (10 files)
+        ch09/ (10 files)
+        ch10/ (18 files)
+        ch11/ (12 files)
+        ch12/ (12 files)
+        ch13/ (4 files)
+        ch14/ (6 files)
+        ch15/ (2 files)
+        generators/ (14 files)
+    Circuit_Diagrams/ (4 files)
+      ckt_diagram_AUSD_pinout_matrix.xlsx
+      ref1_system_layout_schematic.jpg
+      ref2_schematic_wiring_24v.jpg
+      ref3_electronics_design_48v.jpg
+    System_Design/ (2 files)
+      AUSS_Complete_Architecture_Schematic_Notes.pdf
+      Integrating_Satellite_Communication_Architecture.png
+  Handbooks/ (7 files)
+    AUSS_BNO085_ROS2_Integration_Handbook.pdf
+    AUSS_Final_Master_Engineering_Handbook.pdf
+    AUSS_Master_Engineering_Handbook_Illustrated.docx
+    AUSS_SATCOM_Integration_Handbook.pdf
+    Addendum_Dual_Modal_Threat_Classification.docx
+    Complete_ArduSub_Installation_Guide.pdf
+    UPDATED_MASTER_ENGINEERING_REFERENCE_HANDBOOK.docx
+    Alternate_Revisions/ (2 files)
+      Dashboard_RefDocs_MASTER_ENGINEERING_REFERENCE_HANDBOOK.docx
+      Downloads_MASTER ENGINEERING REFERENCE HANDBOOK.docx
+  Miscellaneous/ (2 files)
+    GitHub_dot_gitattributes.txt
+    GitHub_dot_gitignore.txt
+  Mission Control Website/ (0 files)
+    AUSS_Mission_Control_Center_Dashboard/ (30 files)
+      .env.example
+      .gitignore
+      .htaccess
+      AUSS_Mission_Control_Center.html
+      DEPLOY_TO_XAMPP.bat
+      DEPLOY_TO_XAMPP.sh
+      Dockerfile
+      HOSTING_GUIDE.md
+      README.md
+      START_AUSS.bat
+      START_AUSS.command
+      START_AUSS.sh
+      STOP_AUSS.bat
+      STOP_AUSS.sh
+      docker-compose.yml
+      handbook_extracted_text.txt
+      index.html
+      index.source.html
+      netlify.toml
+      nginx.conf
+      package-lock.json
+      package.json
+      postcss.config.js
+      requirements.txt
+      server.js
+      tailwind.config.js
+      tsconfig.json
+      tsconfig.node.json
+      vercel.json
+      vite.config.ts
+      .git/ (5 files)
+        hooks/ (14 files)
+        info/ (2 files)
+        logs/ (1 files)
+          refs/ (0 files)
+            heads/ (1 files)
+        objects/ (0 files)
+          02/ (3 files)
+          03/ (1 files)
+          05/ (1 files)
+          06/ (1 files)
+          07/ (2 files)
+          08/ (2 files)
+          09/ (1 files)
+          0b/ (1 files)
+          0c/ (1 files)
+          0d/ (3 files)
+          10/ (1 files)
+          18/ (1 files)
+          19/ (1 files)
+          1d/ (1 files)
+          21/ (1 files)
+          22/ (1 files)
+          23/ (1 files)
+          24/ (1 files)
+          26/ (1 files)
+          27/ (2 files)
+          29/ (1 files)
+          2a/ (1 files)
+          2c/ (1 files)
+          2e/ (1 files)
+          31/ (1 files)
+          33/ (2 files)
+          34/ (1 files)
+          37/ (1 files)
+          3a/ (1 files)
+          3d/ (1 files)
+          3e/ (2 files)
+          3f/ (1 files)
+          41/ (2 files)
+          49/ (1 files)
+          4a/ (1 files)
+          4b/ (1 files)
+          4f/ (1 files)
+          50/ (1 files)
+          55/ (1 files)
+          56/ (1 files)
+          57/ (1 files)
+          58/ (2 files)
+          59/ (1 files)
+          5a/ (2 files)
+          5b/ (2 files)
+          5e/ (1 files)
+          5f/ (1 files)
+          65/ (3 files)
+          66/ (1 files)
+          69/ (2 files)
+          6a/ (3 files)
+          6b/ (1 files)
+          6c/ (1 files)
+          6e/ (1 files)
+          6f/ (1 files)
+          72/ (4 files)
+          73/ (1 files)
+          75/ (2 files)
+          77/ (1 files)
+          7e/ (1 files)
+          7f/ (1 files)
+          81/ (1 files)
+          85/ (1 files)
+          87/ (1 files)
+          88/ (1 files)
+          90/ (1 files)
+          93/ (1 files)
+          95/ (1 files)
+          96/ (3 files)
+          98/ (1 files)
+          9b/ (1 files)
+          9c/ (1 files)
+          9f/ (1 files)
+          a0/ (1 files)
+          a1/ (1 files)
+          a3/ (1 files)
+          a5/ (1 files)
+          a7/ (2 files)
+          a9/ (1 files)
+          aa/ (1 files)
+          ab/ (1 files)
+          ac/ (3 files)
+          ad/ (1 files)
+          ae/ (1 files)
+          b1/ (1 files)
+          b2/ (1 files)
+          b5/ (1 files)
+          b9/ (1 files)
+          bd/ (3 files)
+          be/ (1 files)
+          bf/ (1 files)
+          c1/ (1 files)
+          c2/ (1 files)
+          c4/ (1 files)
+          c5/ (1 files)
+          c9/ (1 files)
+          cb/ (1 files)
+          cc/ (1 files)
+          ce/ (1 files)
+          d1/ (1 files)
+          d3/ (3 files)
+          d4/ (2 files)
+          d5/ (1 files)
+          d8/ (1 files)
+          d9/ (1 files)
+          dd/ (2 files)
+          df/ (1 files)
+          e0/ (1 files)
+          e3/ (3 files)
+          e6/ (5 files)
+          e8/ (1 files)
+          e9/ (3 files)
+          ea/ (1 files)
+          eb/ (2 files)
+          ec/ (1 files)
+          ee/ (1 files)
+          f1/ (3 files)
+          f2/ (1 files)
+          f3/ (1 files)
+          f6/ (2 files)
+          f7/ (1 files)
+          f9/ (1 files)
+          fb/ (2 files)
+          fd/ (3 files)
+          ff/ (2 files)
+          info/ (1 files)
+          pack/ (4 files)
+        refs/ (0 files)
+          heads/ (1 files)
+      .github/ (0 files)
+        workflows/ (1 files)
+      api/ (9 files)
+      backend/ (0 files)
+        app/ (1 files)
+          adapters/ (1 files)
+          api/ (1 files)
+          database/ (1 files)
+          models/ (1 files)
+          schemas/ (1 files)
+          services/ (5 files)
+          simulation/ (1 files)
+      deployment/ (3 files)
+      dist/ (2 files)
+        images/ (3 files)
+      public/ (0 files)
+        images/ (3 files)
+      reference_docs/ (8 files)
+        Funds/ (9 files)
+          fund doc for IT companies / (4 files)
+        diagram / (7 files)
+        handbook/ (4 files)
+        images/ (3 files)
+        meaga_code_for_AUSD/ (4 files)
+        offical document for  clg / (6 files)
+        paper/ (12 files)
+          IEEE-Transactions-LaTeX2e-templates-and-instructions/ (6 files)
+        reference / (3 files)
+      src/ (4 files)
+        assets/ (0 files)
+          images/ (4 files)
+        components/ (0 files)
+          common/ (1 files)
+          layout/ (3 files)
+          pages/ (50 files)
+        context/ (2 files)
+        data/ (6 files)
+        types/ (4 files)
+      storage/ (2 files)
+        documents/ (11 files)
+        exports/ (1 files)
+        logs/ (1 files)
+        missions/ (1 files)
+        recordings/ (1 files)
+      tests/ (1 files)
+  Official Documents for College/ (6 files)
+    (AUSD)- Project Brief.docx
+    AUSS_Application.docx
+    AUSS_Meeting_Preparation.docx
+    HOD_Application_AUSS.docx
+    Project Proposal.docx
+    mail body .docx
+  PCB Design/ (0 files)
+    AUSS_PCB_Development/ (1 files)
+      README.md
+      Board_01_EPDB/ (0 files)
+        Assembly/ (5 files)
+        Fabrication/ (3 files)
+          Drill/ (4 files)
+          Gerber/ (12 files)
+        Mechanical/ (2 files)
+        Native_CAD/ (11 files)
+          3D/ (14 files)
+          AUSS_Lib.pretty/ (22 files)
+        Schematic_PDF/ (1 files)
+        Verification/ (6 files)
+          gerber_inspection/ (11 files)
+          layer_views/ (6 files)
+      Board_02_CIB/ (0 files)
+        Assembly/ (5 files)
+        Fabrication/ (3 files)
+          Drill/ (4 files)
+          Gerber/ (12 files)
+        Mechanical/ (2 files)
+        Native_CAD/ (12 files)
+          3D/ (15 files)
+          AUSS_Lib.pretty/ (25 files)
+        Schematic_PDF/ (1 files)
+        Verification/ (6 files)
+          gerber_inspection/ (11 files)
+          layer_views/ (6 files)
+      Board_03_VBED/ (0 files)
+        Assembly/ (5 files)
+        Fabrication/ (3 files)
+          Drill/ (4 files)
+          Gerber/ (12 files)
+        Mechanical/ (2 files)
+        Native_CAD/ (9 files)
+          3D/ (10 files)
+          AUSS_Lib.pretty/ (15 files)
+        Schematic_PDF/ (1 files)
+        Verification/ (6 files)
+          gerber_inspection/ (11 files)
+          layer_views/ (6 files)
+      Bring_Up/ (8 files)
+      Design_Inputs/ (5 files)
+        CAD_generation_scripts/ (28 files)
+      Documentation/ (2 files)
+    Original_Archives/ (2 files)
+      AUSS_PCB_Development.zip
+      PCB.zip
+  PPTs/ (6 files)
+    AUSS_Final_Year_Project_Evaluation.pptx
+    AUSS_Institutional_Proposal_Leadership.pptx
+    AUSS_Master_Engineering_Reference_Handbook.pptx
+    AUSS_Pro_Chancellor_Pitch.pptx
+    AUSS_Technical_Presentation.pptx
+    Autonomous_Underwater_Surveillance_Drone_Overview.pptx
+    AUSD_Overview_PDFs/ (2 files)
+      Autonomous-Underwater-Surveillance-Drone-AUSD.pdf
+      Autonomous-Underwater-Surveillance-Drone-AUSD.pdf.pdf
+  Paper/ (7 files)
+    AUSS_Final_Paper_Draft.docx
+    AUSS_IEEE_Transactions_Manuscript.docx
+    AUSS_IEEE_Transactions_Manuscript_preview.docx
+    AUSS_IEEE_Transactions_Manuscript_preview.pdf
+    AUSS_Methodology_and_References.docx
+    Author_Biographies_and_Details.docx
+    Autonomous Underwater Surveillance Drone.docx
+    AUSS_LaTeX_Source_Project/ (1 files)
+      README.md
+      analysis/ (3 files)
+        data/ (17 files)
+      figures/ (0 files)
+        diagrams/ (41 files)
+        graphs/ (24 files)
+      manuscript/ (9 files)
+      reports/ (6 files)
+    Archives/ (1 files)
+      AUSS_Source_Project.zip
+    Patents/ (2 files)
+      AUSD_Patent_Form2_Complete_Specification.doc
+      Autonomous Underwater Surveillance Drone (AUSD)_Patent_Publication_202631069434A.pdf
+    Templates/ (5 files)
+      ACCESS_latex_template.zip
+      Access_Word_Template.docx
+      IEEE-Transactions-LaTeX2e-templates-and-instructions.zip
+      IEEE-Transactions-Word-templates-and-instructions.zip
+      IEEE_Transactions_Template.docx
+      ACCESS_latex_template_20260513/ (56 files)
+      IEEE-Transactions-LaTeX2e/ (6 files)
+  Photos and Visuals/ (0 files)
+    Concept_Renders/ (3 files)
+      AUSS_3D_Hull_Concept_Render_01.png
+      AUSS_3D_Hull_Concept_Render_02.png
+      AUSS_3D_Underwater_Concept_Render.png
+    Reference_Images_Antigravity_28619811/ (2 files)
+      media__1785503991124.jpg
+      media__1785503991127.jpg
+    Reference_Images_Antigravity_4fabb962/ (1 files)
+      media_1795321232324_fc453dfa.png
+    Reference_Images_Antigravity_681b080c/ (8 files)
+      media_1793256307507.jpg
+      media_1793256307517.jpg
+      media_1793256307531.jpg
+      media_1793342618111_172d3ab0.png
+      media_1793342618116_91f6eecb.png
+      media_1793342618120_12d9c6f8.png
+      media_1793343043977_9693f6d2.png
+      media_1793347078641_d0e96a03.png
+  Previous Revisions/ (0 files)
+    GitHub_Commit_dc63477_Initial/ (2 files)
+      MIGRATION_MANIFEST.md
+      README.md
+      Software/ (0 files)
+        Mission_Control_Dashboard/ (3 files)
+          src/ (0 files)
+            components/ (0 files)
+              layout/ (1 files)
+            context/ (1 files)
+          storage/ (1 files)
+  Progress Reports/ (4 files)
+    AUSS_Phase1_Progress_Report_Final.docx
+    AUSS_Phase1_Progress_Report_Final.pdf
+    AUSS_Phase1_Summary_and_Viva_Points.docx
+    AUSS_Supporting_Deliverables.pdf
+  Project Documentation/ (22 files)
+    AUSS Original Document Retrieval Inventory.xlsx
+    AUSS_Claude_Document_Comparison.xlsx
+    AUSS_Claude_Document_Comparison_v2.xlsx
+    AUSS_Consolidated_Document_Availability_Register.xlsx
+    AUSS_Document_Management_Log.txt
+    AUSS_Document_Management_Log_v2.txt
+    AUSS_Document_Revision_Register.xlsx
+    AUSS_Document_Revision_Register_v2.xlsx
+    AUSS_Document_Source_Register.xlsx
+    AUSS_Document_Source_Register_v2.xlsx
+    AUSS_File_Integrity_Report.md
+    AUSS_Final_Manual_Actions_Register.xlsx
+    AUSS_Master_Document_Index.xlsx
+    AUSS_Master_Document_Index_v2.xlsx
+    AUSS_Master_File_Inventory.csv
+    AUSS_Master_File_Inventory_v2.csv
+    AUSS_Pending_Documents_Register.xlsx
+    AUSS_Pending_Documents_Register_v2.xlsx
+    AUSS_Project_Directory_Structure.txt
+    AUSS_Project_Status_Report.md
+    AUSS_SHA256_Checksums.txt
+    README.md
+    GitHub_Repo_Reference/ (2 files)
+      MIGRATION_MANIFEST_GitHub_0121aba.md
+      README_GitHub_0121aba.md
+    Pre_Incident_Inventory_Extracts_6f422246/ (0 files)
+      Conversation_Extracts/ (1 files)
+        write_file_extracts/ (6 files)
+      Step_Output_Extracts/ (102 files)
+  Research and References/ (3 files)
+    Doppler_Velocity_Log_DVL_Technical_Guide.docx
+    jmse-07-00382-with-cover.pdf
+    jmse-12-01725.pdf
+  Software and Firmware/ (0 files)
+    Embedded_Systems/ (1 files)
+      Dashboard_RefDocs_01_Arduino_LED_Blink.ino
+      Arduino_Mega_Firmware/ (2 files)
+  Testing and Validation/ (0 files)
+    Conversation_Extracts_PreFab_Review_e48b558e/ (0 files)
+      Step_Output_Extracts/ (53 files)
+    Research_Audits/ (2 files)
+      AUSS_Manuscript_Quality_Audit.pdf
+      AUSS_Research_Verification_Report.pdf
+    Simulation/ (0 files)
+      Simulation_Results/ (1 files)
+  Thesis and Dissertation/ (0 files)
+    Conversation_Extracts_Antigravity_67747037/ (0 files)
+      Conversation_Extracts/ (1 files)
+        write_file_extracts/ (3 files)
+      Tool_Payload_Extracts/ (1 files)
+        write_file_extracts/ (3 files)

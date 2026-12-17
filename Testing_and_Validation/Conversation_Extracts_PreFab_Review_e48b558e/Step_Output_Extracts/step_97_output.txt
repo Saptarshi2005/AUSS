@@ -1,0 +1,39 @@
+Created At: 2026-11-30T17:38:42+05:30
+Completed At: 2026-11-30T17:38:42+05:30
+Command exited with code 0.
+
+Command output:
+total 1504
+-rw-r--r--@ 1 saptarshimajumder  staff   220K Nov 30 17:38 AUSS_R3_01_Fairing_Nose_Cone.stl
+-rw-r--r--@ 1 saptarshimajumder  staff    20K Nov 30 17:38 AUSS_R3_02_Fairing_Forward_Body.stl
+-rw-r--r--@ 1 saptarshimajumder  staff    20K Nov 30 17:38 AUSS_R3_03_Fairing_Mid_Body.stl
+-rw-r--r--@ 1 saptarshimajumder  staff    21K Nov 30 17:38 AUSS_R3_04_Fairing_Aft_Body.stl
+-rw-r--r--@ 1 saptarshimajumder  staff    19K Nov 30 17:38 AUSS_R3_05_Fairing_Tail_Cone.stl
+-rw-r--r--@ 1 saptarshimajumder  staff    19K Nov 30 17:38 AUSS_R3_06_Pressure_Hull_Tube.stl
+-rw-r--r--@ 1 saptarshimajumder  staff    19K Nov 30 17:38 AUSS_R3_07_EndCap_Forward.stl
+-rw-r--r--@ 1 saptarshimajumder  staff    19K Nov 30 17:38 AUSS_R3_08_EndCap_Aft.stl
+-rw-r--r--@ 1 saptarshimajumder  staff   684B Nov 30 17:38 AUSS_R3_09_Chassis_Battery_Cradle.stl
+-rw-r--r--@ 1 saptarshimajumder  staff   684B Nov 30 17:38 AUSS_R3_10_Chassis_ESC_Tray.stl
+-rw-r--r--@ 1 saptarshimajumder  staff   684B Nov 30 17:38 AUSS_R3_11_Chassis_Avionics_Tray.stl
+-rw-r--r--@ 1 saptarshimajumder  staff   684B Nov 30 17:38 AUSS_R3_12_Thruster_Bracket_Horizontal.stl
+-rw-r--r--@ 1 saptarshimajumder  staff   684B Nov 30 17:38 AUSS_R3_13_Thruster_Bracket_Vertical.stl
+-rw-r--r--@ 1 saptarshimajumder  staff   684B Nov 30 17:38 AUSS_R3_14_Camera_Light_Rig.stl
+-rw-r--r--@ 1 saptarshimajumder  staff    28K Nov 30 17:38 AUSS_R3_15_SATCOM_Mast_Radome.stl
+-rw-r--r--@ 1 saptarshimajumder  staff   318K Nov 30 17:38 AUSS_R3_Master_Assembly.stl
+total 8160
+-rw-r--r--@ 1 saptarshimajumder  staff   1.2M Nov 30 17:38 AUSS_R3_01_Fairing_Nose_Cone.step
+-rw-r--r--@ 1 saptarshimajumder  staff   109K Nov 30 17:38 AUSS_R3_02_Fairing_Forward_Body.step
+-rw-r--r--@ 1 saptarshimajumder  staff   109K Nov 30 17:38 AUSS_R3_03_Fairing_Mid_Body.step
+-rw-r--r--@ 1 saptarshimajumder  staff   112K Nov 30 17:38 AUSS_R3_04_Fairing_Aft_Body.step
+-rw-r--r--@ 1 saptarshimajumder  staff   102K Nov 30 17:38 AUSS_R3_05_Fairing_Tail_Cone.step
+-rw-r--r--@ 1 saptarshimajumder  staff   102K Nov 30 17:38 AUSS_R3_06_Pressure_Hull_Tube.step
+-rw-r--r--@ 1 saptarshimajumder  staff   102K Nov 30 17:38 AUSS_R3_07_EndCap_Forward.step
+-rw-r--r--@ 1 saptarshimajumder  staff   102K Nov 30 17:38 AUSS_R3_08_EndCap_Aft.step
+-rw-r--r--@ 1 saptarshimajumder  staff   4.0K Nov 30 17:38 AUSS_R3_09_Chassis_Battery_Cradle.step
+-rw-r--r--@ 1 saptarshimajumder  staff   4.0K Nov 30 17:38 AUSS_R3_10_Chassis_ESC_Tray.step
+-rw-r--r--@ 1 saptarshimajumder  staff   4.0K Nov 30 17:38 AUSS_R3_11_Chassis_Avionics_Tray.step
+-rw-r--r--@ 1 saptarshimajumder  staff   4.1K Nov 30 17:38 AUSS_R3_12_Thruster_Bracket_Horizontal.step
+-rw-r--r--@ 1 saptarshimajumder  staff   4.0K Nov 30 17:38 AUSS_R3_13_Thruster_Bracket_Vertical.step
+-rw-r--r--@ 1 saptarshimajumder  staff   4.0K Nov 30 17:38 AUSS_R3_14_Camera_Light_Rig.step
+-rw-r--r--@ 1 saptarshimajumder  staff   154K Nov 30 17:38 AUSS_R3_15_SATCOM_Mast_Radome.step
+-rw-r--r--@ 1 saptarshimajumder  staff   1.8M Nov 30 17:38 AUSS_R3_Master_Assembly.step

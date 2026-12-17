@@ -1,0 +1,41 @@
+Command exited with code 0.
+
+Command output:
+Core files (excluding node_modules/venv/.git): 579 files, 219.93 MB
+
+File extensions breakdown:
+  .png           : 110
+  .svg           : 98
+  .pdf           : 59
+  .tsx           : 58
+  .docx          : 51
+  .py            : 30
+  [no ext]       : 27
+  .csv           : 17
+  .tex           : 16
+  .jpg           : 15
+  .pyc           : 13
+  .ts            : 12
+  .pptx          : 11
+  .json          : 7
+  .xlsx          : 5
+  .zip           : 5
+  .md            : 5
+  .ino           : 5
+  .html          : 5
+  .doc           : 3
+  .cls           : 3
+  .js            : 3
+  .txt           : 3
+  .yml           : 3
+  .sh            : 2
+  .bat           : 2
+  .conf          : 2
+  .bst           : 1
+  .bbl           : 1
+  .bib           : 1
+
+Large files (>10MB):
+   28.96 MB : handbook/AUSS_Final_Master_Engineering_Handbook.pdf
+   16.42 MB : diagram /AUSS_Engineering_Diagrams_Source.zip
+   11.65 MB : AUSS Mission Control Center Dashboard ./reference_docs/paper/jmse-12-01725.pdf

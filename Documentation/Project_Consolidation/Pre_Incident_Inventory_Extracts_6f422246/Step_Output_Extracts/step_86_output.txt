@@ -1,0 +1,91 @@
+Command exited with code 0.
+
+Command output:
+=== File: ~/Desktop/AUSS/offical document for  clg /Invoice-P1MN3DUS-0001.pdf (35347 bytes) ===
+%PDF-1.4
+1 0 obj
+/Type /Catalog
+/Pages 2 0 R
+endobj
+3 0 obj
+/Creator ()
+/Producer ()
+/CreationDate (D:20260805164425+00'00')
+/ModDate (D:20260805164425+00'00')
+endobj
+2 0 obj
+/Type /Pages
+/Count 1
+/Kids [4 0 R]
+endobj
+4 0 obj
+/Type /Page
+/Resources <<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+---
+=== File: ~/Desktop/AUSS/Funds/1771845539_8204290bd46c0ff06574.pdf (128963 bytes) ===
+%PDF-1.7
+1 0 obj
+/ID <49B9E74EB7F5219F106FFF9506B4B255>
+/Length 30623
+/ONLYOFFICEFORM [ 0 30623 ]
+/Type /MetaOForm
+stream
+[Content_Types].xml<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default  Extension="xml" ContentType="application/xml"/><Default  Extension="wmf" ContentType="image/x-wmf"/><Default  Extension="bin" ContentType="application/vnd.openxmlformats-officedocument.oleObject"/><Default  Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default  Extension="jpeg" ContentType="image/jpeg"/><Default  Extension="png" ContentType="image/png"/><Override  PartName="/docProps/custom.xml" ContentType="application/vnd.openxmlformats-officedocument.custom-properties+xml"/><Override  PartName="/docProps/core.xml" ContentType="application/vnd.openxmlformats-package.core-properties+xml"/><Override  PartName="/word/webSettings.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml"/><Override  PartName="/docProps/app.xml" ContentType="application/vnd.openxmlformats-officedocument.extended-properties+xml"/><Override  PartName="/word/settings.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml"/><Override  PartName="/word/footnotes.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footnotes+xml"/><Override  PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override  PartName="/word/header1.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml"/><Override  PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/><Override  PartName="/word/fontTable.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml"/><Override  PartName="/word/theme/theme1.xml" ContentType="application/vnd.openxmlformats-officedocument.theme+xml"/><Override  PartName="/word/numbering.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.numbering+xml"/><Override  PartName="/word/endnotes.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.endnotes+xml"/></Types>PK
+_rels/.rels<?xml version="1.0" encoding="UTF-8" standalone="yes"?> <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"> <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/> <Relationship Id="rId2" Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" Target="docProps/core.xml"/> <Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/extended-properties" Target="docProps/app.xml"/><Relationship Id="rId4" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/custom-properties" Target="docProps/custom.xml"/></Relationships>PK
+word/fontTable.xml
+^(>@)
+e4scM
+word/styles.xml
+?-><<
+Y^Gs:
+BAbJ^
+4_1m,
+Aj; A
+/3$HT
+---
+=== File: ~/Desktop/AUSS/Funds/1771845565_de33bb43d7022d607c8e.pdf (123628 bytes) ===
+%PDF-1.7
+1 0 obj
+/ID <995D06C1ACA19CB0112EDD5D0BAB7D39>
+/Length 30216
+/ONLYOFFICEFORM [ 0 30216 ]
+/Type /MetaOForm
+stream
+[Content_Types].xml<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default  Extension="xml" ContentType="application/xml"/><Default  Extension="wmf" ContentType="image/x-wmf"/><Default  Extension="bin" ContentType="application/vnd.openxmlformats-officedocument.oleObject"/><Default  Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default  Extension="jpeg" ContentType="image/jpeg"/><Default  Extension="png" ContentType="image/png"/><Override  PartName="/docProps/custom.xml" ContentType="application/vnd.openxmlformats-officedocument.custom-properties+xml"/><Override  PartName="/docProps/core.xml" ContentType="application/vnd.openxmlformats-package.core-properties+xml"/><Override  PartName="/word/webSettings.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml"/><Override  PartName="/docProps/app.xml" ContentType="application/vnd.openxmlformats-officedocument.extended-properties+xml"/><Override  PartName="/word/settings.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml"/><Override  PartName="/word/footnotes.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footnotes+xml"/><Override  PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override  PartName="/word/header1.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml"/><Override  PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/><Override  PartName="/word/fontTable.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml"/><Override  PartName="/word/theme/theme1.xml" ContentType="application/vnd.openxmlformats-officedocument.theme+xml"/><Override  PartName="/word/numbering.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.numbering+xml"/><Override  PartName="/word/endnotes.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.endnotes+xml"/></Types>PK
+_rels/.rels<?xml version="1.0" encoding="UTF-8" standalone="yes"?> <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"> <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/> <Relationship Id="rId2" Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" Target="docProps/core.xml"/> <Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/extended-properties" Target="docProps/app.xml"/><Relationship Id="rId4" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/custom-properties" Target="docProps/custom.xml"/></Relationships>PK
+word/fontTable.xml
+^(>@)
+e4scM
+word/styles.xml
+?-><<
+Y^Gs:
+BAbJ^
+4_1m,
+Aj; A
+/3$HT
+---
+=== File: ~/Desktop/AUSS/Funds/1774870079_b7a6c1f2ffd5f03d5c09.pdf (108662 bytes) ===
+%PDF-1.7
+2 0 obj
+/Metadata 4 0 R
+/PageLayout /OneColumn
+/PageMode /UseNone
+/Pages 5 0 R
+/Type /Catalog
+/AcroForm 6 0 R
+endobj
+4 0 obj
+/Subtype /XML
+/Type /Metadata
+/Filter /FlateDecode
+/Length 412
+stream
+R? /C
+endstream
+endobj
+10 0 obj
+/Filter /FlateDecode
+---

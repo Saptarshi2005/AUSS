@@ -1,0 +1,8 @@
+Command exited with code 1.
+
+Command output:
+total 8
+drwx------@  4 saptarshimajumder  staff   128 Sep  6 18:30 .
+drwxr-x---+ 36 saptarshimajumder  staff  1152 Oct 30 11:54 ..
+drwx------   3 saptarshimajumder  staff    96 Oct 29 18:38 agent
+-rw-r--r--@  1 saptarshimajumder  staff    92 Sep  6 18:30 known_hosts

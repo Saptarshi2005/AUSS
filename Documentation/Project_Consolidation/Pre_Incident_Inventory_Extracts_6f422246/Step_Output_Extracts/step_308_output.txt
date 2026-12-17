@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+handbook/Addendum.docx                             | In ref_docs: True | In AUSS root: False | In Repo: False ()
+handbook/master handbook AUSS .docx                | In ref_docs: True | In AUSS root: False | In Repo: False ()
+paper/AUSS_IEEE_Transactions_Manuscript.docx       | In ref_docs: True | In AUSS root: False | In Repo: False ()
+paper/AUSS_IEEE_Transactions_Manuscript_preview.pdf | In ref_docs: True | In AUSS root: False | In Repo: False ()
+paper/AUSS_IEEE_Transactions_Manuscript_preview.docx | In ref_docs: True | In AUSS root: False | In Repo: False ()
+paper/AUSS_Methodology_and_References.docx         | In ref_docs: True | In AUSS root: False | In Repo: False ()
+paper/Author details .docx                         | In ref_docs: True | In AUSS root: False | In Repo: False ()
+paper/jmse-07-00382-with-cover.pdf                 | In ref_docs: True | In AUSS root: False | In Repo: False ()
+reference /Doppler Velocity Log (DVL).docx         | In ref_docs: True | In AUSS root: False | In Repo: False ()
+offical document for  clg /Invoice-P1MN3DUS-0001.pdf | In ref_docs: True | In AUSS root: True | In Repo: False ()

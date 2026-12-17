@@ -1,0 +1,20 @@
+Command exited with code 0.
+
+Command output:
+Root items in Desktop/AUSS:
+  [FILE] .DS_Store (18436 bytes)
+  [FILE] AUSD_Patent.doc (133120 bytes)
+  [DIR]  AUSS Mission Control Center Dashboard .
+  [FILE] AUSS_BOM_Verification_Report.pdf (62568 bytes)
+  [FILE] AUSS_Final_Master_BOM.xlsx (189601 bytes)
+  [FILE] AUSS_Meeting_Preparation.docx (43156 bytes)
+  [FILE] AUSS_Official_Procurement_BOM.pdf (150604 bytes)
+  [DIR]  Funds
+  [DIR]  PPT 
+  [DIR]  diagram 
+  [DIR]  handbook
+  [DIR]  meaga_code_for_AUSD
+  [DIR]  offical document for  clg 
+  [DIR]  paper
+  [DIR]  reference 
+  [FILE] ~$STER ENGINEERING REFERENCE HANDBOOK.docx (162 bytes)

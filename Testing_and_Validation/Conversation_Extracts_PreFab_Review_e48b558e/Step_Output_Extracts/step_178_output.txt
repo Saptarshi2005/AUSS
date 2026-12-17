@@ -1,0 +1,11 @@
+Created At: 2026-11-30T19:42:55+05:30
+Completed At: 2026-11-30T19:42:55+05:30
+Command exited with code 0.
+
+Command output:
+total 72
+drwxr-xr-x@  5 saptarshimajumder  staff   160 Nov 30 19:42 .
+drwxr-xr-x@ 18 saptarshimajumder  staff   576 Nov 30 19:39 ..
+-rw-r--r--@  1 saptarshimajumder  staff  8261 Nov 30 19:42 CAD Issues and Corrections.xlsx
+-rw-r--r--@  1 saptarshimajumder  staff  8216 Nov 30 19:42 Hardware Compatibility Checklist.xlsx
+-rw-r--r--@  1 saptarshimajumder  staff  8283 Nov 30 19:42 Pre-Fabrication BOM.xlsx

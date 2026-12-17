@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+total 1200
+drwxr-xr-x  18 saptarshimajumder  staff     576 Nov  9 11:51 .
+drwx------@ 61 saptarshimajumder  staff    1952 Nov 14 00:23 ..
+-rw-r--r--@  1 saptarshimajumder  staff   18436 Nov  4 15:03 .DS_Store
+-rw-r--r--@  1 saptarshimajumder  staff  133120 May  2  2026 AUSD_Patent.doc
+drwxr-xr-x@ 43 saptarshimajumder  staff    1376 Nov  1 13:31 AUSS Mission Control Center Dashboard .
+-rw-r--r--@  1 saptarshimajumder  staff   62568 Nov  2 00:22 AUSS_BOM_Verification_Report.pdf
+-rw-r--r--@  1 saptarshimajumder  staff  189601 Nov  2 00:21 AUSS_Final_Master_BOM.xlsx
+-rw-r--r--@  1 saptarshimajumder  staff   43156 Nov  9 11:51 AUSS_Meeting_Preparation.docx
+-rw-r--r--@  1 saptarshimajumder  staff  150604 Nov  2 00:22 AUSS_Official_Procurement_BOM.pdf
+drwxr-xr-x  14 saptarshimajumder  staff     448 Oct 31 08:53 Funds
+drwxr-xr-x   6 saptarshimajumder  staff     192 Nov 13 23:42 PPT 
+drwxr-xr-x  12 saptarshimajumder  staff     384 Nov  1 23:52 diagram 
+drwxr-xr-x   7 saptarshimajumder  staff     224 Nov  2 00:06 handbook
+drwxr-xr-x@  6 saptarshimajumder  staff     192 Sep  9 11:48 meaga_code_for_AUSD
+drwxr-xr-x   9 saptarshimajumder  staff     288 Oct  3 18:35 offical document for  clg 
+drwxr-xr-x  13 saptarshimajumder  staff     416 Nov  3 12:23 paper
+drwxr-xr-x   5 saptarshimajumder  staff     160 Nov  2 08:23 reference 
+-rw-r--r--@  1 saptarshimajumder  staff     162 Jul 28 20:37 ~$STER ENGINEERING REFERENCE HANDBOOK.docx

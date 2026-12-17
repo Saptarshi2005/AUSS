@@ -1,0 +1,17 @@
+Created At: 2026-11-30T22:03:04+05:30
+Completed At: 2026-11-30T22:03:05+05:30
+Command exited with code 0.
+
+Command output:
+total 176
+drwxr-xr-x@ 11 saptarshimajumder  staff   352 Nov 30 19:45 .
+drwxr-xr-x@ 18 saptarshimajumder  staff   576 Nov 30 19:39 ..
+-rw-r--r--@  1 saptarshimajumder  staff  4897 Nov 30 19:44 Assembly Interference Report.pdf
+-rw-r--r--@  1 saptarshimajumder  staff  8725 Nov 30 19:44 CAD Engineering Audit Report.pdf
+-rw-r--r--@  1 saptarshimajumder  staff  8261 Nov 30 19:42 CAD Issues and Corrections.xlsx
+-rw-r--r--@  1 saptarshimajumder  staff  6154 Nov 30 19:44 Dimensional Verification Report.pdf
+-rw-r--r--@  1 saptarshimajumder  staff  8216 Nov 30 19:42 Hardware Compatibility Checklist.xlsx
+-rw-r--r--@  1 saptarshimajumder  staff  4782 Nov 30 19:44 Manufacturing Readiness Summary.pdf
+-rw-r--r--@  1 saptarshimajumder  staff  8283 Nov 30 19:42 Pre-Fabrication BOM.xlsx
+-rw-r--r--@  1 saptarshimajumder  staff  5641 Nov 30 19:45 README.md
+-rw-r--r--@  1 saptarshimajumder  staff  4633 Nov 30 19:44 Test Printing Plan.pdf

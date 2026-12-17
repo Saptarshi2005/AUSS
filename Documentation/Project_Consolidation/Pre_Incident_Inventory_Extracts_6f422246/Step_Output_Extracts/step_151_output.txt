@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+saptarshimajumder 55258   0.0  0.0 435299472   1344 s001  S+   12:09AM   0:00.00 grep git-lfs
+saptarshimajumder 55256   0.0  0.0 435308448   2336 s001  Ss+  12:09AM   0:00.01 zsh -c ps aux | grep git-lfs

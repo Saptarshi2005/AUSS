@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+_windowserver      410  37.5  0.6 436385872  48864   ??  Ss    8Oct26 533:47.50 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+saptarshimajumder 53044   0.0  0.1 435399008  11232   ??  S    Mon05PM   0:27.62 /usr/libexec/spotlightknowledged.updater -u
+saptarshimajumder  5905   0.0  0.0 435388448   3664   ??  Ss   29Oct26   0:00.47 /System/Applications/Notes.app/Contents/PlugIns/com.apple.Notes.SpotlightIndexExtension.appex/Contents/MacOS/com.apple.Notes.SpotlightIndexExtension -AppleLanguages ("en-IN")
+saptarshimajumder  1298   0.0  0.1 435356800   4912   ??  Ss    8Oct26   0:13.28 /System/Applications/Mail.app/Contents/PlugIns/com.apple.mail.SpotlightIndexExtension.appex/Contents/MacOS/com.apple.mail.SpotlightIndexExtension -AppleLanguages ("en-IN")
+saptarshimajumder  1103   0.0  0.1 435435328   4400   ??  S     8Oct26   1:30.07 /System/Library/Frameworks/CoreSpotlight.framework/spotlightknowledged -x
+saptarshimajumder   746   0.0  0.2 435882064  16912   ??  S     8Oct26   2:40.99 /System/Library/CoreServices/Spotlight.app/Contents/MacOS/Spotlight
+saptarshimajumder   702   0.0  0.2 442586560  20192   ??  S     8Oct26  16:42.38 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/corespotlightd
+_spotlight         619   0.0  0.0 435305264   1584   ??  S     8Oct26   0:09.56 /usr/sbin/distnoted agent
+root               405   0.0  0.1 435339904   5840   ??  Ss    8Oct26   3:31.69 /usr/libexec/corebrightnessd --launchd
+saptarshimajumder 55251   0.0  0.0 435300144   1344 s002  S+   12:09AM   0:00.00 grep -E curl|gh|git-lfs
+saptarshimajumder 55249   0.0  0.0 435308768   2336 s002  Ss+  12:09AM   0:00.01 zsh -c ps aux | grep -E "curl|gh|git-lfs"
+saptarshimajumder 55245   0.0  0.1 435309424   7328 s001  S+   12:08AM   0:00.02 curl -sL https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-darwin-arm64-v3.8.1.zip -o git-lfs.zip
+saptarshimajumder 55239   0.0  0.0 435308704   2064 s001  Ss+  12:08AM   0:00.01 zsh -c cd /tmp && \\012curl -sL https://github.com/cli/cli/releases/download/v2.104.0/gh_2.104.0_macOS_arm64.zip -o gh.zip && \\012unzip -q -o gh.zip && \\012cp gh_2.104.0_macOS_arm64/bin/gh /Users/saptarshimajumder/.gemini/antigravity/bin/ && \\012chmod +x /Users/saptarshimajumder/.gemini/antigravity/bin/gh && \\012rm -rf gh.zip gh_2.104.0_macOS_arm64 && \\012curl -sL https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-darwin-arm64-v3.8.1.zip -o git-lfs.zip && \\012unzip -q -o git-lfs.zip -d git-lfs-extract && \\012cp git-lfs-extract/git-lfs /Users/saptarshimajumder/.gemini/antigravity/bin/ && \\012chmod +x /Users/saptarshimajumder/.gemini/antigravity/bin/git-lfs && \\012rm -rf git-lfs.zip git-lfs-extract && \\012git-lfs install --skip-repo

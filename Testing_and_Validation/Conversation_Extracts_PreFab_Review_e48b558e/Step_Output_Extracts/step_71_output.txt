@@ -1,0 +1,14 @@
+Created At: 2026-11-30T17:32:23+05:30
+Completed At: 2026-11-30T17:32:23+05:30
+Command exited with code 0.
+
+Command output:
+battery_cradle.stl            : ASCII/Other (solid OpenSCAD_Model)
+body.stl                      : ASCII/Other (solid OpenSCAD_Model)
+camera_mount_placeholder.stl  : ASCII/Other (solid OpenSCAD_Model)
+electronics_tray.stl          : ASCII/Other (solid OpenSCAD_Model)
+nose.stl                      : ASCII/Other (solid OpenSCAD_Model)
+sleeve.stl                    : ASCII/Other (solid OpenSCAD_Model)
+sonar_mount_placeholder.stl   : ASCII/Other (solid OpenSCAD_Model)
+tail.stl                      : ASCII/Other (solid OpenSCAD_Model)
+thruster_mount_placeholder.stl: ASCII/Other (solid OpenSCAD_Model)

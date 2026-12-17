@@ -1,0 +1,12 @@
+Created At: 2026-11-30T17:27:26+05:30
+Completed At: 2026-11-30T17:27:26+05:30
+Command exited with code 0.
+
+Command output:
+openscad not found
+freecad not found
+/Library/Frameworks/Python.framework/Versions/3.14/bin/python3
+pip not found
+brew not found
+/Applications/KiCad
+/Applications/KiCad/KiCad.app

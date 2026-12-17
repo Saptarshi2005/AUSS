@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+2026-10-29 12:32:10 | paper/AUSS_Methodology_and_References.docx
+2026-10-29 12:32:10 | paper/AUSS_IEEE_Transactions_Manuscript_preview.pdf
+2026-10-29 12:32:10 | paper/AUSS_IEEE_Transactions_Manuscript.docx
+2026-10-29 12:32:10 | paper/IEEE-Transactions-LaTeX2e-templates-and-instructions.zip
+2026-10-29 12:32:10 | paper/Transactions-template-and-instructions-on-how-to-create-your-article-formatted (4).docx
+2026-10-29 12:32:10 | paper/AUSS_IEEE_Transactions_Manuscript_preview.docx
+2026-10-29 12:32:10 | paper/Author details .docx
+2026-10-29 12:32:10 | paper/IEEE-Transactions-Word-templates-and-instructions.zip
+2026-10-29 12:32:10 | handbook/Addendum.docx
+2026-10-29 12:32:10 | reference /Doppler Velocity Log (DVL).docx

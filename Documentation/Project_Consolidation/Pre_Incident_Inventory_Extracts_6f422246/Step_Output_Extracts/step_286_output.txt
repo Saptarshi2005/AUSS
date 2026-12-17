@@ -1,0 +1,19 @@
+Command exited with code 1.
+
+Command output:
+/Users/saptarshimajumder/Desktop/AUSS
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_Official_Procurement_BOM.pdf
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_Meeting_Preparation.docx
+/Users/saptarshimajumder/Desktop/AUSS/AUSS Mission Control Center Dashboard .
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_GitHub_Repository
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_BOM_Verification_Report.pdf
+/Users/saptarshimajumder/Desktop/AUSS/AUSS_Final_Master_BOM.xlsx
+/Users/saptarshimajumder/Desktop/AUSS.zip
+/Users/saptarshimajumder/Desktop/Sayantika /AUSS_Project_Guide_Application.docx
+/Users/saptarshimajumder/Desktop/AUSS Mission Control Center Dashboard .
+/Users/saptarshimajumder/Desktop/AUSS Mission Control Center Dashboard ./START_AUSS.sh
+/Users/saptarshimajumder/Desktop/AUSS Mission Control Center Dashboard ./STOP_AUSS.bat
+/Users/saptarshimajumder/Desktop/AUSS Mission Control Center Dashboard ./START_AUSS.command
+/Users/saptarshimajumder/Desktop/AUSS Mission Control Center Dashboard ./START_AUSS.bat
+/Users/saptarshimajumder/Desktop/AUSS Mission Control Center Dashboard ./AUSS_Mission_Control_Center.html
+/Users/saptarshimajumder/Desktop/AUSS Mission Control Center Dashboard ./STOP_AUSS.sh

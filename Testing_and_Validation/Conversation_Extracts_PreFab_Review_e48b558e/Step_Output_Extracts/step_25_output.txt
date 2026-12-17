@@ -1,0 +1,211 @@
+Created At: 2026-11-30T17:28:35+05:30
+Completed At: 2026-11-30T17:28:36+05:30
+Command exited with code 0.
+
+Command output:
+Sheets: ['README', 'Assumptions', 'Master_BOM', 'Subsystem_BOM', 'Procurement_Tracker', 'Budget_Dashboard', 'Verification_Register', 'Power_Verification', 'BNO085_Verification', 'Payload_Status', 'Vendor_Quotation_Register', 'Purchase_Checklist', 'Import_Costs', 'Superseded_DoNotPurchase', 'Lists']
+--- README (31 rows) ---
+Row 1: AUSS Final Master BOM — Instructions
+Row 2: Document AUSS-BOM-002 Rev B (Final), 02 November 2026. Controlling source: AUSS-MERH-001 Rev 8.0 (01 Nov 2026). Prepared for Saptarshi Majumder, Ambassador of the AICTE IDEA Lab JISCE.
+Row 4: WHAT THIS WORKBOOK IS
+Row 5: The primary procurement and construction-tracking tool for the AUSS hardware build. The PDF and Word documents are generated from the same data.
+Row 7: WHERE TO ENTER WHAT (yellow cells with blue text are inputs; everything else is a formula or reference)
+Row 8: 1. Procurement_Tracker — ordered qty, received qty, vendor, quotation status, purchase-order status, dates, payment. Master_BOM columns R–Y read these automatically.
+Row 9: 2. Master_BOM — actual unit price (column N), selection status and readiness (columns J–K), estimated unit price for INR lines, USD list price (column AG), vendor, link, remarks.
+Row 10: 3. Assumptions — FX rate, import-cost rates, contingency and the approved project budget. Every imported price and the dashboard update from here.
+Row 11: 4. Verification_Register / Power_Verification / BNO085_Verification — responsible person, status, evidence, final decision, date.
+Row 12: 5. Vendor_Quotation_Register — quoted price, currency, quote date, shipping, lead time, warranty when a real quotation arrives.
+Row 13: 6. Purchase_Checklist — receiving inspection (model, physical, datasheet, connectors, electrical compatibility, acceptance).
+--- Assumptions (10 rows) ---
+Row 1: Assumptions & rates (edit the yellow cells only) |  | 
+Row 3: FX rate, INR per USD | 94.94 | dollarrupee.in, 02-Nov-2026 (1 USD = 94.94 INR)
+Row 4: Freight & insurance on imports (fraction of product price) | 0.1 | ENGINEERING ASSUMPTION — replace with forwarder quote
+Row 5: Basic customs duty (fraction of assessable value) | 0.1 | ENGINEERING ASSUMPTION — depends on HS code; confirm with customs broker
+Row 6: Social welfare surcharge (fraction of BCD) | 0.1 | ENGINEERING ASSUMPTION — confirm
+Row 7: IGST on imports (fraction of assessable + BCD + SWS) | 0.18 | ENGINEERING ASSUMPTION — confirm rate for each HS code
+Row 8: Contingency (fraction of procurement estimate incl. import charges) | 0.15 | Shown as a separate allowance — never inside component prices
+Row 9: Approved project budget (INR) |  | NOT SUPPLIED — enter the sanctioned amount to activate 'Remaining budget'
+Row 10: Price-verification date | 02 November 2026 | V-INR / V-USD prices checked on the date stated per line (29-Oct or 02-Nov-2026)
+--- Master_BOM (167 rows) ---
+Row 1: Sl. No. | BOM ID | Subsystem | Component Name | Manufacturer | Exact Model / Part Number | Technical Specification | Quantity Required
+Row 2: 1 | A-01 | 4.1 Computing & control | Pixhawk 6C (FMUv6C) flight controller with PM02 V3 power module | Holybro | Pixhawk 6C + PM02 V3 (PWM breakout per A-01 — see N-01) | STM32H743, 2 MB flash, IOMCU, JST-GH ports; ArduSub 4.7.x; PM02 V3 analog V/I sense + 5.2 V 3 A to POWER1 | 1
+Row 3: 2 | N-01 | 4.1 Computing & control | Pixhawk PWM breakout board (10-pin I/O PWM OUT → 3-pin headers) | Holybro | To verify (supplied with kit?) | JST-GH 10-pin to 8 × 3-pin S/+/− headers | 1
+Row 4: 3 | A-02.1 | 4.1 Computing & control | Raspberry Pi 4 Model B (BlueOS tether companion) | Raspberry Pi Ltd | Pi 4 Model B — RAM variant TBV (4 GB priced) | USB 2.0 to Pixhawk; 10/100 Ethernet to Fathom-X; 5 V ≥ 3 A from U2 | 1
+Row 5: 4 | A-02.2 | 4.1 Computing & control | microSD card ≥ 32 GB for BlueOS image | Any (A1/A2, high-endurance) | ≥ 32 GB | Class A1/A2 | 1
+Row 6: 5 | A-03 | 4.1 Computing & control | Jetson Orin Nano Super Developer Kit 8 GB | NVIDIA | 945-13766-0000-000 | 7–25 W; DC 9–20 V (forum-reported — verify on P3768); GbE, USB 3.2, 2 × MIPI CSI-2, M.2 NVMe | 1
+Row 7: 6 | A-04 | 4.1 Computing & control | Teensy 4.1 (with pins) | PJRC | Teensy 4.1 | i.MX RT1062 600 MHz, Ethernet PHY, microSD, 3.3 V I/O (not 5 V tolerant) | 1
+Row 8: 7 | A-05 | 4.1 Computing & control | PJRC Ethernet kit for Teensy 4.1 | PJRC | Ethernet Kit | MagJack + adapter PCB + ribbon (2 × 3) | 1
+Row 9: 8 | B-30 | 4.1 Computing & control | Gigabit Ethernet switch (5-port, de-cased) | To verify | Unmanaged 5-port GbE | 10/100/1000, 5 V or 12 V, ≤ 2 W, ≤ 100 mm | 1
+Row 10: 9 | B-31 | 4.1 Computing & control | Jetson supply stabiliser | To verify | 9–36 V in → 12 V ≥ 5 A (or fused filtered VBAT branch) | Buck-boost, ≥ 60 W | 1
+Row 11: 10 | B-32 | 4.1 Computing & control | Jetson thermal bracket + gap pads | Custom | 6061 plate ≈ 100 × 80 × 5 mm | Gap pad ≥ 6 W/m·K | 1
+Row 12: 11 | B-33 | 4.1 Computing & control | Standoff kit M2.5 / M3 | Generic | Nylon + brass | M2.5, M3 | 1
+Row 13: 12 | B-34 | 4.1 Computing & control | NVMe SSD 1 TB M.2 2280 | To verify (TLC brand) | PCIe Gen3/4 TLC | ≥ 600 TBW | 1
+Row 14: 13 | B-35 | 4.1 Computing & control | microSD 128 GB high-endurance (Jetson recovery) | Generic | A2 / U3 | High-endurance | 1
+--- Subsystem_BOM (199 rows) ---
+Row 1: Subsystem | BOM ID | Component Name | Qty | Unit | Selection Status | Procurement Readiness | Est. Unit (INR)
+Row 2: 4.1 Computing & control |  |  |  |  |  |  | 
+Row 3: 4.1 Computing & control | A-01 | Pixhawk 6C (FMUv6C) flight controller with PM02 V3 power module | 1 | set | SELECTED | READY TO PURCHASE | 37174
+Row 4: 4.1 Computing & control | N-01 | Pixhawk PWM breakout board (10-pin I/O PWM OUT → 3-pin headers) | 1 | pc | TO VERIFY | HOLD — TECHNICAL VERIFICATION REQUIRED | 1200
+Row 5: 4.1 Computing & control | A-02.1 | Raspberry Pi 4 Model B (BlueOS tether companion) | 1 | pc | SELECTED | READY TO PURCHASE | 11465
+Row 6: 4.1 Computing & control | A-02.2 | microSD card ≥ 32 GB for BlueOS image | 1 | pc | SELECTED | READY TO PURCHASE | 500
+Row 7: 4.1 Computing & control | A-03 | Jetson Orin Nano Super Developer Kit 8 GB | 1 | pc | SELECTED | HOLD — TECHNICAL VERIFICATION REQUIRED | 37881
+Row 8: 4.1 Computing & control | A-04 | Teensy 4.1 (with pins) | 1 | pc | SELECTED | READY TO PURCHASE | 3521
+Row 9: 4.1 Computing & control | A-05 | PJRC Ethernet kit for Teensy 4.1 | 1 | kit | REQUIRED | READY TO PURCHASE | 370
+Row 10: 4.1 Computing & control | B-30 | Gigabit Ethernet switch (5-port, de-cased) | 1 | pc | REQUIRED | HOLD — TECHNICAL VERIFICATION REQUIRED | 2500
+Row 11: 4.1 Computing & control | B-31 | Jetson supply stabiliser | 1 | pc | TO VERIFY | HOLD — TECHNICAL VERIFICATION REQUIRED | 1800
+Row 12: 4.1 Computing & control | B-32 | Jetson thermal bracket + gap pads | 1 | set | REQUIRED | READY TO PURCHASE | 2500
+Row 13: 4.1 Computing & control | B-33 | Standoff kit M2.5 / M3 | 1 | kit | REQUIRED | READY TO PURCHASE | 450
+Row 14: 4.1 Computing & control | B-34 | NVMe SSD 1 TB M.2 2280 | 1 | pc | REQUIRED | READY TO PURCHASE | 8000
+--- Procurement_Tracker (167 rows) ---
+Row 1: Component ID | Component Name | Required Qty | Ordered Qty | Received Qty | Pending Qty | Vendor | Quotation Received
+Row 2: A-01 | Pixhawk 6C (FMUv6C) flight controller with PM02 V3 power module | 1 |  |  | 1 | Robozar / GetFPV (import) / Holybro | Not required
+Row 3: N-01 | Pixhawk PWM breakout board (10-pin I/O PWM OUT → 3-pin headers) | 1 |  |  | 1 | Holybro / kit vendor | Not required
+Row 4: A-02.1 | Raspberry Pi 4 Model B (BlueOS tether companion) | 1 |  |  | 1 | Robocraze / ThinkRobotics / Robu.in | Not required
+Row 5: A-02.2 | microSD card ≥ 32 GB for BlueOS image | 1 |  |  | 1 | Robu.in / Robocraze / ThinkRobotics / Evelta / local market | Not required
+Row 6: A-03 | Jetson Orin Nano Super Developer Kit 8 GB | 1 |  |  | 1 | NVIDIA-authorised Indian distributors (ThinkRobotics, Robu.in) | Not required
+Row 7: A-04 | Teensy 4.1 (with pins) | 1 |  |  | 1 | Robocraze | Not required
+Row 8: A-05 | PJRC Ethernet kit for Teensy 4.1 | 1 |  |  | 1 | PJRC / SparkFun (import) | Not required
+Row 9: B-30 | Gigabit Ethernet switch (5-port, de-cased) | 1 |  |  | 1 | Robu.in / Robocraze / ThinkRobotics / Evelta / local market | Not required
+Row 10: B-31 | Jetson supply stabiliser | 1 |  |  | 1 | Robu.in / Robocraze / ThinkRobotics / Evelta / local market | Not required
+Row 11: B-32 | Jetson thermal bracket + gap pads | 1 |  |  | 1 | Local Al stockist + CNC job shop; IndiaMART | Not required
+Row 12: B-33 | Standoff kit M2.5 / M3 | 1 |  |  | 1 | Robu.in / Robocraze / ThinkRobotics / Evelta / local market | Not required
+Row 13: B-34 | NVMe SSD 1 TB M.2 2280 | 1 |  |  | 1 | Robu.in / Robocraze / ThinkRobotics / Evelta / local market | Not required
+Row 14: B-35 | microSD 128 GB high-endurance (Jetson recovery) | 1 |  |  | 1 | Robu.in / Robocraze / ThinkRobotics / Evelta / local market | Not required
+--- Budget_Dashboard (42 rows) ---
+Row 1: AUSS Budget Dashboard — all figures are formulas linked to Master_BOM, Import_Costs and Assumptions |  |  |  |  |  | 
+Row 2: Controlling source: AUSS-MERH-001 Rev 8.0 (01 Nov 2026). FX and import rates: Assumptions sheet. |  |  |  |  |  | 
+Row 4: Budget category | Estimated product cost (INR) | Import charges (INR) | Estimate incl. import (INR) | Priced lines | Unpriced lines (quote / TBV) | In purchase total?
+Row 5: A. Core build | 199042 | 35818.22358 | 234860.22358 | 53 | 3 | Yes
+Row 6: B. Pending verification / conditional | 418762 | 128129.01586 | 546891.01586 | 64 | 2 | Yes
+Row 7: C. Surveillance payload | 837954 | 367590.24412 | 1205544.24412 | 7 | 1 | Yes
+Row 8: D. Optional upgrades | 34057 | 9624.87208 | 43681.87208 | 9 |  | No — separate
+Row 9: E. Future development / deferred | 27500 |  | 27500 | 5 | 1 | No — separate
+Row 10: F. Reusable laboratory equipment (informational) | 65900 |  | 65900 | 15 | 2 | No — separate
+Row 11: G. Fabrication & testing services | 21000 |  | 21000 | 2 | 1 | Yes
+Row 13: Core baseline build estimate (A) | 234860.22358 |  |  |  |  | 
+Row 14: Conditional procurement estimate (B) | 546891.01586 |  |  |  |  | 
+--- Verification_Register (103 rows) ---
+Row 1: Verification ID | Related BOM ID | Subsystem | Parameter Requiring Verification | Handbook Value or Statement | Required Confirmation | Verification Method | Severity
+Row 2: MH-EVR-01 | A-10, B-18, B-19, B-20 | Propulsion / Mechanical | Fairing / frame integration of six thrusters | Vectored 6 × T200 resolved; fairing integration Open | Frame + fairing CAD with 6 thruster positions | CAD review | High
+Row 3: MH-EVR-02 | A-04, A-01 | Computing | Teensy → Pixhawk thruster-neutral / mode command path | Not specified | Define physical link + MAVLink command | Design decision + bench test | Critical
+Row 4: MH-EVR-03 | A-03, A-01 | Computing | Jetson ↔ Pixhawk MAVROS physical link, port, fcu_url | Not specified | Choose port (TELEM1 / USB) and cable | Design decision | High
+Row 5: MH-EVR-04 | A-04, A-05, B-30, B-48 | Computing | Jetson ↔ Teensy transport, IPs, agent port | Not specified | Network plan incl. switch port count | Design decision | Medium
+Row 6: MH-EVR-05 | A-07 | Navigation | ROS 2 optical-flow source via MAVROS | Node not written | Software | Software test | High
+Row 7: MH-EVR-06 | A-06 | Navigation | One Bar30, two consumers (EKF + Teensy FSM) | Path TBD | Define depth path to Teensy | Design decision | High
+Row 8: MH-EVR-07 | A-12, A-13, B-39, B-40, B-41 | Power | Battery chemistry, configuration and capacity | 4S LiPo [S2] vs 4S10P Li-ion [S5] | Fix chemistry, cell, S/P configuration, capacity | Calculation + CAD space + datasheet | High
+Row 9: MH-EVR-08 | B-37, B-38, A-01 | Power | SOC source for the 20 % failsafe | PM02 on Pixhawk vs BMS/INA228 on Teensy | Single defined SOC source | Design decision | High
+Row 10: MH-EVR-09 | A-10, A-11, A-13, A-14, A-16, B-42, B-43, B-45 | Power | 6-thruster 144 A worst case vs PM02 60 A; MOT_BAT_CURR_MAX; F1 / PDB sizing | Choose limit before first wet test | Set current limit; size F1, PDB, conductors | Calculation + tank log (ARD-V-02) | Critical
+Row 11: MH-EVR-10 | C-11 | Power | TVS re-selection for 4S | SMBJ28A/SMCJ30A sized for 6S | Select stand-off ≥ 17 V part | Datasheet check | Medium
+Row 12: MH-EVR-11 | C-16, C-17 | Power | ESC signal isolation scope | Direct Pixhawk wiring; isolators only for Teensy PWM | Confirm which Teensy PWM lines need isolation | Design review | Medium
+Row 13: MH-EVR-12 | C-11…C-19, B-42 | Power | Scope of the custom 4-layer motherboard | Decision | Decide which rails/boards the motherboard carries | Design decision | Medium
+Row 14: MH-EVR-13 | A-20 | Comm / SATCOM | Application ACK (MT 0x81) not implemented | Specified only | Implement or descope | Firmware + backend test | Critical
+--- Power_Verification (15 rows) ---
+Row 1: Parameter | Handbook Specification | Required Engineering Confirmation | Current Status | Responsible Subsystem | Procurement Impact | Evidence / Decision (enter)
+Row 2: 1. Six T200 maximum / continuous current | 24 A each at 16 V full throttle; 144 A theoretical simultaneous (§5.2) | Measure continuous mission current in tank (BAT log); set MOT_BAT_CURR_MAX | OPEN — continuous current not measured (MH-EVR-09, ARD-V-02) | Propulsion / Power | A-10 bench unit only; remaining 5 after T1–T5 | 
+Row 3: 2. ESC model and current rating | Basic ESC 30 A [S2] vs ESC 500 50 A [S5]; both 7–26 V, 1100–1900 µs | Choose variant; confirm thermal margin at 24 A inside the hull | OPEN — MH-EVR-25 (vendor evidence BV-02 recorded, not a decision) | Propulsion | A-11 HOLD | 
+Row 4: 3. Battery voltage vs ESCs and architecture | 4S, 14.8 V nom / 16.8 V full; T200 7–20 V; ESC 7–26 V; Fathom-X 7–28 V; Jetson 9–20 V (VERIFY); U2 7–28 V | Confirm minimum pack voltage at BMS cut-off against every load minimum (Jetson 9 V, M64 10 V, Lumen full output ≥ 10 V) | PARTLY CONFIRMED — 4S adopted; Jetson range unverified (MH-EVR-23) | Power | A-03, B-31 HOLD | 
+Row 5: 4. Battery continuous & peak discharge | Candidate 4S10P 35E, 35 Ah, ≈ 504 Wh | Cell datasheet continuous/peak; pack peak vs current limit | OPEN — candidate only (MH-EVR-07, BV-03) | Power | A-12, B-39 HOLD | 
+Row 6: 5. BMS continuous & peak current | ≥ 60 A continuous (A-13) | BMS continuous ≥ current limit + hotel; peak/short-circuit trip behaviour | OPEN — model not selected | Power | A-13 HOLD | 
+Row 7: 6. BMS supports propulsion + auxiliary load | Hotel < ≈ 3 A at VBAT (autopilot side) + Table 5.2 loads | Sum = MOT_BAT_CURR_MAX + hotel ≤ BMS rating with margin | OPEN — depends on 1, 5 | Power | A-13 HOLD | 
+Row 8: 7. Main fuse F1 coordination | Above permitted continuous current; below battery-lead ampacity; DC-rated (§5.3) | Fuse rating, DC voltage ≥ 16.8 V, interrupt rating ≥ prospective short-circuit current | OPEN — Rev A 70 A superseded (MH-EVR-09) | Power | A-16 HOLD | 
+Row 9: 8. Branch fuses | F2 = 1 A (defined); F3 TBD; Jetson/5 V/lights/sonar TBD | Derive each branch from its load datasheet | PARTLY — F2 confirmed only | Power | B-42 HOLD; A-17 ready | 
+Row 10: 9. PDB current capacity | Rated above chosen limit; ≥ 6 ESC outputs + AUX | Select PDB after limit decision | OPEN — no model | Power | A-14 quotation after decision | 
+Row 11: 10. Wire gauge & connector ratings | Rev A 10/12 AWG sized for two thrusters — superseded | Size from limit; PM02 leads 30 A continuous (BV-01); XT60/XT90 per manufacturer rating | OPEN — BV-01 critical | Power | B-43.1, B-45.1, B-45.2 HOLD | 
+Row 12: 11. DC-DC capacity | U2 5.1 V ≥ 3 A (Pi); 5 V logic ≥ 450 mA RockBLOCK + Teensy + margin; Jetson 7–25 W | Confirm U2 model; size 5 V logic rail; Jetson branch | PARTLY — U2 spec defined; logic rail & Jetson TBD | Power | A-15 ready; B-31, C-13 HOLD | 
+Row 13: 12. Charging & protection | Charge only via BMS + balance charger; mode per chemistry (J.5) | Charger mode = chosen chemistry; charge port sealing | OPEN — follows MH-EVR-07 | Power | B-40, B-41 HOLD | 
+Row 14: 13. Voltage drop & thermal | Not computed in handbook | Compute I²R in main path at the chosen limit (e.g. 10 AWG ≈ 3.3 mΩ/m → 60 A over 1 m loop ≈ 0.2 V, ≈ 12 W in the sealed hull); ESC/Jetson heat path | OPEN — illustrative only | Power / Mechanical | Wire and thermal items | 
+--- BNO085_Verification (15 rows) ---
+Row 1: Parameter | Handbook (Rev 8.0) | Information found / note | Status | Evidence / Decision (enter)
+Row 2: Supply voltage | TBD (§7.5.6) | Adafruit 4754 page: onboard regulator, range not stated | TO VERIFY — breakout datasheet | 
+Row 3: Logic-level compatibility | TBD | Adafruit 4754: level shifting for 3.3 V and 5 V hosts; Jetson header is 3.3 V | TO VERIFY — measure on chosen board | 
+Row 4: Interface selection | I²C preferred (NAV-EVR-03) | bno08x_driver: I²C implemented; SPI/UART not confirmed; UART-RVC exists on chip | TO VERIFY — use I²C unless SPI proven | 
+Row 5: Pin configuration | TBD — no pin-level schematic (Table C.8) | Jetson 40-pin header pins not assigned | TO VERIFY | 
+Row 6: I²C address | TBD | Chip supports two addresses — confirm board default | TO VERIFY | 
+Row 7: INT / RST pins | TBD | Driver requirement unknown | TO VERIFY | 
+Row 8: Connector type | TBD | Adafruit 4754: 2 × STEMMA QT + header pads (cable sold separately → N-02) | TO VERIFY | 
+Row 9: Pull-up resistors | TBD | Check whether the breakout fits pull-ups; avoid duplicate pull-ups on the bus | TO VERIFY | 
+Row 10: Controller compatibility | Jetson Orin Nano, ROS 2 (Humble per master) | bno08x_driver 0.1.0 listed under Humble only, unreleased | TO VERIFY — NAV-EVR-01, -03 | 
+Row 11: Cable length / signal integrity | Mount near vehicle centre, away from ESCs and inductors | Keep I²C short (handbook 15 cm practice, MH-EVR-22) | TO VERIFY — after layout | 
+Row 12: Mounting orientation | Rigid; static TF base_link → imu_link (named flags) | Record offsets and angles in TF | TO VERIFY — CAD | 
+Row 13: Calibration | Figure-8 15 s; recalibrate installed with thrusters powered (NAV-EVR-06) | Compare yaw thrusters off/on | TO VERIFY — hardware test | 
+Row 14: Firmware / library | bno08x_driver (bnbhat/bno08x_ros2_driver) | Build from source; confirm topic, frame_id, covariance | TO VERIFY | 
+--- Payload_Status (10 rows) ---
+Row 1: BOM ID | Component | Manufacturer / Model | Intended Function | Procurement Category | Selection Status | Verification Status | Interface Requirements
+Row 2: C-01 | Forward-looking multibeam sonar — DESIGN-OF-RECORD CANDIDATE | Blueprint Subsea (candidate) — Oculus M750d (candidate) | Real-time diver / obstacle imaging (FLS, 10–15 Hz) | C. Surveillance payload | Design-of-record candidate (not final) | Open — MH-EVR-31 | Ethernet via B-30 switch; 12–32 V branch (fuse TBD)
+Row 3: C-02 | FLS interim stand-in — Ping360 scanning sonar (NOT equivalent to C-01) | Blue Robotics — Ping360 | Interim acoustic imaging for software development | C. Surveillance payload | Interim stand-in | Open — MH-EVR-31; supply-voltage conflict on vendor page | Ethernet (or USB/RS-485); 4S supply within 11–18 V
+Row 4: C-03 | Side-scan sonar — CANDIDATE | Cerulean Sonar (candidate) — Omniscan 450 SS | Seafloor imaging for static mine detection | C. Surveillance payload | Candidate (not final) | Open — MH-EVR-31 | Ethernet via switch; 10–30 V branch
+Row 5: C-04 | Sonar mounting brackets | Custom — FLS mount + 2 × SSS mounts | Rigid, known sensor frames | C. Surveillance payload | Depends on sonar models | Open | —
+Row 6: C-08 | Underwater camera — BOM RECOMMENDATION | DeepWater Exploration (candidate) — exploreHD 3.0 (400 m) DWE-EHDUSBR2-EJST | Surveillance video for YOLOv8 | C. Surveillance payload | Recommendation (not final) | Open — MH-EVR-32 | USB 2.0 UVC to Jetson; 5 V 250 mA
+Row 7: C-09 | Lumen subsea light (camera + flow illumination) | Blue Robotics — Lumen (BR-100857) | Illumination for camera and PMW3901 | C. Surveillance payload | Shared requirement (B-25 + C-09) | Open — MH-EVR-29 | VBAT branch + PWM signal (source TBD)
+Row 8: C-10.1 | Camera & light brackets | Custom — ASA / PETG or 6061 | Camera integration | C. Surveillance payload | Follows C-08 | Open | —
+Row 9: C-10.2 | USB 2.0 pigtail (JST-PAP 4-pin → USB-A) | Generic — Shielded | Camera to Jetson | C. Surveillance payload | Follows C-08 | Open | USB 2.0
+Row 10: D-01 | Low-Light HD USB camera — ALTERNATIVE | Blue Robotics — Low-Light HD USB Camera (IMX322/323) | Alternative camera | D. Optional upgrades | Alternative | Open | USB 2.0
+--- Vendor_Quotation_Register (34 rows) ---
+Row 1: BOM ID | Component | Manufacturer | Authorised Distributor / Supplier | Supplier Location | Website | Contact (public) | Quoted Price
+Row 2: A-01 | Pixhawk 6C (FMUv6C) flight controller with PM02 V3 power module | Holybro | Robozar / GetFPV (import) / Holybro | To confirm | https://www.robozar.com/products/holybro-pixhawk-6c-pm02 |  | 
+Row 3: A-02.1 | Raspberry Pi 4 Model B (BlueOS tether companion) | Raspberry Pi Ltd | Robocraze / ThinkRobotics / Robu.in | To confirm | https://robocraze.com/products/raspberry-pi-4-model-b-4gb-ram |  | 
+Row 4: A-03 | Jetson Orin Nano Super Developer Kit 8 GB | NVIDIA | NVIDIA-authorised Indian distributors (ThinkRobotics, Robu.in) | To confirm | https://www.nvidia.com/en-in/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/ |  | 
+Row 5: A-04 | Teensy 4.1 (with pins) | PJRC | Robocraze | To confirm | https://robocraze.com/products/teensy-4-1-development-board |  | 
+Row 6: A-05 | PJRC Ethernet kit for Teensy 4.1 | PJRC | PJRC / SparkFun (import) | To confirm | https://pjrc.com/store/ethernet_kit.html |  | 
+Row 7: A-10 | T200 thruster with penetrator (CW / CCW variants) | Blue Robotics | Blue Robotics (bluerobotics.com) / RobotShop; Indian distributor Ocean Robotix, Bengaluru — enquire | Bengaluru (BR distributor) | https://bluerobotics.com/store/thrusters/t200-thruster/ | Ocean Robotix: 9945632767 (BR distributor page) | 
+Row 8: A-11 | Basic ESC (variant TBV: 30 A or ESC 500) | Blue Robotics | Blue Robotics (bluerobotics.com) / RobotShop; Indian distributor Ocean Robotix, Bengaluru — enquire | Bengaluru (BR distributor) | https://bluerobotics.com/store/thrusters/speed-controllers/besc30-r3/ | Ocean Robotix: 9945632767 (BR distributor page) | 
+Row 9: D-06.2 | Spare Basic ESC | Blue Robotics | Blue Robotics (bluerobotics.com) / RobotShop; Indian distributor Ocean Robotix, Bengaluru — enquire | Bengaluru (BR distributor) |  | Ocean Robotix: 9945632767 (BR distributor page) | 
+Row 10: A-06 | Bar30 depth sensor | Blue Robotics | Blue Robotics (bluerobotics.com) / RobotShop; Indian distributor Ocean Robotix, Bengaluru — enquire | Bengaluru (BR distributor) | https://bluerobotics.com/store/sensors-cameras/sensors/bar30-sensor-r1/ | Ocean Robotix: 9945632767 (BR distributor page) | 
+Row 11: A-07 | PMW3901 optical-flow sensor (UART) — EXPERIMENTAL | Holybro | Robocraze / Robu.in | To confirm | https://robocraze.com/products/holybro-pmw3901-optical-flow-sensor |  | 
+Row 12: A-08.1 | Ping2 sonar altimeter (range reference) | Blue Robotics | Blue Robotics (bluerobotics.com) / RobotShop; Indian distributor Ocean Robotix, Bengaluru — enquire | Bengaluru (BR distributor) | https://robotshop.com/products/bluerobotics-ping2-sonar-altimeter-echosounder | Ocean Robotix: 9945632767 (BR distributor page) | 
+Row 13: A-08.2 | BR-100112 JST-GH adapter for Ping2 | Blue Robotics | Blue Robotics (bluerobotics.com) / RobotShop; Indian distributor Ocean Robotix, Bengaluru — enquire | Bengaluru (BR distributor) |  | Ocean Robotix: 9945632767 (BR distributor page) | 
+Row 14: A-09 | BNO085 9-DOF AHRS breakout | Board TBD (e.g. Adafruit 4754) | electronicscomp / Robocraze / Adafruit | To confirm | https://www.adafruit.com/products/4754 |  | 
+--- Purchase_Checklist (167 rows) ---
+Row 1: Component | BOM ID | Required Qty | Purchased Qty | Received Qty | Model Verification | Physical Inspection | Datasheet Received
+Row 2: Pixhawk 6C (FMUv6C) flight controller with PM02 V3 power module | A-01 | 1 |  |  | Pending | Pending | No
+Row 3: Pixhawk PWM breakout board (10-pin I/O PWM OUT → 3-pin headers) | N-01 | 1 |  |  | Pending | Pending | No
+Row 4: Raspberry Pi 4 Model B (BlueOS tether companion) | A-02.1 | 1 |  |  | Pending | Pending | No
+Row 5: microSD card ≥ 32 GB for BlueOS image | A-02.2 | 1 |  |  | Pending | Pending | No
+Row 6: Jetson Orin Nano Super Developer Kit 8 GB | A-03 | 1 |  |  | Pending | Pending | No
+Row 7: Teensy 4.1 (with pins) | A-04 | 1 |  |  | Pending | Pending | No
+Row 8: PJRC Ethernet kit for Teensy 4.1 | A-05 | 1 |  |  | Pending | Pending | No
+Row 9: Gigabit Ethernet switch (5-port, de-cased) | B-30 | 1 |  |  | Pending | Pending | No
+Row 10: Jetson supply stabiliser | B-31 | 1 |  |  | Pending | Pending | No
+Row 11: Jetson thermal bracket + gap pads | B-32 | 1 |  |  | Pending | Pending | No
+Row 12: Standoff kit M2.5 / M3 | B-33 | 1 |  |  | Pending | Pending | No
+Row 13: NVMe SSD 1 TB M.2 2280 | B-34 | 1 |  |  | Pending | Pending | No
+Row 14: microSD 128 GB high-endurance (Jetson recovery) | B-35 | 1 |  |  | Pending | Pending | No
+--- Import_Costs (27 rows) ---
+Row 1: BOM ID | Component | Budget Category | Product price (INR, ex-import) | Freight & insurance | Assessable value | BCD | SWS
+Row 2: A-03 | Jetson Orin Nano Super Developer Kit 8 GB | B. Pending verification / conditional | 37881 | 3788.1 | 41669.1 | 4166.91 | 416.691
+Row 3: A-05 | PJRC Ethernet kit for Teensy 4.1 | A. Core build | 370 | 37 | 407 | 40.7 | 4.07
+Row 4: A-10 | T200 thruster with penetrator (CW / CCW variants) | B. Pending verification / conditional | 136716 | 13671.6 | 150387.6 | 15038.76 | 1503.876
+Row 5: A-11 | Basic ESC (variant TBV: 30 A or ESC 500) | B. Pending verification / conditional | 62658 | 6265.8 | 68923.8 | 6892.38 | 689.238
+Row 6: D-06.2 | Spare Basic ESC | D. Optional upgrades | 10443 | 1044.3 | 11487.3 | 1148.73 | 114.873
+Row 7: A-06 | Bar30 depth sensor | A. Core build | 8545 | 854.5 | 9399.5 | 939.95 | 93.995
+Row 8: A-08.1 | Ping2 sonar altimeter (range reference) | A. Core build | 40824 | 4082.4 | 44906.4 | 4490.64 | 449.064
+Row 9: A-08.2 | BR-100112 JST-GH adapter for Ping2 | A. Core build |  |  |  |  | 
+Row 10: C-02 | FLS interim stand-in — Ping360 scanning sonar (NOT equivalent to C-01) | C. Surveillance payload | 261085 | 26108.5 | 287193.5 | 28719.35 | 2871.935
+Row 11: C-03 | Side-scan sonar — CANDIDATE | C. Surveillance payload | 512676 | 51267.6 | 563943.6 | 56394.36 | 5639.436
+Row 12: C-08 | Underwater camera — BOM RECOMMENDATION | C. Surveillance payload | 26963 | 2696.3 | 29659.3 | 2965.93 | 296.593
+Row 13: C-09 | Lumen subsea light (camera + flow illumination) | C. Surveillance payload | 33230 | 3323 | 36553 | 3655.3 | 365.53
+Row 14: D-01 | Low-Light HD USB camera — ALTERNATIVE | D. Optional upgrades | 11393 | 1139.3 | 12532.3 | 1253.23 | 125.323
+--- Superseded_DoNotPurchase (13 rows) ---
+Row 1: Rev A / source line | Item | Reason superseded | Replacement (active BOM) | Purchase?
+Row 2: Rev A line 9 | VectorNav VN-100 Rugged development kit (₹114,252 V-USD) | Not procurable; superseded selection | A-09 BNO085 (ROS 2); Pixhawk internal IMU | DO NOT PURCHASE
+Row 3: Rev A line 10 | Bosch BNO055 breakout (MVP fallback) | Single IMU selection | A-09 BNO085 | DO NOT PURCHASE
+Row 4: Rev A line 22 | Water Linked DVL A50 (₹829,279 V-USD) | Not procurable; superseded selection | A-07 PMW3901 + A-08 Ping2 + A-06 Bar30 | DO NOT PURCHASE
+Row 5: Rev A lines 37–38 | T200 CW × 1 + CCW × 1 | Two-thruster layout superseded | A-10, 6 × T200 | DO NOT PURCHASE
+Row 6: Rev A line 39 | Basic ESC 500 × 2 | Two-thruster layout superseded | A-11, 6 × Basic ESC | DO NOT PURCHASE
+Row 7: Rev A line 62 | Main fuse 70 A (2 × 24 A + hotel) | Current budget changed (§5.2) | A-16.2 F1 sized from MOT_BAT_CURR_MAX | DO NOT PURCHASE
+Row 8: Rev A line 96 | Ring lugs for DVL power studs | DVL removed | — | DO NOT PURCHASE
+Row 9: Rev A line 12 | I²C extender for Bar30 at the end-cap | Bar30 now on the Pixhawk factory lead | C-21 only if needed elsewhere | DO NOT PURCHASE
+Row 10: Table 0.2 | SparkFun Swarm M138 (SATCOM alternative) | Swarm service discontinued (SAT-EVR-03) — NOT SUPPORTED | A-20 RockBLOCK 9603 | DO NOT PURCHASE
+Row 11: Table 0.2 | Teensy as primary flight controller / Teensy ESC PWM (pins 2/3) and VN-100 Serial1 | Role superseded | A-01 Pixhawk 6C | DO NOT PURCHASE
+Row 13: These lines are excluded from every sheet and total. Source: AUSS-MERH-001 Rev 8.0 Table 0.2 and Appendix A.5. |  |  |  | 
+--- Lists (10 rows) ---
+Row 1: Selection status | Procurement readiness | Purchase status | Quotation status | Payment status | Check result | Acceptance | Verification status
+Row 2: SELECTED | READY TO PURCHASE | Not started | Not required | Not due | Pending | Pending | Open
+Row 3: REQUIRED | HOLD — TECHNICAL VERIFICATION REQUIRED | Vendor identified | Not requested | Pending | Pass | Accepted | In progress
+Row 4: TO VERIFY | HOLD — REGULATORY APPROVAL REQUIRED (DoT) | Quotation requested | Requested | Advance paid | Fail | Accepted with deviation | Decision
+Row 5: OPTIONAL | QUOTATION REQUIRED | Quotation received | Received | Paid in full | N/A | Rejected | Conditional
+Row 6: DEFERRED | OPTIONAL PURCHASE | Approved | Accepted | Refund pending |  |  | Resolved
+Row 7: REUSABLE | REUSE / BORROW | Ordered | Rejected | N/A |  |  | Closed — evidence recorded
+Row 8:  | DEFERRED | Partially received |  |  |  |  | 
+Row 9:  |  | Fully received |  |  |  |  | 
+Row 10:  |  | Cancelled |  |  |  |  | 

@@ -1,0 +1,14 @@
+Created At: 2026-11-30T17:32:29+05:30
+Completed At: 2026-11-30T17:32:29+05:30
+Command exited with code 0.
+
+Command output:
+battery_cradle.stl            : 804 tris | BBox: [110.00 x 70.00 x 22.50] mm | X:[-55.0,55.0] Y:[-35.0,35.0] Z:[-2.5,20.0]
+body.stl                      : 768 tris | BBox: [160.00 x 160.00 x 205.00] mm | X:[-80.0,80.0] Y:[-80.0,80.0] Z:[0.0,205.0]
+camera_mount_placeholder.stl  : 768 tris | BBox: [50.00 x 50.00 x 12.00] mm | X:[-25.0,25.0] Y:[-25.0,25.0] Z:[0.0,12.0]
+electronics_tray.stl          : 1596 tris | BBox: [108.00 x 85.00 x 15.00] mm | X:[-54.0,54.0] Y:[-42.5,42.5] Z:[-2.0,13.0]
+nose.stl                      : 10364 tris | BBox: [160.00 x 160.00 x 139.96] mm | X:[-80.0,80.0] Y:[-80.0,80.0] Z:[0.0,140.0]
+sleeve.stl                    : 768 tris | BBox: [149.20 x 149.20 x 34.00] mm | X:[-74.6,74.6] Y:[-74.6,74.6] Z:[0.0,34.0]
+sonar_mount_placeholder.stl   : 788 tris | BBox: [90.00 x 35.00 x 9.00] mm | X:[-45.0,45.0] Y:[-17.5,17.5] Z:[-4.5,4.5]
+tail.stl                      : 1152 tris | BBox: [160.00 x 160.00 x 145.00] mm | X:[-80.0,80.0] Y:[-80.0,80.0] Z:[0.0,145.0]
+thruster_mount_placeholder.stl: 1580 tris | BBox: [90.00 x 72.00 x 28.00] mm | X:[-45.0,45.0] Y:[-36.0,36.0] Z:[-4.0,24.0]

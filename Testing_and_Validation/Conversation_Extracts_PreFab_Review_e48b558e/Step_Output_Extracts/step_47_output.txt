@@ -1,0 +1,33 @@
+Created At: 2026-11-30T17:30:04+05:30
+Completed At: 2026-11-30T17:30:04+05:30
+Command exited with code 0.
+
+Command output:
+total 2288
+drwxr-xr-x@ 16 saptarshimajumder  staff     512 Nov  1 23:52 .
+drwxr-xr-x@ 20 saptarshimajumder  staff     640 Nov  1 23:52 ..
+-rw-r--r--@  1 saptarshimajumder  staff  184950 Nov  1 23:42 Fig_3-1_pressure_hull_section.png
+-rw-r--r--@  1 saptarshimajumder  staff    4779 Nov  1 23:42 Fig_3-1_pressure_hull_section.svg
+-rw-r--r--@  1 saptarshimajumder  staff  188629 Nov  1 23:42 Fig_3-2_mass_properties_workflow.png
+-rw-r--r--@  1 saptarshimajumder  staff    7434 Nov  1 23:42 Fig_3-2_mass_properties_workflow.svg
+-rw-r--r--@  1 saptarshimajumder  staff  167393 Nov  1 23:42 Fig_3-3_oring_gland.png
+-rw-r--r--@  1 saptarshimajumder  staff    5937 Nov  1 23:42 Fig_3-3_oring_gland.svg
+-rw-r--r--@  1 saptarshimajumder  staff   89679 Nov  1 23:42 Fig_3-4_endcap_tierod.png
+-rw-r--r--@  1 saptarshimajumder  staff    4421 Nov  1 23:42 Fig_3-4_endcap_tierod.svg
+-rw-r--r--@  1 saptarshimajumder  staff  181783 Nov  1 23:42 Fig_3-5_vbe_hydraulic.png
+-rw-r--r--@  1 saptarshimajumder  staff    7476 Nov  1 23:42 Fig_3-5_vbe_hydraulic.svg
+-rw-r--r--@  1 saptarshimajumder  staff  114890 Nov  1 23:42 Fig_3-6_potted_penetrator.png
+-rw-r--r--@  1 saptarshimajumder  staff    4248 Nov  1 23:42 Fig_3-6_potted_penetrator.svg
+-rw-r--r--@  1 saptarshimajumder  staff  169494 Nov  1 23:42 Fig_3-7_radome_mast_assembly.png
+-rw-r--r--@  1 saptarshimajumder  staff    7135 Nov  1 23:42 Fig_3-7_radome_mast_assembly.svg
+total 1472
+drwxr-xr-x@ 10 saptarshimajumder  staff     320 Nov  1 23:52 .
+drwxr-xr-x@ 20 saptarshimajumder  staff     640 Nov  1 23:52 ..
+-rw-r--r--@  1 saptarshimajumder  staff  193214 Nov  1 23:42 Fig_2-1_fbd_cb_cg.png
+-rw-r--r--@  1 saptarshimajumder  staff    7302 Nov  1 23:42 Fig_2-1_fbd_cb_cg.svg
+-rw-r--r--@  1 saptarshimajumder  staff  112102 Nov  1 23:42 Fig_2-2_surfaced_stability.png
+-rw-r--r--@  1 saptarshimajumder  staff    6990 Nov  1 23:42 Fig_2-2_surfaced_stability.svg
+-rw-r--r--@  1 saptarshimajumder  staff  143696 Nov  1 23:42 Fig_2-3_hydrodynamic_fairing.png
+-rw-r--r--@  1 saptarshimajumder  staff    4784 Nov  1 23:42 Fig_2-3_hydrodynamic_fairing.svg
+-rw-r--r--@  1 saptarshimajumder  staff  206495 Nov  1 23:42 Fig_2-4_rf_attenuation_seawater.png
+-rw-r--r--@  1 saptarshimajumder  staff   58804 Nov  1 23:42 Fig_2-4_rf_attenuation_seawater.svg

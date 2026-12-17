@@ -1,0 +1,10 @@
+Command exited with code 1.
+
+Command output:
+github.com
+  ✓ Logged in to github.com account Saptarshi2005 (keyring)
+  - Active account: true
+  - Git operations protocol: https
+  - Token: gho_************************************
+  - Token scopes: 'gist', 'read:org', 'repo'
+GraphQL: Could not resolve to a Repository with the name 'Saptarshi2005/AUSS'. (repository)

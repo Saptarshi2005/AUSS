@@ -1,0 +1,64 @@
+Command exited with code 0.
+
+Command output:
+total 3256224
+-rw-r--r--@  1 saptarshimajumder  staff        8560 Mar 17  2026 (AUSD)- Project Brief.docx
+drwx------@ 60 saptarshimajumder  staff        1920 Nov 13 23:53 .
+drwxr-x---+ 36 saptarshimajumder  staff        1152 Oct 30 11:54 ..
+-rw-r--r--@  1 saptarshimajumder  staff       26628 Nov 13 23:53 .DS_Store
+-rw-r--r--   1 saptarshimajumder  staff           0 Jan 27  2026 .localized
+drwxrwxr-x@ 14 saptarshimajumder  staff         448 Sep 11 16:14 3D printing 2
+drwxr-xr-x  23 saptarshimajumder  staff         736 Sep 15 11:54 ABC
+-rw-r--r--@  1 saptarshimajumder  staff      595439 May 12  2026 ANBO_Patent.docx
+drwxr-xr-x  18 saptarshimajumder  staff         576 Nov  9 11:51 AUSS
+drwxr-xr-x@  3 saptarshimajumder  staff          96 Nov 13 23:53 AUSS Mission Control Center Dashboard .
+-rw-r--r--@  1 saptarshimajumder  staff    56336535 Oct  3 12:14 AUSS.zip
+-rw-r--r--@  1 saptarshimajumder  staff      904220 Sep 26 23:12 ApplicationForm.pdf
+drwxr-xr-x   7 saptarshimajumder  staff         224 Oct  3 09:13 Arduino 
+-rw-r--r--@  1 saptarshimajumder  staff     1377833 Feb 21  2026 Autonomous Underwater Surveillance Drone.docx
+-rwx------@  1 saptarshimajumder  staff      733221 Nov 28  2025 BCI-Controlled Robotic Assistant Arm.docx
+-rw-r--r--@  1 saptarshimajumder  staff      289705 Feb 21  2026 BCI.pdf
+-rw-r--r--@  1 saptarshimajumder  staff      516667 Feb 25  2026 BCT project . .pdf
+drwxr-xr-x  20 saptarshimajumder  staff         640 Oct  3 18:59 CALCON 26
+-rw-r--r--@  1 saptarshimajumder  staff      302153 May 21 14:05 EEG Signal Processing and Classification for Assistive Multi DOF Robotic Control_89.docx
+-rw-r--r--@  1 saptarshimajumder  staff      468175 Sep 26 23:16 GATE.pdf
+-rw-r--r--@  1 saptarshimajumder  staff      277043 Apr 27  2026 HYBRID DEEP LEARNING MODELS FOR REAL TIME EEG SIGNAL CLASSIFICATION IN NON-INVASIVE BCI CONTROLLED ASSISTIVE ROBOTICS.docx
+-rw-r--r--@  1 saptarshimajumder  staff       10236 Nov  6 15:10 IA Student list for Foundation Training 2026.xlsx
+-rw-r--r--@  1 saptarshimajumder  staff      817278 Jun  1 14:22 ICDSA2026_BCI_VLA_Final_Paper.docx
+drwxr-xr-x@ 14 saptarshimajumder  staff         448 Sep 27 23:02 IEEE website 
+drwxr-xr-x  69 saptarshimajumder  staff        2208 Aug 24 13:41 ISRO 
+-rw-r--r--@  1 saptarshimajumder  staff      610270 Sep 30 14:36 Innovators Details for Patents.docx
+-rw-r--r--@  1 saptarshimajumder  staff       17849 Jun 29 17:46 Introduction IDEA lab JISCE .docx
+drwxr-xr-x  11 saptarshimajumder  staff         352 Nov  3 15:14 IoT ppt 
+-rw-r--r--@  1 saptarshimajumder  staff      688729 Oct 25 23:11 Learn LaTeX in 30 minutes.docx
+-rw-r--r--@  1 saptarshimajumder  staff       10332 Feb 25  2026 MOU DETAILS 2025-26.xlsx
+-rw-r--r--@  1 saptarshimajumder  staff      284295 Sep 30 14:19 NeuralForge_AI_Patent_Specification.docx
+-rw-r--r--@  1 saptarshimajumder  staff       22308 Feb 14  2026 Project Proposal.docx
+-rwx------@  1 saptarshimajumder  staff    40630199 Jul 25  2025 Projects AICTE IDEA LAB and Outcome.pdf
+drwx------  25 saptarshimajumder  staff         800 Aug 26 13:22 SHAMI
+-rw-r--r--@  1 saptarshimajumder  staff       62936 Sep  3 22:34 Saptarshi_Majumder_CV_updated.pdf
+drwxr-xr-x  51 saptarshimajumder  staff        1632 Jul 29 13:05 Sayantika 
+-rwx------@  1 saptarshimajumder  staff       97345 Nov 20  2025 Screenshot 2025-11-20 at 10.49.30 PM.png
+-rw-r--r--@  1 saptarshimajumder  staff      296391 May 13  2026 Screenshot 2026-05-13 at 11.25.05 AM.png
+-rw-r--r--@  1 saptarshimajumder  staff      369370 Sep 10 02:13 Screenshot 2026-09-10 at 2.13.35 AM.png
+-rw-r--r--@  1 saptarshimajumder  staff      168960 Oct 10 11:17 Screenshot 2026-10-10 at 11.17.45 AM.png
+-rw-r--r--@  1 saptarshimajumder  staff       17830 May 24 15:08 SponsoredResearchDetail 2024-25.xlsx
+drwxrwxr-x@ 10 saptarshimajumder  staff         320 Apr  4  2026 Teachers Staff Meeting Minute
+-rw-r--r--@  1 saptarshimajumder  staff    52283368 Sep 19 11:13 Technical_Colleges_under_MAKAUT.docx
+-rw-r--r--@  1 saptarshimajumder  staff    33109589 Sep 19 11:14 Technical_Colleges_under_MAKAUT.pdf
+-rw-r--r--@  1 saptarshimajumder  staff       30720 Mar  7  2026 colleges_problems_solutions.xls
+drwx------@ 19 saptarshimajumder  staff         608 Feb 21  2026 ilovepdf_split 2
+-rw-r--r--@  1 saptarshimajumder  staff  1404855631 Oct 28 12:04 kicad-unified-universal-10.0.7.dmg
+-rw-r--r--@  1 saptarshimajumder  staff    66893324 Apr 27  2026 ldealab report .pdf
+-rw-r--r--@  1 saptarshimajumder  staff       69560 Aug 31 13:08 manuscript.docx
+drwxr-xr-x  13 saptarshimajumder  staff         416 Sep  3 22:31 patent 
+drwxr-xr-x@  5 saptarshimajumder  staff         160 Sep  6 18:33 portfolio
+drwxr-xr-x  22 saptarshimajumder  staff         704 Sep 26 23:04 sampurna
+drwxr-xr-x  15 saptarshimajumder  staff         480 Nov 13 10:38 sem
+-rw-r--r--@  1 saptarshimajumder  staff     3902491 Oct 29 09:01 springer.pdf
+-rw-r--r--@  1 saptarshimajumder  staff         162 Apr 28  2026 ~$C Annual Academic & Activity Calendar.docx
+-rw-r--r--@  1 saptarshimajumder  staff         162 Feb 24  2026 ~$L Report for  feb.docx
+-rw-r--r--@  1 saptarshimajumder  staff         162 Mar 23  2026 ~$enda And discussion of the meeting.docx
+-rw-r--r--@  1 saptarshimajumder  staff         162 Nov  1 10:37 ~$nfiguring the BNO085 to work with robot.docx
+-rw-r--r--@  1 saptarshimajumder  staff         162 Feb 14  2026 ~$ojects AICTE IDEA LAB and Outcome.docx
+-rw-r--r--@  1 saptarshimajumder  staff         162 Mar 23  2026 ~$t diagram .docx

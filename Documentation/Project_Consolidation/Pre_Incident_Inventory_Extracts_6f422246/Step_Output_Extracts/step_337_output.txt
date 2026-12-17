@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+No syntax errors detected in /Users/saptarshimajumder/Desktop/AUSS Mission Control Center Dashboard ./api/alerts.php
+No syntax errors detected in /Users/saptarshimajumder/Desktop/AUSS Mission Control Center Dashboard ./api/db.php
+No syntax errors detected in /Users/saptarshimajumder/Desktop/AUSS Mission Control Center Dashboard ./api/documents.php
+No syntax errors detected in /Users/saptarshimajumder/Desktop/AUSS Mission Control Center Dashboard ./api/health.php
+No syntax errors detected in /Users/saptarshimajumder/Desktop/AUSS Mission Control Center Dashboard ./api/index.php
+No syntax errors detected in /Users/saptarshimajumder/Desktop/AUSS Mission Control Center Dashboard ./api/simulation.php
+No syntax errors detected in /Users/saptarshimajumder/Desktop/AUSS Mission Control Center Dashboard ./api/telemetry.php
+No syntax errors detected in /Users/saptarshimajumder/Desktop/AUSS Mission Control Center Dashboard ./api/threats.php

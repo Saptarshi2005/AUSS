@@ -1,0 +1,57 @@
+Command exited with code 0.
+
+Command output:
+=== Zip: ~/Desktop/AUSS/diagram /AUSS_Engineering_Diagrams_Source.zip (16.42 MB) ===
+  Contains 192 entries
+    AUSS_Engineering_Diagrams_Source/
+    AUSS_Engineering_Diagrams_Source/ch13/
+    AUSS_Engineering_Diagrams_Source/ch13/Fig_13-1_software_deployment.png
+    AUSS_Engineering_Diagrams_Source/ch13/Fig_13-2_network_addressing.svg
+    AUSS_Engineering_Diagrams_Source/ch13/Fig_13-1_software_deployment.svg
+    AUSS_Engineering_Diagrams_Source/ch13/Fig_13-2_network_addressing.png
+    AUSS_Engineering_Diagrams_Source/ch11/
+    AUSS_Engineering_Diagrams_Source/ch11/Fig_11-5_surfacing_fsm.svg
+    AUSS_Engineering_Diagrams_Source/ch11/Fig_11-5_surfacing_fsm.png
+    AUSS_Engineering_Diagrams_Source/ch11/Fig_11-1_vbe_working_cycle.svg
+    AUSS_Engineering_Diagrams_Source/ch11/Fig_11-6_surfacing_sequence_timeline.svg
+    AUSS_Engineering_Diagrams_Source/ch11/Fig_11-4_lowbatt_failsafe_fsm.png
+    AUSS_Engineering_Diagrams_Source/ch11/Fig_11-1_vbe_working_cycle.png
+    AUSS_Engineering_Diagrams_Source/ch11/Fig_11-3_vbe_solenoid_driver.png
+    AUSS_Engineering_Diagrams_Source/ch11/Fig_11-3_vbe_solenoid_driver.svg
+    ... and 177 more
+=== Zip: ~/Desktop/AUSS/paper/AUSS_Source_Project.zip (8.87 MB) ===
+  Contains 109 entries
+    auss/
+    auss/README.md
+    auss/figures/
+    auss/figures/graphs/
+    auss/figures/graphs/g05_acoustics.pdf
+    auss/figures/graphs/g01_hull.pdf
+    auss/figures/graphs/g06_nav_sbd.png
+    auss/figures/graphs/g03_power_endurance.png
+    auss/figures/graphs/g04_vbe.pdf
+    auss/figures/graphs/g05_acoustics.png
+    auss/figures/graphs/g07_tornado.svg
+    auss/figures/graphs/g06_nav_sbd.pdf
+    auss/figures/graphs/g02_drag_power.svg
+    auss/figures/graphs/g03_power_endurance.svg
+    auss/figures/graphs/g02_drag_power.png
+    ... and 94 more
+=== Zip: ~/Desktop/AUSS.zip (53.73 MB) ===
+  Contains 138 entries
+    AUSS/
+    AUSS/paper/
+    AUSS/AUSD_Patent.doc
+    __MACOSX/AUSS/._AUSD_Patent.doc
+    AUSS/.DS_Store
+    __MACOSX/AUSS/._.DS_Store
+    AUSS/Integrating satellite communication.docx
+    __MACOSX/AUSS/._Integrating satellite communication.docx
+    AUSS/Auss engineering concept diagrams .docx
+    __MACOSX/AUSS/._Auss engineering concept diagrams .docx
+    AUSS/AUSS-Master-Engineering-Reference-Handbook.pptx
+    __MACOSX/AUSS/._AUSS-Master-Engineering-Reference-Handbook.pptx
+    AUSS/offical document for  clg /
+    AUSS/~$STER ENGINEERING REFERENCE HANDBOOK.docx
+    __MACOSX/AUSS/._~$STER ENGINEERING REFERENCE HANDBOOK.docx
+    ... and 123 more

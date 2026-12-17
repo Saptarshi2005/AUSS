@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+154c26aff1 * Documentation/Master_Handbook/AUSS_Final_Master_Engineering_Handbook.pdf
+ab9163de40 * Documentation/Research_Papers/AUSS_Source_Project.zip
+60c7efc9db * Documentation/Research_Papers/Templates/ACCESS_latex_template.zip
+8f1f982126 * Images_and_Media/AUSS_3D_Hull_Concept_Render_01.png
+f98ae36e5c * Images_and_Media/AUSS_3D_Hull_Concept_Render_02.png
+06a76e3a32 * Images_and_Media/AUSS_3D_Underwater_Concept_Render.png
+4cc8a92579 * References/jmse-12-01725.pdf
+9703c7d617 * Software/Mission_Control_Dashboard/storage/auss_control.db
+2b3f182048 * System_Architecture/Block_Diagrams/AUSS_Engineering_Diagrams_Source.zip

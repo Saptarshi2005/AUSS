@@ -1,0 +1,17 @@
+Created At: 2026-11-30T17:32:14+05:30
+Completed At: 2026-11-30T17:32:14+05:30
+Command exited with code 0.
+
+Command output:
+total 6504
+drwxr-xr-x@ 11 saptarshimajumder  staff      352 Nov 30 17:14 .
+drwx------@  6 saptarshimajumder  staff      192 Nov 30 17:14 ..
+-rw-r--r--@  1 saptarshimajumder  staff   131751 Nov 30 17:12 battery_cradle.stl
+-rw-r--r--@  1 saptarshimajumder  staff   125091 Nov 30 17:12 body.stl
+-rw-r--r--@  1 saptarshimajumder  staff   123973 Nov 30 17:12 camera_mount_placeholder.stl
+-rw-r--r--@  1 saptarshimajumder  staff   254749 Nov 30 17:12 electronics_tray.stl
+-rw-r--r--@  1 saptarshimajumder  staff  1972377 Nov 30 17:12 nose.stl
+-rw-r--r--@  1 saptarshimajumder  staff   124437 Nov 30 17:12 sleeve.stl
+-rw-r--r--@  1 saptarshimajumder  staff   130647 Nov 30 17:12 sonar_mount_placeholder.stl
+-rw-r--r--@  1 saptarshimajumder  staff   193569 Nov 30 17:12 tail.stl
+-rw-r--r--@  1 saptarshimajumder  staff   251920 Nov 30 17:12 thruster_mount_placeholder.stl

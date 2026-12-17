@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+Total files: 14685, Total size: 487.53 MB
+
+Top directories:
+  [FILE] .DS_Store (18436 bytes)
+  [FILE] AUSD_Patent.doc (133120 bytes)
+  [DIR] AUSS Mission Control Center Dashboard . (14337 files)
+  [FILE] AUSS_BOM_Verification_Report.pdf (62568 bytes)
+  [FILE] AUSS_Final_Master_BOM.xlsx (189601 bytes)
+  [FILE] AUSS_Meeting_Preparation.docx (43156 bytes)
+  [FILE] AUSS_Official_Procurement_BOM.pdf (150604 bytes)
+  [DIR] Funds (16 files)
+  [DIR] PPT  (4 files)
+  [DIR] diagram  (185 files)
+  [DIR] handbook (5 files)
+  [DIR] meaga_code_for_AUSD (4 files)
+  [DIR] offical document for  clg  (7 files)
+  [DIR] paper (117 files)
+  [DIR] reference  (3 files)
+  [FILE] ~$STER ENGINEERING REFERENCE HANDBOOK.docx (162 bytes)

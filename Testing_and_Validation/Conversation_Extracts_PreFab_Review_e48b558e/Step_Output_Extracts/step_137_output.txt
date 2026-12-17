@@ -1,0 +1,6 @@
+Created At: 2026-11-30T17:45:02+05:30
+Completed At: 2026-11-30T17:45:02+05:30
+Command exited with code 0.
+
+Command output:
+Mechanical BOM saved successfully at: /Users/saptarshimajumder/Desktop/AUSS/CAD Diagram/09_Mechanical_BOM/AUSS_R3_Mechanical_BOM.xlsx
