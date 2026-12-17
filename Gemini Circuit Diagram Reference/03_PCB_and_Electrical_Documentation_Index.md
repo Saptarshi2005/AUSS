@@ -30,12 +30,13 @@ All existing custom PCB CAD designs, schematics, assembly drawings, harness wiri
 | **Authoritative Master BOM (Rev B)** | `BOM/GitHub_BOM_and_Procurement/AUSS_Official_Procurement_BOM.pdf` | `Hardware/BOM_and_Procurement/AUSS_Final_Master_BOM.xlsx` | Source of part numbers, vendor links, and validation IDs |
 | **System Architecture Diagrams** | `Diagram/Block_Diagrams/` | `System_Architecture/Block_Diagrams/Engineering_Diagrams_Source/` | Ch. 4–5 electrical/power vector diagrams (SVG/PNG) |
 | **BNO085 + ROS 2 Handbook** | `Handbooks/AUSS_BNO085_ROS2_Integration_Handbook.pdf` | `System_Architecture/Integration_Documentation/AUSS_BNO085_ROS2_Integration_Handbook.pdf` | IMU driver & interface notes |
-| **Re-Audited Prototype BOM** | `Budget Audit and Cost Optimization/AUSS_Optimized_Prototype_BOM.xlsx` | `Budget Audit and Cost Optimization/AUSS_Optimized_Prototype_BOM.xlsx` | Scenario 1 & 2 approved B.Tech prototype configurations |
+| **Re-Audited Prototype BOM** | `Budget Audit and Cost Optimization/AUSS_Final_Verified_Procurement_BOM.xlsx` | `Budget Audit and Cost Optimization/AUSS_Final_Verified_Procurement_BOM.xlsx` | Scenario A & B approved B.Tech prototype configurations (see also `AUSS_Authoritative_Document_Index.md`) |
 
 ---
 
-## 3. Superseded / Legacy Files (DO NOT USE FOR CIRCUIT DESIGN)
+## 3. Superseded / Legacy Files (Archived & Excluded — DO NOT USE FOR CIRCUIT DESIGN)
 
+The following legacy files were moved out of the active workspace to `AUSS_Protected_Archive_2026-12-17/` and must **never** be used for AUSS circuit design:
 - `Hardware/Circuit_Diagrams/ckt_diagram_AUSD_pinout_matrix.xlsx` (AUSD Arduino Mega phase)
 - `Hardware/Circuit_Diagrams/ref1_system_layout_schematic.jpg` (Legacy)
 - `Hardware/Circuit_Diagrams/ref2_schematic_wiring_24v.jpg` (Legacy 24V system)

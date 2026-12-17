@@ -7,6 +7,8 @@
 [![Handbook](https://img.shields.io/badge/Master%20Handbook-Rev%208.0%20(Nov%202026)-purple.svg)](Documentation/Master_Handbook/)
 [![License](https://img.shields.io/badge/License-Proprietary%20%2F%20Unpublished%20IP-lightgrey.svg)](#intellectual-property-and-licensing)
 
+> **Verified B.Tech Prototype Baseline (17 Dec 2026 Clean-Up):** This repository has been audited and cleaned to reflect **only** the verified B.Tech AUSS functional prototype (`Scenario A: ₹2,28,836.50` incl. 5% contingency; enhanced `Scenario B: ₹2,99,633.37`). Historical **AUSD** documents, corporate CSR/DPR packages, 24V/48V Arduino Mega schematics, and the inflated ₹20,08,295 Rev B procurement rollup have been archived outside the active workspace. Start with [AUSS_Authoritative_Document_Index.md](Budget%20Audit%20and%20Cost%20Optimization/AUSS_Authoritative_Document_Index.md), [AUSS_Final_Verified_Procurement_BOM.xlsx](Budget%20Audit%20and%20Cost%20Optimization/AUSS_Final_Verified_Procurement_BOM.xlsx), and [Gemini Circuit Diagram Reference/README.md](Gemini%20Circuit%20Diagram%20Reference/README.md).
+
 ---
 
 ## 1. Project Title & Overview
