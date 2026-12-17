@@ -1,0 +1,76 @@
+# Original target path in conversation: /Users/saptarshimajumder/Desktop/AUSS/CAD Diagram/09_Mechanical_BOM/AUSS_R3_Mechanical_BOM.md
+# Extracted from Antigravity conversation e48b558e-f818-44b0-a3bb-a426e694d74f step 138 (Conversation Extract - NOT a verified original engineering file on disk)
+
+# AUSS Revision 3 — Master Mechanical Bill of Materials (BOM)
+
+**Document ID:** AUSS-BOM-R3-001  
+**Project:** Autonomous Underwater Surveillance Submarine (AUSS)  
+**Author:** Saptarshi Majumder, Department of ECE, JIS College of Engineering  
+**Controlling Reference:** AUSS-MERH-001 Rev 8.0 & AUSS-BOM-002 Rev B  
+**Date:** 30 November 2026  
+**Revision:** 3.0  
+**Currency:** Indian Rupees (INR, ₹)  
+
+---
+
+## 1. Overview & Procurement Architecture
+
+This document governs the procurement, fabrication, and assembly of the **AUSS Revision 3 mechanical hardware**. Components are classified into five functional subsystems:
+1. **System 1: Hydrodynamic Flooded Fairing** (3D printed modular shell segments, pylons, grilles).
+2. **System 2: Watertight Pressure Enclosure** (CNC machined 6061-T6 aluminum tube, dual radial O-ring end-caps, tie-rods, penetrators).
+3. **System 3: Internal Sled Chassis** (3-tier sliding rack for battery, ESC heatsinks, and avionics).
+4. **System 4: Propulsion Hardware** (6 × Blue Robotics T200 thrusters and mounting pylons).
+5. **System 5: Mission Sensors & Buoyancy Hardware** (Cameras, subsea lights, altimeter, depth sensor, SATCOM mast, syntactic foam, trim ballast).
+
+---
+
+## 2. Complete Mechanical Parts List
+
+| Item # | Part Number | Subsystem | Component Description | Material / Specification | Fabrication Process / Vendor | Dimensions ($X \times Y \times Z$, mm) | Qty | Unit Mass (g) | Est. Unit Cost (₹) | Total Cost (₹) | Manufacturing Release Gate |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **1.1** | AUSS-R3-01 | Fairing | Forward Nose Cone Shell | ASA / PETG UV-stabilized | FDM 3D Print (100% infill) | $\varnothing160.0 \times 140.0\text{ L}$ | 1 | 420 | 1,850 | 1,850 | **READY FOR FIT-TEST PRINTING ONLY** |
+| **1.2** | AUSS-R3-02 | Fairing | Forward Body (M1/M2 Pylons) | ASA / PETG | FDM 3D Print (5 walls, 40% infill) | $\varnothing160.0 \times 205.0\text{ L}$ | 1 | 580 | 2,400 | 2,400 | **READY FOR FIT-TEST PRINTING ONLY** |
+| **1.3** | AUSS-R3-03 | Fairing | Mid Body (M5/M6 Vertical Pylons) | ASA / PETG | FDM 3D Print (5 walls, 40% infill) | $\varnothing160.0 \times 205.0\text{ L}$ | 1 | 620 | 2,600 | 2,600 | **READY FOR FIT-TEST PRINTING ONLY** |
+| **1.4** | AUSS-R3-04 | Fairing | Aft Body (M3/M4 Pylons & Mast Saddle) | ASA / PETG | FDM 3D Print (5 walls, 40% infill) | $\varnothing160.0 \times 205.0\text{ L}$ | 1 | 590 | 2,450 | 2,450 | **READY FOR FIT-TEST PRINTING ONLY** |
+| **1.5** | AUSS-R3-05 | Fairing | Aft Hydrodynamic Tail Cone | ASA / PETG | FDM 3D Print (100% infill) | $\varnothing160 \to 105 \times 145.0\text{ L}$ | 1 | 380 | 1,600 | 1,600 | **READY FOR FIT-TEST PRINTING ONLY** |
+| **1.6** | AUSS-R3-06 | Fairing | Interlocking Coupler Rings | PETG-CF / ASA | FDM 3D Print (100% infill) | $\varnothing152 \times \varnothing160 \times 25\text{ L}$ | 4 | 45 | 200 | 800 | **READY FOR PROTOTYPE PRINTING** |
+| **2.1** | AUSS-R3-07 | Pressure Hull | Pressure Tube Cylinder (100m/150m) | Al 6061-T6 Hard-Anodized Type III | CNC Lathe Turning & Bore Honing | $\varnothing130.0\text{ OD} \times \varnothing120.0\text{ ID} \times 400.0\text{ L}$ | 1 | 3,120 | 18,500 | 18,500 | **READY FOR PROTOTYPE PRINTING** |
+| **2.2** | AUSS-R3-08 | Pressure Hull | Forward Dual O-Ring End-Cap | Al 6061-T6 Hard-Anodized Type III | CNC 4-Axis Milling & Turning | $\varnothing136.0\text{ Flange} \times 30.0\text{ L}$ | 1 | 980 | 9,500 | 9,500 | **READY FOR PROTOTYPE PRINTING** |
+| **2.3** | AUSS-R3-09 | Pressure Hull | Aft Dual O-Ring End-Cap (9 Ports) | Al 6061-T6 Hard-Anodized Type III | CNC 4-Axis Milling & Turning | $\varnothing136.0\text{ Flange} \times 30.0\text{ L}$ | 1 | 1,020 | 11,000 | 11,000 | **READY FOR PROTOTYPE PRINTING** |
+| **2.4** | B-03 | Pressure Hull | Radial O-Rings (AS568-246 NBR 70) | Nitrile Rubber (NBR 70 Shore A) | Parker Hannifin / Standard | $\text{CS } 3.53 \times \text{ID } 113.89$ | 4 | 12 | 162 | 650 | **READY FOR PROTOTYPE PRINTING** |
+| **2.5** | B-04 | Pressure Hull | Longitudinal Tie-Rods & M6 Nylocs | 316L Stainless Steel | Precision Threaded Rod | $\text{M6} \times 550.0\text{ L}$ | 4 | 180 | 300 | 1,200 | **READY FOR PROTOTYPE PRINTING** |
+| **2.6** | B-05 | Pressure Hull | Dielectric Isolating Washers | PTFE / Virgin Nylon 6/6 | Commercial Hardware | $\text{M6 Isolating Flange Bushing}$ | 8 | 4 | 31 | 250 | **READY FOR PROTOTYPE PRINTING** |
+| **2.7** | B-11 | Pressure Hull | WetLink M10 Penetrators (IP68 150m+) | Anodized Al 6061 / Nitrile | Blue Robotics (BR-100412) | $\text{M10} \times 1.5\text{ thread}$ | 8 | 25 | 1,775 | 14,200 | **READY FOR PROTOTYPE PRINTING** |
+| **2.8** | B-12 | Pressure Hull | M10 Vacuum Purge & Vent Plug | Anodized Al 6061 / Nitrile | Blue Robotics (BR-100244) | $\text{M10} \times 1.5\text{ with Schrader}$ | 1 | 35 | 2,800 | 2,800 | **READY FOR PROTOTYPE PRINTING** |
+| **3.1** | AUSS-R3-10 | Chassis | Lower Battery Cradle (Tier 1) | PETG (100% infill) | FDM 3D Print | $82.0 \times 36.0 \times 200.0\text{ L}$ | 1 | 185 | 950 | 950 | **READY FOR FIT-TEST PRINTING ONLY** |
+| **3.2** | AUSS-R3-11 | Chassis | ESC & PDB Tray + Spreader (Tier 2) | Al 6061 (3mm) + PETG Deck | Waterjet Cut & FDM Print | $98.0 \times 8.0 \times 240.0\text{ L}$ | 1 | 240 | 1,850 | 1,850 | **READY FOR FIT-TEST PRINTING ONLY** |
+| **3.3** | AUSS-R3-12 | Chassis | Upper Avionics Deck (Tier 3) | PETG / Carbon Fibre | FDM 3D Print | $106.0 \times 8.0 \times 280.0\text{ L}$ | 1 | 210 | 1,400 | 1,400 | **READY FOR FIT-TEST PRINTING ONLY** |
+| **3.4** | AUSS-R3-13 | Chassis | Bulkhead Support Rings & Handles | PETG (100% infill) | FDM 3D Print | $\varnothing118.0 \times 12.0\text{ Thick}$ | 2 | 85 | 450 | 900 | **READY FOR FIT-TEST PRINTING ONLY** |
+| **4.1** | A-10 | Propulsion | Blue Robotics T200 Thrusters | Polycarbonate / 316 / BLDC | Blue Robotics | $\varnothing100.0 \times 113.0\text{ L}$ | 6 | 344 | 22,786 | 136,716 | **READY FOR PROTOTYPE PRINTING** |
+| **4.2** | AUSS-R3-14 | Propulsion | Horizontal Pylon Brackets (45°) | PETG-CF / ASA (100% infill) | FDM 3D Print | $42.0 \times 22.0 \times 48.0$ | 4 | 65 | 300 | 1,200 | **READY FOR FIT-TEST PRINTING ONLY** |
+| **4.3** | AUSS-R3-15 | Propulsion | Vertical Heave Pylon Brackets | PETG-CF / ASA (100% infill) | FDM 3D Print | $24.0 \times 48.0 \times 42.0$ | 2 | 70 | 375 | 750 | **READY FOR FIT-TEST PRINTING ONLY** |
+| **4.4** | B-23 | Propulsion | M3 Brass Threaded Inserts | Brass C3604 | Heat-Set Installation | $\text{M3} \times 5.7\text{ L} \times 4.6\text{ OD}$ | 24 | 1 | 15 | 350 | **READY FOR PROTOTYPE PRINTING** |
+| **5.1** | C-08 | Payload | Low-Light HD USB Camera | Acrylic Dome + PCB | Blue Robotics | $\varnothing55.0\text{ Dome Window}$ | 1 | 145 | 26,963 | 26,963 | **READY FOR PROTOTYPE PRINTING** |
+| **5.2** | C-09 | Payload | Lumen Subsea LED Lights (1500 lm) | Anodized Aluminum / LED | Blue Robotics | $\varnothing20.0 \times 45.0\text{ L}$ | 2 | 110 | 16,615 | 33,230 | **READY FOR PROTOTYPE PRINTING** |
+| **5.3** | A-08.1 | Sensors | Ping2 Sonar Altimeter (Ventral) | Polyurethane / Brass M10 | Blue Robotics | $\varnothing44.0 \times 55.0\text{ L}$ | 1 | 160 | 40,824 | 40,824 | **READY FOR PROTOTYPE PRINTING** |
+| **5.4** | A-06 | Sensors | Bar30 Depth & Pressure Sensor | Titanium / Gel M10 | Blue Robotics | $\text{M10} \times 1.5\text{ thread}$ | 1 | 45 | 8,545 | 8,545 | **READY FOR PROTOTYPE PRINTING** |
+| **5.5** | A-20 | SATCOM | RockBLOCK 9603 Iridium SBD | PCB / SMA Antenna | Ground Control | $40.0 \times 42.0 \times 12.0$ | 1 | 30 | 24,500 | 24,500 | **READY FOR PROTOTYPE PRINTING** |
+| **5.6** | AUSS-R3-16 | SATCOM | Fixed Dorsal Mast Tube & Radome | Al 6061 Tube + GRP Dome | Extrusion / Molded Dome | $\varnothing25.0 \times 350.0\text{ L} + \varnothing65\text{ Dome}$ | 1 | 320 | 4,500 | 4,500 | **READY FOR FIT-TEST PRINTING ONLY** |
+| **5.7** | B-21 | Ballast | Syntactic Buoyancy Foam Blocks | Epoxy-Glass Microspheres | Trelleborg / Gurit | $80.0 \times 22.0 \times 160.0$ | 2 | 290 | 4,250 | 8,500 | **REQUIRES ENGINEERING VALIDATION** |
+| **5.8** | B-22 | Ballast | Keel Lead/Brass Trim Ballast Slugs | Lead / Cast Brass | Custom Machined Slugs | $25.0 \times 20.0 \times 100.0$ | 4 | 250 | 400 | 1,600 | **READY FOR PROTOTYPE PRINTING** |
+| **TOTAL** | — | — | **Complete Mechanical Package** | — | — | — | **84** | **14,850 g** | — | **₹327,878** | — |
+
+---
+
+## 3. Procurement Action Plan & Lead Times
+
+1. **Long-Lead Commercial Items (4–6 Weeks):**
+   - Blue Robotics T200 Thrusters (Qty: 6) via authorized Indian distributor or direct import.
+   - WetLink M10 Penetrators and Bar30 Sensor.
+   - RockBLOCK 9603 Iridium SBD module.
+2. **Local Machine Shop Fabrication (2 Weeks):**
+   - 6061-T6 Aluminum Pressure Tube turning, boring, honing (Ra 0.4 µm), and Type III hard anodizing (50 µm thickness).
+   - Forward and Aft End-Cap 4-axis CNC turning and milling.
+   - 316L Tie-rods cutting and deburring.
+3. **In-House 3D Printing (3–5 Days):**
+   - Rapid printing of Fairing Nose Cone, Forward Body, Mid Body, Aft Body, Tail Cone, and Internal Chassis sleds using QIDI X-Max 3 / Bambu X1C in ASA and PETG.

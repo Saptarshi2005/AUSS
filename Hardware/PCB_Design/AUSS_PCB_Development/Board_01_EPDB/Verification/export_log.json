@@ -1,0 +1,43 @@
+{
+ "missing_3d": [
+  "${KICAD6_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Keystone_5000-5004_Miniature.wrl",
+  "${KICAD6_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT60PW-M_1x02_P7.20mm_Horizontal.wrl",
+  "${KICAD6_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-1200_2x06_P3.00mm_Horizontal.wrl",
+  "${KICAD6_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-0200_2x01_P3.00mm_Horizontal.wrl",
+  "${KICAD6_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal.wrl",
+  "${KICAD7_3DMODEL_DIR}/Package_SO.3dshapes/Texas_R-PDSO-G8_EP2.95x4.9mm_Mask2.4x3.1mm.wrl"
+ ],
+ "sch_pdf": [
+  0,
+  "Plotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Schematic_PDF/AUSS_PCB01_EPDB_schematic.pdf'.\n\nDone."
+ ],
+ "gerbers": [
+  0,
+  "Loading board\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Fabrication/Gerber/AUSS_PCB01_EPDB-F_Cu.gtl'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Fabrication/Gerber/AUSS_PCB01_EPDB-In1_Cu.g2'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Fabrication/Gerber/AUSS_PCB01_EPDB-In2_Cu.g3'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Fabrication/Gerber/AUSS_PCB01_EPDB-B_Cu.gbl'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Fabrication/Gerber/AUSS_PCB01_EPDB-F_Paste.gtp'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Fabrication/Gerber/AUSS_PCB01_EPDB-B_Paste.gbp'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Fabrication/Gerber/AUSS_PCB01_EPDB-F_Silkscreen.gto'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Fabrication/Gerber/AUSS_PCB01_EPDB-B_Silkscreen.gbo'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Fabrication/Gerber/AUSS_PCB01_EPDB-F_Mask.gts'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Fabrication/Gerber/AUSS_PCB01_EPDB-B_Mask.gbs'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Fabrication/Gerber/AUSS_PCB01_EPDB-Edge_Cuts.gm1'."
+ ],
+ "drill": [
+  0,
+  "Loading board\nCreated file '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Fabrication/Drill/AUSS_PCB01_EPDB-PTH.drl'\nCreated file '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Fabrication/Drill/AUSS_PCB01_EPDB-NPTH.drl'\nCreated file '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Fabrication/Drill/AUSS_PCB01_EPDB-PTH-drl_map.pdf'.\nCreated file '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Fabrication/Drill/AUSS_PCB01_EPDB-NPTH-drl_map.pdf'.\nDone."
+ ],
+ "ipc356": "ok",
+ "pos": [
+  0,
+  "Loading board"
+ ],
+ "asm_top": [
+  0,
+  "Loading board"
+ ],
+ "asm_bot": [
+  0,
+  "Loading board"
+ ],
+ "step": [
+  0,
+  "Loading board\nDetermining PCB data\nBoard Thickness from stackup: 1.620 mm\nBuild STEP data\nAdd component C103.\nAdd component U104.\nAdd component R122.\nAdd component C121.\nAdd component R120.\nAdd component C125.\nAdd component R118.\nAdd component C126.\nAdd component C114.\nAdd component C113.\nAdd component C117.\nCould not add 3D model to TP114.\nFile not found: \nCould not add 3D model to TP105.\nFile not found: \nAdd component C130.\nAdd component R128.\nAdd component C108.\nAdd component R116.\nAdd component C104.\nAdd component C116.\nCould not add 3D model to TP101.\nFile not found: \nAdd component R121.\nCould not add 3D model to TP103.\nFile not found: \nAdd component C105.\nAdd component R109.\nAdd component D105.\nAdd component F101.\nAdd component R117.\nAdd component L102.\nAdd component U105.\nAdd component R127.\nAdd component L101.\nCould not add 3D model to J103.\nFile not found: \nCould not add 3D model to J101.\nFile not found: \nAdd component D103.\nAdd component U106.\nCould not add 3D model to TP107.\nFile not found: \nAdd component J102.\nAdd component R126.\nAdd component R112.\nCould not add 3D model to TP115.\nFile not found: \nAdd component R110.\nAdd component U101.\nAdd component C132.\nAdd component D102.\nCould not add 3D model to TP113.\nFile not found: \nAdd component R124.\nAdd component R125.\nCould not add 3D model to J105.\nFile not found: \nAdd component C123.\nAdd component C118.\nCould not add 3D model to U103.\nFile not found: \nAdd component Q101.\nAdd component C119.\nAdd component C107.\nAdd component C101.\nAdd component R113.\nAdd component C115.\nAdd component R115.\nAdd component C102.\nAdd component C124.\nAdd component C120.\nCould not add 3D model to TP106.\nFile not found: \nCould not add 3D model to TP108.\nFile not found: \nAdd component R119.\nCould not add 3D model to TP104.\nFile not found: \nAdd component D101.\nAdd component C109.\nAdd component C110.\nAdd component C106.\nAdd component C131.\nAdd component R129.\nCould not add 3D model to TP102.\nFile not found: \nAdd component C122.\nAdd component F102.\nAdd component R111.\nAdd component R114.\nCould not add 3D model to J106.\nFile not found: \nCould not add 3D model to J104.\nFile not found: \nAdd component R123.\nCreate PCB solid model\nBoard outline: find 48 initial points\nBuild board main outline 1 with 48 points.\nBuild board cutouts and holes (70 hole(s)).\n\nGenerate board full shape.\nWriting STEP file\n\nSTEP file '/home/claude/cad/pkg/AUSS_PCB_Development/Board_01_EPDB/Mechanical/AUSS_PCB01_EPDB.step' created."
+ ],
+ "dxf": [
+  0,
+  "Loading board"
+ ]
+}

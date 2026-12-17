@@ -1,0 +1,165 @@
+{
+ "label": "PCB01",
+ "layers": [
+  {
+   "file": "AUSS_PCB01_EPDB-B_Cu.gbl",
+   "function": "Copper,L4,Bot",
+   "objects": 386,
+   "bbox": [
+    0.5,
+    0.5,
+    94.499,
+    109.499
+   ]
+  },
+  {
+   "file": "AUSS_PCB01_EPDB-B_Mask.gbs",
+   "function": "Soldermask,Bot",
+   "objects": 46,
+   "bbox": [
+    3.4,
+    3.4,
+    92.0,
+    106.6
+   ]
+  },
+  {
+   "file": "AUSS_PCB01_EPDB-B_Paste.gbp",
+   "function": "Paste,Bot",
+   "objects": 0,
+   "bbox": null
+  },
+  {
+   "file": "AUSS_PCB01_EPDB-B_Silkscreen.gbo",
+   "function": "Legend,Bot",
+   "objects": 46,
+   "bbox": [
+    3.4,
+    3.4,
+    92.0,
+    106.6
+   ]
+  },
+  {
+   "file": "AUSS_PCB01_EPDB-Edge_Cuts.gm1",
+   "function": "Profile,NP",
+   "objects": 8,
+   "bbox": [
+    -0.05,
+    -0.05,
+    95.05,
+    110.05
+   ]
+  },
+  {
+   "file": "AUSS_PCB01_EPDB-F_Cu.gtl",
+   "function": "Copper,L1,Top",
+   "objects": 965,
+   "bbox": [
+    0.5,
+    0.5,
+    94.499,
+    109.499
+   ]
+  },
+  {
+   "file": "AUSS_PCB01_EPDB-F_Mask.gts",
+   "function": "Soldermask,Top",
+   "objects": 247,
+   "bbox": [
+    3.4,
+    3.4,
+    92.0,
+    106.6
+   ]
+  },
+  {
+   "file": "AUSS_PCB01_EPDB-F_Paste.gtp",
+   "function": "Paste,Top",
+   "objects": 216,
+   "bbox": [
+    4.7,
+    12.95,
+    90.515,
+    98.95
+   ]
+  },
+  {
+   "file": "AUSS_PCB01_EPDB-F_Silkscreen.gto",
+   "function": "Legend,Top",
+   "objects": 4466,
+   "bbox": [
+    0.98,
+    0.51,
+    94.49,
+    109.49
+   ]
+  },
+  {
+   "file": "AUSS_PCB01_EPDB-In1_Cu.g2",
+   "function": "Copper,L2,Inr",
+   "objects": 358,
+   "bbox": [
+    0.5,
+    0.5,
+    94.499,
+    109.499
+   ]
+  },
+  {
+   "file": "AUSS_PCB01_EPDB-In2_Cu.g3",
+   "function": "Copper,L3,Inr",
+   "objects": 358,
+   "bbox": [
+    0.5,
+    0.5,
+    94.499,
+    109.499
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "file": "AUSS_PCB01_EPDB-NPTH.drl",
+   "hits": 9,
+   "tools": {
+    "3.0": 5,
+    "3.2": 4
+   }
+  },
+  {
+   "file": "AUSS_PCB01_EPDB-PTH.drl",
+   "hits": 357,
+   "tools": {
+    "0.2": 24,
+    "0.3": 296,
+    "0.6": 2,
+    "1.0": 11,
+    "1.02": 22,
+    "2.7": 2
+   }
+  }
+ ],
+ "checks": [
+  [
+   "Board outline (Edge_Cuts) size 95.10 x 110.10 mm vs PCB 95.10 x 110.10 mm; origin at board corner",
+   "PASS"
+  ],
+  [
+   "All layer extents fall inside the board profile (same origin/units = aligned)",
+   "PASS"
+  ],
+  [
+   "Required layers present (4 copper, 2 mask, top legend, top paste, profile); no duplicates: 11 files",
+   "PASS"
+  ],
+  [
+   "PTH drill hits 357 = board PTH pads 61 + vias 296",
+   "PASS"
+  ],
+  [
+   "NPTH drill hits 9 = board NPTH pads 9",
+   "PASS"
+  ]
+ ]
+}

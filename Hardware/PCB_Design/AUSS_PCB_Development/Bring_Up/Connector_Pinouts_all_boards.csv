@@ -1,0 +1,97 @@
+Board,Connector,Pin,Net,Part,Description
+PCB-01,J101,1,GND,XT60PW-M,"XT60 PCB male right-angle (pad 1 = NEG, pad 2 = POS per footprint silkscreen)"
+PCB-01,J101,2,VBAT_E,XT60PW-M,"XT60 PCB male right-angle (pad 1 = NEG, pad 2 = POS per footprint silkscreen)"
+PCB-01,J102,1,SENSE_P,BM04B-GHS-TBT,JST-GH 4-pin vertical SMD header
+PCB-01,J102,2,SENSE_N,BM04B-GHS-TBT,JST-GH 4-pin vertical SMD header
+PCB-01,J102,3,NC,BM04B-GHS-TBT,JST-GH 4-pin vertical SMD header
+PCB-01,J102,4,NC,BM04B-GHS-TBT,JST-GH 4-pin vertical SMD header
+PCB-01,J103,1,VBAT_JET,43045-0400,Micro-Fit 3.0 header 2x2 right-angle
+PCB-01,J103,2,VBAT_JET,43045-0400,Micro-Fit 3.0 header 2x2 right-angle
+PCB-01,J103,3,GND,43045-0400,Micro-Fit 3.0 header 2x2 right-angle
+PCB-01,J103,4,GND,43045-0400,Micro-Fit 3.0 header 2x2 right-angle
+PCB-01,J104,1,V_ACT,43045-0400,Micro-Fit 3.0 header 2x2 right-angle
+PCB-01,J104,2,V_ACT,43045-0400,Micro-Fit 3.0 header 2x2 right-angle
+PCB-01,J104,3,GND,43045-0400,Micro-Fit 3.0 header 2x2 right-angle
+PCB-01,J104,4,GND,43045-0400,Micro-Fit 3.0 header 2x2 right-angle
+PCB-01,J105,1,+5V_CTRL,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-01,J105,2,+5V_CTRL,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-01,J105,3,GND,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-01,J105,4,GND,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-01,J105,5,I2C_SDA,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-01,J105,6,I2C_SCL,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-01,J105,7,GND,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-01,J105,8,+3V3_P,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-01,J105,9,INA_ALERT_N,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-01,J105,10,ACT_PWR_EN,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-01,J105,11,ACT_IMON,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-01,J105,12,EFUSE_FLT_N,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-01,J106,1,+5V_AUX,43045-0200,Micro-Fit 3.0 header 2 ckt right-angle
+PCB-01,J106,2,GND,43045-0200,Micro-Fit 3.0 header 2 ckt right-angle
+PCB-02,J201,1,+5V_CTRL,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-02,J201,2,+5V_CTRL,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-02,J201,3,GND,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-02,J201,4,GND,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-02,J201,5,I2C_SDA,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-02,J201,6,I2C_SCL,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-02,J201,7,GND,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-02,J201,8,+3V3_P,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-02,J201,9,INA_ALERT_N,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-02,J201,10,ACT_PWR_EN,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-02,J201,11,ACT_IMON,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-02,J201,12,EFUSE_FLT_N,43045-1200,Micro-Fit 3.0 header 2x6 right-angle
+PCB-02,J202,1,+5V_SAT,43045-1400,Micro-Fit 3.0 header 2x7 right-angle
+PCB-02,J202,2,+5V_SAT,43045-1400,Micro-Fit 3.0 header 2x7 right-angle
+PCB-02,J202,3,GND,43045-1400,Micro-Fit 3.0 header 2x7 right-angle
+PCB-02,J202,4,GND,43045-1400,Micro-Fit 3.0 header 2x7 right-angle
+PCB-02,J202,5,SAT_TXD,43045-1400,Micro-Fit 3.0 header 2x7 right-angle
+PCB-02,J202,6,SAT_RXD,43045-1400,Micro-Fit 3.0 header 2x7 right-angle
+PCB-02,J202,7,SAT_ONOFF,43045-1400,Micro-Fit 3.0 header 2x7 right-angle
+PCB-02,J202,8,SAT_NETAV,43045-1400,Micro-Fit 3.0 header 2x7 right-angle
+PCB-02,J202,9,+3V3_GNSS,43045-1400,Micro-Fit 3.0 header 2x7 right-angle
+PCB-02,J202,10,GNSS_TXD,43045-1400,Micro-Fit 3.0 header 2x7 right-angle
+PCB-02,J202,11,GNSS_RXD,43045-1400,Micro-Fit 3.0 header 2x7 right-angle
+PCB-02,J202,12,SHIELD_DRAIN,43045-1400,Micro-Fit 3.0 header 2x7 right-angle
+PCB-02,J202,13,PROBE_A,43045-1400,Micro-Fit 3.0 header 2x7 right-angle
+PCB-02,J202,14,PROBE_B,43045-1400,Micro-Fit 3.0 header 2x7 right-angle
+PCB-02,J203,1,+5V_DRV,BM06B-GHS-TBT,JST-GH 6-pin vertical SMD header
+PCB-02,J203,2,VBE_PUMP,BM06B-GHS-TBT,JST-GH 6-pin vertical SMD header
+PCB-02,J203,3,GND,BM06B-GHS-TBT,JST-GH 6-pin vertical SMD header
+PCB-02,J203,4,VBE_VALVE,BM06B-GHS-TBT,JST-GH 6-pin vertical SMD header
+PCB-02,J203,5,GND,BM06B-GHS-TBT,JST-GH 6-pin vertical SMD header
+PCB-02,J203,6,VBE_DIR,BM06B-GHS-TBT,JST-GH 6-pin vertical SMD header
+PCB-02,J204,1,+3V3_P,BM04B-GHS-TBT,JST-GH 4-pin vertical SMD header
+PCB-02,J204,2,I2C_SCL,BM04B-GHS-TBT,JST-GH 4-pin vertical SMD header
+PCB-02,J204,3,I2C_SDA,BM04B-GHS-TBT,JST-GH 4-pin vertical SMD header
+PCB-02,J204,4,GND,BM04B-GHS-TBT,JST-GH 4-pin vertical SMD header
+PCB-02,J205,1,GND,BM04B-GHS-TBT,JST-GH 4-pin vertical SMD header
+PCB-02,J205,2,GNSS_TX_J,BM04B-GHS-TBT,JST-GH 4-pin vertical SMD header
+PCB-02,J205,3,GNSS_RX_J,BM04B-GHS-TBT,JST-GH 4-pin vertical SMD header
+PCB-02,J205,4,NC,BM04B-GHS-TBT,JST-GH 4-pin vertical SMD header
+PCB-02,J206,1,T_PROGRAM,61201021621,2x5 2.54 mm shrouded box header (debug)
+PCB-02,J206,2,T_ONOFF,61201021621,2x5 2.54 mm shrouded box header (debug)
+PCB-02,J206,3,DBG_TX7,61201021621,2x5 2.54 mm shrouded box header (debug)
+PCB-02,J206,4,DBG_RX7,61201021621,2x5 2.54 mm shrouded box header (debug)
+PCB-02,J206,5,DBG_GPIO1,61201021621,2x5 2.54 mm shrouded box header (debug)
+PCB-02,J206,6,DBG_GPIO2,61201021621,2x5 2.54 mm shrouded box header (debug)
+PCB-02,J206,7,T_3V3,61201021621,2x5 2.54 mm shrouded box header (debug)
+PCB-02,J206,8,GND,61201021621,2x5 2.54 mm shrouded box header (debug)
+PCB-02,J206,9,GND,61201021621,2x5 2.54 mm shrouded box header (debug)
+PCB-02,J206,10,GND,61201021621,2x5 2.54 mm shrouded box header (debug)
+PCB-02,JP201,1,+3V3_P,-,"Solder jumper, bridged by default (cut to open)"
+PCB-02,JP201,2,PU_SDA,-,"Solder jumper, bridged by default (cut to open)"
+PCB-02,JP202,1,+3V3_P,-,"Solder jumper, bridged by default (cut to open)"
+PCB-02,JP202,2,PU_SCL,-,"Solder jumper, bridged by default (cut to open)"
+PCB-03,J301,1,V_ACT,43045-0400,Micro-Fit 3.0 header 2x2 right-angle
+PCB-03,J301,2,V_ACT,43045-0400,Micro-Fit 3.0 header 2x2 right-angle
+PCB-03,J301,3,GND,43045-0400,Micro-Fit 3.0 header 2x2 right-angle
+PCB-03,J301,4,GND,43045-0400,Micro-Fit 3.0 header 2x2 right-angle
+PCB-03,J302,1,+5V_DRV,BM06B-GHS-TBT,JST-GH 6-pin vertical SMD header
+PCB-03,J302,2,VBE_PUMP,BM06B-GHS-TBT,JST-GH 6-pin vertical SMD header
+PCB-03,J302,3,GND,BM06B-GHS-TBT,JST-GH 6-pin vertical SMD header
+PCB-03,J302,4,VBE_VALVE,BM06B-GHS-TBT,JST-GH 6-pin vertical SMD header
+PCB-03,J302,5,GND,BM06B-GHS-TBT,JST-GH 6-pin vertical SMD header
+PCB-03,J302,6,VBE_DIR,BM06B-GHS-TBT,JST-GH 6-pin vertical SMD header
+PCB-03,J303,1,V_ACT,43045-0200,Micro-Fit 3.0 header 2 ckt right-angle
+PCB-03,J303,2,PUMP_N,43045-0200,Micro-Fit 3.0 header 2 ckt right-angle
+PCB-03,J304,1,V_ACT,43045-0200,Micro-Fit 3.0 header 2 ckt right-angle
+PCB-03,J304,2,VALVE_N,43045-0200,Micro-Fit 3.0 header 2 ckt right-angle

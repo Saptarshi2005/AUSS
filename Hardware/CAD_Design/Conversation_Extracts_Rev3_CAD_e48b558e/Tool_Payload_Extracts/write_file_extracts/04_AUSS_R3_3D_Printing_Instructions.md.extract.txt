@@ -1,0 +1,85 @@
+# Original target path in conversation: /Users/saptarshimajumder/Desktop/AUSS/CAD Diagram/10_3D_Printing_Instructions/AUSS_R3_3D_Printing_Instructions.md
+# Extracted from Antigravity conversation e48b558e-f818-44b0-a3bb-a426e694d74f step 142 (Conversation Extract - NOT a verified original engineering file on disk)
+
+# AUSS Revision 3 — Production 3D Printing and Slicing Guidelines
+
+**Document ID:** AUSS-MFG-3DP-001  
+**Project:** Autonomous Underwater Surveillance Submarine (AUSS)  
+**Author:** Saptarshi Majumder, Department of ECE, JIS College of Engineering  
+**Revision:** 3.0  
+**Date:** 30 November 2026  
+**Status:** APPROVED FOR ADDITIVE MANUFACTURING  
+
+---
+
+## 1. Material Selection Matrix for Marine Underwater Robotics
+
+> [!WARNING]
+> **STRICT PROHIBITION OF PLA (POLYLACTIC ACID):**  
+> Under no circumstances may PLA or PLA-Plus be used for any wetted or structural AUSS components. PLA absorbs water rapidly (up to 4.5% by weight in 72 hours), swells, undergoes hydrolytic polymer chain scission, and softens catastrophically at temperatures above 52°C (easily reached on an exposed sunlit boat deck).
+
+### Approved Engineering Filaments
+
+| Filament Material | Recommended Applications | Heat Deflection Temp (0.45 MPa) | Water Absorption (24h) | Interlayer Adhesion Quality | Chemical & UV Resistance |
+|---|---|---|---|---|---|
+| **ASA (Acrylonitrile Styrene Acrylate)** | **Primary Fairing Shells** (Nose, Body sections, Tail cone) | **96°C** | **< 0.25%** | Excellent (enclosed chamber required) | **Superior UV stability**, unaffected by seawater, salts, and motor lubricants. |
+| **PETG (Polyethylene Terephthalate Glycol)** | **Internal Chassis Sleds** (Battery cradle, avionics trays) | **72°C** | **< 0.15%** | Exceptional (near-isotropic tensile) | High impact ductility, excellent chemical resistance, low warping. |
+| **PETG-CF / PA-CF (Carbon-Fiber Reinforced)** | **Thruster Pylon Brackets** & Mechanical Couplers | **80°C / 140°C** | **< 0.10%** | Outstanding mechanical stiffness | High flexural modulus ($> 5.5\text{ GPa}$), prevents pylon deflection under $5.25\text{ kgf}$ motor thrust. |
+
+---
+
+## 2. Global Slicer Settings (FDM / FFF)
+
+- **Target Machine:** 300 × 300 × 300 mm usable envelope (QIDI X-Max 3, Bambu Lab X1C / P1S, Voron 2.4 300, Creality K1 Max).
+- **Target Slicer:** QIDI Print / PrusaSlicer / Bambu Studio / OrcaSlicer.
+
+| Parameter | Fairing Shell Segments (ASA) | Thruster Mount Brackets (PETG-CF) | Internal Chassis Sleds (PETG) |
+|---|---|---|---|
+| **Nozzle Diameter** | 0.40 mm or 0.60 mm | 0.40 mm (Hardened Steel) | 0.40 mm (Brass or Steel) |
+| **Layer Height** | 0.20 mm | 0.16 mm | 0.20 mm |
+| **First Layer Height** | 0.24 mm | 0.20 mm | 0.24 mm |
+| **Perimeter Walls** | **5 walls (2.4 mm solid)** | **8 walls (solid perimeter)** | **4 walls (1.8 mm)** |
+| **Top / Bottom Solid Layers** | 6 top / 6 bottom | 6 top / 6 bottom | 5 top / 5 bottom |
+| **Infill Percentage & Pattern** | **40% Gyroid** | **100% Rectilinear** | **35% Gyroid** |
+| **Extruder Temperature** | 255°C – 265°C | 250°C – 260°C | 240°C – 250°C |
+| **Build Plate Temperature** | 95°C – 105°C (Enclosed) | 80°C – 85°C (Textured PEI) | 75°C – 80°C (PEI) |
+| **Part Cooling Fan** | 15% – 20% (Low to prevent warp) | 25% – 35% | 35% – 50% |
+| **Bed Adhesion** | 6 mm Outer Brim | 4 mm Outer Brim | Skirt only |
+| **Chamber Temperature** | Heated / Passive 50°C–60°C | Ambient / 35°C | Ambient / 30°C |
+
+---
+
+## 3. Component-by-Component Print Configuration Table
+
+| Part Filename | Usable Envelope ($X \times Y \times Z$, mm) | Recommended Bed Orientation | Support Requirements | Infill % | Est. Print Time (0.4 Nozzle) | Material Mass (g) |
+|---|---|---|---|---|---|---|
+| `AUSS_R3_01_Fairing_Nose_Cone.stl` | $160.0 \times 160.0 \times 140.0$ | Flat base ring on bed ($Z=0$), tip up | Tree supports under camera port overhang only | 100% | 14h 30m | 420 g (ASA) |
+| `AUSS_R3_02_Fairing_Forward_Body.stl` | $160.0 \times 160.0 \times 205.0$ | Vertical cylinder axis Z on bed | Tree supports under 45° pylon cantilever arms | 40% Gyroid | 18h 15m | 580 g (ASA) |
+| `AUSS_R3_03_Fairing_Mid_Body.stl` | $160.0 \times 160.0 \times 205.0$ | Vertical cylinder axis Z on bed | Tree supports under vertical pylon flanges | 40% Gyroid | 19h 45m | 620 g (ASA) |
+| `AUSS_R3_04_Fairing_Aft_Body.stl` | $160.0 \times 160.0 \times 205.0$ | Vertical cylinder axis Z on bed | Tree supports under 45° aft pylon cantilever arms | 40% Gyroid | 18h 40m | 590 g (ASA) |
+| `AUSS_R3_05_Fairing_Tail_Cone.stl` | $160.0 \times 160.0 \times 145.0$ | Wide forward rim on bed ($Z=0$), taper up | None (cone angle $18^\circ$ self-supporting) | 100% | 13h 20m | 380 g (ASA) |
+| `AUSS_R3_06_Interlocking_Coupler.stl` | $160.0 \times 160.0 \times 25.0$ | Flat on bed | None | 100% | 2h 10m | 45 g (PETG-CF) |
+| `AUSS_R3_09_Chassis_Battery_Cradle.stl`| $82.0 \times 36.0 \times 200.0$ | Flat bottom base on bed | None (chamfered strap slots) | 100% | 7h 15m | 185 g (PETG) |
+| `AUSS_R3_10_Chassis_ESC_Tray.stl` | $98.0 \times 8.0 \times 240.0$ | Flat tray face on bed | None | 50% | 6h 30m | 240 g (PETG) |
+| `AUSS_R3_11_Chassis_Avionics_Tray.stl`| $106.0 \times 8.0 \times 280.0$ | Flat deck face on bed | None | 40% | 6h 50m | 210 g (PETG) |
+| `AUSS_R3_12_Thruster_Bracket_H.stl` | $42.0 \times 22.0 \times 48.0$ | Mounting flange flat on bed | Minimal snug support under T200 motor face | 100% | 2h 45m | 65 g (PETG-CF) |
+| `AUSS_R3_13_Thruster_Bracket_V.stl` | $24.0 \times 48.0 \times 42.0$ | Base flange flat on bed | None | 100% | 2h 30m | 70 g (PETG-CF) |
+| `AUSS_R3_14_Camera_Light_Rig.stl` | $62.0 \times 40.0 \times 25.0$ | Base ring on bed | Minimal | 100% | 2h 15m | 55 g (PETG) |
+| `AUSS_R3_15_SATCOM_Radome.stl` | $65.0 \times 65.0 \times 100.0$ | Base rim on bed, dome up | None (dome radius self-supporting) | 100% | 3h 40m | 85 g (PETG/ASA) |
+
+---
+
+## 4. Post-Processing & Threaded Insert Installation
+
+### 4.1 M3 Brass Heat-Set Insert Installation
+All thruster brackets and modular fairing interlocks feature pre-molded pilot holes ($\varnothing4.0\text{ mm} \times 6.0\text{ mm}$ deep) designed for standard **M3 × 5.7 mm C3604 brass knurled heat-set inserts**:
+1. Set soldering iron with a conical or dedicated insert tip to **240°C–250°C**.
+2. Place the brass insert squarely over the pilot hole.
+3. Gently press the heated iron tip into the center of the insert without applying excessive lateral force.
+4. Allow thermal conduction to melt the surrounding plastic (2–3 seconds) until the insert sinks flush with the part surface.
+5. Remove iron and hold insert perpendicular until cooled (5 seconds). Never over-insert below flush level.
+
+### 4.2 Watertight Surface Sealing for Flooded Fairings
+To prevent micro-porosity and biofilm accumulation in 3D-printed layers:
+- **ASA Smoothing:** Wipe exterior fairing surfaces with an acetone-dampened lint-free cloth or vapor smooth for 20 minutes in a sealed chamber.
+- **Epoxy Sealing (Alternative):** Brush a thin coat of low-viscosity marine laminating epoxy (West System 105/206 or TotalBoat) onto wetted surfaces to form a glass-smooth hydrodynamic skin.

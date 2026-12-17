@@ -1,0 +1,41 @@
+{
+ "missing_3d": [
+  "${KICAD6_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Keystone_5000-5004_Miniature.wrl",
+  "${KICAD6_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-1200_2x06_P3.00mm_Horizontal.wrl",
+  "${KICAD6_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-1400_2x07_P3.00mm_Horizontal.wrl",
+  "${KICAD6_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1812_4532Metric.wrl"
+ ],
+ "sch_pdf": [
+  0,
+  "Plotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Schematic_PDF/AUSS_PCB02_CIB_schematic.pdf'.\n\nDone."
+ ],
+ "gerbers": [
+  0,
+  "Loading board\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Fabrication/Gerber/AUSS_PCB02_CIB-F_Cu.gtl'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Fabrication/Gerber/AUSS_PCB02_CIB-In1_Cu.g2'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Fabrication/Gerber/AUSS_PCB02_CIB-In2_Cu.g3'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Fabrication/Gerber/AUSS_PCB02_CIB-B_Cu.gbl'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Fabrication/Gerber/AUSS_PCB02_CIB-F_Paste.gtp'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Fabrication/Gerber/AUSS_PCB02_CIB-B_Paste.gbp'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Fabrication/Gerber/AUSS_PCB02_CIB-F_Silkscreen.gto'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Fabrication/Gerber/AUSS_PCB02_CIB-B_Silkscreen.gbo'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Fabrication/Gerber/AUSS_PCB02_CIB-F_Mask.gts'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Fabrication/Gerber/AUSS_PCB02_CIB-B_Mask.gbs'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Fabrication/Gerber/AUSS_PCB02_CIB-Edge_Cuts.gm1'."
+ ],
+ "drill": [
+  0,
+  "Loading board\nCreated file '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Fabrication/Drill/AUSS_PCB02_CIB-PTH.drl'\nCreated file '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Fabrication/Drill/AUSS_PCB02_CIB-NPTH.drl'\nCreated file '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Fabrication/Drill/AUSS_PCB02_CIB-PTH-drl_map.pdf'.\nCreated file '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Fabrication/Drill/AUSS_PCB02_CIB-NPTH-drl_map.pdf'.\nDone."
+ ],
+ "ipc356": "ok",
+ "pos": [
+  0,
+  "Loading board"
+ ],
+ "asm_top": [
+  0,
+  "Loading board"
+ ],
+ "asm_bot": [
+  0,
+  "Loading board"
+ ],
+ "step": [
+  0,
+  "Loading board\nDetermining PCB data\nBoard Thickness from stackup: 1.620 mm\nBuild STEP data\nAdd component C209.\nAdd component R202.\nAdd component R208.\nAdd component U201.\nAdd component R230.\nAdd component R231.\nAdd component C210.\nAdd component R217.\nAdd component C205.\nAdd component R209.\nAdd component D213.\nAdd component R214.\nAdd component D210.\nAdd component D211.\nAdd component C213.\nCould not add 3D model to J201.\nFile not found: \nAdd component C202.\nAdd component D204.\nAdd component R226.\nAdd component R225.\nAdd component R206.\nAdd component D209.\nCould not add 3D model to TP203.\nFile not found: \nAdd component C203.\nAdd component FB201.\nCould not add 3D model to TP206.\nFile not found: \nAdd component D202.\nCould not add 3D model to TP210.\nFile not found: \nAdd component R203.\nAdd component R219.\nAdd component J204.\nAdd component R221.\nAdd component D207.\nAdd component D205.\nAdd component D208.\nAdd component R220.\nAdd component J206.\nAdd component R232.\nAdd component D203.\nCould not add 3D model to TP205.\nFile not found: \nAdd component R211.\nAdd component R216.\nAdd component D206.\nAdd component R227.\nAdd component C208.\nAdd component D201.\nAdd component R204.\nCould not add 3D model to TP207.\nFile not found: \nAdd component C206.\nAdd component C214.\nCould not add 3D model to TP202.\nFile not found: \nCould not add 3D model to TP204.\nFile not found: \nAdd component C211.\nAdd component U202.\nAdd component Q201.\nAdd component R213.\nAdd component R223.\nCould not add 3D model to F201.\nFile not found: \nAdd component R224.\nCould not add 3D model to J202.\nFile not found: \nAdd component R207.\nAdd component R215.\nAdd component C204.\nAdd component R222.\nAdd component C207.\nAdd component R210.\nAdd component C212.\nAdd component R228.\nAdd component C201.\nAdd component FB202.\nAdd component R218.\nAdd component J205.\nCould not add 3D model to TP209.\nFile not found: \nAdd component J203.\nAdd component R229.\nAdd component D212.\nAdd component C215.\nCould not add 3D model to TP201.\nFile not found: \nAdd component R212.\nAdd component FB203.\nCreate PCB solid model\nBoard outline: find 48 initial points\nBuild board main outline 1 with 48 points.\nBuild board cutouts and holes (103 hole(s)).\n\nGenerate board full shape.\nWriting STEP file\n\nSTEP file '/home/claude/cad/pkg/AUSS_PCB_Development/Board_02_CIB/Mechanical/AUSS_PCB02_CIB.step' created."
+ ],
+ "dxf": [
+  0,
+  "Loading board"
+ ]
+}

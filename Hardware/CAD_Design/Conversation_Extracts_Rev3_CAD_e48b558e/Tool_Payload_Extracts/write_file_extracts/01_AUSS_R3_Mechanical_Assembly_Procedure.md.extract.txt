@@ -1,0 +1,156 @@
+# Original target path in conversation: /Users/saptarshimajumder/Desktop/AUSS/CAD Diagram/06_Exploded_Assembly_Diagrams/AUSS_R3_Mechanical_Assembly_Procedure.md
+# Extracted from Antigravity conversation e48b558e-f818-44b0-a3bb-a426e694d74f step 122 (Conversation Extract - NOT a verified original engineering file on disk)
+
+# AUSS Revision 3 — Step-by-Step Mechanical Assembly and Installation Procedure
+
+**Document ID:** AUSS-SOP-MECH-001  
+**Project:** Autonomous Underwater Surveillance Submarine (AUSS)  
+**Author:** Saptarshi Majumder, Department of ECE, JIS College of Engineering  
+**Revision:** 3.0  
+**Date:** 30 November 2026  
+**Status:** APPROVED FOR MECHANICAL INTEGRATION  
+
+---
+
+## 1. Safety and Pre-Assembly Verification
+
+> [!CAUTION]
+> **HIGH-VOLTAGE & VACUUM SAFETY PRECAUTIONS:**  
+> 1. Never connect the 4S Li-ion battery pack to the power distribution board until the full dry-bench test is complete and the main safety fuse (F1) is verified.  
+> 2. Never close an O-ring gland without inspecting for particulate contamination, hair, or scratches under 10× magnification.  
+> 3. Always apply a thin, uniform film of Molykote 111 or Parker Super O-Lube to all O-rings prior to insertion. Never insert dry elastomer into dry aluminum.
+
+### Required Tools and Equipment
+- Metric Hex Key Set (1.5 mm, 2.0 mm, 2.5 mm, 3.0 mm, 4.0 mm, 5.0 mm).
+- Calibrated Torque Wrench (0.5 Nm to 10.0 Nm range).
+- 10 mm Open-End Wrench (for M6 tie-rod nuts and M10 penetrator flats).
+- Hand Vacuum Pump with Bourdon Vacuum Gauge (0 to -100 kPa / 0 to -30 inHg).
+- Syringe Applicator for Silicone Grease (Molykote 111).
+- Threadlocker (Loctite 243 Medium Strength Blue) and Anti-Seize / Tef-Gel.
+- Digital Vernier Caliper (0.01 mm resolution).
+
+---
+
+## 2. Master Assembly Sequence
+
+The mechanical assembly proceeds in five sequential stages:
+1. **Stage 1: Internal Sliding Chassis Integration**
+2. **Stage 2: Pressure Vessel Sealing and Vacuum Testing**
+3. **Stage 3: Propulsion and External Sensor Mounting**
+4. **Stage 4: Modular Hydrodynamic Fairing Assembly**
+5. **Stage 5: Final Dry-Weight Ballast Trimming and Pre-Deployment Checkout**
+
+```mermaid
+flowchart TD
+    A["Stage 1: Internal Chassis Sled Assembly"] --> B["Stage 2: Pressure Vessel Sealing & Vacuum Decay Test"]
+    B --> C["Stage 3: T200 Thrusters & External Sensor Mounting"]
+    C --> D["Stage 4: Modular Fairing Integration & Tie-Rod Clamping"]
+    D --> E["Stage 5: Ballast / Syntactic Foam Trimming (BG >= 18 mm)"]
+```
+
+---
+
+### Stage 1: Internal Sliding Chassis Sled Assembly
+
+1. **Tier 1 (Lower Battery Sled):**
+   - Place the 4S10P Samsung INR18650-35E battery pack into the contoured base of `AUSS_R3_09_Chassis_Battery_Cradle`.
+   - Seat the Daly 4S 60A BMS in the designated forward recess.
+   - Secure the pack using two 25 mm wide hook-and-loop straps routed through the chassis base channels.
+   - Verify that the total cradle mass is centered along the longitudinal centerline ($Y=0$) to eliminate static roll bias.
+
+2. **Tier 2 (Middle Power & ESC Sled):**
+   - Fasten the 3.0 mm thick 6061-T6 aluminum thermal heat-spreader plate to the underside of `AUSS_R3_10_Chassis_ESC_Tray`.
+   - Apply thermal interface pads (Bergquist Gap Pad 1.5 mm) between the metal heatsink backs of the 6 × Blue Robotics Basic ESCs and the spreader plate.
+   - Secure the 6 ESCs using M3 nylon screws.
+   - Mount the Power Distribution Board (PDB) and Holybro PM02 V3 power module in the center bay. Connect 12 AWG silicone leads from ESC power inputs to the PDB terminal blocks.
+
+3. **Tier 3 (Upper Avionics Sled):**
+   - Install the Holybro Pixhawk 6C flight controller onto the center anti-vibration damping platform using four silicone elastomer standoffs.
+   - Install the NVIDIA Jetson Orin Nano Developer Kit onto four M3 × 8 mm brass standoffs at the forward-port position.
+   - Install the Raspberry Pi 4 Model B onto four M2.5 × 6 mm standoffs at the forward-starboard position.
+   - Mount the BNO085 9-DOF AHRS breakout board on rigid standoffs directly along the vehicle centerline, isolated from high-current DC cables.
+   - Connect internal signal harnesses (JST-GH telemetry cables, USB data interconnects, and ESC PWM signal lines).
+
+4. **Structural Interlock:**
+   - Fasten the forward and aft 118 mm OD bulkhead rings to the 3-tier chassis assembly using M3 × 12 mm socket head cap screws. Verify smooth sliding insertion into a test 120.0 mm bore.
+
+---
+
+### Stage 2: Pressure Vessel Sealing & Vacuum Decay Test
+
+1. **Penetrator Installation:**
+   - On the forward end-cap (`AUSS_R3_07_EndCap_Forward`), install 4 × M10 penetrators (Camera, Subsea Lights, Sonar, Bar30) with nitrile face-seal O-rings. Torque to 3.5 Nm.
+   - On the aft end-cap (`AUSS_R3_08_EndCap_Aft`), install 8 × M10 penetrators (6 × T200 motor leads, SATCOM feedline, Tether umbilical) and the center M10 vacuum purge plug. Torque all to 3.5 Nm.
+
+2. **O-Ring Gland Preparation:**
+   - Inspect the dual radial O-ring glands on both end-caps under 10× magnification for microscopic scratches.
+   - Clean with isopropyl alcohol and lint-free wipes.
+   - Coat four AS568-246 NBR 70 Shore A O-rings (CS 3.53 mm, ID 113.89 mm) with Molykote 111 silicone grease.
+   - Stretch the O-rings into the glands (stretch = 2.4%, well below the 5.0% maximum allowable). Verify zero twist.
+
+3. **Tube Insertion:**
+   - Lightly grease the 15° lead-in chamfers and the interior bore of `AUSS_R3_06_Pressure_Hull_Tube`.
+   - Slide the complete internal chassis sled into the tube from the forward end.
+   - Align the forward end-cap plug with the tube bore and press firmly until the flange seats flush against the tube face.
+   - Connect the internal harnesses to the aft penetrator tails.
+   - Press the aft end-cap plug into the tube bore until fully seated.
+
+4. **Longitudinal Tie-Rod Clamping:**
+   - Pass 4 × M6 × 550 mm 316L stainless steel threaded rods through the end-cap flange holes.
+   - Fit PTFE / nylon dielectric isolating washers, stainless steel flat washers, and M6 316L nyloc nuts onto both ends.
+   - Progressively tighten opposite pairs of nuts in a cross pattern to **4.5 Nm torque**.
+
+5. **Vacuum Decay Verification:**
+   - Connect the hand vacuum pump to the center aft Schrader purge valve.
+   - Evacuate the hull to **-50 kPa (-7.25 psig)**.
+   - Seal the valve and monitor pressure for **30 minutes**.
+   - **Acceptance Criterion:** Pressure rise must be **< 0.5 kPa over 30 minutes**. Any faster rise indicates O-ring pinching or penetrator seal failure.
+
+---
+
+### Stage 3: Propulsion & External Sensor Integration
+
+1. **T200 Thruster Assembly:**
+   - Take the 6 × Blue Robotics T200 thrusters.
+   - Note propeller rotation: M1 (CW), M2 (CCW), M3 (CCW), M4 (CW), M5 (CW), M6 (CCW).
+   - Bolt horizontal thrusters M1 and M2 to the forward swept pylons using 4 × M3 × 16 mm stainless steel screws on the 19.05 mm square pattern. Torque to 1.2 Nm.
+   - Bolt aft thrusters M3 and M4 to the aft swept pylons.
+   - Bolt vertical thrusters M5 and M6 to the mid-body vertical pylons.
+   - Route thruster 3-phase leads through fairlead clips into their respective aft M10 penetrators.
+
+2. **External Sensors:**
+   - Mount the Low-Light HD USB camera into the forward camera rig behind the 55 mm optical dome window.
+   - Mount the dual Lumen subsea LEDs into the port/starboard nose bosses, canted inward at 15°.
+   - Mount the Ping2 sonar altimeter in the ventral keel shoe with its face unobstructed across the 25° acoustic beam.
+   - Install the Bar30 pressure sensor in the keel penetrator port.
+   - Clamp the SATCOM mast tube into the aft dorsal saddle and mount the GRP radome.
+
+---
+
+### Stage 4: Modular Hydrodynamic Fairing Assembly
+
+1. Slide `AUSS_R3_03_Fairing_Mid_Body` over the sealed aluminum pressure hull.
+2. Align the forward stepped interlocking joint of `AUSS_R3_02_Fairing_Forward_Body` with the mid-body. Insert 6 × M3 × 10 mm button-head stainless screws into the perimeter tapped holes.
+3. Align `AUSS_R3_04_Fairing_Aft_Body` with the aft end of the mid-body. Secure with M3 button-head screws.
+4. Align `AUSS_R3_01_Fairing_Nose_Cone` with the forward body. Fasten perimeter screws.
+5. Align `AUSS_R3_05_Fairing_Tail_Cone` with the aft body. Fasten perimeter screws.
+6. Verify that all 16 flood and drain slots along the crown and keel are completely clear of wiring, allowing rapid flooding upon immersion.
+
+---
+
+### Stage 5: Dry-Weight Ballast & Pre-Deployment Checkout
+
+1. **Mass & Center of Gravity Check:**
+   - Place the fully assembled dry vehicle on dual electronic scales (forward and aft) to measure total mass ($M_{\text{dry}} = 14.85\text{ kg}$).
+   - Verify longitudinal CG location is within ±5 mm of vehicle midship ($Z = 450\text{ mm}$).
+2. **Syntactic Foam & Keel Ballast Tuning:**
+   - Install pre-cut blocks of 150 msw-rated syntactic foam into the upper crown of the mid-body fairing.
+   - Install lead/brass trim weights into the lower keel ballast bay.
+   - Calculate metacentric height:
+     $$\overline{BG} = Z_{\text{CB}} - Z_{\text{CG}} \ge 18.0\text{ mm}$$
+     This guarantees positive righting moment in both roll and pitch.
+3. **Bench Spin Test:**
+   - Connect USB tether to Raspberry Pi 4 (BlueOS).
+   - In ArduSub / QGroundControl, navigate to **Vehicle Setup → Motors**.
+   - Perform motor spin test at 10% throttle: confirm correct spin direction and thrust vector for motors 1 through 6 per Table 6.2 of the Master Engineering Handbook.
+   - Set all motors to neutral (1500 µs) before disconnecting tether.

@@ -1,0 +1,569 @@
+[
+ {
+  "id": "B-01",
+  "q": "Bus range (4S Li-ion, BMS UVP 2.8 V/cell)",
+  "v": "11.2 - 16.8",
+  "unit": "V",
+  "basis": "SRC; battery spec open (D-01)"
+ },
+ {
+  "id": "P-01",
+  "q": "+5V_SYS worst-case load (incl. +5V_AUX options)",
+  "v": 2.16,
+  "unit": "A",
+  "basis": "CALC handbook Table 8.1 (ASM loads)"
+ },
+ {
+  "id": "P-02",
+  "q": "Buck rating vs worst case",
+  "v": 2.314814814814815,
+  "unit": "x",
+  "basis": "EXT TPS54560B 5 A"
+ },
+ {
+  "id": "C-01",
+  "q": "Switching frequency, RT = 191 k",
+  "v": 507.5764772427713,
+  "unit": "kHz",
+  "basis": "EXT f = 92471*RT^-0.991"
+ },
+ {
+  "id": "C-02",
+  "q": "Output voltage (52.3k/10.0k, Vref 0.8 V)",
+  "v": 4.984,
+  "unit": "V",
+  "basis": "EXT Vref 0.8 V +/-1 %"
+ },
+ {
+  "id": "C-02a",
+  "q": "Output, worst-case tolerance stack (1 % R, 1 % Vref)",
+  "v": 5.119210505050505,
+  "unit": "V",
+  "basis": "CALC; < 5.4 V RockBLOCK max"
+ },
+ {
+  "id": "C-03",
+  "q": "EN UVLO start / stop (294k/38.3k)",
+  "v": "10.06 / 9.06",
+  "unit": "V",
+  "basis": "EXT I1 1.2 uA, Ihys 3.4 uA, Vena 1.2 V"
+ },
+ {
+  "id": "C-04",
+  "q": "Minimum on-time at 16.8 V (limit 135 ns typ)",
+  "v": 584.4767832390555,
+  "unit": "ns",
+  "basis": "CALC"
+ },
+ {
+  "id": "C-05",
+  "q": "Inductor ripple at 11.2 V (L = 10 uH)",
+  "v": 0.5449661526920953,
+  "unit": "A p-p",
+  "basis": "CALC"
+ },
+ {
+  "id": "C-05",
+  "q": "Inductor ripple at 14.8 V (L = 10 uH)",
+  "v": 0.6512524658906267,
+  "unit": "A p-p",
+  "basis": "CALC"
+ },
+ {
+  "id": "C-05",
+  "q": "Inductor ripple at 16.8 V (L = 10 uH)",
+  "v": 0.690617767075268,
+  "unit": "A p-p",
+  "basis": "CALC"
+ },
+ {
+  "id": "C-06",
+  "q": "Inductor peak at 3 A out",
+  "v": 3.345308883537634,
+  "unit": "A",
+  "basis": "CALC"
+ },
+ {
+  "id": "C-07",
+  "q": "XAL1010-103 Isat (30 %) vs HS current limit max 9.5 A",
+  "v": 17.5,
+  "unit": "A",
+  "basis": "EXT Coilcraft; EXT TI 6.3/7.9/9.5 A"
+ },
+ {
+  "id": "C-08",
+  "q": "XAL1010-103 copper loss at 3 A (DCR 14.8 mOhm max)",
+  "v": 0.1332,
+  "unit": "W",
+  "basis": "CALC"
+ },
+ {
+  "id": "C-09",
+  "q": "Effective Cout (2 x 47 uF 10 V X7R at 5 V)",
+  "v": 60,
+  "unit": "uF",
+  "basis": "ASM DC-bias derating ~35 %; confirm with Murata SimSurfing"
+ },
+ {
+  "id": "C-10",
+  "q": "Modulator pole / ESR zero",
+  "v": "1.60 kHz / 1061 kHz",
+  "unit": "",
+  "basis": "EXT TI design equations"
+ },
+ {
+  "id": "C-11",
+  "q": "Target crossover (geometric mean)",
+  "v": 28.784331138585056,
+  "unit": "kHz",
+  "basis": "CALC"
+ },
+ {
+  "id": "C-12",
+  "q": "Rcomp calc / fitted",
+  "v": "11.36 k / 11.3 k",
+  "unit": "",
+  "basis": "EXT gm_ps 17 A/V, gm_ea 350 uA/V"
+ },
+ {
+  "id": "C-13",
+  "q": "Ccomp calc / fitted",
+  "v": "8.77 nF / 8.2 nF",
+  "unit": "",
+  "basis": "CALC"
+ },
+ {
+  "id": "C-14",
+  "q": "Ccomp2 calc / fitted",
+  "v": "55.2 pF / 56 pF",
+  "unit": "",
+  "basis": "CALC"
+ },
+ {
+  "id": "C-15",
+  "q": "Output ripple (ceramic)",
+  "v": 2.834621144296994,
+  "unit": "mV p-p",
+  "basis": "CALC"
+ },
+ {
+  "id": "C-16",
+  "q": "D102 B560C conduction loss at 3 A, 16.8 V (Vf 0.5 V)",
+  "v": 1.0550000000000002,
+  "unit": "W",
+  "basis": "ASM Vf; SMC on pour"
+ },
+ {
+  "id": "C-17",
+  "q": "Buck input current at 3 A out, 11.2 V (eta 0.85)",
+  "v": 1.5756302521008405,
+  "unit": "A",
+  "basis": "ASM eta"
+ },
+ {
+  "id": "C-18",
+  "q": "Input filter (L101 10 uH, 3 x 10 uF eff 6.5 uF): f0 / Z0",
+  "v": "11.4 kHz / 0.72 Ohm",
+  "unit": "",
+  "basis": "CALC; ASM 10 uF 50 V at 16 V ~ 6.5 uF"
+ },
+ {
+  "id": "C-19",
+  "q": "Converter |Zin| at 11.2 V, 15 W in",
+  "v": 7.108266666666665,
+  "unit": "Ohm",
+  "basis": "CALC; Middlebrook: filter Zout peak must be << |Zin|"
+ },
+ {
+  "id": "C-20",
+  "q": "Undamped Q (DCR+ESR ~ 20 mOhm) -> peak",
+  "v": "36 -> 25.6 Ohm",
+  "unit": "",
+  "basis": "CALC: unacceptable, hence C109"
+ },
+ {
+  "id": "C-21",
+  "q": "C109 100 uF FK (ESR ~0.3 Ohm ASM) damping: peak Zout approx",
+  "v": "about 1 - 2",
+  "unit": "Ohm",
+  "basis": "CALC (Rd ~ Z0, Cd/C ~ 5); verify in V-06"
+ },
+ {
+  "id": "T-01",
+  "q": "D101 SMCJ18CA VRWM / VBR min / VC @ Ipp",
+  "v": "18 / 20.0 / 29.2",
+  "unit": "V",
+  "basis": "EXT Littelfuse SMCJ (CA = bidirectional)"
+ },
+ {
+  "id": "T-02",
+  "q": "Margin VRWM vs 16.8 V bus",
+  "v": 1.1999999999999993,
+  "unit": "V",
+  "basis": "CALC"
+ },
+ {
+  "id": "T-03",
+  "q": "Clamp vs LM74700 (65 V), TPS54560B (60 V op/65 V abs), TPS1663 (60 V op, 67 V abs)",
+  "v": "VC 29.2 < 60",
+  "unit": "V",
+  "basis": "EXT"
+ },
+ {
+  "id": "T-04",
+  "q": "Clamp vs Jetson carrier 20 V max: protected by U104 OVP",
+  "v": "OVP 18.7 V rising",
+  "unit": "",
+  "basis": "CALC; D-05"
+ },
+ {
+  "id": "E-01",
+  "q": "TPS1663 UVLO rising / falling (274k/16.9k/20k)",
+  "v": "10.11 / 9.45",
+  "unit": "V",
+  "basis": "EXT thresholds 1.2 / 1.122 V +/-2 %"
+ },
+ {
+  "id": "E-02",
+  "q": "TPS1663 OVP rising / falling",
+  "v": "18.65 / 17.44",
+  "unit": "V",
+  "basis": "EXT"
+ },
+ {
+  "id": "E-03",
+  "q": "Divider current at 16.8 V (leakage 150 nA max -> error)",
+  "v": "54.0 uA (0.28 %)",
+  "unit": "",
+  "basis": "CALC"
+ },
+ {
+  "id": "E-04",
+  "q": "ILIM U104 Jetson: R = 4.53 k",
+  "v": 3.9735099337748343,
+  "unit": "A (+/-7 %)",
+  "basis": "EXT I = 18/R(kOhm), 3-30 k"
+ },
+ {
+  "id": "E-04",
+  "q": "ILIM U105 V_ACT (provisional): R = 3.57 k",
+  "v": 5.042016806722689,
+  "unit": "A (+/-7 %)",
+  "basis": "EXT I = 18/R(kOhm), 3-30 k"
+ },
+ {
+  "id": "E-05",
+  "q": "Output slew time, C_dVdT 22 nF at 16.8 V",
+  "v": 7.687679999999999,
+  "unit": "ms",
+  "basis": "EXT t = 20.8e3*Vin*C"
+ },
+ {
+  "id": "E-06",
+  "q": "Inrush into 470 uF load at that slew",
+  "v": 1.027097902097902,
+  "unit": "A",
+  "basis": "CALC (carrier input C unknown, D-05)"
+ },
+ {
+  "id": "E-07",
+  "q": "IMON full scale: 6 A x 27.9 uA/A x 16.9 k",
+  "v": 2.82906,
+  "unit": "V",
+  "basis": "EXT gain; max 30.14 uA/A -> 3.06 V"
+ },
+ {
+  "id": "E-08",
+  "q": "TPS1663 dissipation at 4 A / 6 A (31 mOhm typ, ASM 45 mOhm hot)",
+  "v": "0.72 / 1.62",
+  "unit": "W",
+  "basis": "CALC; RthJA 31.4 C/W -> 51 C rise at 6 A"
+ },
+ {
+  "id": "E-09",
+  "q": "SHDN pull-down: internal source ~10 uA; 10 k -> V at pin",
+  "v": 0.1,
+  "unit": "V",
+  "basis": "EXT V_SHUTF 0.8 V; 100 k would give ~1 V (fails)"
+ },
+ {
+  "id": "Q-01",
+  "q": "Q101 conduction loss at 6.6 A (2.2 mOhm max at 10 V)",
+  "v": 0.095832,
+  "unit": "W",
+  "basis": "EXT CSD18540Q5B"
+ },
+ {
+  "id": "Q-01",
+  "q": "Q101 conduction loss at 11.9 A (2.2 mOhm max at 10 V)",
+  "v": 0.31154200000000004,
+  "unit": "W",
+  "basis": "EXT CSD18540Q5B"
+ },
+ {
+  "id": "Q-02",
+  "q": "LM74700 VCAP >= 10 x Ciss(max 4.23 nF)",
+  "v": 0.0423,
+  "unit": "uF (0.1 uF fitted)",
+  "basis": "EXT"
+ },
+ {
+  "id": "Q-03",
+  "q": "Q101 Vth max vs LM74700 guidance (2 V max)",
+  "v": 2.3,
+  "unit": "V",
+  "basis": "EXT - flag: Vth max 2.3 V exceeds 2 V guidance; gate drive 15 V clamps; review item R-07"
+ },
+ {
+  "id": "F-01",
+  "q": "F101 3 A on +5V_CTRL (PCB-02 worst ~1.0 A)",
+  "v": 3.0,
+  "unit": "A",
+  "basis": "PRO; 466-series I2t vs 22 AWG harness to confirm"
+ },
+ {
+  "id": "F-02",
+  "q": "F102 2 A on +5V_AUX (Ethernet switch <=0.4 A, Ping2 0.9 A pk)",
+  "v": 2.0,
+  "unit": "A",
+  "basis": "PRO"
+ },
+ {
+  "id": "F-03",
+  "q": "F201 PTC 0.5 A hold on +5V_DRV (load < 30 mA)",
+  "v": 0.5,
+  "unit": "A",
+  "basis": "PRO"
+ },
+ {
+  "id": "F-04",
+  "q": "Upstream F_E 15 A vs J101 XT60 (30 A cont.) and 14 AWG",
+  "v": "coordinated",
+  "unit": "",
+  "basis": "EXT XT60 rating; SRC F_E"
+ },
+ {
+  "id": "D-01",
+  "q": "Q301 conduction at 2 A (Rds 3.3 mOhm max at 4.5 V, x1.5 hot)",
+  "v": 0.019799999999999998,
+  "unit": "W",
+  "basis": "EXT; CALC"
+ },
+ {
+  "id": "D-01",
+  "q": "Q301 conduction at 6 A (Rds 3.3 mOhm max at 4.5 V, x1.5 hot)",
+  "v": 0.1782,
+  "unit": "W",
+  "basis": "EXT; CALC"
+ },
+ {
+  "id": "D-02",
+  "q": "Gate charge 20 nC at 4.5 V via SN74LV1T125 (~8 mA) -> edge",
+  "v": 2.5,
+  "unit": "us",
+  "basis": "EXT"
+ },
+ {
+  "id": "D-03",
+  "q": "Valve clamp Vds peak = V_ACT + Vf + Vz (24 V)",
+  "v": 41.5,
+  "unit": "V",
+  "basis": "CALC vs 60 V rating (69 %)"
+ },
+ {
+  "id": "D-04",
+  "q": "Coil energy (ASM 50 mH, 0.8 A)",
+  "v": 16.000000000000004,
+  "unit": "mJ",
+  "basis": "ASM coil data (D-12)"
+ },
+ {
+  "id": "D-05",
+  "q": "Decay time diode only / diode + 24 V Zener (to 10 %)",
+  "v": "7.7 / 1.5",
+  "unit": "ms",
+  "basis": "CALC approximations; ASM R 15 Ohm"
+ },
+ {
+  "id": "D-06",
+  "q": "Coil power ratio 12 V coil on 16.8 V bus",
+  "v": 1.9600000000000004,
+  "unit": "x",
+  "basis": "CALC - D-13 decision required"
+ },
+ {
+  "id": "S-01",
+  "q": "Shunt Vsh / P at 7 A",
+  "v": "3.5 mV / 0.0 W",
+  "unit": "",
+  "basis": "CALC; INA228 ADCRANGE 0 = +/-163.84 mV"
+ },
+ {
+  "id": "S-01",
+  "q": "Shunt Vsh / P at 62 A",
+  "v": "31.0 mV / 1.9 W",
+  "unit": "",
+  "basis": "CALC; INA228 ADCRANGE 0 = +/-163.84 mV"
+ },
+ {
+  "id": "S-01",
+  "q": "Shunt Vsh / P at 100 A",
+  "v": "50.0 mV / 5.0 W",
+  "unit": "",
+  "basis": "CALC; INA228 ADCRANGE 0 = +/-163.84 mV"
+ },
+ {
+  "id": "S-01",
+  "q": "Shunt Vsh / P at 150 A",
+  "v": "75.0 mV / 11.2 W",
+  "unit": "",
+  "basis": "CALC; INA228 ADCRANGE 0 = +/-163.84 mV"
+ },
+ {
+  "id": "S-02",
+  "q": "CURRENT_LSB for 150 A",
+  "v": 286.102294921875,
+  "unit": "uA",
+  "basis": "EXT eq. 3"
+ },
+ {
+  "id": "S-03",
+  "q": "SHUNT_CAL = 13107.2e6 x LSB x R",
+  "v": 1875.0,
+  "unit": "",
+  "basis": "EXT eq. 2 (=1875)"
+ },
+ {
+  "id": "S-04",
+  "q": "Filter 2 x 10 Ohm + 100 nF differential: fc",
+  "v": 79.57747154594767,
+  "unit": "kHz",
+  "basis": "CALC; R <= 100 Ohm per TI"
+ },
+ {
+  "id": "I-01",
+  "q": "I2C pull-up range (Fm, Cb 100 pF ASM)",
+  "v": "967 - 3541",
+  "unit": "Ohm",
+  "basis": "CALC NXP UM10204"
+ },
+ {
+  "id": "I-02",
+  "q": "Rise time with 2.2 k",
+  "v": 186.40600000000003,
+  "unit": "ns",
+  "basis": "CALC"
+ },
+ {
+  "id": "I-03",
+  "q": "SN74LV1T125 at VCC 5 V: VIH min for 3.3 V input",
+  "v": 2.0,
+  "unit": "V",
+  "basis": "EXT LV1T family (3.3 V logic compatible)"
+ },
+ {
+  "id": "I-04",
+  "q": "RockBLOCK OnOff: Q201 off-state leakage (BSS138 Idss) vs 1 uA limit",
+  "v": "<= 0.5 at 25 C (verify hot)",
+  "unit": "uA",
+  "basis": "EXT onsemi; EXT Ground Control"
+ },
+ {
+  "id": "I-05",
+  "q": "NetAv clamp current if module drives 5 V: (5 - 3.6)/4.7k",
+  "v": 0.2978723404255319,
+  "unit": "mA",
+  "basis": "CALC; BAT54S to +3V3_P"
+ },
+ {
+  "id": "I-06",
+  "q": "TLV75533 dissipation (5.0 -> 3.3 V at 150 mA ASM)",
+  "v": 0.255,
+  "unit": "W",
+  "basis": "CALC; SOT-23-5 RthJA ~ 200 C/W -> ~50 C rise"
+ },
+ {
+  "id": "I-07",
+  "q": "U202 rise time with CT 10 nF at 5 V (SR = 0.55 CT + 30 us/V)",
+  "v": 27.65,
+  "unit": "ms",
+  "basis": "EXT TPS22918"
+ },
+ {
+  "id": "I-08",
+  "q": "Inrush into C201 470 uF at that slew",
+  "v": 0.08499095840867993,
+  "unit": "A",
+  "basis": "CALC"
+ },
+ {
+  "id": "I-09",
+  "q": "QOD discharge tau with 100 R + ~24 R (470 uF)",
+  "v": 58.28,
+  "unit": "ms",
+  "basis": "CALC; 100 R 0805 peak 0.2 W"
+ },
+ {
+  "id": "W-01",
+  "q": "IPC-2221 external width for 12 A, 2 oz, dT 20 C",
+  "v": 3.0371577206296965,
+  "unit": "mm",
+  "basis": "IPC-2221 (conservative; IPC-2152 not used)"
+ },
+ {
+  "id": "W-01",
+  "q": "IPC-2221 external width for 6 A, 2 oz, dT 20 C",
+  "v": 1.1674910459580066,
+  "unit": "mm",
+  "basis": "IPC-2221 (conservative; IPC-2152 not used)"
+ },
+ {
+  "id": "W-01",
+  "q": "IPC-2221 external width for 4 A, 2 oz, dT 20 C",
+  "v": 0.6673736620466608,
+  "unit": "mm",
+  "basis": "IPC-2221 (conservative; IPC-2152 not used)"
+ },
+ {
+  "id": "W-01",
+  "q": "IPC-2221 external width for 3 A, 2 oz, dT 20 C",
+  "v": 0.4487864865014389,
+  "unit": "mm",
+  "basis": "IPC-2221 (conservative; IPC-2152 not used)"
+ },
+ {
+  "id": "W-01",
+  "q": "IPC-2221 external width for 3 A, 1 oz, dT 20 C",
+  "v": 0.8975729730028777,
+  "unit": "mm",
+  "basis": "IPC-2221 (conservative; IPC-2152 not used)"
+ },
+ {
+  "id": "W-01",
+  "q": "IPC-2221 external width for 1 A, 1 oz, dT 20 C",
+  "v": 0.19722932328415424,
+  "unit": "mm",
+  "basis": "IPC-2221 (conservative; IPC-2152 not used)"
+ },
+ {
+  "id": "W-02",
+  "q": "Via 0.3 mm drill, 25 um plating, 1.6 mm: resistance",
+  "v": 1.1679850757037227,
+  "unit": "mOhm",
+  "basis": "CALC; current per via ~1 A design"
+ },
+ {
+  "id": "W-03",
+  "q": "Mast feed: 24 AWG paired, 2 m, 0.5 A -> drop each way",
+  "v": 0.0421,
+  "unit": "V",
+  "basis": "CALC (2 cores per conductor)"
+ },
+ {
+  "id": "W-04",
+  "q": "Micro-Fit 3.0 per-contact rating (18 AWG, 2-ckt) vs 4 A Jetson on 2 contacts",
+  "v": "8.5 A rated; 2 A per contact",
+  "unit": "",
+  "basis": "EXT Molex 43045 series; derate per multi-circuit chart"
+ }
+]

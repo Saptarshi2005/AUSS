@@ -1,0 +1,6 @@
+Schematic-to-PCB parity check (scripted; compares kicad-cli schematic netlist with the routed .kicad_pcb)
+Schematic netlist: AUSS_PCB03_VBED_schematic_netlist.xml
+PCB: AUSS_PCB03_VBED.kicad_pcb
+Components in schematic: 45, footprints on PCB: 45, pads compared: 88
+RESULT: PASS (0 discrepancies)
+

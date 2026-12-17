@@ -1,0 +1,60 @@
+# Original target path in conversation: /Users/saptarshimajumder/Desktop/AUSS/CAD Diagram/11_Design_Validation_Reports/AUSS_R2_CAD_Inspection_and_Issue_Register.md
+# Extracted from Antigravity conversation e48b558e-f818-44b0-a3bb-a426e694d74f step 76 (Conversation Extract - NOT a verified original engineering file on disk)
+
+# AUSS Revision 2 CAD Engineering Inspection and Issue Register
+
+**Document ID:** AUSS-EIR-R2-001  
+**Project:** Autonomous Underwater Surveillance Submarine (AUSS)  
+**Author:** Senior Mechanical & Marine Robotics Engineering Team  
+**Reviewer:** Saptarshi Majumder, Department of ECE, JIS College of Engineering  
+**Date:** 30 November 2026  
+**Status:** COMPLETE / R3 CORRECTIVE ACTIONS DEFINED  
+
+---
+
+## 1. Executive Summary
+
+A comprehensive forensic mechanical and naval engineering inspection of the **AUSS Revision 2 CAD Package** (`AUSS_R2_parametric.scad` and the nine exported STL models) was conducted against the requirements established in the **AUSS Master Engineering Reference Handbook** (AUSS-MERH-001 Rev 8.0), the **Final Master BOM** (AUSS-BOM-002 Rev B), and published manufacturer hardware specifications.
+
+The inspection revealed **12 critical engineering deficiencies** that preclude physical fabrication and submerged operation of the Revision 2 design. The primary finding is that R2 treated the outer 3D-printed shell as a monolithic pressure vessel while omitting the verified internal 6061-T6 aluminum pressure hull, used non-compliant thruster mount geometries, and lacked serviceable modular fastening. 
+
+This register details each deficiency, its root cause, failure mode, risk severity, and the specific corrective engineering action implemented in **AUSS Revision 3**.
+
+---
+
+## 2. Engineering Issue Register Table
+
+| Issue ID | Subsystem | Severity | Failure Mode / Physics Risk | R2 Defect Description | R3 Corrective Engineering Implementation |
+|---|---|---|---|---|---|
+| **ISS-01** | Pressure Hull Architecture | **CRITICAL (Fatal)** | Buckling / Delamination / Flooding | Printed 5 mm PLA/PETG shell assumed to withstand 5–10 atm hydrostatic pressure. Buckling threshold is < 0.2 MPa (20 m). | Separated fairing from pressure containment. Introduced inner CNC 6061-T6 hard-anodized tube (OD 130 mm, ID 120 mm, L 400 mm) with dual radial O-ring end-caps rated to 100 m (1.0 MPa) / 150 m proof (1.51 MPa). Outer 160 mm shell functions as a flooded fairing. |
+| **ISS-02** | Modular Hull Joints | **HIGH** | Joint separation / Structural shear failure | 4 × `sleeve.stl` (149.2 mm OD) slip-fit into 150 mm ID bore with 0.4 mm radial clearance and zero mechanical fastening. | Engineered stepped tongue-and-groove interlocking flanges with circumferential M3 button-head screw fasteners, radial alignment pins, and four longitudinal M6 tie-rod pass-through channels. |
+| **ISS-03** | Propulsion Kinematics | **CRITICAL (Operational)** | Uncontrollable vehicle dynamics | 6 thrusters oriented arbitrarily at 90° (4 lateral at Z=240, 600 mm, 2 aft at Z=810 mm). Violates ArduSub mixer laws. | Implemented ArduSub 6-DOF Vectored configuration (`FRAME_CONFIG = 1`, `SUB_FRAME_VECTORED`): 4 horizontal thrusters at 45° for surge/sway/yaw, 2 vertical thrusters at vehicle CG/CB for heave/roll. |
+| **ISS-04** | Thruster Mounting Interface | **CRITICAL (Fabrication)** | Physical assembly impossible | `thruster_mount_placeholder.stl` has 4 × 6.5 mm clearance holes at 68 mm × 50 mm. | Replaced with verified Blue Robotics T200 interface: 4 × M3 clearance holes on 19.05 mm (0.75 in) square pattern, recessed cable relief, and clamp-collar option. |
+| **ISS-05** | Propulsion Structural Load Path | **HIGH** | Pylon detachment under motor thrust | R2 assembly placed thrusters floating in 3D space with zero physical connection to the cylindrical hull. | Designed hydrodynamic swept mounting pylons with internal M3 brass heat-set inserts directly integrated into modular fairing segments, distributing 5.25 kgf forward thrust per thruster. |
+| **ISS-06** | Avionics Rack Integration | **HIGH** | Electrical shorting / Sensor vibration | `electronics_tray.stl` (108 × 85 mm) has arbitrary 4.2 mm holes at 70 × 56 mm. Missing Pixhawk, Jetson, and Pi mounts. | Designed 3-tier modular sliding sled for 120 mm ID bore: Tier 1 (Avionics: Pixhawk 6C on silicone dampers, Jetson Orin Nano, RPi 4, Teensy 4.1, BNO085); Tier 2 (Power: 6 ESCs on aluminum heatsink, PDB, PM02); Tier 3 (Battery). |
+| **ISS-07** | Battery Packaging & Stability | **CRITICAL (Stability)** | Capsize / Thermal runaway | `battery_cradle.stl` (110 × 70 mm) too small for 4S10P pack (40 cells, ~185 × 75 × 70 mm, 2.0 kg). Unconstrained CG. | Engineered full-length 200 mm battery cradle with dual hook-and-loop strap channels and BMS compartment mounted at the lowest point of the 120 mm bore, ensuring CG is well below CB ($BG \ge 18\text{ mm}$). |
+| **ISS-08** | Forward Sensor Viewports | **MEDIUM** | Optical distortion / Acoustic blockage | `camera_mount_placeholder.stl` and `sonar_mount_placeholder.stl` are solid plastic blanks without viewports. | Designed forward hemispherical nose with 55 mm optical acrylic dome window for Low-Light HD USB camera, dual forward angled brackets for Lumen subsea LEDs, and recessed Ping2/Ping360 acoustic viewport. |
+| **ISS-09** | Keel Sensor Ports | **HIGH** | Loss of depth / altitude telemetry | Missing mounting provisions for Bar30 depth sensor, ventral Ping2 sonar altimeter, and optical flow sensor. | Integrated ventral sensor bay in Mid-Body fairing with dedicated 25° acoustic clearance cone for Ping2 altimeter, M10 penetrator boss for Bar30, and flat optical window for PMW3901. |
+| **ISS-10** | Hydrodynamic Flooding & Draining | **MEDIUM** | Trapped air pockets / Ballast instability | R2 hull shell is completely closed except for open aft cone, trapping buoyant air and debris. | Added 16 × slotted hydrodynamic flood and drain vents along top crown and bottom keel of all fairing segments for rapid free-flooding and draining. |
+| **ISS-11** | Dorsal SATCOM Mast Interface | **HIGH** | Structural failure / Antenna flooding | Zero mechanical provision for SATCOM mast, radome, or RF feedline routing. | Designed rigid aft dorsal mast saddle accommodating 25 mm OD Al 6061 mast tube (300 mm surfaced height) with GRP radome housing RockBLOCK 9603, GNSS antenna, and conductivity probe. |
+| **ISS-12** | Thermal Management | **HIGH** | Thermal throttling / ESC shutdown | 6 ESCs and Jetson Orin Nano enclosed in plastic shell with zero conductive heat transfer path. | Integrated 3 mm aluminum thermal conduction spreader plate on middle chassis tier, thermally coupling ESC power FETs and Jetson heatsink to the 6061-T6 aluminum pressure tube. |
+
+---
+
+## 3. Dimensional Verification of Existing R2 STL Meshes
+
+Verification scripts analyzed the exported ASCII STL meshes in `AUSS_R2_CAD_STL_Package/AUSS_R2_STL/`:
+
+| STL Filename | Measured Bounding Box ($X \times Y \times Z$, mm) | Triangle Count | Build Plate Compatibility (300×300 mm) | Mechanical Status |
+|---|---|---|---|---|
+| `nose.stl` | $160.00 \times 160.00 \times 139.96$ | 10,364 | PASS (Orientation: Flat base Z=0) | REJECTED — Missing sensor ports & interlocks |
+| `body.stl` | $160.00 \times 160.00 \times 205.00$ | 768 | PASS (Orientation: Vertical cylinder) | REJECTED — Missing pylon bosses, keel ports & interlocks |
+| `tail.stl` | $160.00 \times 160.00 \times 145.00$ | 1,152 | PASS (Orientation: Wide base Z=0) | REJECTED — Missing mast mount & aft thruster pylons |
+| `sleeve.stl` | $149.20 \times 149.20 \times 34.00$ | 768 | PASS (Orientation: Flat on bed) | REJECTED — Ineffective slip-fit friction connection |
+| `electronics_tray.stl` | $108.00 \times 85.00 \times 15.00$ | 1,596 | PASS (Orientation: Flat on bed) | REJECTED — Incorrect hole pitch; unverified avionics fit |
+| `battery_cradle.stl` | $110.00 \times 70.00 \times 22.50$ | 804 | PASS (Orientation: Flat on bed) | REJECTED — Inadequate volume for 4S10P pack |
+| `thruster_mount_placeholder.stl` | $90.00 \times 72.00 \times 28.00$ | 1,580 | PASS (Orientation: Base on bed) | REJECTED — Incompatible with T200 mounting pattern |
+| `camera_mount_placeholder.stl` | $50.00 \times 50.00 \times 12.00$ | 768 | PASS (Orientation: Flat on bed) | REJECTED — Unsealed ring blank |
+| `sonar_mount_placeholder.stl` | $90.00 \times 35.00 \times 9.00$ | 788 | PASS (Orientation: Flat on bed) | REJECTED — Non-functional envelope blank |
+
+**Conclusion:** While all nine components physically fit within the 300 × 300 × 300 mm 3D printer build envelope, none of the R2 parts are mechanically approved for prototype manufacturing or underwater assembly. All components must be superseded by **Revision 3** production-grade designs.

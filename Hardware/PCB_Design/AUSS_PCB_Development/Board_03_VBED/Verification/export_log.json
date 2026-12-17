@@ -1,0 +1,40 @@
+{
+ "missing_3d": [
+  "${KICAD6_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-0200_2x01_P3.00mm_Horizontal.wrl",
+  "${KICAD6_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Keystone_5000-5004_Miniature.wrl",
+  "${KICAD6_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal.wrl"
+ ],
+ "sch_pdf": [
+  0,
+  "Plotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Schematic_PDF/AUSS_PCB03_VBED_schematic.pdf'.\n\nDone."
+ ],
+ "gerbers": [
+  0,
+  "Loading board\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Fabrication/Gerber/AUSS_PCB03_VBED-F_Cu.gtl'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Fabrication/Gerber/AUSS_PCB03_VBED-In1_Cu.g2'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Fabrication/Gerber/AUSS_PCB03_VBED-In2_Cu.g3'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Fabrication/Gerber/AUSS_PCB03_VBED-B_Cu.gbl'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Fabrication/Gerber/AUSS_PCB03_VBED-F_Paste.gtp'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Fabrication/Gerber/AUSS_PCB03_VBED-B_Paste.gbp'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Fabrication/Gerber/AUSS_PCB03_VBED-F_Silkscreen.gto'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Fabrication/Gerber/AUSS_PCB03_VBED-B_Silkscreen.gbo'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Fabrication/Gerber/AUSS_PCB03_VBED-F_Mask.gts'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Fabrication/Gerber/AUSS_PCB03_VBED-B_Mask.gbs'.\nPlotted to '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Fabrication/Gerber/AUSS_PCB03_VBED-Edge_Cuts.gm1'."
+ ],
+ "drill": [
+  0,
+  "Loading board\nCreated file '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Fabrication/Drill/AUSS_PCB03_VBED-PTH.drl'\nCreated file '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Fabrication/Drill/AUSS_PCB03_VBED-NPTH.drl'\nCreated file '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Fabrication/Drill/AUSS_PCB03_VBED-PTH-drl_map.pdf'.\nCreated file '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Fabrication/Drill/AUSS_PCB03_VBED-NPTH-drl_map.pdf'.\nDone."
+ ],
+ "ipc356": "ok",
+ "pos": [
+  0,
+  "Loading board"
+ ],
+ "asm_top": [
+  0,
+  "Loading board"
+ ],
+ "asm_bot": [
+  0,
+  "Loading board"
+ ],
+ "step": [
+  0,
+  "Loading board\nDetermining PCB data\nBoard Thickness from stackup: 1.620 mm\nBuild STEP data\nAdd component R306.\nCould not add 3D model to J301.\nFile not found: \nAdd component U301.\nAdd component R305.\nAdd component D302.\nAdd component D305.\nAdd component D303.\nAdd component C305.\nAdd component C304.\nAdd component R308.\nCould not add 3D model to J304.\nFile not found: \nAdd component R302.\nCould not add 3D model to TP304.\nFile not found: \nAdd component C302.\nAdd component R304.\nAdd component U302.\nCould not add 3D model to TP302.\nFile not found: \nAdd component C307.\nAdd component R303.\nAdd component R301.\nAdd component J302.\nAdd component D301.\nAdd component D304.\nAdd component C306.\nAdd component R309.\nCould not add 3D model to TP303.\nFile not found: \nCould not add 3D model to TP307.\nFile not found: \nCould not add 3D model to TP306.\nFile not found: \nCould not add 3D model to TP301.\nFile not found: \nAdd component Q301.\nAdd component Q302.\nCould not add 3D model to TP305.\nFile not found: \nCould not add 3D model to J303.\nFile not found: \nAdd component C301.\nAdd component D306.\nAdd component R307.\nCould not add 3D model to TP308.\nFile not found: \nAdd component C303.\nCreate PCB solid model\nBoard outline: find 48 initial points\nBuild board main outline 1 with 48 points.\nBuild board cutouts and holes (23 hole(s)).\n\nGenerate board full shape.\nWriting STEP file\n\nSTEP file '/home/claude/cad/pkg/AUSS_PCB_Development/Board_03_VBED/Mechanical/AUSS_PCB03_VBED.step' created."
+ ],
+ "dxf": [
+  0,
+  "Loading board"
+ ]
+}

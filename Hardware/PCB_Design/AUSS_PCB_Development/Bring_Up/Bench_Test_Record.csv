@@ -1,0 +1,28 @@
+Step,Action,Acceptance,Result,Measured,Date,By,Pass_Fail
+2.1,"J101 reversed (pad 2 = 0 V, pad 1 = +12 V), limit 100 mA",< 1 mA drawn; VIN_PROT ≈ 0 V,,,,,NOT TESTED
+2.2,"Correct polarity, 12.0 V, limit 300 mA, no loads",TP103 +5V_SYS 4.93–5.04 V; D103 lit; input < 40 mA,,,,,NOT TESTED
+2.3,Ramp 8 → 16.8 V slowly,"Buck starts at 10.06 V ± 0.5 V, stops at 9.06 V ± 0.5 V (EN UVLO)",,,,,NOT TESTED
+2.4,U104 Jetson branch: TP104,VBAT_JET follows VIN_PROT above ≈10.1 V; off below ≈9.5 V,,,,,NOT TESTED
+2.5,Raise supply to 19.0 V briefly (limit 300 mA),VBAT_JET switches OFF above ≈18.7 V (OVP) and EFUSE_FLT_N asserts; restore 16.8 V,,,,,NOT TESTED
+2.6,U105: ACT_PWR_EN low (J105-10 open),V_ACT (TP105) = 0 V,,,,,NOT TESTED
+2.7,ACT_PWR_EN = 3.3 V via 1 k,V_ACT ramps (≈7.7 ms at 16.8 V) to VIN_PROT,,,,,NOT TESTED
+2.8,5 V load 0 → 3 A (limit 2 A at input),"+5V_SYS within ±3 %; SW node clean, no sub-harmonic; ripple < 30 mV p-p",,,,,NOT TESTED
+2.9,Load step 0.5 → 2.5 A,"Recovery < 200 µs, deviation < 150 mV (loop check, V-06)",,,,,NOT TESTED
+2.10,V_ACT load 0 → 5.5 A (dummy),Current limit ≈ 5.0 A ± 7 %; latch-off; IMON ≈ 27.9 µA/A × 16.9 kΩ,,,,,NOT TESTED
+2.11,INA228 over I2C (bench Teensy or USB-I2C) at 0x40,MANUFACTURER_ID 0x5449 read; bus voltage within 0.1 % of DMM,,,,,NOT TESTED
+2.12,Thermal soak 30 min: 3 A on 5 V + 4 A on VBAT_JET at 11.2 V,"U103, D102, U104 < 85 °C case at 25 °C ambient",,,,,NOT TESTED
+2.13,Battery connection (only after 2.1–2.12 pass),Through F_E and BMS; repeat 2.2 at pack voltage,,,,,NOT TESTED
+3.1,Power without Teensy,+3V3_P 3.25–3.35 V; +5V_SAT on (U202 default ON),,,,,NOT TESTED
+3.2,"Fit Teensy, load a blink sketch over USB",Programs; no back-feed: +5V_CTRL stays 0 V with USB only (VUSB–VIN cut),,,,,NOT TESTED
+3.3,Drive D10 low/high,+5V_SAT off/on; rise ≈ 28 ms; C201 discharges via R227,,,,,NOT TESTED
+3.4,D9 high → J202-7 low (< 0.3 V); D9 low → J202-7 floating,Leakage into a 10 MΩ meter from 5 V < 1 µA with Q201 off,,,,,NOT TESTED
+3.5,"UART loop-back J202-5 ↔ J202-6, 19 200 Bd",Error-free 10⁵ bytes,,,,,NOT TESTED
+3.6,RockBLOCK connected (bench),AT → OK; burst current from C201 without +5V_SAT dropping below 4.5 V,,,,,NOT TESTED
+3.7,I2C scan with PCB-01 attached,0x40 present; SDA/SCL rise time < 300 ns,,,,,NOT TESTED
+3.8,"Probe: PWM on D22, electrodes in air / fresh / sea water",Distinct ADC levels; no DC across electrodes (< 1 mV average),,,,,NOT TESTED
+3.9,D4/D5 toggle,J203-2/4 follow; with Teensy in reset both are < 0.3 V,,,,,NOT TESTED
+4.1,Commands open (J302 unplugged),Both gates < 0.3 V; outputs off; LEDs off,,,,,NOT TESTED
+4.2,"VBE_PUMP = 3.3 V, 10 Ω/50 W dummy",PUMP_N < 50 mV at 1.5 A; D305 lit,,,,,NOT TESTED
+4.3,Valve coil (or equivalent L–R) switching,VALVE_N peak ≤ V_ACT + 26 V (≤ 43 V); decay ≈ 1–2 ms with Zener clamp,,,,,NOT TESTED
+4.4,Thermal at pump placeholder current,Q301 < 60 °C rise,,,,,NOT TESTED
+4.5,Remove +5V_DRV while commanded ON,Outputs turn OFF (pull-downs),,,,,NOT TESTED

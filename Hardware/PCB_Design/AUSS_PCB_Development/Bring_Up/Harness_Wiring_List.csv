@@ -1,0 +1,57 @@
+Harness,Description,Wire,From,From_net,To,To_net,Cable
+W1,Battery branch (F_E 15 A) -> PCB-01 J101,BAT+ (via F_E),PCB-01 J101-2,VBAT_E,(off-board),,"14 AWG pair, XT60 female, <= 0.5 m"
+W1,Battery branch (F_E 15 A) -> PCB-01 J101,BAT-,PCB-01 J101-1,GND,(off-board),,"14 AWG pair, XT60 female, <= 0.5 m"
+W2,"PCB-01 J105 <-> PCB-02 J201 (2x6 Micro-Fit, 1:1)",1,PCB-01 J105-1,+5V_CTRL,PCB-02 J201-1,+5V_CTRL,"22 AWG (pins 1-4, 7), 24 AWG signals, <= 15 cm"
+W2,"PCB-01 J105 <-> PCB-02 J201 (2x6 Micro-Fit, 1:1)",2,PCB-01 J105-2,+5V_CTRL,PCB-02 J201-2,+5V_CTRL,"22 AWG (pins 1-4, 7), 24 AWG signals, <= 15 cm"
+W2,"PCB-01 J105 <-> PCB-02 J201 (2x6 Micro-Fit, 1:1)",3,PCB-01 J105-3,GND,PCB-02 J201-3,GND,"22 AWG (pins 1-4, 7), 24 AWG signals, <= 15 cm"
+W2,"PCB-01 J105 <-> PCB-02 J201 (2x6 Micro-Fit, 1:1)",4,PCB-01 J105-4,GND,PCB-02 J201-4,GND,"22 AWG (pins 1-4, 7), 24 AWG signals, <= 15 cm"
+W2,"PCB-01 J105 <-> PCB-02 J201 (2x6 Micro-Fit, 1:1)",5,PCB-01 J105-5,I2C_SDA,PCB-02 J201-5,I2C_SDA,"22 AWG (pins 1-4, 7), 24 AWG signals, <= 15 cm"
+W2,"PCB-01 J105 <-> PCB-02 J201 (2x6 Micro-Fit, 1:1)",6,PCB-01 J105-6,I2C_SCL,PCB-02 J201-6,I2C_SCL,"22 AWG (pins 1-4, 7), 24 AWG signals, <= 15 cm"
+W2,"PCB-01 J105 <-> PCB-02 J201 (2x6 Micro-Fit, 1:1)",7,PCB-01 J105-7,GND,PCB-02 J201-7,GND,"22 AWG (pins 1-4, 7), 24 AWG signals, <= 15 cm"
+W2,"PCB-01 J105 <-> PCB-02 J201 (2x6 Micro-Fit, 1:1)",8,PCB-01 J105-8,+3V3_P,PCB-02 J201-8,+3V3_P,"22 AWG (pins 1-4, 7), 24 AWG signals, <= 15 cm"
+W2,"PCB-01 J105 <-> PCB-02 J201 (2x6 Micro-Fit, 1:1)",9,PCB-01 J105-9,INA_ALERT_N,PCB-02 J201-9,INA_ALERT_N,"22 AWG (pins 1-4, 7), 24 AWG signals, <= 15 cm"
+W2,"PCB-01 J105 <-> PCB-02 J201 (2x6 Micro-Fit, 1:1)",10,PCB-01 J105-10,ACT_PWR_EN,PCB-02 J201-10,ACT_PWR_EN,"22 AWG (pins 1-4, 7), 24 AWG signals, <= 15 cm"
+W2,"PCB-01 J105 <-> PCB-02 J201 (2x6 Micro-Fit, 1:1)",11,PCB-01 J105-11,ACT_IMON,PCB-02 J201-11,ACT_IMON,"22 AWG (pins 1-4, 7), 24 AWG signals, <= 15 cm"
+W2,"PCB-01 J105 <-> PCB-02 J201 (2x6 Micro-Fit, 1:1)",12,PCB-01 J105-12,EFUSE_FLT_N,PCB-02 J201-12,EFUSE_FLT_N,"22 AWG (pins 1-4, 7), 24 AWG signals, <= 15 cm"
+W3,"PCB-01 J104 <-> PCB-03 J301 (2x2 Micro-Fit, 1:1)",1,PCB-01 J104-1,V_ACT,PCB-03 J301-1,V_ACT,16-18 AWG per D-11
+W3,"PCB-01 J104 <-> PCB-03 J301 (2x2 Micro-Fit, 1:1)",2,PCB-01 J104-2,V_ACT,PCB-03 J301-2,V_ACT,16-18 AWG per D-11
+W3,"PCB-01 J104 <-> PCB-03 J301 (2x2 Micro-Fit, 1:1)",3,PCB-01 J104-3,GND,PCB-03 J301-3,GND,16-18 AWG per D-11
+W3,"PCB-01 J104 <-> PCB-03 J301 (2x2 Micro-Fit, 1:1)",4,PCB-01 J104-4,GND,PCB-03 J301-4,GND,16-18 AWG per D-11
+W4,"PCB-02 J203 <-> PCB-03 J302 (JST-GH 6, 1:1)",1,PCB-02 J203-1,+5V_DRV,PCB-03 J302-1,+5V_DRV,"26 AWG, <= 30 cm"
+W4,"PCB-02 J203 <-> PCB-03 J302 (JST-GH 6, 1:1)",2,PCB-02 J203-2,VBE_PUMP,PCB-03 J302-2,VBE_PUMP,"26 AWG, <= 30 cm"
+W4,"PCB-02 J203 <-> PCB-03 J302 (JST-GH 6, 1:1)",3,PCB-02 J203-3,GND,PCB-03 J302-3,GND,"26 AWG, <= 30 cm"
+W4,"PCB-02 J203 <-> PCB-03 J302 (JST-GH 6, 1:1)",4,PCB-02 J203-4,VBE_VALVE,PCB-03 J302-4,VBE_VALVE,"26 AWG, <= 30 cm"
+W4,"PCB-02 J203 <-> PCB-03 J302 (JST-GH 6, 1:1)",5,PCB-02 J203-5,GND,PCB-03 J302-5,GND,"26 AWG, <= 30 cm"
+W4,"PCB-02 J203 <-> PCB-03 J302 (JST-GH 6, 1:1)",6,PCB-02 J203-6,VBE_DIR,PCB-03 J302-6,VBE_DIR,"26 AWG, <= 30 cm"
+W5,PCB-01 J103 -> Jetson carrier DC input,VBAT_JET,PCB-01 J103-1,VBAT_JET,(off-board),,16 AWG pair to carrier plug (D-05)
+W5,PCB-01 J103 -> Jetson carrier DC input,VBAT_JET,PCB-01 J103-2,VBAT_JET,(off-board),,16 AWG pair to carrier plug (D-05)
+W5,PCB-01 J103 -> Jetson carrier DC input,GND,PCB-01 J103-3,GND,(off-board),,16 AWG pair to carrier plug (D-05)
+W5,PCB-01 J103 -> Jetson carrier DC input,GND,PCB-01 J103-4,GND,(off-board),,16 AWG pair to carrier plug (D-05)
+W6,Shunt RS1 Kelvin pair -> PCB-01 J102,SENSE+ (shunt F1 side),PCB-01 J102-1,SENSE_P,(off-board),,"26 AWG twisted pair, fusible links at shunt (D-08)"
+W6,Shunt RS1 Kelvin pair -> PCB-01 J102,SENSE- (shunt PM02 side),PCB-01 J102-2,SENSE_N,(off-board),,"26 AWG twisted pair, fusible links at shunt (D-08)"
+W7,PCB-02 J202 -> mast / RockBLOCK 9603 (PicoBlade 10),RB pin 8 (5V In),PCB-02 J202-1,+5V_SAT,(off-board),,">= 12-core shielded 24 AWG, ~2 m"
+W7,PCB-02 J202 -> mast / RockBLOCK 9603 (PicoBlade 10),RB pin 8 (5V In),PCB-02 J202-2,+5V_SAT,(off-board),,">= 12-core shielded 24 AWG, ~2 m"
+W7,PCB-02 J202 -> mast / RockBLOCK 9603 (PicoBlade 10),RB pin 10 (GND),PCB-02 J202-3,GND,(off-board),,">= 12-core shielded 24 AWG, ~2 m"
+W7,PCB-02 J202 -> mast / RockBLOCK 9603 (PicoBlade 10),RB pin 10 (GND),PCB-02 J202-4,GND,(off-board),,">= 12-core shielded 24 AWG, ~2 m"
+W7,PCB-02 J202 -> mast / RockBLOCK 9603 (PicoBlade 10),"RB pin 6 (TXD, input to RB)",PCB-02 J202-5,SAT_TXD,(off-board),,">= 12-core shielded 24 AWG, ~2 m"
+W7,PCB-02 J202 -> mast / RockBLOCK 9603 (PicoBlade 10),"RB pin 1 (RXD, output from RB)",PCB-02 J202-6,SAT_RXD,(off-board),,">= 12-core shielded 24 AWG, ~2 m"
+W7,PCB-02 J202 -> mast / RockBLOCK 9603 (PicoBlade 10),RB pin 7 (OnOff),PCB-02 J202-7,SAT_ONOFF,(off-board),,">= 12-core shielded 24 AWG, ~2 m"
+W7,PCB-02 J202 -> mast / RockBLOCK 9603 (PicoBlade 10),RB pin 4 (NetAv),PCB-02 J202-8,SAT_NETAV,(off-board),,">= 12-core shielded 24 AWG, ~2 m"
+W7,PCB-02 J202 -> mast / RockBLOCK 9603 (PicoBlade 10),GNSS VCC (D-14),PCB-02 J202-9,+3V3_GNSS,(off-board),,">= 12-core shielded 24 AWG, ~2 m"
+W7,PCB-02 J202 -> mast / RockBLOCK 9603 (PicoBlade 10),GNSS TX (D-14),PCB-02 J202-10,GNSS_TXD,(off-board),,">= 12-core shielded 24 AWG, ~2 m"
+W7,PCB-02 J202 -> mast / RockBLOCK 9603 (PicoBlade 10),GNSS RX (D-14),PCB-02 J202-11,GNSS_RXD,(off-board),,">= 12-core shielded 24 AWG, ~2 m"
+W7,PCB-02 J202 -> mast / RockBLOCK 9603 (PicoBlade 10),Shield drain (PCB-02 end only),PCB-02 J202-12,SHIELD_DRAIN,(off-board),,">= 12-core shielded 24 AWG, ~2 m"
+W7,PCB-02 J202 -> mast / RockBLOCK 9603 (PicoBlade 10),Probe electrode A,PCB-02 J202-13,PROBE_A,(off-board),,">= 12-core shielded 24 AWG, ~2 m"
+W7,PCB-02 J202 -> mast / RockBLOCK 9603 (PicoBlade 10),Probe electrode B,PCB-02 J202-14,PROBE_B,(off-board),,">= 12-core shielded 24 AWG, ~2 m"
+W8,PCB-03 J303 -> pump; J304 -> NC valve,Pump + (V_ACT),PCB-03 J303-1,V_ACT,(off-board),,Gauge per D-11/D-12
+W8,PCB-03 J303 -> pump; J304 -> NC valve,Pump - (switched),PCB-03 J303-2,PUMP_N,(off-board),,Gauge per D-11/D-12
+W8,PCB-03 J303 -> pump; J304 -> NC valve,Valve + (V_ACT),PCB-03 J304-1,V_ACT,(off-board),,Gauge per D-11/D-12
+W8,PCB-03 J303 -> pump; J304 -> NC valve,Valve - (switched),PCB-03 J304-2,VALVE_N,(off-board),,Gauge per D-11/D-12
+W9,PCB-02 J204 -> external I2C (Pixhawk-style GH 4),1,PCB-02 J204-1,+3V3_P,(off-board),,26 AWG <= 30 cm (D-24)
+W9,PCB-02 J204 -> external I2C (Pixhawk-style GH 4),2,PCB-02 J204-2,I2C_SCL,(off-board),,26 AWG <= 30 cm (D-24)
+W9,PCB-02 J204 -> external I2C (Pixhawk-style GH 4),3,PCB-02 J204-3,I2C_SDA,(off-board),,26 AWG <= 30 cm (D-24)
+W9,PCB-02 J204 -> external I2C (Pixhawk-style GH 4),4,PCB-02 J204-4,GND,(off-board),,26 AWG <= 30 cm (D-24)
+W10,"PCB-02 J205 -> Jetson UART (GNSS option, D-14)",1,PCB-02 J205-1,GND,(off-board),,26 AWG
+W10,"PCB-02 J205 -> Jetson UART (GNSS option, D-14)",2,PCB-02 J205-2,GNSS_TX_J,(off-board),,26 AWG
+W10,"PCB-02 J205 -> Jetson UART (GNSS option, D-14)",3,PCB-02 J205-3,GNSS_RX_J,(off-board),,26 AWG
+W10,"PCB-02 J205 -> Jetson UART (GNSS option, D-14)",4,PCB-02 J205-4,NC,(off-board),,26 AWG

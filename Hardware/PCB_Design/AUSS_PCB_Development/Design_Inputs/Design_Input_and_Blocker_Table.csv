@@ -1,0 +1,14 @@
+ID,Missing/conflicting input,PCB consequence,Rev A assumption,Evidence required,Blocks
+D-01/D-02,"Battery chemistry, cell count, max/min voltage, fuse F_E and feed point","PCB-01 TVS, UVLO, all voltage ratings","Assumed 4S Li-ion 11.2-16.8 V, F_E 15 A",Battery/BMS datasheet; harness drawing,PCB-01 release
+D-05,"Jetson carrier DC input range, inrush and connector","U104 OVP/UVLO/ILIM, J103 harness","9-20 V, 4 A assumed; OVP 18.7 V",Carrier datasheet / measurement,PCB-01 release
+D-08,"Shunt RS1 part, Kelvin harness and fusible links","J102 pinout, INA228 calibration",0.5 mOhm 75 mV/150 A assumed,Shunt datasheet; harness drawing,PCB-01 release
+D-11,"Pump model: run, stall and inrush current","U105 ILIM, Q301/J303 rating, wire gauge",Placeholder 2 A run / 5 A limit,Pump datasheet or bench measurement,"PCB-01, PCB-03 release"
+D-12,"Valve coil voltage, resistance, inductance","D303/D304 clamp energy, J304","12 V, 15 Ohm, 50 mH assumed",Valve datasheet / LCR measurement,PCB-03 release
+D-13,V_ACT: raw bus or regulated 12 V,12 V coil on 16.8 V bus = 1.96x power,Raw bus drawn; decision open,Engineering decision,PCB-03 release
+SAT-EVR-07,Pump return: passive (valve) or pumped (reversible),PCB-03 topology (low-side vs H-bridge),Passive return drawn,VBE hydraulic design decision,PCB-03 entirely
+D-14,GNSS module and host (Teensy or Jetson),"J202 pins 9-11, 0 Ohm route links","Teensy Serial3 fitted, Jetson route DNP",Module selection,PCB-02 release
+D-15,Waterline probe electrode geometry and thresholds,R213/C212/C213 values,Illustrative values,Radome prototype test,PCB-02 release (values only)
+D-20,Fabricator capability and stack-up,"Rules, copper weights, 0.2 mm thermal-via drills, impedance N/A","Generic 4-layer 1.6 mm, 0.15/0.15 mm, 0.2 mm min drill",Fabricator quotation/stack-up sheet,All fabrication
+MECH-01,"Board outlines, hole positions and height envelope in the hull rack","Outline, keep-outs, connector edges","95x110 / 60x80 mm, M3 at 5 mm",Hull rack CAD,All fabrication
+CONN-01,"Mating connector MPNs, crimp terminals, harness lengths",Footprint/pinout freeze,"Molex 43045/43025, JST GH, XT60 assumed",Harness drawing sign-off,All fabrication
+TEENSY-01,Teensy 4.1 end-row pad positions (PROGRAM/ON-OFF) not verified against PJRC drawing,Wire-link pads used instead of socket,Wire links TP211/TP212,PJRC dimensional drawing,Convenience only

@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "AUSS_Lib")(type "KiCad")(uri "${KIPRJMOD}/AUSS_Lib.pretty")(options "")(descr "AUSS project footprints (copied from KiCad 7.0.11 libraries + custom)"))
+)

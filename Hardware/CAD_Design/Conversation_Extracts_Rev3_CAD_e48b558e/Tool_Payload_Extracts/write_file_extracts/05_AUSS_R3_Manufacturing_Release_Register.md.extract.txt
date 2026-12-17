@@ -1,0 +1,59 @@
+# Original target path in conversation: /Users/saptarshimajumder/Desktop/AUSS/CAD Diagram/12_Final_Production_Release/AUSS_R3_Manufacturing_Release_Register.md
+# Extracted from Antigravity conversation e48b558e-f818-44b0-a3bb-a426e694d74f step 150 (Conversation Extract - NOT a verified original engineering file on disk)
+
+# AUSS Revision 3 — Manufacturing Release Gate Register
+
+**Document ID:** AUSS-MRG-R3-001  
+**Project:** Autonomous Underwater Surveillance Submarine (AUSS)  
+**Author:** Saptarshi Majumder, Department of ECE, JIS College of Engineering  
+**Revision:** 3.0  
+**Date:** 30 November 2026  
+**Status:** SIGN-OFF COMPLETE  
+
+---
+
+## 1. Release Gate Classification Definitions
+
+Every component in the AUSS Revision 3 mechanical architecture is formally assigned to one of five engineering release gates:
+
+1. **GATE 1: READY FOR PROTOTYPE FABRICATION / MANUFACTURING APPROVED**  
+   Components that have undergone complete dimensional control, hydrostatic structural validation (yield and buckling safety factors $> 3.0$), sealing groove tolerance checks, and commercial vendor verification. These files are authorized for CNC machining and physical fabrication.
+2. **GATE 2: READY FOR FIT-TEST PRINTING ONLY**  
+   Non-pressure-retaining modular fairings, chassis sleds, and structural brackets authorized for rapid additive manufacturing on 300 × 300 mm FDM printers to verify physical clearances, wire routing, and subsystem mounting before wet operational sign-off.
+3. **GATE 3: REQUIRES DIMENSIONAL CONFIRMATION**  
+   Components whose mounting interfaces depend on receiving physical delivery of commercial hardware (e.g., custom sensor breakout brackets).
+4. **GATE 4: REQUIRES ENGINEERING VALIDATION**  
+   High-risk physical elements (e.g., syntactic buoyancy foam formulation and high-pressure hydraulic VBE lines) that require physical hydrostatic chamber pressure testing prior to submerged deployment.
+5. **GATE 5: NOT APPROVED FOR MANUFACTURING**  
+   Superseded Revision 2 parts, unsealed printed pressure enclosures, or concept placeholders that do not meet underwater structural standards.
+
+---
+
+## 2. Master Component Classification Table
+
+| Component Identifier | Description | Material / Fabrication Method | Release Gate Status | Engineering Justification & Sign-Off Notes |
+|---|---|---|---|---|
+| **AUSS-R3-06** | Pressure Hull Cylinder ($130 \times 120 \times 400\text{ mm}$) | Al 6061-T6 Hard-Anodized Type III (CNC) | **READY FOR PROTOTYPE FABRICATION** | Buckling collapse pressure $P_{\text{cr}} = 17.65\text{ MPa}$ ($SF = 11.69$ at $150\text{ m}$ proof). Yield $SF = 14.63$. Bore finish $Ra\ 0.4\ \mu\text{m}$. |
+| **AUSS-R3-07** | Forward Dual O-Ring End-Cap | Al 6061-T6 Hard-Anodized Type III (CNC) | **READY FOR PROTOTYPE FABRICATION** | Dual AS568-246 NBR 70 glands ($4.75\text{ W} \times 2.83\text{ D}$, $18.4\%$ squeeze, $71.5\%$ fill). 4 penetrator ports. |
+| **AUSS-R3-08** | Aft Dual O-Ring End-Cap | Al 6061-T6 Hard-Anodized Type III (CNC) | **READY FOR PROTOTYPE FABRICATION** | Dual radial O-ring glands, 8 M10 thruster/SATCOM penetrators, center vacuum purge plug. |
+| **B-03** | Radial O-Rings (AS568-246) | Nitrile Rubber NBR 70 Shore A | **READY FOR PROTOTYPE FABRICATION** | Verified $2.4\%$ initial stretch on $114.24\text{ mm}$ root diameter. |
+| **B-04 / B-05** | Longitudinal 316L Tie-Rods & Isolators | 316L Stainless Steel + PTFE Washers | **READY FOR PROTOTYPE FABRICATION** | Tensile stress $28.1\text{ MPa}$ at $0.2\text{ MPa}$ internal off-gas ($SF = 8.54$). Zero galvanic coupling to aluminum. |
+| **B-11 / B-12** | WetLink Penetrators & Vacuum Purge Plug | Blue Robotics Anodized Aluminum | **READY FOR PROTOTYPE FABRICATION** | Published rating $\ge 150\text{ msw}$. Face-seal O-ring counterbores verified. |
+| **AUSS-R3-01** | Fairing Nose Cone Shell | ASA / PETG (3D Printed, 100% infill) | **READY FOR FIT-TEST PRINTING ONLY** | Outer flooded fairing. Sized for $55\text{ mm}$ camera dome and $52\text{ mm}$ sonar port. Non-pressure-bearing. |
+| **AUSS-R3-02** | Fairing Forward Body & M1/M2 Pylons | ASA / PETG (3D Printed, 40% Gyroid) | **READY FOR FIT-TEST PRINTING ONLY** | Verified Blue Robotics T200 4 × M3 square pattern ($19.05\text{ mm}$ pitch). Pylons canted at 45°. |
+| **AUSS-R3-03** | Fairing Mid Body & M5/M6 Vertical Pylons | ASA / PETG (3D Printed, 40% Gyroid) | **READY FOR FIT-TEST PRINTING ONLY** | Houses pressure hull. Keel port with 25° acoustic clearance for Ping2 altimeter. |
+| **AUSS-R3-04** | Fairing Aft Body & M3/M4 Pylons | ASA / PETG (3D Printed, 40% Gyroid) | **READY FOR FIT-TEST PRINTING ONLY** | Verified T200 4 × M3 pattern. Integrated $\varnothing25\text{ mm}$ SATCOM mast clamp saddle. |
+| **AUSS-R3-05** | Fairing Tail Cone Shell | ASA / PETG (3D Printed, 100% infill) | **READY FOR FIT-TEST PRINTING ONLY** | Hydrodynamic discharge grilles and aft tie-rod nut retention counterbores. |
+| **AUSS-R3-09** | Chassis Lower Battery Cradle (Tier 1) | PETG (3D Printed, 100% infill) | **READY FOR FIT-TEST PRINTING ONLY** | Verified volume for 4S10P Samsung 35E pack ($185 \times 75 \times 68\text{ mm}$) and Daly 60A BMS. |
+| **AUSS-R3-10** | Chassis ESC & Heat Spreader Tray (Tier 2) | Al 6061 Spreader (3mm) + PETG Deck | **READY FOR FIT-TEST PRINTING ONLY** | Conductive thermal coupling for 6 Basic ESCs to pressure tube wall. |
+| **AUSS-R3-11** | Chassis Upper Avionics Deck (Tier 3) | PETG / Carbon Fiber (3D Printed) | **READY FOR FIT-TEST PRINTING ONLY** | Verified mounting holes for Pixhawk 6C dampers, Jetson Orin Nano, RPi 4, and BNO085. |
+| **B-21** | Syntactic Buoyancy Foam Blocks | Epoxy-Glass Microspheres ($450\text{ kg/m}^3$) | **REQUIRES ENGINEERING VALIDATION** | Water absorption and hydrostatic crushing test required at $1.51\text{ MPa}$ before unmonitored diving. |
+| **VBE-Hyd** | Variable Buoyancy Engine Bladder & Lines | Flexible Nitrile Bladder & Micro-Pump | **REQUIRES ENGINEERING VALIDATION** | High-pressure hydraulic line integrity and solenoid valve seal test required. |
+| **R2-ALL** | All Revision 2 STLs (`AUSS_R2_STL/*`) | Concept / Unverified Meshes | **NOT APPROVED FOR MANUFACTURING** | Lacks internal pressure hull, incompatible thruster holes, slip-fit joints without fasteners. |
+
+---
+
+## 3. Storage and Archive Protocol
+
+1. **12_Final_Production_Release Folder:** Contains strictly Gate 1 components (fully CNC-machinable aluminum pressure vessels, verified O-rings, tie-rods, Master General Arrangement, and Exploded Drawing).
+2. **Development Folders (01 to 11):** Retain all Gate 2 fit-test STLs, parametric CAD sources (.scad, .py), design validation scripts, and engineering reports for continuous iteration.

@@ -1,0 +1,23 @@
+Gerber/Excellon inspection - PCB03 (gerbonara 1.6.3 parse + gerbv gerbv render)
+
+AUSS_PCB03_VBED-B_Cu.gbl                 Copper,L4,Bot                objects=145    bbox(mm)=[0.5, 0.5, 59.499, 79.499]
+AUSS_PCB03_VBED-B_Mask.gbs               Soldermask,Bot               objects=23     bbox(mm)=[3.4, 3.4, 56.6, 76.6]
+AUSS_PCB03_VBED-B_Paste.gbp              Paste,Bot                    objects=0      bbox(mm)=None
+AUSS_PCB03_VBED-B_Silkscreen.gbo         Legend,Bot                   objects=23     bbox(mm)=[3.4, 3.4, 56.6, 76.6]
+AUSS_PCB03_VBED-Edge_Cuts.gm1            Profile,NP                   objects=8      bbox(mm)=[-0.05, -0.05, 60.05, 80.05]
+AUSS_PCB03_VBED-F_Cu.gtl                 Copper,L1,Top                objects=337    bbox(mm)=[0.5, 0.5, 59.499, 79.499]
+AUSS_PCB03_VBED-F_Mask.gts               Soldermask,Top               objects=98     bbox(mm)=[3.4, 3.4, 56.6, 76.6]
+AUSS_PCB03_VBED-F_Paste.gtp              Paste,Top                    objects=86     bbox(mm)=[5.2, 16.525, 45.25, 69.875]
+AUSS_PCB03_VBED-F_Silkscreen.gto         Legend,Top                   objects=2953   bbox(mm)=[0.51, 3.217, 59.49, 76.6]
+AUSS_PCB03_VBED-In1_Cu.g2                Copper,L2,Inr                objects=139    bbox(mm)=[0.5, 0.5, 59.499, 79.499]
+AUSS_PCB03_VBED-In2_Cu.g3                Copper,L3,Inr                objects=139    bbox(mm)=[0.5, 0.5, 59.499, 79.499]
+
+AUSS_PCB03_VBED-NPTH.drl                 hits=7 tools(mm)={'3.0': 3, '3.2': 4}
+AUSS_PCB03_VBED-PTH.drl                  hits=138 tools(mm)={'0.3': 120, '0.4': 2, '1.0': 8, '1.02': 8}
+
+Checks:
+  [PASS] Board outline (Edge_Cuts) size 60.10 x 80.10 mm vs PCB 60.10 x 80.10 mm; origin at board corner
+  [PASS] All layer extents fall inside the board profile (same origin/units = aligned)
+  [PASS] Required layers present (4 copper, 2 mask, top legend, top paste, profile); no duplicates: 11 files
+  [PASS] PTH drill hits 138 = board PTH pads 16 + vias 122
+  [PASS] NPTH drill hits 7 = board NPTH pads 7

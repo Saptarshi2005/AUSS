@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "AUSS_Lib")(type "KiCad")(uri "${KIPRJMOD}/AUSS_Lib.kicad_sym")(options "")(descr "AUSS project library (copied from KiCad 7.0.11 libraries + custom)"))
+)

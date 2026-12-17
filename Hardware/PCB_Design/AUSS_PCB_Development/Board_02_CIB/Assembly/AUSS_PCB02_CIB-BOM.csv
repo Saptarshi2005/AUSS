@@ -1,0 +1,45 @@
+# AUSS_PCB02_CIB BOM - PROTOTYPE - ENGINEERING REVIEW REQUIRED - NOT RELEASED FOR FABRICATION - generated 2026-11-17 from schematic netlist
+Item,Qty,References,Value,Footprint,Manufacturer,MPN,Description,Fitted,Status
+1,1,A201,Teensy 4.1,Teensy41_Socket_2x24_P2.54mm,PJRC / Samtec,TEENSY41 (PJRC) + 2x Samtec SSW-124-01-T-S,Teensy 4.1 module on two 1x24 2.54 mm sockets,Fit,SOURCE-SPECIFIED MCU; carrier PROPOSED
+2,1,C201,470u 10V,CP_Elec_8x10.5,Panasonic,EEE-FK1A471P,"Al electrolytic 470 uF 10 V, FK series 8x10.2 mm (RockBLOCK reservoir) - case code to verify",Fit,
+3,1,C202,47u,C_1210_3225Metric,Murata,GRM32ER71A476KE15L,MLCC 47 uF 10 V X7R 1210,Fit,
+4,3,C203 C207 C210,100n,C_0603_1608Metric,Murata,GRM188R71H104KA93D,MLCC 0.1 uF 50 V X7R 0603,Fit,
+5,1,C204,22u,C_0805_2012Metric,Murata,GRM21BR61A226ME44L,MLCC 22 uF 10 V X5R 0805,Fit,
+6,7,C205 C206 C208 C211 C212 C213 C214,1u,C_0603_1608Metric,Murata,GRM188R71E105KA12D,MLCC 1 uF 25 V X7R 0603,Fit,
+7,1,C209,10n,C_0603_1608Metric,Murata,GRM188R71H103KA01D,MLCC 10 nF 50 V X7R 0603,Fit,
+8,1,C215,100p,C_0603_1608Metric,Murata,GRM1885C1H101JA01D,MLCC 100 pF 50 V C0G 0603,Fit,
+9,1,D201,SMAJ5.0A,D_SMA,Littelfuse,SMAJ5.0A,"TVS 400 W, VRWM 5.0 V, unidirectional, SMA (pin 1 = cathode band)",Fit,
+10,3,D202 D205 D206,BAT54S,SOT-23,Nexperia,"BAT54S,215",Dual series Schottky 30 V SOT-23 (input clamp),Fit,
+11,9,D203 D204 D207 D208 D209 D210 D211 D212 D213,PESD5V0S1BB,D_SOD-523,Nexperia,PESD5V0S1BB,"ESD protection, bidirectional, 5 V, SOD-523",Fit,
+12,1,F201,0.5A,Fuse_1812_4532Metric,Bourns,MF-MSMF050-2,"PTC resettable fuse 0.5 A hold, 1812",Fit,
+13,3,FB201 FB202 FB203,600R,L_1206_3216Metric,Murata,BLM31PG601SN1L,Ferrite bead 600 R @100 MHz 1206 (current rating to verify >= 1.5 A),Fit,
+14,1,J201,MicroFit-2x6,Molex_Micro-Fit_3.0_43045-1200_2x06_P3.00mm_Horizontal,Molex,43045-1200,Micro-Fit 3.0 header 2x6 right-angle,Fit,
+15,1,J202,MicroFit-2x7,Molex_Micro-Fit_3.0_43045-1400_2x07_P3.00mm_Horizontal,Molex,43045-1400,Micro-Fit 3.0 header 2x7 right-angle,Fit,PROPOSED (mast harness)
+16,1,J203,GH-6,JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical,JST,BM06B-GHS-TBT,JST-GH 6-pin vertical SMD header,Fit,
+17,2,J204 J205,GH-4,JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical,JST,BM04B-GHS-TBT,JST-GH 4-pin vertical SMD header,Fit,PROPOSED (D-24)
+18,1,J206,DEBUG 2x5,IDC-Header_2x05_P2.54mm_Vertical,Wurth Elektronik,61201021621,2x5 2.54 mm shrouded box header (debug),Fit,
+19,1,Q201,BSS138,SOT-23,onsemi,BSS138,N-MOSFET 50 V 0.22 A SOT-23 (RockBLOCK OnOff open-drain),Fit,
+20,7,R203 R204 R207 R208 R216 R218 R224,100R,R_0603_1608Metric,Yageo,RC0603FR-07100RL,Resistor 100R 1% 0.1 W 0603 thick film,Fit,
+21,2,R206 R213,4k7,R_0603_1608Metric,Yageo,RC0603FR-074K7L,Resistor 4k7 1% 0.1 W 0603 thick film,Fit,
+22,2,R209 R210,0R,R_0603_1608Metric,Yageo,RC0603JR-070RL,0 ohm link 0603 (GNSS route select),Fit,Fitted: GNSS on Teensy Serial3 (D-14)
+23,4,R214 R225 R230 R231,1k,R_0603_1608Metric,Yageo,RC0603FR-071KL,Resistor 1k 1% 0.1 W 0603 thick film,Fit,
+24,1,R215,0R,R_0603_1608Metric,Yageo,RC0603FR-070RL,Resistor 0R 1% 0.1 W 0603 thick film,Fit,
+25,5,R217 R219 R226 R228 R232,100k,R_0603_1608Metric,Yageo,RC0603FR-07100KL,Resistor 100k 1% 0.1 W 0603 thick film,Fit,
+26,2,R220 R221,2k2,R_0603_1608Metric,Yageo,RC0603FR-072K2L,Resistor 2k2 1% 0.1 W 0603 thick film,Fit,
+27,2,R222 R223,10k,R_0603_1608Metric,Yageo,RC0603FR-0710KL,Resistor 10k 1% 0.1 W 0603 thick film,Fit,
+28,1,R227,100R,R_0805_2012Metric,Yageo,RC0805FR-07100RL,Resistor 100R 1% 0.125 W 0805 (QOD discharge),Fit,
+29,1,TP201,+5V_CTRL,TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,"Test point loop, miniature (5000 red / 5001 black for GND)",Fit,
+30,1,TP202,+3V3_P,TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,"Test point loop, miniature (5000 red / 5001 black for GND)",Fit,
+31,1,TP203,+5V_SAT,TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,"Test point loop, miniature (5000 red / 5001 black for GND)",Fit,
+32,1,TP204,SAT_TXD,TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,"Test point loop, miniature (5000 red / 5001 black for GND)",Fit,
+33,1,TP205,SAT_RXD,TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,"Test point loop, miniature (5000 red / 5001 black for GND)",Fit,
+34,1,TP206,ONOFF,TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,"Test point loop, miniature (5000 red / 5001 black for GND)",Fit,
+35,1,TP207,PROBE_S,TestPoint_Keystone_5000-5004_Miniature,Keystone,5000,"Test point loop, miniature (5000 red / 5001 black for GND)",Fit,
+36,2,TP209 TP210,GND,TestPoint_Keystone_5000-5004_Miniature,Keystone,5001,"Test point loop, miniature, black (GND)",Fit,
+37,1,TP211,PGM,TestPoint_THTPad_D1.5mm_Drill0.7mm,-,-,"Wire-link pad, plated 0.7 mm hole (no part fitted)",Fit,
+38,1,TP212,ON/OFF,TestPoint_THTPad_D1.5mm_Drill0.7mm,-,-,"Wire-link pad, plated 0.7 mm hole (no part fitted)",Fit,
+39,1,U201,TLV75533,SOT-23-5,Texas Instruments,TLV75533PDBVR,LDO 3.3 V 500 mA SOT-23-5,Fit,
+40,1,U202,TPS22918,SOT-23-6,Texas Instruments,TPS22918DBVR,"Load switch 1-5.5 V 2 A 52 mOhm, QOD, SOT-23-6",Fit,
+41,1,R202,100k,R_0603_1608Metric,Yageo,RC0603FR-07100KL,Resistor 100k 1% 0.1 W 0603 thick film,DNP,
+42,2,R211 R212,0R,R_0603_1608Metric,Yageo,RC0603JR-070RL,0 ohm link 0603 (GNSS route select),DNP,DNP: Jetson route option (D-14)
+43,1,R229,100R,R_0603_1608Metric,Yageo,RC0603FR-07100RL,Resistor 100R 1% 0.1 W 0603 thick film,DNP,DNP: reserved H-bridge DIR (SAT-EVR-07)
