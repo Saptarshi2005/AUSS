@@ -1,0 +1,1 @@
+Note: INT02, INT03, and INT04 are PROVISIONAL (pending physical COTS board/thermal/BMS measurements) and reside strictly inside '../21 - Provisional Parts - DO NOT PRINT/'.

@@ -1,0 +1,1 @@
+Note: PCB03 (VBED & Fathom-X Deck) is PROVISIONAL (pending SAT-EVR-07 / D-11..13 closure) and resides strictly inside '../21 - Provisional Parts - DO NOT PRINT/'.

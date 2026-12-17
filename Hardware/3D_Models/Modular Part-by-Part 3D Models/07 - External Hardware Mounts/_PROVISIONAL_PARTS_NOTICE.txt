@@ -1,0 +1,1 @@
+Note: THR01, THR02, SNS01, SNS03, MST03, and PRV01 await structural review / sensor selection / fit-check mockup isolation and reside strictly inside '../21 - Provisional Parts - DO NOT PRINT/'.

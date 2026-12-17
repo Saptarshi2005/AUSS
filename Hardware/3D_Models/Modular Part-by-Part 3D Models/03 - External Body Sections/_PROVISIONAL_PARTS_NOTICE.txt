@@ -1,0 +1,1 @@
+Note: EXT08A and EXT08B (Buoyancy Pod Base & Cover) are PROVISIONAL (awaiting ISS-PRE-04 foam testing) and reside strictly inside '../21 - Provisional Parts - DO NOT PRINT/'.

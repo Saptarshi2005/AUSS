@@ -1,0 +1,355 @@
+{
+  "overall_ok": true,
+  "checks": {
+    "internal_bore_checks": [
+      {
+        "name": "INT01_End_Frame_Fwd",
+        "r_max_mm": 58.5,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "INT01_End_Frame_Aft",
+        "r_max_mm": 58.5,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "PCB01_EPDB_Carrier",
+        "r_max_mm": 58.82,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "PCB02_CIB_Carrier",
+        "r_max_mm": 58.5,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "PCB03_VBED_Deck",
+        "r_max_mm": 47.21,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "INT02_Compute_Tray",
+        "r_max_mm": 58.5,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "INT05_RPi4_SubDeck",
+        "r_max_mm": 48.13,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "BAT01_Battery_Cradle",
+        "r_max_mm": 58.87,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "BAT02_Battery_Retainer",
+        "r_max_mm": 55.23,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "INT03_Autopilot_Deck",
+        "r_max_mm": 57.8,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "INT04_ESC_Carrier_Port",
+        "r_max_mm": 56.46,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "INT04_ESC_Carrier_Stbd",
+        "r_max_mm": 56.46,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "CBL01_Harness_Clip_1",
+        "r_max_mm": 57.43,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "CBL01_Harness_Clip_2",
+        "r_max_mm": 57.43,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "CBL01_Harness_Clip_3",
+        "r_max_mm": 57.43,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "CBL01_Harness_Clip_4",
+        "r_max_mm": 57.43,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "CBL01_Harness_Clip_5",
+        "r_max_mm": 57.43,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "CBL01_Harness_Clip_6",
+        "r_max_mm": 57.43,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_Rack_Rail_8mm_Port",
+        "r_max_mm": 56.0,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_Rack_Rail_8mm_Stbd",
+        "r_max_mm": 56.0,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_PCB01_EPDB_Board",
+        "r_max_mm": 53.91,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_PCB02_CIB_Board",
+        "r_max_mm": 48.87,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_PCB03_VBED_Board",
+        "r_max_mm": 46.86,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_Jetson_Orin_Nano",
+        "r_max_mm": 42.62,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_GbE_Switch_5Port",
+        "r_max_mm": 53.39,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_Raspberry_Pi_4",
+        "r_max_mm": 54.28,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_Battery_4S10P_Pack",
+        "r_max_mm": 52.68,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_Pixhawk_6C",
+        "r_max_mm": 57.38,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_PM02_V3",
+        "r_max_mm": 50.7,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_FathomX_Board",
+        "r_max_mm": 51.26,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_Basic_ESC_Port_1",
+        "r_max_mm": 56.57,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_Basic_ESC_Port_2",
+        "r_max_mm": 56.57,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_Basic_ESC_Port_3",
+        "r_max_mm": 56.57,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_Basic_ESC_Stbd_1",
+        "r_max_mm": 56.57,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_Basic_ESC_Stbd_2",
+        "r_max_mm": 56.57,
+        "bore_r_mm": 60.0,
+        "ok": true
+      },
+      {
+        "name": "REF_Basic_ESC_Stbd_3",
+        "r_max_mm": 56.57,
+        "bore_r_mm": 60.0,
+        "ok": true
+      }
+    ],
+    "int01_bay_overlaps": [],
+    "esc_rail_and_battery_clearance": [
+      {
+        "name": "INT04_ESC_Carrier_Port",
+        "y_max_mm": -5.25,
+        "x_inner_mm": 39.0,
+        "ok": true
+      },
+      {
+        "name": "INT04_ESC_Carrier_Stbd",
+        "y_max_mm": -5.25,
+        "x_inner_mm": 39.0,
+        "ok": true
+      },
+      {
+        "name": "REF_Basic_ESC_Port_1",
+        "y_max_mm": -5.5,
+        "x_inner_mm": 41.5,
+        "ok": true
+      },
+      {
+        "name": "REF_Basic_ESC_Port_2",
+        "y_max_mm": -5.5,
+        "x_inner_mm": 41.5,
+        "ok": true
+      },
+      {
+        "name": "REF_Basic_ESC_Port_3",
+        "y_max_mm": -5.5,
+        "x_inner_mm": 41.5,
+        "ok": true
+      },
+      {
+        "name": "REF_Basic_ESC_Stbd_1",
+        "y_max_mm": -5.5,
+        "x_inner_mm": 41.5,
+        "ok": true
+      },
+      {
+        "name": "REF_Basic_ESC_Stbd_2",
+        "y_max_mm": -5.5,
+        "x_inner_mm": 41.5,
+        "ok": true
+      },
+      {
+        "name": "REF_Basic_ESC_Stbd_3",
+        "y_max_mm": -5.5,
+        "x_inner_mm": 41.5,
+        "ok": true
+      }
+    ],
+    "sns01_nose_clearance": {
+      "r_sns_max": 49.11,
+      "ext01_r_in_at_zmin": 68.28,
+      "gap_mm": 19.17,
+      "ok": true
+    },
+    "cbl02_exterior_seating": [
+      {
+        "name": "CBL02_Fairlead_Clip_1",
+        "r_min_mm": 80.0,
+        "ok": true
+      },
+      {
+        "name": "CBL02_Fairlead_Clip_2",
+        "r_min_mm": 80.0,
+        "ok": true
+      },
+      {
+        "name": "CBL02_Fairlead_Clip_3",
+        "r_min_mm": 80.0,
+        "ok": true
+      },
+      {
+        "name": "CBL02_Fairlead_Clip_4",
+        "r_min_mm": 80.0,
+        "ok": true
+      },
+      {
+        "name": "CBL02_Fairlead_Clip_5",
+        "r_min_mm": 80.0,
+        "ok": true
+      },
+      {
+        "name": "CBL02_Fairlead_Clip_6",
+        "r_min_mm": 80.0,
+        "ok": true
+      },
+      {
+        "name": "CBL02_Fairlead_Clip_7",
+        "r_min_mm": 80.0,
+        "ok": true
+      },
+      {
+        "name": "CBL02_Fairlead_Clip_8",
+        "r_min_mm": 80.0,
+        "ok": true
+      }
+    ],
+    "thruster_water_gap_checks": [
+      {
+        "name": "REF_T200_M1_Fwd_Stbd",
+        "water_gap_mm": 16.69,
+        "ok": true
+      },
+      {
+        "name": "REF_T200_M2_Fwd_Port",
+        "water_gap_mm": 16.69,
+        "ok": true
+      },
+      {
+        "name": "REF_T200_M3_Aft_Stbd",
+        "water_gap_mm": 16.69,
+        "ok": true
+      },
+      {
+        "name": "REF_T200_M4_Aft_Port",
+        "water_gap_mm": 16.69,
+        "ok": true
+      },
+      {
+        "name": "REF_T200_M6_Mid_Stbd",
+        "water_gap_mm": 30.53,
+        "ok": true
+      },
+      {
+        "name": "REF_T200_M5_Mid_Port",
+        "water_gap_mm": 30.53,
+        "ok": true
+      }
+    ]
+  },
+  "issues": []
+}

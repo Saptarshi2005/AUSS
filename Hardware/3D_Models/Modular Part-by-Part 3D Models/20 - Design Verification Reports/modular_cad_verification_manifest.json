@@ -1,0 +1,2450 @@
+[
+  {
+    "part_id": "EXT01",
+    "part_name": "Fairing_Nose_Cone",
+    "base_name": "AUSS_EXT01_Fairing_Nose_Cone_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "03 - External Body Sections",
+    "qty": 1,
+    "material": "ASA",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 3 \u2014 External Structural Prototype",
+    "dims_mm": [
+      160.0,
+      160.0,
+      136.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 198.17,
+    "est_filament_g_unit": 180.2,
+    "est_filament_g_total": 180.2,
+    "est_print_hr_unit": 13.3,
+    "print_orient": "Rear mating ring down on bed (Z=0), nose up",
+    "install_orient": "Forward nose tip Z=0..140 mm",
+    "supports": "Tree supports under side flood slots; 8 mm brim",
+    "layer_h": 0.2,
+    "walls": 5,
+    "infill": "100% / 5 walls",
+    "fasteners": "8x M3x8 SS screws into brass heat-set inserts",
+    "deps": "EXT02, EXT06, SNS01",
+    "remarks": "Hollow flooded nose bay; fixed 8x M3 lugs @ 22.5+45k deg aligned to EXT06 & closed tip dome Z=4..140",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_EXT01_Fairing_Nose_Cone_R32.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_EXT01_Fairing_Nose_Cone_R32.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_EXT01_Fairing_Nose_Cone_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 13864,
+      "welded_tris": 13864,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 198170.38828751902,
+      "bbox_min": [
+        -80.0,
+        -80.0,
+        4.0
+      ],
+      "bbox_max": [
+        80.0,
+        80.0,
+        140.0
+      ],
+      "dims_mm": [
+        160.0,
+        160.0,
+        136.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 13864,
+      "bytes": 4768499
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 123258
+    }
+  },
+  {
+    "part_id": "EXT02",
+    "part_name": "Fairing_Forward_Body",
+    "base_name": "AUSS_EXT02_Fairing_Forward_Body_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "03 - External Body Sections",
+    "qty": 1,
+    "material": "ASA",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 3 \u2014 External Structural Prototype",
+    "dims_mm": [
+      160.0,
+      160.0,
+      205.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 403.89,
+    "est_filament_g_unit": 367.3,
+    "est_filament_g_total": 367.3,
+    "est_print_hr_unit": 27.2,
+    "print_orient": "Male spigot end down on bed (Z=0)",
+    "install_orient": "Forward hull jacket Z=140..345 mm",
+    "supports": "None (45-deg self-supporting chamfers) + 8 mm brim",
+    "layer_h": 0.2,
+    "walls": 5,
+    "infill": "100% walls",
+    "fasteners": "16x M4 brass inserts (THR01 pads) + 16x M3 seam bores",
+    "deps": "EXT01, EXT03, EXT06, THR01",
+    "remarks": "Fixed flush X=+/-80.0 mm pylon seats (no 8 mm overlap) + 8x M3 seam holes matching EXT06",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_EXT02_Fairing_Forward_Body_R32.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_EXT02_Fairing_Forward_Body_R32.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_EXT02_Fairing_Forward_Body_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 20304,
+      "welded_tris": 20304,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 403887.65756366355,
+      "bbox_min": [
+        -80.0,
+        -80.0,
+        0.0
+      ],
+      "bbox_max": [
+        80.0,
+        80.0,
+        205.0
+      ],
+      "dims_mm": [
+        160.0,
+        160.0,
+        205.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 20304,
+      "bytes": 7042994
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 168529
+    }
+  },
+  {
+    "part_id": "EXT03",
+    "part_name": "Fairing_Mid_Body",
+    "base_name": "AUSS_EXT03_Fairing_Mid_Body_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "03 - External Body Sections",
+    "qty": 1,
+    "material": "ASA",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 3 \u2014 External Structural Prototype",
+    "dims_mm": [
+      160.0,
+      160.0,
+      205.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 388.41,
+    "est_filament_g_unit": 353.3,
+    "est_filament_g_total": 353.3,
+    "est_print_hr_unit": 26.2,
+    "print_orient": "Male spigot end down on bed (Z=0)",
+    "install_orient": "Mid hull jacket Z=345..550 mm",
+    "supports": "Minimal supports under dorsal hatch lip + 8 mm brim",
+    "layer_h": 0.2,
+    "walls": 5,
+    "infill": "100% walls",
+    "fasteners": "8x M4 inserts (THR02) + 6x M4 inserts (EXT08A rails) + 4x M3 hatch inserts",
+    "deps": "EXT02, EXT04, EXT06, EXT07, SNS02, THR02",
+    "remarks": "Flush X=+/-80.0 mm pylon pads, dorsal hatch M3 insert bosses & open ventral sonar port",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_EXT03_Fairing_Mid_Body_R32.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_EXT03_Fairing_Mid_Body_R32.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_EXT03_Fairing_Mid_Body_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 21008,
+      "welded_tris": 21008,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 388410.89310062124,
+      "bbox_min": [
+        -80.0,
+        -80.0,
+        0.0
+      ],
+      "bbox_max": [
+        80.0,
+        80.0,
+        205.0
+      ],
+      "dims_mm": [
+        160.0,
+        160.0,
+        205.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 21008,
+      "bytes": 7342543
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 177860
+    }
+  },
+  {
+    "part_id": "EXT04",
+    "part_name": "Fairing_Aft_Body",
+    "base_name": "AUSS_EXT04_Fairing_Aft_Body_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "03 - External Body Sections",
+    "qty": 1,
+    "material": "ASA",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 3 \u2014 External Structural Prototype",
+    "dims_mm": [
+      160.0,
+      160.0,
+      205.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 412.72,
+    "est_filament_g_unit": 375.4,
+    "est_filament_g_total": 375.4,
+    "est_print_hr_unit": 27.8,
+    "print_orient": "Male spigot end down on bed (Z=0)",
+    "install_orient": "Aft hull jacket Z=550..755 mm",
+    "supports": "Minimal supports under \u00d826 mm mast bore + 8 mm brim",
+    "layer_h": 0.2,
+    "walls": 5,
+    "infill": "100% walls",
+    "fasteners": "8x M4 inserts (THR01) + 4x M4 inserts (MST01 mast pad)",
+    "deps": "EXT03, EXT05, EXT06, THR01, MST01",
+    "remarks": "Flush pylon & mast seats @ R=80.0 mm + PCD 140 tie-rod relief + 8x seam holes",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_EXT04_Fairing_Aft_Body_R32.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_EXT04_Fairing_Aft_Body_R32.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_EXT04_Fairing_Aft_Body_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 21508,
+      "welded_tris": 21508,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 412719.9087172645,
+      "bbox_min": [
+        -80.0,
+        -80.0,
+        0.0
+      ],
+      "bbox_max": [
+        80.0,
+        80.0,
+        205.0
+      ],
+      "dims_mm": [
+        160.0,
+        160.0,
+        205.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 21508,
+      "bytes": 7478611
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 179053
+    }
+  },
+  {
+    "part_id": "EXT05",
+    "part_name": "Fairing_Tail_Cone",
+    "base_name": "AUSS_EXT05_Fairing_Tail_Cone_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "03 - External Body Sections",
+    "qty": 1,
+    "material": "ASA",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 3 \u2014 External Structural Prototype",
+    "dims_mm": [
+      160.0,
+      160.0,
+      145.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 256.15,
+    "est_filament_g_unit": 233.0,
+    "est_filament_g_total": 233.0,
+    "est_print_hr_unit": 17.3,
+    "print_orient": "Forward spigot ring down on bed (Z=0), tail up",
+    "install_orient": "Aft tail Z=755..900 mm",
+    "supports": "Tree supports under aft grille bridges + 8 mm brim",
+    "layer_h": 0.2,
+    "walls": 5,
+    "infill": "100% walls",
+    "fasteners": "8x M3 seam bores @ Z=5 matching EXT06 + PCD 140 M6 nut wrench windows",
+    "deps": "EXT04, EXT06",
+    "remarks": "Open tail cone for aft penetrators, VBE tether, & wrench access",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_EXT05_Fairing_Tail_Cone_R32.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_EXT05_Fairing_Tail_Cone_R32.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_EXT05_Fairing_Tail_Cone_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 12760,
+      "welded_tris": 12760,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 256152.66546574296,
+      "bbox_min": [
+        -80.0,
+        -80.0,
+        0.0
+      ],
+      "bbox_max": [
+        80.0,
+        80.0,
+        145.0
+      ],
+      "dims_mm": [
+        160.0,
+        160.0,
+        145.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 12760,
+      "bytes": 4377759
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 114836
+    }
+  },
+  {
+    "part_id": "EXT06",
+    "part_name": "Fairing_Coupler_Ring",
+    "base_name": "AUSS_EXT06_Fairing_Coupler_Ring_R31",
+    "revision": "R31",
+    "mod_status": "Retained",
+    "category_folder": "08 - Joining and Assembly Components",
+    "qty": 4,
+    "material": "PETG-CF",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 3 \u2014 External Structural Prototype",
+    "dims_mm": [
+      151.6,
+      151.6,
+      20.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 98.38,
+    "est_filament_g_unit": 107.9,
+    "est_filament_g_total": 431.6,
+    "est_print_hr_unit": 8.0,
+    "print_orient": "Flat annular face on bed (Z=0)",
+    "install_orient": "Concentric internal seam collars Z=130, 335, 540, 745 mm",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 6,
+    "infill": "80% Gyroid",
+    "fasteners": "8x M3 brass heat-set inserts per ring (32 total)",
+    "deps": "EXT01..EXT05",
+    "remarks": "Retained from R3.1; 4x \u00d87.2 mm tie-rod bores (PCD 140) & 8x M3 seam holes @ 22.5+45k deg",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_EXT06_Fairing_Coupler_Ring_R31.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_EXT06_Fairing_Coupler_Ring_R31.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_EXT06_Fairing_Coupler_Ring_R31.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 1360,
+      "welded_tris": 1360,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 98383.17120180209,
+      "bbox_min": [
+        -75.8,
+        -75.8,
+        0.0
+      ],
+      "bbox_max": [
+        75.8,
+        75.8,
+        20.0
+      ],
+      "dims_mm": [
+        151.6,
+        151.6,
+        20.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 1360,
+      "bytes": 438226
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 12632
+    }
+  },
+  {
+    "part_id": "EXT07",
+    "part_name": "Mid_Service_Access_Hatch",
+    "base_name": "AUSS_EXT07_Mid_Service_Access_Hatch_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "03 - External Body Sections",
+    "qty": 1,
+    "material": "ASA",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 3 \u2014 External Structural Prototype",
+    "dims_mm": [
+      71.21,
+      11.6,
+      114.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 30.11,
+    "est_filament_g_unit": 27.4,
+    "est_filament_g_total": 27.4,
+    "est_print_hr_unit": 2.0,
+    "print_orient": "Convex outer surface UP / edges anchored w/ tree support + brim",
+    "install_orient": "Dorsal top Mid Body Z=390..504 mm",
+    "supports": "Touching buildplate supports under curved overhang",
+    "layer_h": 0.16,
+    "walls": 4,
+    "infill": "100% Solid",
+    "fasteners": "4x M3x10 mm 316L SHCS into EXT03 bosses",
+    "deps": "EXT03",
+    "remarks": "Removable inspection cover for mid-ship penetrators & purge valve without fairing tear-down",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_EXT07_Mid_Service_Access_Hatch_R32.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_EXT07_Mid_Service_Access_Hatch_R32.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_EXT07_Mid_Service_Access_Hatch_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 868,
+      "welded_tris": 868,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 30106.84375439691,
+      "bbox_min": [
+        -35.607,
+        68.404,
+        0.0
+      ],
+      "bbox_max": [
+        35.607,
+        80.0,
+        114.0
+      ],
+      "dims_mm": [
+        71.21,
+        11.6,
+        114.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 868,
+      "bytes": 281361
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 8704
+    }
+  },
+  {
+    "part_id": "EXT08A",
+    "part_name": "Buoyancy_Pod_Base_Tray",
+    "base_name": "AUSS_EXT08A_Buoyancy_Pod_Base_Tray_R32",
+    "revision": "R32",
+    "mod_status": "Subdivided & Modified",
+    "category_folder": "03 - External Body Sections",
+    "qty": 2,
+    "material": "ASA",
+    "approved_for_mfg": false,
+    "provisional": true,
+    "priority": "On Hold \u2014 Engineering Review Required",
+    "dims_mm": [
+      56.0,
+      188.0,
+      32.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 93.91,
+    "est_filament_g_unit": 72.4,
+    "est_filament_g_total": 144.8,
+    "est_print_hr_unit": 5.4,
+    "print_orient": "Flat saddle back down on bed (Z=0), pocket opening up",
+    "install_orient": "Port/Stbd dorsal flanks of EXT03 @ +/-42 deg",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 5,
+    "infill": "60% Gyroid",
+    "fasteners": "3x M4x14 mm SS screws per pod to EXT03 rails + 6x M3 lid inserts",
+    "deps": "EXT03, EXT08B, Syntactic Foam B-21",
+    "remarks": "PROVISIONAL (ISS-PRE-04): Subdivided from solid R3.1 EXT08 into open hollow syntactic-foam tray! Hold until foam crush test",
+    "stl_path_rel": "21 - Provisional Parts - DO NOT PRINT/STL/AUSS_EXT08A_Buoyancy_Pod_Base_Tray_R32.stl",
+    "step_path_rel": "21 - Provisional Parts - DO NOT PRINT/STEP/AUSS_EXT08A_Buoyancy_Pod_Base_Tray_R32.step",
+    "threemf_path_rel": "21 - Provisional Parts - DO NOT PRINT/3MF/AUSS_EXT08A_Buoyancy_Pod_Base_Tray_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 1528,
+      "welded_tris": 1528,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 93913.49010413751,
+      "bbox_min": [
+        -28.0,
+        -94.0,
+        0.0
+      ],
+      "bbox_max": [
+        28.0,
+        94.0,
+        32.0
+      ],
+      "dims_mm": [
+        56.0,
+        188.0,
+        32.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 1528,
+      "bytes": 495636
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 13594
+    }
+  },
+  {
+    "part_id": "EXT08B",
+    "part_name": "Buoyancy_Pod_Top_Cover",
+    "base_name": "AUSS_EXT08B_Buoyancy_Pod_Top_Cover_R32",
+    "revision": "R32",
+    "mod_status": "New Subdivision",
+    "category_folder": "03 - External Body Sections",
+    "qty": 2,
+    "material": "ASA",
+    "approved_for_mfg": false,
+    "provisional": true,
+    "priority": "On Hold \u2014 Engineering Review Required",
+    "dims_mm": [
+      56.0,
+      188.0,
+      17.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 115.81,
+    "est_filament_g_unit": 76.8,
+    "est_filament_g_total": 153.6,
+    "est_print_hr_unit": 5.7,
+    "print_orient": "Flat bottom rim down on bed (Z=0), dome ridge up",
+    "install_orient": "Bolts onto EXT08A enclosing foam blocks",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 4,
+    "infill": "50% Gyroid",
+    "fasteners": "6x M3x10 mm SS SHCS per cover into EXT08A inserts",
+    "deps": "EXT08A, Syntactic Foam B-21",
+    "remarks": "PROVISIONAL: Removable aerodynamic top cover allowing syntactic foam insertion & ballast tuning",
+    "stl_path_rel": "21 - Provisional Parts - DO NOT PRINT/STL/AUSS_EXT08B_Buoyancy_Pod_Top_Cover_R32.stl",
+    "step_path_rel": "21 - Provisional Parts - DO NOT PRINT/STEP/AUSS_EXT08B_Buoyancy_Pod_Top_Cover_R32.step",
+    "threemf_path_rel": "21 - Provisional Parts - DO NOT PRINT/3MF/AUSS_EXT08B_Buoyancy_Pod_Top_Cover_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 816,
+      "welded_tris": 816,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 115808.35885197623,
+      "bbox_min": [
+        -28.0,
+        -94.0,
+        0.0
+      ],
+      "bbox_max": [
+        28.0,
+        94.0,
+        17.0
+      ],
+      "dims_mm": [
+        56.0,
+        188.0,
+        17.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 816,
+      "bytes": 262126
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 7921
+    }
+  },
+  {
+    "part_id": "INT01",
+    "part_name": "Rack_End_U_Frame",
+    "base_name": "AUSS_INT01_Rack_End_U_Frame_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "04 - Internal Mechanical Structures",
+    "qty": 2,
+    "material": "PETG",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 2 \u2014 Non-Critical Internal Mounts",
+    "dims_mm": [
+      116.76,
+      76.55,
+      4.5
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 5.15,
+    "est_filament_g_unit": 4.6,
+    "est_filament_g_total": 9.2,
+    "est_print_hr_unit": 0.3,
+    "print_orient": "Flat U-face down on bed (Z=0)",
+    "install_orient": "Forward (Z_hull=0..6) & Aft (Z_hull=394..400) rail frames",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 5,
+    "infill": "60% Gyroid",
+    "fasteners": "2x \u00d88x396 mm Al rails + 4x M3 rail set screws",
+    "deps": "\u00d88 mm Al Rails B-17",
+    "remarks": "Open horseshoe frame avoids R3.1 Bay 1/Bay 3 axial collision while tying both \u00d88 mm rails solidly",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_INT01_Rack_End_U_Frame_R32.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_INT01_Rack_End_U_Frame_R32.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_INT01_Rack_End_U_Frame_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 428,
+      "welded_tris": 428,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 5146.334978871026,
+      "bbox_min": [
+        -58.38,
+        -58.5,
+        0.0
+      ],
+      "bbox_max": [
+        58.38,
+        18.047,
+        4.5
+      ],
+      "dims_mm": [
+        116.76,
+        76.55,
+        4.5
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 428,
+      "bytes": 137498
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 4771
+    }
+  },
+  {
+    "part_id": "INT02",
+    "part_name": "Compute_Bay_Tray",
+    "base_name": "AUSS_INT02_Compute_Bay_Tray_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "04 - Internal Mechanical Structures",
+    "qty": 1,
+    "material": "PETG",
+    "approved_for_mfg": false,
+    "provisional": true,
+    "priority": "Priority 2 \u2014 Non-Critical Internal Mounts (Provisional)",
+    "dims_mm": [
+      117.0,
+      102.0,
+      28.5
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 44.75,
+    "est_filament_g_unit": 40.0,
+    "est_filament_g_total": 40.0,
+    "est_print_hr_unit": 3.0,
+    "print_orient": "Flat tray bottom down on bed (Z=0)",
+    "install_orient": "Bay 2 lower compute deck @ Y=-22 mm, Z_hull=114..216",
+    "supports": "None (rail lugs self-supporting)",
+    "layer_h": 0.2,
+    "walls": 5,
+    "infill": "60% Gyroid",
+    "fasteners": "4x M3 Jetson screws + 4x M3x38 mm hex standoffs (INT05) + rail clamps",
+    "deps": "INT05, Jetson Orin Nano, GbE Switch",
+    "remarks": "PROVISIONAL: Open cavity tray w/ \u00d88 mm rail lugs & B-32 thermal cutout. Verify physical B-32 plate & B-30 switch",
+    "stl_path_rel": "21 - Provisional Parts - DO NOT PRINT/STL/AUSS_INT02_Compute_Bay_Tray_R32.stl",
+    "step_path_rel": "21 - Provisional Parts - DO NOT PRINT/STEP/AUSS_INT02_Compute_Bay_Tray_R32.step",
+    "threemf_path_rel": "21 - Provisional Parts - DO NOT PRINT/3MF/AUSS_INT02_Compute_Bay_Tray_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 2848,
+      "welded_tris": 2848,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 44748.12116426578,
+      "bbox_min": [
+        -58.5,
+        -51.0,
+        0.0
+      ],
+      "bbox_max": [
+        58.5,
+        51.0,
+        28.5
+      ],
+      "dims_mm": [
+        117.0,
+        102.0,
+        28.5
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 2848,
+      "bytes": 945990
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 24351
+    }
+  },
+  {
+    "part_id": "INT03",
+    "part_name": "Autopilot_Upper_Deck",
+    "base_name": "AUSS_INT03_Autopilot_Upper_Deck_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "04 - Internal Mechanical Structures",
+    "qty": 1,
+    "material": "PETG",
+    "approved_for_mfg": false,
+    "provisional": true,
+    "priority": "Priority 2 \u2014 Non-Critical Internal Mounts (Provisional)",
+    "dims_mm": [
+      92.0,
+      174.0,
+      10.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 67.12,
+    "est_filament_g_unit": 59.9,
+    "est_filament_g_total": 59.9,
+    "est_print_hr_unit": 4.4,
+    "print_orient": "Flat deck bottom down on bed (Z=0)",
+    "install_orient": "Bay 3 upper deck @ Y=+31 mm above battery",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 5,
+    "infill": "60% Gyroid",
+    "fasteners": "4x M3 standoffs + Pixhawk rubber dampers + BNO085/PM02 straps",
+    "deps": "BAT01/02, Pixhawk 6C, PM02, BNO085",
+    "remarks": "PROVISIONAL: 92x174 mm narrowed deck (ISS-PRE-05); measure BNO085 & Daly 4S BMS footprint before final print",
+    "stl_path_rel": "21 - Provisional Parts - DO NOT PRINT/STL/AUSS_INT03_Autopilot_Upper_Deck_R32.stl",
+    "step_path_rel": "21 - Provisional Parts - DO NOT PRINT/STEP/AUSS_INT03_Autopilot_Upper_Deck_R32.step",
+    "threemf_path_rel": "21 - Provisional Parts - DO NOT PRINT/3MF/AUSS_INT03_Autopilot_Upper_Deck_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 1620,
+      "welded_tris": 1620,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 67119.07145927571,
+      "bbox_min": [
+        -46.0,
+        -87.0,
+        0.0
+      ],
+      "bbox_max": [
+        46.0,
+        87.0,
+        10.0
+      ],
+      "dims_mm": [
+        92.0,
+        174.0,
+        10.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 1620,
+      "bytes": 525547
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 14818
+    }
+  },
+  {
+    "part_id": "INT04",
+    "part_name": "ESC_Thermal_Side_Carrier",
+    "base_name": "AUSS_INT04_ESC_Thermal_Side_Carrier_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "04 - Internal Mechanical Structures",
+    "qty": 2,
+    "material": "PETG",
+    "approved_for_mfg": false,
+    "provisional": true,
+    "priority": "Priority 2 \u2014 Non-Critical Internal Mounts (Provisional)",
+    "dims_mm": [
+      20.5,
+      146.0,
+      11.5
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 7.02,
+    "est_filament_g_unit": 6.3,
+    "est_filament_g_total": 12.6,
+    "est_print_hr_unit": 0.5,
+    "print_orient": "Open side carrier flat on bed (Z=0)",
+    "install_orient": "Bay 3 lower Port/Stbd flanks Y=-26..-5.5 mm, X=+/-39..50.5 mm",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 4,
+    "infill": "60% Gyroid",
+    "fasteners": "6x small cable ties + M3 attach screws to BAT01 end frames",
+    "deps": "BAT01, 6x Basic ESCs",
+    "remarks": "PROVISIONAL: Relocated below \u00d88 mm rails (fixes R3.1 rail collision!); thermal pad windows face hull bore",
+    "stl_path_rel": "21 - Provisional Parts - DO NOT PRINT/STL/AUSS_INT04_ESC_Thermal_Side_Carrier_R32.stl",
+    "step_path_rel": "21 - Provisional Parts - DO NOT PRINT/STEP/AUSS_INT04_ESC_Thermal_Side_Carrier_R32.step",
+    "threemf_path_rel": "21 - Provisional Parts - DO NOT PRINT/3MF/AUSS_INT04_ESC_Thermal_Side_Carrier_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 1440,
+      "welded_tris": 1440,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 7018.10099476351,
+      "bbox_min": [
+        -10.25,
+        -73.0,
+        0.0
+      ],
+      "bbox_max": [
+        10.25,
+        73.0,
+        11.5
+      ],
+      "dims_mm": [
+        20.5,
+        146.0,
+        11.5
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 1440,
+      "bytes": 465300
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 13104
+    }
+  },
+  {
+    "part_id": "INT05",
+    "part_name": "RPi4_Upper_SubDeck",
+    "base_name": "AUSS_INT05_RPi4_Upper_SubDeck_R31",
+    "revision": "R31",
+    "mod_status": "Retained",
+    "category_folder": "04 - Internal Mechanical Structures",
+    "qty": 1,
+    "material": "PETG",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 2 \u2014 Non-Critical Internal Mounts",
+    "dims_mm": [
+      84.0,
+      96.0,
+      7.5
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 23.87,
+    "est_filament_g_unit": 18.3,
+    "est_filament_g_total": 18.3,
+    "est_print_hr_unit": 1.4,
+    "print_orient": "Flat tray down on bed (Z=0), standoffs up",
+    "install_orient": "Bay 2 upper sub-deck @ Y=+20 mm above Jetson",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 4,
+    "infill": "50% Gyroid",
+    "fasteners": "4x M2.5x6 mm nylon screws (Pi 4) + 4x M3x38 mm F-F standoffs (to INT02)",
+    "deps": "INT02, Raspberry Pi 4",
+    "remarks": "Retained R3.1; exact RPi 4 58x49 mm M2.5 holes + central CPU cooling window; zero Pi4 solid fused",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_INT05_RPi4_Upper_SubDeck_R31.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_INT05_RPi4_Upper_SubDeck_R31.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_INT05_RPi4_Upper_SubDeck_R31.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 1152,
+      "welded_tris": 1152,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 23868.19032640189,
+      "bbox_min": [
+        -42.0,
+        -48.0,
+        0.0
+      ],
+      "bbox_max": [
+        42.0,
+        48.0,
+        7.5
+      ],
+      "dims_mm": [
+        84.0,
+        96.0,
+        7.5
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 1152,
+      "bytes": 370736
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 10589
+    }
+  },
+  {
+    "part_id": "PCB01",
+    "part_name": "PCB01_EPDB_Carrier",
+    "base_name": "AUSS_PCB01_PCB01_EPDB_Carrier_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "06 - PCB and Electronics Mounts",
+    "qty": 1,
+    "material": "PETG",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 2 \u2014 Non-Critical Internal Mounts",
+    "dims_mm": [
+      96.0,
+      111.5,
+      8.5
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 25.72,
+    "est_filament_g_unit": 19.8,
+    "est_filament_g_total": 19.8,
+    "est_print_hr_unit": 1.5,
+    "print_orient": "Flat tray face down on bed (Z=0), standoffs up",
+    "install_orient": "Bay 1 bottom carrier @ Y=-34 mm, Z_hull=2..113.5",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 4,
+    "infill": "50% Gyroid",
+    "fasteners": "4x M3x8 mm screws (EPDB) + 4x M3x18 mm hex standoffs (to PCB02)",
+    "deps": "PCB02, AUSS_PCB01_EPDB",
+    "remarks": "Exact KiCad Rev A 85x100 mm M3 pattern & connector clearance; added aligned stacking lugs to PCB02",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_PCB01_PCB01_EPDB_Carrier_R32.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_PCB01_PCB01_EPDB_Carrier_R32.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_PCB01_PCB01_EPDB_Carrier_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 1528,
+      "welded_tris": 1528,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 25723.76137955823,
+      "bbox_min": [
+        -48.0,
+        -55.75,
+        0.0
+      ],
+      "bbox_max": [
+        48.0,
+        55.75,
+        8.5
+      ],
+      "dims_mm": [
+        96.0,
+        111.5,
+        8.5
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 1528,
+      "bytes": 495674
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 13824
+    }
+  },
+  {
+    "part_id": "PCB02",
+    "part_name": "PCB02_CIB_Carrier",
+    "base_name": "AUSS_PCB02_PCB02_CIB_Carrier_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "06 - PCB and Electronics Mounts",
+    "qty": 1,
+    "material": "PETG",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 2 \u2014 Non-Critical Internal Mounts",
+    "dims_mm": [
+      117.0,
+      111.5,
+      18.5
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 33.07,
+    "est_filament_g_unit": 29.5,
+    "est_filament_g_total": 29.5,
+    "est_print_hr_unit": 2.2,
+    "print_orient": "Flat tray face down on bed (Z=0), rail lugs up",
+    "install_orient": "Bay 1 middle backbone @ Y=-12 mm, Z_hull=2..113.5",
+    "supports": "None (rail bores round up vertically on Z=12)",
+    "layer_h": 0.2,
+    "walls": 5,
+    "infill": "60% Gyroid",
+    "fasteners": "4x M3x8 mm screws (CIB) + M3 rail set screws + vertical standoffs",
+    "deps": "PCB01, PCB03, AUSS_PCB02_CIB",
+    "remarks": "Exact KiCad Rev A 85x100 mm M3 + Teensy USB/pin cutout + integrated \u00d88.2 mm rail slide lugs",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_PCB02_PCB02_CIB_Carrier_R32.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_PCB02_PCB02_CIB_Carrier_R32.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_PCB02_PCB02_CIB_Carrier_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 2532,
+      "welded_tris": 2532,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 33073.598660171,
+      "bbox_min": [
+        -58.5,
+        -55.75,
+        0.0
+      ],
+      "bbox_max": [
+        58.5,
+        55.75,
+        18.5
+      ],
+      "dims_mm": [
+        117.0,
+        111.5,
+        18.5
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 2532,
+      "bytes": 838323
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 21705
+    }
+  },
+  {
+    "part_id": "PCB03",
+    "part_name": "PCB03_VBED_FathomX_Deck",
+    "base_name": "AUSS_PCB03_PCB03_VBED_FathomX_Deck_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "06 - PCB and Electronics Mounts",
+    "qty": 1,
+    "material": "PETG",
+    "approved_for_mfg": false,
+    "provisional": true,
+    "priority": "Priority 2 \u2014 Non-Critical Internal Mounts (Provisional)",
+    "dims_mm": [
+      86.0,
+      111.5,
+      8.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 28.42,
+    "est_filament_g_unit": 21.8,
+    "est_filament_g_total": 21.8,
+    "est_print_hr_unit": 1.6,
+    "print_orient": "Flat deck face down on bed (Z=0), standoffs up",
+    "install_orient": "Bay 1 upper deck @ Y=+16 mm above CIB",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 4,
+    "infill": "50% Gyroid",
+    "fasteners": "4x M3 (VBED) + 4x M2.5 (Fathom-X) + 4x M3x24 mm standoffs (to PCB02)",
+    "deps": "PCB02, AUSS_PCB03_VBED",
+    "remarks": "PROVISIONAL: Exact KiCad 50x70 mm M3 bores + vertical lugs to PCB02; held for VBED SAT-EVR-07 closure",
+    "stl_path_rel": "21 - Provisional Parts - DO NOT PRINT/STL/AUSS_PCB03_PCB03_VBED_FathomX_Deck_R32.stl",
+    "step_path_rel": "21 - Provisional Parts - DO NOT PRINT/STEP/AUSS_PCB03_PCB03_VBED_FathomX_Deck_R32.step",
+    "threemf_path_rel": "21 - Provisional Parts - DO NOT PRINT/3MF/AUSS_PCB03_PCB03_VBED_FathomX_Deck_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 2092,
+      "welded_tris": 2092,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 28418.080933366185,
+      "bbox_min": [
+        -43.0,
+        -55.75,
+        0.0
+      ],
+      "bbox_max": [
+        43.0,
+        55.75,
+        8.0
+      ],
+      "dims_mm": [
+        86.0,
+        111.5,
+        8.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 2092,
+      "bytes": 685785
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 18422
+    }
+  },
+  {
+    "part_id": "BAT01",
+    "part_name": "Battery_Support_Cradle",
+    "base_name": "AUSS_BAT01_Battery_Support_Cradle_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "05 - Battery and Power Mounts",
+    "qty": 1,
+    "material": "PETG",
+    "approved_for_mfg": false,
+    "provisional": true,
+    "priority": "Priority 2 \u2014 Non-Critical Internal Mounts (Provisional)",
+    "dims_mm": [
+      117.0,
+      184.0,
+      47.43
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 77.38,
+    "est_filament_g_unit": 59.5,
+    "est_filament_g_total": 59.5,
+    "est_print_hr_unit": 4.4,
+    "print_orient": "Bottom cradle plate flat on bed (Z=0), walls up",
+    "install_orient": "Bay 3 lower @ Y=-41 mm, Z_hull=214..398 mm",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 5,
+    "infill": "50% Gyroid",
+    "fasteners": "3x 25 mm hook-and-loop straps + \u00d88 mm rail suspension yokes",
+    "deps": "BAT02, INT04, 4S10P Pack",
+    "remarks": "PROVISIONAL (ISS-PRE-07 + R31-NEW-02): Open cavity 78.5 mm wide @ Y=-41 mm w/ rail yokes & lowered side walls clearing INT04; measure 4S10P pack first",
+    "stl_path_rel": "21 - Provisional Parts - DO NOT PRINT/STL/AUSS_BAT01_Battery_Support_Cradle_R32.stl",
+    "step_path_rel": "21 - Provisional Parts - DO NOT PRINT/STEP/AUSS_BAT01_Battery_Support_Cradle_R32.step",
+    "threemf_path_rel": "21 - Provisional Parts - DO NOT PRINT/3MF/AUSS_BAT01_Battery_Support_Cradle_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 2272,
+      "welded_tris": 2272,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 77380.29550449872,
+      "bbox_min": [
+        -58.5,
+        -92.0,
+        0.0
+      ],
+      "bbox_max": [
+        58.5,
+        92.0,
+        47.434
+      ],
+      "dims_mm": [
+        117.0,
+        184.0,
+        47.43
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 2272,
+      "bytes": 750864
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 19558
+    }
+  },
+  {
+    "part_id": "BAT02",
+    "part_name": "Battery_Top_Retainer_Saddle",
+    "base_name": "AUSS_BAT02_Battery_Top_Retainer_Saddle_R31",
+    "revision": "R31",
+    "mod_status": "Retained",
+    "category_folder": "05 - Battery and Power Mounts",
+    "qty": 1,
+    "material": "PETG",
+    "approved_for_mfg": false,
+    "provisional": true,
+    "priority": "Priority 2 \u2014 Non-Critical Internal Mounts (Provisional)",
+    "dims_mm": [
+      82.0,
+      186.0,
+      10.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 55.33,
+    "est_filament_g_unit": 42.5,
+    "est_filament_g_total": 42.5,
+    "est_print_hr_unit": 3.1,
+    "print_orient": "Flat dielectric plate down on bed (Z=0)",
+    "install_orient": "Atop 4S10P battery pack @ Y=+27 mm (under INT03)",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 4,
+    "infill": "50% Gyroid",
+    "fasteners": "3x 25 mm Velcro straps shared with BAT01",
+    "deps": "BAT01, INT03, 4S10P Pack",
+    "remarks": "PROVISIONAL: Retained R3.1 open strap saddle & electrical barrier; verify final 4S10P cell pack height",
+    "stl_path_rel": "21 - Provisional Parts - DO NOT PRINT/STL/AUSS_BAT02_Battery_Top_Retainer_Saddle_R31.stl",
+    "step_path_rel": "21 - Provisional Parts - DO NOT PRINT/STEP/AUSS_BAT02_Battery_Top_Retainer_Saddle_R31.step",
+    "threemf_path_rel": "21 - Provisional Parts - DO NOT PRINT/3MF/AUSS_BAT02_Battery_Top_Retainer_Saddle_R31.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 832,
+      "welded_tris": 832,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 55325.76910202081,
+      "bbox_min": [
+        -41.0,
+        -93.0,
+        0.0
+      ],
+      "bbox_max": [
+        41.0,
+        93.0,
+        10.0
+      ],
+      "dims_mm": [
+        82.0,
+        186.0,
+        10.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 832,
+      "bytes": 267785
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 8007
+    }
+  },
+  {
+    "part_id": "PWR01",
+    "part_name": "Main_Switch_Fuse_Holder",
+    "base_name": "AUSS_PWR01_Main_Switch_Fuse_Holder_R31",
+    "revision": "R31",
+    "mod_status": "Retained",
+    "category_folder": "05 - Battery and Power Mounts",
+    "qty": 1,
+    "material": "PETG",
+    "approved_for_mfg": false,
+    "provisional": true,
+    "priority": "On Hold \u2014 Engineering Review Required",
+    "dims_mm": [
+      62.0,
+      46.0,
+      16.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 15.57,
+    "est_filament_g_unit": 13.9,
+    "est_filament_g_total": 13.9,
+    "est_print_hr_unit": 1.0,
+    "print_orient": "Flat plate down on bed (Z=0)",
+    "install_orient": "Adjacent to Bay 1/3 internal rail harness",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 4,
+    "infill": "60% Gyroid",
+    "fasteners": "4x M3 screws + zip-ties",
+    "deps": "A-16.1/A-16.2/B-42 Switch & Fuse",
+    "remarks": "PROVISIONAL / ON HOLD: Open cradle retained; pending D-01/D-02 MPN selection",
+    "stl_path_rel": "21 - Provisional Parts - DO NOT PRINT/STL/AUSS_PWR01_Main_Switch_Fuse_Holder_R31.stl",
+    "step_path_rel": "21 - Provisional Parts - DO NOT PRINT/STEP/AUSS_PWR01_Main_Switch_Fuse_Holder_R31.step",
+    "threemf_path_rel": "21 - Provisional Parts - DO NOT PRINT/3MF/AUSS_PWR01_Main_Switch_Fuse_Holder_R31.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 856,
+      "welded_tris": 856,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 15566.615959381315,
+      "bbox_min": [
+        -31.0,
+        -23.0,
+        0.0
+      ],
+      "bbox_max": [
+        31.0,
+        23.0,
+        16.0
+      ],
+      "dims_mm": [
+        62.0,
+        46.0,
+        16.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 856,
+      "bytes": 275589
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 8203
+    }
+  },
+  {
+    "part_id": "THR01",
+    "part_name": "T200_Horizontal_Pylon_Bracket",
+    "base_name": "AUSS_THR01_T200_Horizontal_Pylon_Bracket_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "07 - External Hardware Mounts",
+    "qty": 4,
+    "material": "PETG-CF",
+    "approved_for_mfg": false,
+    "provisional": true,
+    "priority": "On Hold \u2014 Engineering Review Required",
+    "dims_mm": [
+      44.0,
+      52.0,
+      109.98
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 59.14,
+    "est_filament_g_unit": 64.8,
+    "est_filament_g_total": 259.2,
+    "est_print_hr_unit": 4.8,
+    "print_orient": "4-bolt base flange flat on bed (Z=0), arm up",
+    "install_orient": "M1/M2 (@ Z=235) & M3/M4 (@ Z=660) flush at X=+/-80 mm -> R=172 mm",
+    "supports": "Optional touching-bed support under 45-deg overhang",
+    "layer_h": 0.16,
+    "walls": 8,
+    "infill": "100% Rectilinear",
+    "fasteners": "4x M4x16 SS (fairing) + 4x M3 brass inserts (T200)",
+    "deps": "EXT02, EXT04, Blue Robotics T200",
+    "remarks": "HOLD (Structural Review): R=172 mm avoids canted collision (16.69 mm gap); added open 6.8 mm U-slot for uncut T200 tether",
+    "stl_path_rel": "21 - Provisional Parts - DO NOT PRINT/STL/AUSS_THR01_T200_Horizontal_Pylon_Bracket_R32.stl",
+    "step_path_rel": "21 - Provisional Parts - DO NOT PRINT/STEP/AUSS_THR01_T200_Horizontal_Pylon_Bracket_R32.step",
+    "threemf_path_rel": "21 - Provisional Parts - DO NOT PRINT/3MF/AUSS_THR01_T200_Horizontal_Pylon_Bracket_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 1044,
+      "welded_tris": 1044,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 59137.33169833158,
+      "bbox_min": [
+        -22.0,
+        -26.0,
+        0.0
+      ],
+      "bbox_max": [
+        22.0,
+        26.0,
+        109.982
+      ],
+      "dims_mm": [
+        44.0,
+        52.0,
+        109.98
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 1044,
+      "bytes": 336692
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 10958
+    }
+  },
+  {
+    "part_id": "THR02",
+    "part_name": "T200_Vertical_Pylon_Bracket",
+    "base_name": "AUSS_THR02_T200_Vertical_Pylon_Bracket_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "07 - External Hardware Mounts",
+    "qty": 2,
+    "material": "PETG-CF",
+    "approved_for_mfg": false,
+    "provisional": true,
+    "priority": "On Hold \u2014 Engineering Review Required",
+    "dims_mm": [
+      44.0,
+      52.0,
+      86.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 45.31,
+    "est_filament_g_unit": 49.7,
+    "est_filament_g_total": 99.4,
+    "est_print_hr_unit": 3.7,
+    "print_orient": "4-bolt base flange flat on bed (Z=0), arm up",
+    "install_orient": "M5 Port & M6 Stbd on EXT03 @ Z=447.5 mm -> R=145 mm",
+    "supports": "Touching-bed support under 90-deg pad overhang",
+    "layer_h": 0.16,
+    "walls": 8,
+    "infill": "100% Rectilinear",
+    "fasteners": "4x M4x16 SS (fairing) + 4x M3 brass inserts (T200)",
+    "deps": "EXT03, Blue Robotics T200",
+    "remarks": "HOLD (Structural Review): Flush X=+/-80 mm base + added open 6.8 mm U-slot for uncut T200 cable",
+    "stl_path_rel": "21 - Provisional Parts - DO NOT PRINT/STL/AUSS_THR02_T200_Vertical_Pylon_Bracket_R32.stl",
+    "step_path_rel": "21 - Provisional Parts - DO NOT PRINT/STEP/AUSS_THR02_T200_Vertical_Pylon_Bracket_R32.step",
+    "threemf_path_rel": "21 - Provisional Parts - DO NOT PRINT/3MF/AUSS_THR02_T200_Vertical_Pylon_Bracket_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 1044,
+      "welded_tris": 1044,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 45311.768926123324,
+      "bbox_min": [
+        -22.0,
+        -26.0,
+        0.0
+      ],
+      "bbox_max": [
+        22.0,
+        26.0,
+        86.0
+      ],
+      "dims_mm": [
+        44.0,
+        52.0,
+        86.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 1044,
+      "bytes": 336281
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 9996
+    }
+  },
+  {
+    "part_id": "SNS01",
+    "part_name": "Forward_Camera_Light_Rig",
+    "base_name": "AUSS_SNS01_Forward_Camera_Light_Rig_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "07 - External Hardware Mounts",
+    "qty": 1,
+    "material": "PETG-CF",
+    "approved_for_mfg": false,
+    "provisional": true,
+    "priority": "On Hold \u2014 Engineering Review Required",
+    "dims_mm": [
+      91.5,
+      44.0,
+      22.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 27.32,
+    "est_filament_g_unit": 25.4,
+    "est_filament_g_total": 25.4,
+    "est_print_hr_unit": 1.9,
+    "print_orient": "Flat plate down on bed (Z=0), collars up",
+    "install_orient": "Inside open EXT01 bay @ Z=80 mm (zero wall contact)",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 5,
+    "infill": "60% Gyroid",
+    "fasteners": "6x M3x10 mm SS screws",
+    "deps": "EXT01, DWE exploreHD 3.0, 2x Lumen LEDs",
+    "remarks": "PROVISIONAL (ISS-PRE-08 / MH-EVR-32): Narrowed 90 mm width & X=+/-32 mm lights fix R3.1 nose wall interference!",
+    "stl_path_rel": "21 - Provisional Parts - DO NOT PRINT/STL/AUSS_SNS01_Forward_Camera_Light_Rig_R32.stl",
+    "step_path_rel": "21 - Provisional Parts - DO NOT PRINT/STEP/AUSS_SNS01_Forward_Camera_Light_Rig_R32.step",
+    "threemf_path_rel": "21 - Provisional Parts - DO NOT PRINT/3MF/AUSS_SNS01_Forward_Camera_Light_Rig_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 1376,
+      "welded_tris": 1376,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 27321.95447481687,
+      "bbox_min": [
+        -45.75,
+        -22.0,
+        0.0
+      ],
+      "bbox_max": [
+        45.75,
+        22.0,
+        22.0
+      ],
+      "dims_mm": [
+        91.5,
+        44.0,
+        22.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 1376,
+      "bytes": 443790
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 12663
+    }
+  },
+  {
+    "part_id": "SNS02",
+    "part_name": "Ventral_Ping2_Bar30_Shoe",
+    "base_name": "AUSS_SNS02_Ventral_Ping2_Bar30_Shoe_R31",
+    "revision": "R31",
+    "mod_status": "Retained",
+    "category_folder": "07 - External Hardware Mounts",
+    "qty": 1,
+    "material": "PETG",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 2 \u2014 Non-Critical Internal Mounts",
+    "dims_mm": [
+      60.0,
+      96.0,
+      24.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 48.51,
+    "est_filament_g_unit": 51.1,
+    "est_filament_g_total": 51.1,
+    "est_print_hr_unit": 3.8,
+    "print_orient": "Flat mounting face on bed (Z=0), protective skids up",
+    "install_orient": "EXT03 ventral keel Y=-76 mm, Z=422..518 mm",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 5,
+    "infill": "80% Gyroid",
+    "fasteners": "4x M3x12 mm SS screws + Ping2/Bar30 collars",
+    "deps": "EXT03, Ping2 Altimeter, Bar30, PMW3901",
+    "remarks": "Retained R3.1; open acoustic & optical windows with protective skid rails",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_SNS02_Ventral_Ping2_Bar30_Shoe_R31.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_SNS02_Ventral_Ping2_Bar30_Shoe_R31.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_SNS02_Ventral_Ping2_Bar30_Shoe_R31.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 1068,
+      "welded_tris": 1068,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 48512.82236140041,
+      "bbox_min": [
+        -30.0,
+        -48.0,
+        0.0
+      ],
+      "bbox_max": [
+        30.0,
+        48.0,
+        24.0
+      ],
+      "dims_mm": [
+        60.0,
+        96.0,
+        24.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 1068,
+      "bytes": 344156
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 10145
+    }
+  },
+  {
+    "part_id": "SNS03",
+    "part_name": "FLS_SSS_Modular_Bracket",
+    "base_name": "AUSS_SNS03_FLS_SSS_Modular_Bracket_R31",
+    "revision": "R31",
+    "mod_status": "Retained",
+    "category_folder": "07 - External Hardware Mounts",
+    "qty": 1,
+    "material": "PETG-CF",
+    "approved_for_mfg": false,
+    "provisional": true,
+    "priority": "On Hold \u2014 Engineering Review Required",
+    "dims_mm": [
+      72.0,
+      52.0,
+      34.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 42.16,
+    "est_filament_g_unit": 46.2,
+    "est_filament_g_total": 46.2,
+    "est_print_hr_unit": 3.4,
+    "print_orient": "Slotted base flat on bed (Z=0), saddles up",
+    "install_orient": "Modular ventral/chin sonar mount (provisional)",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 6,
+    "infill": "80% Gyroid",
+    "fasteners": "4x M4 screws + \u00d850 mm clamp hardware",
+    "deps": "C-04 FLS/SSS Candidate",
+    "remarks": "PROVISIONAL / ON HOLD (MH-EVR-31): Retained pending sonar selection",
+    "stl_path_rel": "21 - Provisional Parts - DO NOT PRINT/STL/AUSS_SNS03_FLS_SSS_Modular_Bracket_R31.stl",
+    "step_path_rel": "21 - Provisional Parts - DO NOT PRINT/STEP/AUSS_SNS03_FLS_SSS_Modular_Bracket_R31.step",
+    "threemf_path_rel": "21 - Provisional Parts - DO NOT PRINT/3MF/AUSS_SNS03_FLS_SSS_Modular_Bracket_R31.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 912,
+      "welded_tris": 912,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 42162.47475993778,
+      "bbox_min": [
+        -36.0,
+        -26.0,
+        0.0
+      ],
+      "bbox_max": [
+        36.0,
+        26.0,
+        34.0
+      ],
+      "dims_mm": [
+        72.0,
+        52.0,
+        34.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 912,
+      "bytes": 293458
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 8656
+    }
+  },
+  {
+    "part_id": "MST01",
+    "part_name": "Dorsal_Mast_Saddle_Clamp",
+    "base_name": "AUSS_MST01_Dorsal_Mast_Saddle_Clamp_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "07 - External Hardware Mounts",
+    "qty": 1,
+    "material": "PETG-CF",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 3 \u2014 External Structural Prototype",
+    "dims_mm": [
+      50.5,
+      54.0,
+      46.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 42.41,
+    "est_filament_g_unit": 46.5,
+    "est_filament_g_total": 46.5,
+    "est_print_hr_unit": 3.4,
+    "print_orient": "Flange flat on bed (Z=0), split collar up",
+    "install_orient": "EXT04 dorsal boss @ Y=+80 mm, Z=630 mm",
+    "supports": "None",
+    "layer_h": 0.16,
+    "walls": 6,
+    "infill": "100% Solid",
+    "fasteners": "4x M4x16 mm (fairing) + 2x M4x20 mm pinch bolts + locknuts",
+    "deps": "EXT04, Al 6061 \u00d825x320 mm Mast A-23",
+    "remarks": "Upgraded to true split-jaw C-collar (4.5 mm pinch slit) for mechanical clamping of \u00d825 mm mast",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_MST01_Dorsal_Mast_Saddle_Clamp_R32.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_MST01_Dorsal_Mast_Saddle_Clamp_R32.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_MST01_Dorsal_Mast_Saddle_Clamp_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 940,
+      "welded_tris": 940,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 42414.785334054475,
+      "bbox_min": [
+        -25.0,
+        -27.0,
+        0.0
+      ],
+      "bbox_max": [
+        25.5,
+        27.0,
+        46.0
+      ],
+      "dims_mm": [
+        50.5,
+        54.0,
+        46.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 940,
+      "bytes": 302746
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 9262
+    }
+  },
+  {
+    "part_id": "MST02",
+    "part_name": "Radome_Internals_Carrier",
+    "base_name": "AUSS_MST02_Radome_Internals_Carrier_R31",
+    "revision": "R31",
+    "mod_status": "Retained",
+    "category_folder": "07 - External Hardware Mounts",
+    "qty": 1,
+    "material": "PETG",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 2 \u2014 Non-Critical Internal Mounts",
+    "dims_mm": [
+      66.0,
+      66.0,
+      36.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 30.45,
+    "est_filament_g_unit": 23.4,
+    "est_filament_g_total": 23.4,
+    "est_print_hr_unit": 1.7,
+    "print_orient": "Flat disc bottom down on bed (Z=0), bridge up",
+    "install_orient": "Inside \u00d870 mm ID GRP Radome atop mast",
+    "supports": "Small tree support under GNSS top bridge",
+    "layer_h": 0.16,
+    "walls": 4,
+    "infill": "50% Gyroid",
+    "fasteners": "4x M2.5 screws (RockBLOCK) + GNSS adhesive/clips",
+    "deps": "GRP Radome A-21, RockBLOCK 9603",
+    "remarks": "Retained R3.1; resized \u00d866 mm empty carrier matching MH-EVR-17 GRP radome",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_MST02_Radome_Internals_Carrier_R31.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_MST02_Radome_Internals_Carrier_R31.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_MST02_Radome_Internals_Carrier_R31.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 1504,
+      "welded_tris": 1504,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 30453.128087713976,
+      "bbox_min": [
+        -33.0,
+        -33.0,
+        0.0
+      ],
+      "bbox_max": [
+        33.0,
+        33.0,
+        36.0
+      ],
+      "dims_mm": [
+        66.0,
+        66.0,
+        36.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 1504,
+      "bytes": 487788
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 13424
+    }
+  },
+  {
+    "part_id": "MST03",
+    "part_name": "Radome_FitCheck_Mockup",
+    "base_name": "AUSS_MST03_Radome_FitCheck_Mockup_R31",
+    "revision": "R31",
+    "mod_status": "Retained",
+    "category_folder": "21 - Provisional Parts - DO NOT PRINT",
+    "qty": 1,
+    "material": "ASA",
+    "approved_for_mfg": false,
+    "provisional": true,
+    "priority": "Priority 1 \u2014 Verification and Fit Checking",
+    "dims_mm": [
+      84.0,
+      84.0,
+      85.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 142.86,
+    "est_filament_g_unit": 94.8,
+    "est_filament_g_total": 94.8,
+    "est_print_hr_unit": 7.0,
+    "print_orient": "Open base rim down on bed (Z=0), dome up",
+    "install_orient": "FIT-CHECK MOCK-UP ON MAST TOP (NOT SUBMERSIBLE)",
+    "supports": "None (hemisphere inside closes <45 deg near cap)",
+    "layer_h": 0.2,
+    "walls": 4,
+    "infill": "50% Gyroid",
+    "fasteners": "Slip fit onto \u00d825x320 mm mast & MST02",
+    "deps": "MST02, RockBLOCK 9603",
+    "remarks": "FIT-CHECK MOCK-UP ONLY \u2014 NOT PRESSURE RATED. Placed in Folder 21 so FDM print is never submerged!",
+    "stl_path_rel": "21 - Provisional Parts - DO NOT PRINT/STL/AUSS_MST03_Radome_FitCheck_Mockup_R31.stl",
+    "step_path_rel": "21 - Provisional Parts - DO NOT PRINT/STEP/AUSS_MST03_Radome_FitCheck_Mockup_R31.step",
+    "threemf_path_rel": "21 - Provisional Parts - DO NOT PRINT/3MF/AUSS_MST03_Radome_FitCheck_Mockup_R31.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 3840,
+      "welded_tris": 3840,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 142861.6624463403,
+      "bbox_min": [
+        -42.0,
+        -42.0,
+        0.0
+      ],
+      "bbox_max": [
+        42.0,
+        42.0,
+        85.0
+      ],
+      "dims_mm": [
+        84.0,
+        84.0,
+        85.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 3840,
+      "bytes": 1290306
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 33812
+    }
+  },
+  {
+    "part_id": "CBL01",
+    "part_name": "Internal_Harness_Comb_Clip",
+    "base_name": "AUSS_CBL01_Internal_Harness_Comb_Clip_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "09 - Cable Management Components",
+    "qty": 6,
+    "material": "PETG",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 2 \u2014 Non-Critical Internal Mounts",
+    "dims_mm": [
+      34.0,
+      14.0,
+      14.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 5.37,
+    "est_filament_g_unit": 5.7,
+    "est_filament_g_total": 34.2,
+    "est_print_hr_unit": 0.4,
+    "print_orient": "Flat face down on bed (Z=0)",
+    "install_orient": "Snaps laterally onto \u00d88 mm Al rails (3x Port, 3x Stbd)",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 4,
+    "infill": "80% Solid",
+    "fasteners": "Snap-fit onto \u00d88.0 mm rod (B-17) + small zip-ties",
+    "deps": "\u00d88 mm Al Rails B-17",
+    "remarks": "Upgraded with 5.6 mm C-snap jaw so clips snap onto assembled rails radially; fixed Port/Stbd placement",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_CBL01_Internal_Harness_Comb_Clip_R32.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_CBL01_Internal_Harness_Comb_Clip_R32.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_CBL01_Internal_Harness_Comb_Clip_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 232,
+      "welded_tris": 232,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 5368.163389475069,
+      "bbox_min": [
+        -15.0,
+        -7.0,
+        0.0
+      ],
+      "bbox_max": [
+        19.0,
+        7.0,
+        14.0
+      ],
+      "dims_mm": [
+        34.0,
+        14.0,
+        14.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 232,
+      "bytes": 73810
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 3137
+    }
+  },
+  {
+    "part_id": "CBL02",
+    "part_name": "External_Fairlead_Clip",
+    "base_name": "AUSS_CBL02_External_Fairlead_Clip_R32",
+    "revision": "R32",
+    "mod_status": "Modified",
+    "category_folder": "09 - Cable Management Components",
+    "qty": 8,
+    "material": "ASA",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 2 \u2014 Non-Critical Internal Mounts",
+    "dims_mm": [
+      26.0,
+      12.0,
+      13.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 2.02,
+    "est_filament_g_unit": 1.8,
+    "est_filament_g_total": 14.4,
+    "est_print_hr_unit": 0.2,
+    "print_orient": "Flat foot down on bed (Z=0), open U-mouth up",
+    "install_orient": "Bolted flush outside R=80 mm fairing skin",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 4,
+    "infill": "100% Solid",
+    "fasteners": "1x M3x8 mm screw per clip + zip-tie loop",
+    "deps": "EXT02, EXT03, EXT04",
+    "remarks": "Upgraded with flush exterior mounting foot & 4.8 mm open snap mouth (fixes R3.1 skin clipping!)",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_CBL02_External_Fairlead_Clip_R32.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_CBL02_External_Fairlead_Clip_R32.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_CBL02_External_Fairlead_Clip_R32.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 204,
+      "welded_tris": 204,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 2019.5756078943614,
+      "bbox_min": [
+        -12.0,
+        -6.0,
+        -0.0
+      ],
+      "bbox_max": [
+        14.0,
+        6.0,
+        13.0
+      ],
+      "dims_mm": [
+        26.0,
+        12.0,
+        13.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 204,
+      "bytes": 64914
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 2811
+    }
+  },
+  {
+    "part_id": "CBL03",
+    "part_name": "TieRod_Isolating_Bushing",
+    "base_name": "AUSS_CBL03_TieRod_Isolating_Bushing_R31",
+    "revision": "R31",
+    "mod_status": "Retained",
+    "category_folder": "08 - Joining and Assembly Components",
+    "qty": 8,
+    "material": "PETG / PA6",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 1 \u2014 Verification and Fit Checking",
+    "dims_mm": [
+      14.0,
+      14.0,
+      8.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 0.45,
+    "est_filament_g_unit": 0.5,
+    "est_filament_g_total": 4.0,
+    "est_print_hr_unit": 0.2,
+    "print_orient": "Flange down on bed (Z=0), shoulder sleeve up",
+    "install_orient": "PCD 140.0 mm M6 holes on CNC End-Caps",
+    "supports": "None",
+    "layer_h": 0.12,
+    "walls": 4,
+    "infill": "100% Solid",
+    "fasteners": "M6 316L Tie-Rods (B-04)",
+    "deps": "REF End-Caps, M6 Tie-Rods",
+    "remarks": "Retained R3.1 fit-check bushings (use CNC PTFE/PA66 B-05 + Tef-Gel for operational build)",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_CBL03_TieRod_Isolating_Bushing_R31.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_CBL03_TieRod_Isolating_Bushing_R31.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_CBL03_TieRod_Isolating_Bushing_R31.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 384,
+      "welded_tris": 384,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 448.45802665543533,
+      "bbox_min": [
+        -7.0,
+        -7.0,
+        0.0
+      ],
+      "bbox_max": [
+        7.0,
+        7.0,
+        8.0
+      ],
+      "dims_mm": [
+        14.0,
+        14.0,
+        8.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 384,
+      "bytes": 122957
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 3897
+    }
+  },
+  {
+    "part_id": "FIX01",
+    "part_name": "Vehicle_Assembly_Cradle_Stand",
+    "base_name": "AUSS_FIX01_Vehicle_Assembly_Cradle_Stand_R31",
+    "revision": "R31",
+    "mod_status": "Retained",
+    "category_folder": "10 - Assembly Fixtures and Accessories",
+    "qty": 2,
+    "material": "PLA / PETG",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 4 \u2014 Assembly and Maintenance Accessories",
+    "dims_mm": [
+      184.0,
+      118.0,
+      28.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 282.69,
+    "est_filament_g_unit": 217.3,
+    "est_filament_g_total": 434.6,
+    "est_print_hr_unit": 16.1,
+    "print_orient": "Side face down on bed (Z=0), U-cradle in X-Y plane",
+    "install_orient": "Workshop bench stand under EXT02 & EXT04",
+    "supports": "None",
+    "layer_h": 0.24,
+    "walls": 4,
+    "infill": "35% Gyroid",
+    "fasteners": "Optional adhesive EVA foam liner (2 mm)",
+    "deps": "Complete Fairing \u00d8160 mm",
+    "remarks": "Retained R3.1; holds hull 40 mm off table to protect ventral Ping2 shoe during assembly",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_FIX01_Vehicle_Assembly_Cradle_Stand_R31.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_FIX01_Vehicle_Assembly_Cradle_Stand_R31.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_FIX01_Vehicle_Assembly_Cradle_Stand_R31.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 436,
+      "welded_tris": 436,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 282686.7605000362,
+      "bbox_min": [
+        -92.0,
+        0.0,
+        0.0
+      ],
+      "bbox_max": [
+        92.0,
+        118.0,
+        28.0
+      ],
+      "dims_mm": [
+        184.0,
+        118.0,
+        28.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 436,
+      "bytes": 139812
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 4908
+    }
+  },
+  {
+    "part_id": "FIX02",
+    "part_name": "Internal_Rack_Bench_Jig",
+    "base_name": "AUSS_FIX02_Internal_Rack_Bench_Jig_R31",
+    "revision": "R31",
+    "mod_status": "Retained",
+    "category_folder": "10 - Assembly Fixtures and Accessories",
+    "qty": 2,
+    "material": "PLA / PETG",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 4 \u2014 Assembly and Maintenance Accessories",
+    "dims_mm": [
+      136.0,
+      68.0,
+      22.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 75.12,
+    "est_filament_g_unit": 57.8,
+    "est_filament_g_total": 115.6,
+    "est_print_hr_unit": 4.3,
+    "print_orient": "Side face down on bed (Z=0)",
+    "install_orient": "Workshop wiring & bench bring-up jig under internal rails/stack",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 4,
+    "infill": "40% Gyroid",
+    "fasteners": "None",
+    "deps": "Internal Rack Stack",
+    "remarks": "Retained R3.1; cradles \u00d8117 mm rack envelope during dry bench wiring & integration",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_FIX02_Internal_Rack_Bench_Jig_R31.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_FIX02_Internal_Rack_Bench_Jig_R31.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_FIX02_Internal_Rack_Bench_Jig_R31.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 252,
+      "welded_tris": 252,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 75118.24079268768,
+      "bbox_min": [
+        -68.0,
+        0.0,
+        0.0
+      ],
+      "bbox_max": [
+        68.0,
+        68.0,
+        22.0
+      ],
+      "dims_mm": [
+        136.0,
+        68.0,
+        22.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 252,
+      "bytes": 80402
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 3297
+    }
+  },
+  {
+    "part_id": "FIX03",
+    "part_name": "Tolerance_Interlock_Test_Coupon",
+    "base_name": "AUSS_FIX03_Tolerance_Interlock_Test_Coupon_R31",
+    "revision": "R31",
+    "mod_status": "Retained",
+    "category_folder": "10 - Assembly Fixtures and Accessories",
+    "qty": 1,
+    "material": "ASA / PETG",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 1 \u2014 Verification and Fit Checking",
+    "dims_mm": [
+      95.0,
+      50.0,
+      10.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 43.52,
+    "est_filament_g_unit": 28.9,
+    "est_filament_g_total": 28.9,
+    "est_print_hr_unit": 2.1,
+    "print_orient": "Flat bottom down on bed (Z=0)",
+    "install_orient": "PRIORITY 1 CALIBRATION TEST PIECE BEFORE FULL BUILD",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 4,
+    "infill": "50% Gyroid",
+    "fasteners": "Sample M3 insert, M3/M6 bolts, \u00d88 mm rod",
+    "deps": "Lab Printer Calibration",
+    "remarks": "Retained R3.1 Priority 1 coupon validating M3 insert, T200 square pattern, \u00d88.2 rail, \u00d86.6 rod, 0.2 mm interlock",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_FIX03_Tolerance_Interlock_Test_Coupon_R31.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_FIX03_Tolerance_Interlock_Test_Coupon_R31.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_FIX03_Tolerance_Interlock_Test_Coupon_R31.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 836,
+      "welded_tris": 836,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 43519.07231208125,
+      "bbox_min": [
+        -47.5,
+        -25.0,
+        0.0
+      ],
+      "bbox_max": [
+        47.5,
+        25.0,
+        10.0
+      ],
+      "dims_mm": [
+        95.0,
+        50.0,
+        10.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 836,
+      "bytes": 268454
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 8408
+    }
+  },
+  {
+    "part_id": "FIX04",
+    "part_name": "Pressure_Hull_FitCheck_Sleeve",
+    "base_name": "AUSS_FIX04_Pressure_Hull_FitCheck_Sleeve_R31",
+    "revision": "R31",
+    "mod_status": "Retained",
+    "category_folder": "10 - Assembly Fixtures and Accessories",
+    "qty": 1,
+    "material": "PETG",
+    "approved_for_mfg": true,
+    "provisional": false,
+    "priority": "Priority 1 \u2014 Verification and Fit Checking",
+    "dims_mm": [
+      150.0,
+      150.0,
+      45.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 130.08,
+    "est_filament_g_unit": 100.0,
+    "est_filament_g_total": 100.0,
+    "est_print_hr_unit": 7.4,
+    "print_orient": "Flange face down on bed (Z=0), tube up",
+    "install_orient": "PRIORITY 1 INTERNAL RACK SLIP & PCD 140 FLANGE CHECK",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 4,
+    "infill": "45% Gyroid",
+    "fasteners": "4x M6 rod sample",
+    "deps": "INT01..05, PCB01..03, BAT01",
+    "remarks": "FIT-CHECK MOCK-UP ONLY \u2014 NOT PRESSURE RATED. Verifies rack radial clearance inside \u00d8120 mm bore pre-CNC",
+    "stl_path_rel": "11 - Individual Print Ready STL Files/AUSS_FIX04_Pressure_Hull_FitCheck_Sleeve_R31.stl",
+    "step_path_rel": "12 - Individual STEP Files/AUSS_FIX04_Pressure_Hull_FitCheck_Sleeve_R31.step",
+    "threemf_path_rel": "13 - Individual 3MF Files/AUSS_FIX04_Pressure_Hull_FitCheck_Sleeve_R31.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 1456,
+      "welded_tris": 1456,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 130076.54162428447,
+      "bbox_min": [
+        -75.0,
+        -75.0,
+        0.0
+      ],
+      "bbox_max": [
+        75.0,
+        75.0,
+        45.0
+      ],
+      "dims_mm": [
+        150.0,
+        150.0,
+        45.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 1456,
+      "bytes": 471949
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 13530
+    }
+  },
+  {
+    "part_id": "PRV01",
+    "part_name": "VBE_Reservoir_Pump_Bracket",
+    "base_name": "AUSS_PRV01_VBE_Reservoir_Pump_Bracket_R31",
+    "revision": "R31",
+    "mod_status": "Retained",
+    "category_folder": "21 - Provisional Parts - DO NOT PRINT",
+    "qty": 1,
+    "material": "PETG-CF",
+    "approved_for_mfg": false,
+    "provisional": true,
+    "priority": "On Hold \u2014 Engineering Review Required",
+    "dims_mm": [
+      88.0,
+      96.0,
+      26.0
+    ],
+    "fits_250x220x250": true,
+    "fits_300x300x300": true,
+    "volume_cm3_solid": 54.82,
+    "est_filament_g_unit": 50.9,
+    "est_filament_g_total": 50.9,
+    "est_print_hr_unit": 3.8,
+    "print_orient": "Flat base down on bed (Z=0)",
+    "install_orient": "Auxiliary VBE Pod OR Extended 500 mm Hull (R31-NEW-03)",
+    "supports": "None",
+    "layer_h": 0.2,
+    "walls": 5,
+    "infill": "70% Gyroid",
+    "fasteners": "4x M4 + hydraulic hose clamps",
+    "deps": "VBE Pump/Valve (D-11/12/13)",
+    "remarks": "PROVISIONAL / ON HOLD: Excluded from 11/ Print Folder pending R31-NEW-03 VBE volume decision",
+    "stl_path_rel": "21 - Provisional Parts - DO NOT PRINT/STL/AUSS_PRV01_VBE_Reservoir_Pump_Bracket_R31.stl",
+    "step_path_rel": "21 - Provisional Parts - DO NOT PRINT/STEP/AUSS_PRV01_VBE_Reservoir_Pump_Bracket_R31.step",
+    "threemf_path_rel": "21 - Provisional Parts - DO NOT PRINT/3MF/AUSS_PRV01_VBE_Reservoir_Pump_Bracket_R31.3mf",
+    "stl_check": {
+      "ok": true,
+      "n_tris": 984,
+      "welded_tris": 984,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 54823.47342371484,
+      "bbox_min": [
+        -44.0,
+        -48.0,
+        0.0
+      ],
+      "bbox_max": [
+        44.0,
+        48.0,
+        26.0
+      ],
+      "dims_mm": [
+        88.0,
+        96.0,
+        26.0
+      ]
+    },
+    "step_check": {
+      "ok": true,
+      "n_faces": 984,
+      "bytes": 317044
+    },
+    "threemf_check": {
+      "ok": true,
+      "bytes": 9283
+    }
+  }
+]
