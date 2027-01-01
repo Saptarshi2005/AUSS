@@ -306,10 +306,10 @@ This project is conducted as an undergraduate Capstone / Final-Year Engineering 
 - **Project Guide & Head of Department:** Dr. Moumita Pal.
 - **Project Team Members:**
   - Saptarshi Majumder (Lead Student Engineer, Roll No. 123231202072)
-  - Soumojit Dasgupta
-  - Arijit Das
-  - Sanjukta Mandal
-  - Sneha Biswas
+  - Sneha kumari Shaw
+  - samridhya Das
+  - Debanjan Biswas
+  - Ayantika Biswas 
 
 ---
 
