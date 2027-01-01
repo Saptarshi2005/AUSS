@@ -1,0 +1,716 @@
+{
+  "parts": [
+    {
+      "part_no": "CH-01",
+      "name": "AUSS_Front_Support_Ring",
+      "qty": 1,
+      "material": "PETG",
+      "dims_mm": [
+        117.0,
+        117.0,
+        15.0
+      ],
+      "vol_cm3": 69.7,
+      "est_unit_g": 63.7,
+      "est_unit_hr": 4.72,
+      "walls": 5,
+      "infill": "60% Gyroid",
+      "orientation": "Flat face on bed (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Front_Support_Ring.stl"
+    },
+    {
+      "part_no": "CH-02",
+      "name": "AUSS_Mid_Support_Ring_1",
+      "qty": 1,
+      "material": "PETG",
+      "dims_mm": [
+        117.0,
+        117.0,
+        8.0
+      ],
+      "vol_cm3": 54.5,
+      "est_unit_g": 49.9,
+      "est_unit_hr": 3.7,
+      "walls": 5,
+      "infill": "60% Gyroid",
+      "orientation": "Flat face on bed (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Mid_Support_Ring_1.stl"
+    },
+    {
+      "part_no": "CH-03",
+      "name": "AUSS_Mid_Support_Ring_2",
+      "qty": 1,
+      "material": "PETG",
+      "dims_mm": [
+        117.0,
+        117.0,
+        8.0
+      ],
+      "vol_cm3": 54.5,
+      "est_unit_g": 49.9,
+      "est_unit_hr": 3.7,
+      "walls": 5,
+      "infill": "60% Gyroid",
+      "orientation": "Flat face on bed (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Mid_Support_Ring_2.stl"
+    },
+    {
+      "part_no": "CH-04",
+      "name": "AUSS_Rear_Support_Ring",
+      "qty": 1,
+      "material": "PETG",
+      "dims_mm": [
+        117.0,
+        117.0,
+        15.0
+      ],
+      "vol_cm3": 69.7,
+      "est_unit_g": 63.7,
+      "est_unit_hr": 4.72,
+      "walls": 5,
+      "infill": "60% Gyroid",
+      "orientation": "Flat face on bed (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Rear_Support_Ring.stl"
+    },
+    {
+      "part_no": "CH-05",
+      "name": "AUSS_Left_Rail_Fwd",
+      "qty": 1,
+      "material": "PETG-CF",
+      "dims_mm": [
+        8.0,
+        226.0,
+        8.0
+      ],
+      "vol_cm3": 14.0,
+      "est_unit_g": 13.1,
+      "est_unit_hr": 0.97,
+      "walls": 6,
+      "infill": "100% Solid",
+      "orientation": "Flat side on bed (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Left_Rail_Fwd.stl"
+    },
+    {
+      "part_no": "CH-06",
+      "name": "AUSS_Left_Rail_Aft",
+      "qty": 1,
+      "material": "PETG-CF",
+      "dims_mm": [
+        8.0,
+        226.0,
+        8.0
+      ],
+      "vol_cm3": 14.0,
+      "est_unit_g": 13.1,
+      "est_unit_hr": 0.97,
+      "walls": 6,
+      "infill": "100% Solid",
+      "orientation": "Flat side on bed (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Left_Rail_Aft.stl"
+    },
+    {
+      "part_no": "CH-07",
+      "name": "AUSS_Right_Rail_Fwd",
+      "qty": 1,
+      "material": "PETG-CF",
+      "dims_mm": [
+        8.0,
+        226.0,
+        8.0
+      ],
+      "vol_cm3": 14.0,
+      "est_unit_g": 13.1,
+      "est_unit_hr": 0.97,
+      "walls": 6,
+      "infill": "100% Solid",
+      "orientation": "Flat side on bed (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Right_Rail_Fwd.stl"
+    },
+    {
+      "part_no": "CH-08",
+      "name": "AUSS_Right_Rail_Aft",
+      "qty": 1,
+      "material": "PETG-CF",
+      "dims_mm": [
+        8.0,
+        226.0,
+        8.0
+      ],
+      "vol_cm3": 14.0,
+      "est_unit_g": 13.1,
+      "est_unit_hr": 0.97,
+      "walls": 6,
+      "infill": "100% Solid",
+      "orientation": "Flat side on bed (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Right_Rail_Aft.stl"
+    },
+    {
+      "part_no": "CH-09",
+      "name": "AUSS_Center_Keel_Rail_Fwd",
+      "qty": 1,
+      "material": "PETG-CF",
+      "dims_mm": [
+        11.0,
+        226.0,
+        8.0
+      ],
+      "vol_cm3": 19.4,
+      "est_unit_g": 18.2,
+      "est_unit_hr": 1.35,
+      "walls": 6,
+      "infill": "100% Solid",
+      "orientation": "Flat side on bed (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Center_Keel_Rail_Fwd.stl"
+    },
+    {
+      "part_no": "CH-10",
+      "name": "AUSS_Center_Keel_Rail_Aft",
+      "qty": 1,
+      "material": "PETG-CF",
+      "dims_mm": [
+        11.0,
+        226.0,
+        8.0
+      ],
+      "vol_cm3": 19.4,
+      "est_unit_g": 18.2,
+      "est_unit_hr": 1.35,
+      "walls": 6,
+      "infill": "100% Solid",
+      "orientation": "Flat side on bed (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Center_Keel_Rail_Aft.stl"
+    },
+    {
+      "part_no": "CH-11",
+      "name": "AUSS_Rail_Joining_Bracket",
+      "qty": 3,
+      "material": "PETG-CF",
+      "dims_mm": [
+        44.0,
+        16.0,
+        14.0
+      ],
+      "vol_cm3": 5.8,
+      "est_unit_g": 5.4,
+      "est_unit_hr": 0.4,
+      "walls": 6,
+      "infill": "100% Solid",
+      "orientation": "Flat base on bed (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Rail_Joining_Bracket.stl"
+    },
+    {
+      "part_no": "CH-12",
+      "name": "AUSS_Battery_Tray",
+      "qty": 1,
+      "material": "PETG",
+      "dims_mm": [
+        84.5,
+        192.0,
+        36.0
+      ],
+      "vol_cm3": 102.5,
+      "est_unit_g": 93.8,
+      "est_unit_hr": 6.95,
+      "walls": 5,
+      "infill": "60% Gyroid",
+      "orientation": "Floor flat on bed (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Battery_Tray.stl"
+    },
+    {
+      "part_no": "CH-13",
+      "name": "AUSS_Battery_Lock_Bracket",
+      "qty": 2,
+      "material": "PETG",
+      "dims_mm": [
+        84.5,
+        22.0,
+        11.0
+      ],
+      "vol_cm3": 7.8,
+      "est_unit_g": 7.1,
+      "est_unit_hr": 0.53,
+      "walls": 4,
+      "infill": "60% Gyroid",
+      "orientation": "Top flat on bed (Z=0)",
+      "supports": "Minimal lips",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Battery_Lock_Bracket.stl"
+    },
+    {
+      "part_no": "CH-14",
+      "name": "AUSS_Jetson_Mount",
+      "qty": 1,
+      "material": "PETG",
+      "dims_mm": [
+        92.0,
+        106.0,
+        9.0
+      ],
+      "vol_cm3": 26.8,
+      "est_unit_g": 24.5,
+      "est_unit_hr": 1.81,
+      "walls": 4,
+      "infill": "45% Gyroid",
+      "orientation": "Plate flat on bed (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Jetson_Mount.stl"
+    },
+    {
+      "part_no": "CH-15",
+      "name": "AUSS_RPi4_Mount",
+      "qty": 1,
+      "material": "PETG",
+      "dims_mm": [
+        84.0,
+        94.0,
+        7.5
+      ],
+      "vol_cm3": 22.8,
+      "est_unit_g": 20.9,
+      "est_unit_hr": 1.55,
+      "walls": 4,
+      "infill": "45% Gyroid",
+      "orientation": "Plate flat on bed (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_RPi4_Mount.stl"
+    },
+    {
+      "part_no": "CH-16",
+      "name": "AUSS_GbE_Switch_Mount",
+      "qty": 1,
+      "material": "PETG",
+      "dims_mm": [
+        84.0,
+        92.0,
+        9.0
+      ],
+      "vol_cm3": 20.3,
+      "est_unit_g": 18.5,
+      "est_unit_hr": 1.37,
+      "walls": 4,
+      "infill": "45% Gyroid",
+      "orientation": "Plate flat on bed (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_GbE_Switch_Mount.stl"
+    },
+    {
+      "part_no": "CH-17",
+      "name": "AUSS_Pixhawk_Mount",
+      "qty": 1,
+      "material": "PETG",
+      "dims_mm": [
+        90.0,
+        182.0,
+        4.0
+      ],
+      "vol_cm3": 62.4,
+      "est_unit_g": 57.1,
+      "est_unit_hr": 4.23,
+      "walls": 4,
+      "infill": "50% Gyroid",
+      "orientation": "Plate flat on bed (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Pixhawk_Mount.stl"
+    },
+    {
+      "part_no": "CH-18",
+      "name": "AUSS_PDB_EPDB_Mount",
+      "qty": 1,
+      "material": "PETG",
+      "dims_mm": [
+        96.0,
+        114.0,
+        8.5
+      ],
+      "vol_cm3": 27.4,
+      "est_unit_g": 25.0,
+      "est_unit_hr": 1.85,
+      "walls": 4,
+      "infill": "45% Gyroid",
+      "orientation": "Flat base (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_PDB_EPDB_Mount.stl"
+    },
+    {
+      "part_no": "CH-19",
+      "name": "AUSS_Teensy_CIB_Mount",
+      "qty": 1,
+      "material": "PETG",
+      "dims_mm": [
+        96.0,
+        114.0,
+        8.5
+      ],
+      "vol_cm3": 25.7,
+      "est_unit_g": 23.5,
+      "est_unit_hr": 1.74,
+      "walls": 4,
+      "infill": "45% Gyroid",
+      "orientation": "Flat base (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Teensy_CIB_Mount.stl"
+    },
+    {
+      "part_no": "CH-20",
+      "name": "AUSS_VBED_Mount",
+      "qty": 1,
+      "material": "PETG",
+      "dims_mm": [
+        80.0,
+        88.0,
+        8.5
+      ],
+      "vol_cm3": 19.9,
+      "est_unit_g": 18.2,
+      "est_unit_hr": 1.35,
+      "walls": 4,
+      "infill": "45% Gyroid",
+      "orientation": "Flat base (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_VBED_Mount.stl"
+    },
+    {
+      "part_no": "CH-21",
+      "name": "AUSS_ESC_Side_Bracket",
+      "qty": 2,
+      "material": "PETG-CF",
+      "dims_mm": [
+        28.0,
+        162.0,
+        12.0
+      ],
+      "vol_cm3": 13.5,
+      "est_unit_g": 12.6,
+      "est_unit_hr": 0.93,
+      "walls": 5,
+      "infill": "60% Gyroid",
+      "orientation": "Flat back (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_ESC_Side_Bracket.stl"
+    },
+    {
+      "part_no": "CH-22",
+      "name": "AUSS_Cable_Clip",
+      "qty": 8,
+      "material": "PETG",
+      "dims_mm": [
+        32.0,
+        12.0,
+        13.0
+      ],
+      "vol_cm3": 2.6,
+      "est_unit_g": 2.3,
+      "est_unit_hr": 0.25,
+      "walls": 4,
+      "infill": "100% Solid",
+      "orientation": "Flat side (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Cable_Clip.stl"
+    },
+    {
+      "part_no": "CH-23",
+      "name": "AUSS_Sensor_Aux_Bracket",
+      "qty": 1,
+      "material": "PETG",
+      "dims_mm": [
+        50.0,
+        52.0,
+        4.0
+      ],
+      "vol_cm3": 9.4,
+      "est_unit_g": 8.6,
+      "est_unit_hr": 0.64,
+      "walls": 4,
+      "infill": "50% Gyroid",
+      "orientation": "Flat base (Z=0)",
+      "supports": "None",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "fits_300mm": true,
+      "stl": "AUSS_Sensor_Aux_Bracket.stl"
+    }
+  ],
+  "bore_checks": [
+    {
+      "name": "Front_Support_Ring",
+      "r_max_mm": 58.5,
+      "clearance_mm": 1.5,
+      "ok": true
+    },
+    {
+      "name": "Mid_Support_Ring_1",
+      "r_max_mm": 58.5,
+      "clearance_mm": 1.5,
+      "ok": true
+    },
+    {
+      "name": "Mid_Support_Ring_2",
+      "r_max_mm": 58.5,
+      "clearance_mm": 1.5,
+      "ok": true
+    },
+    {
+      "name": "Rear_Support_Ring",
+      "r_max_mm": 58.5,
+      "clearance_mm": 1.5,
+      "ok": true
+    },
+    {
+      "name": "Left_Rail_Fwd",
+      "r_max_mm": 55.15,
+      "clearance_mm": 4.85,
+      "ok": true
+    },
+    {
+      "name": "Left_Rail_Aft",
+      "r_max_mm": 55.15,
+      "clearance_mm": 4.85,
+      "ok": true
+    },
+    {
+      "name": "Left_Join_Bracket",
+      "r_max_mm": 55.58,
+      "clearance_mm": 4.42,
+      "ok": true
+    },
+    {
+      "name": "Right_Rail_Fwd",
+      "r_max_mm": 55.15,
+      "clearance_mm": 4.85,
+      "ok": true
+    },
+    {
+      "name": "Right_Rail_Aft",
+      "r_max_mm": 55.15,
+      "clearance_mm": 4.85,
+      "ok": true
+    },
+    {
+      "name": "Right_Join_Bracket",
+      "r_max_mm": 55.58,
+      "clearance_mm": 4.42,
+      "ok": true
+    },
+    {
+      "name": "Keel_Rail_Fwd",
+      "r_max_mm": 55.27,
+      "clearance_mm": 4.73,
+      "ok": true
+    },
+    {
+      "name": "Keel_Rail_Aft",
+      "r_max_mm": 55.27,
+      "clearance_mm": 4.73,
+      "ok": true
+    },
+    {
+      "name": "Keel_Join_Bracket",
+      "r_max_mm": 41.77,
+      "clearance_mm": 18.23,
+      "ok": true
+    },
+    {
+      "name": "PCB01_EPDB_Mount",
+      "r_max_mm": 58.82,
+      "clearance_mm": 1.18,
+      "ok": true
+    },
+    {
+      "name": "PCB02_CIB_Mount",
+      "r_max_mm": 50.0,
+      "clearance_mm": 10.0,
+      "ok": true
+    },
+    {
+      "name": "PCB03_VBED_Mount",
+      "r_max_mm": 44.5,
+      "clearance_mm": 15.5,
+      "ok": true
+    },
+    {
+      "name": "GbE_Switch_Mount",
+      "r_max_mm": 55.32,
+      "clearance_mm": 4.68,
+      "ok": true
+    },
+    {
+      "name": "Jetson_Mount",
+      "r_max_mm": 49.4,
+      "clearance_mm": 10.6,
+      "ok": true
+    },
+    {
+      "name": "RPi4_Mount",
+      "r_max_mm": 49.14,
+      "clearance_mm": 10.86,
+      "ok": true
+    },
+    {
+      "name": "Battery_Tray",
+      "r_max_mm": 58.18,
+      "clearance_mm": 1.82,
+      "ok": true
+    },
+    {
+      "name": "Battery_Lock_Fwd",
+      "r_max_mm": 53.61,
+      "clearance_mm": 6.39,
+      "ok": true
+    },
+    {
+      "name": "Battery_Lock_Aft",
+      "r_max_mm": 53.61,
+      "clearance_mm": 6.39,
+      "ok": true
+    },
+    {
+      "name": "Pixhawk_Upper_Deck",
+      "r_max_mm": 58.9,
+      "clearance_mm": 1.1,
+      "ok": true
+    },
+    {
+      "name": "ESC_Bracket_Port",
+      "r_max_mm": 54.82,
+      "clearance_mm": 5.18,
+      "ok": true
+    },
+    {
+      "name": "ESC_Bracket_Stbd",
+      "r_max_mm": 54.82,
+      "clearance_mm": 5.18,
+      "ok": true
+    },
+    {
+      "name": "Sensor_Aux_Bracket",
+      "r_max_mm": 50.61,
+      "clearance_mm": 9.39,
+      "ok": true
+    },
+    {
+      "name": "Cable_Clip_1",
+      "r_max_mm": 57.93,
+      "clearance_mm": 2.07,
+      "ok": true
+    },
+    {
+      "name": "Cable_Clip_2",
+      "r_max_mm": 57.93,
+      "clearance_mm": 2.07,
+      "ok": true
+    },
+    {
+      "name": "Cable_Clip_3",
+      "r_max_mm": 57.93,
+      "clearance_mm": 2.07,
+      "ok": true
+    },
+    {
+      "name": "Cable_Clip_4",
+      "r_max_mm": 57.93,
+      "clearance_mm": 2.07,
+      "ok": true
+    },
+    {
+      "name": "Cable_Clip_5",
+      "r_max_mm": 57.93,
+      "clearance_mm": 2.07,
+      "ok": true
+    },
+    {
+      "name": "Cable_Clip_6",
+      "r_max_mm": 57.93,
+      "clearance_mm": 2.07,
+      "ok": true
+    },
+    {
+      "name": "Cable_Clip_7",
+      "r_max_mm": 57.93,
+      "clearance_mm": 2.07,
+      "ok": true
+    },
+    {
+      "name": "Cable_Clip_8",
+      "r_max_mm": 57.93,
+      "clearance_mm": 2.07,
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1190.55" height="841.89" viewBox="0 0 1190.55 841.89">
+<title>AUSS Supporting Subsystem Diagram — Custom PCB Integration, Grounding, I2C &amp; Network Topology</title>
+<defs><marker id="arr_0284c7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,1.5 L9,5 L0,8.5 z" fill="#0284c7"/></marker></defs>
+<rect x="0.00" y="0.00" width="1190.55" height="841.89" fill="#0b192c" stroke="none" stroke-width="1.0"/>
+<polyline points="0.00,0.00 0.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="24.00,0.00 24.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="48.00,0.00 48.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="72.00,0.00 72.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="96.00,0.00 96.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="120.00,0.00 120.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="144.00,0.00 144.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="168.00,0.00 168.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="192.00,0.00 192.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="216.00,0.00 216.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="240.00,0.00 240.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="264.00,0.00 264.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="288.00,0.00 288.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="312.00,0.00 312.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="336.00,0.00 336.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="360.00,0.00 360.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="384.00,0.00 384.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="408.00,0.00 408.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="432.00,0.00 432.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="456.00,0.00 456.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="480.00,0.00 480.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="504.00,0.00 504.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="528.00,0.00 528.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="552.00,0.00 552.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="576.00,0.00 576.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="600.00,0.00 600.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="624.00,0.00 624.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="648.00,0.00 648.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="672.00,0.00 672.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="696.00,0.00 696.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="720.00,0.00 720.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="744.00,0.00 744.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="768.00,0.00 768.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="792.00,0.00 792.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="816.00,0.00 816.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="840.00,0.00 840.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="864.00,0.00 864.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="888.00,0.00 888.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="912.00,0.00 912.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="936.00,0.00 936.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="960.00,0.00 960.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="984.00,0.00 984.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1008.00,0.00 1008.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1032.00,0.00 1032.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1056.00,0.00 1056.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1080.00,0.00 1080.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1104.00,0.00 1104.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1128.00,0.00 1128.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1152.00,0.00 1152.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1176.00,0.00 1176.00,841.89" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,0.00 1190.55,0.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,24.00 1190.55,24.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,48.00 1190.55,48.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,72.00 1190.55,72.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,96.00 1190.55,96.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,120.00 1190.55,120.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,144.00 1190.55,144.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,168.00 1190.55,168.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,192.00 1190.55,192.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,216.00 1190.55,216.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,240.00 1190.55,240.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,264.00 1190.55,264.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,288.00 1190.55,288.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,312.00 1190.55,312.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,336.00 1190.55,336.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,360.00 1190.55,360.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,384.00 1190.55,384.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,408.00 1190.55,408.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,432.00 1190.55,432.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,456.00 1190.55,456.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,480.00 1190.55,480.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,504.00 1190.55,504.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,528.00 1190.55,528.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,552.00 1190.55,552.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,576.00 1190.55,576.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,600.00 1190.55,600.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,624.00 1190.55,624.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,648.00 1190.55,648.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,672.00 1190.55,672.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,696.00 1190.55,696.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,720.00 1190.55,720.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,744.00 1190.55,744.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,768.00 1190.55,768.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,792.00 1190.55,792.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,816.00 1190.55,816.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0.00,840.00 1190.55,840.00" fill="none" stroke="#132945" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="10.00" y="10.00" width="1170.55" height="821.89" rx="6" ry="6" fill="none" stroke="#476996" stroke-width="1.5"/>
+<rect x="14.00" y="14.00" width="1162.55" height="38.00" rx="4" ry="4" fill="#132c4e" stroke="#60a5fa" stroke-width="1.0"/>
+<text x="595.28" y="29.00" font-family="Helvetica, Arial, sans-serif" font-size="11.80" font-weight="bold" fill="#ffffff" text-anchor="middle">AUSS — SUPPORTING SUBSYSTEM SCHEMATIC: CUSTOM PCB PINOUTS (W1/W2/W5/W6), STAR GROUNDING, I2C &amp; IP TOPOLOGY</text>
+<text x="595.28" y="43.00" font-family="Helvetica, Arial, sans-serif" font-size="7.40" font-weight="normal" fill="#bae6fd" text-anchor="middle">Detailed Reference for PCB-01 EPDB, PCB-02 CIB (AUSS-PCB-PKG-001 Rev A), Separate I2C Domains, and 192.168.2.x Ethernet/MAVLink/micro-ROS Routing</text>
+<rect x="18.00" y="60.00" width="720.00" height="400.00" rx="6" ry="6" fill="#f4f7fb" stroke="#476996" stroke-width="1.4"/>
+<rect x="18.00" y="60.00" width="720.00" height="20.00" rx="5" ry="5" fill="#1a365d" stroke="#476996" stroke-width="1.0"/>
+<rect x="18.00" y="74.00" width="720.00" height="6.00" fill="#1a365d" stroke="none" stroke-width="1.0"/>
+<text x="27.00" y="73.50" font-family="Helvetica, Arial, sans-serif" font-size="8.60" font-weight="bold" fill="#ffffff" text-anchor="start">A. CUSTOM PCB PIN-LEVEL INTERFACES (AUSS-PCB-PKG-001 REV A — VERIFIED 1:1 PARITY)</text>
+<text x="730.00" y="73.50" font-family="Helvetica, Arial, sans-serif" font-size="6.80" font-weight="normal" fill="#cbd5e1" text-anchor="end">KiCad 7.0.11 | 0 DRC/ERC Errors</text>
+<rect x="34.00" y="96.00" width="260.00" height="346.00" rx="4" ry="4" fill="#ffffff" stroke="#15803d" stroke-width="1.3"/>
+<text x="164.00" y="112.00" font-family="Helvetica, Arial, sans-serif" font-size="8.00" font-weight="bold" fill="#14532d" text-anchor="middle">PCB-01: EPDB (95 x 110 mm, 2/1/1/2 oz)</text>
+<rect x="44.00" y="124.00" width="240.00" height="34.00" rx="2" ry="2" fill="#fef2f2" stroke="#dc2626" stroke-width="0.8"/>
+<text x="50.00" y="137.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">J101 (XT60PW-M) — VBAT_E Input</text>
+<text x="50.00" y="149.00" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#374151" text-anchor="start">Pin 1: GND | Pin 2: +VBAT_E (via F_E 15A, W1)</text>
+<rect x="44.00" y="164.00" width="240.00" height="34.00" rx="2" ry="2" fill="#fff7ed" stroke="#ea580c" stroke-width="0.8"/>
+<text x="50.00" y="177.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">U101 LM74700-Q1 + Q101 + D101 SMCJ18CA</text>
+<text x="50.00" y="189.00" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#374151" text-anchor="start">Ideal Diode Rev-Pol + 18V Bidir TVS (VC=29.2V &lt; 60V)</text>
+<rect x="44.00" y="204.00" width="240.00" height="34.00" rx="2" ry="2" fill="#f0fdf4" stroke="#16a34a" stroke-width="0.8"/>
+<text x="50.00" y="217.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">J102 (JST-GH 4p) — Kelvin Shunt RS1 (W6)</text>
+<text x="50.00" y="229.00" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#374151" text-anchor="start">Pin 1: SENSE_P | Pin 2: SENSE_N | U106 INA228 (0x40)</text>
+<rect x="44.00" y="244.00" width="240.00" height="34.00" rx="2" ry="2" fill="#fff7ed" stroke="#ea580c" stroke-width="0.8"/>
+<text x="50.00" y="257.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">U103 TPS54560B (507.6 kHz, 4.98V / 5A)</text>
+<text x="50.00" y="269.00" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#374151" text-anchor="start">F101 3A -&gt; +5V_CTRL (J105) | F102 2A -&gt; +5V_AUX (J106)</text>
+<rect x="44.00" y="284.00" width="240.00" height="34.00" rx="2" ry="2" fill="#fef2f2" stroke="#dc2626" stroke-width="0.8"/>
+<text x="50.00" y="297.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">U104 TPS16630 -&gt; J103 (Micro-Fit 2x2)</text>
+<text x="50.00" y="309.00" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#374151" text-anchor="start">VBAT_JET: Pin 1-2 +V, Pin 3-4 GND | 4.0A ILIM, 18.65V OVP</text>
+<rect x="44.00" y="324.00" width="240.00" height="34.00" rx="2" ry="2" fill="#eff6ff" stroke="#0284c7" stroke-width="0.8"/>
+<text x="50.00" y="337.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">J106 (Micro-Fit 1x2) — +5V_AUX Output</text>
+<text x="50.00" y="349.00" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#374151" text-anchor="start">Pin 1: +5V_AUX (2A) | Pin 2: GND -&gt; 5-Port GbE Switch</text>
+<rect x="44.00" y="364.00" width="240.00" height="34.00" rx="2" ry="2" fill="#f3f4f6" stroke="#6b7280" stroke-width="0.8"/>
+<text x="50.00" y="377.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">J104 (V_ACT) &amp; U105 (TPS16630)</text>
+<text x="50.00" y="389.00" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#374151" text-anchor="start">PROVISIONAL / DNP in Scenario 2 (VBE Deferred)</text>
+<rect x="44.00" y="404.00" width="240.00" height="34.00" rx="2" ry="2" fill="#f0fdf4" stroke="#15803d" stroke-width="0.8"/>
+<text x="50.00" y="417.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">J105 (Micro-Fit 2x6) — W2 Interboard Header</text>
+<text x="50.00" y="429.00" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#374151" text-anchor="start">12-pin 1:1 to PCB-02 J201 (22 AWG pwr / 24 AWG sig)</text>
+<rect x="304.00" y="150.00" width="146.00" height="232.00" rx="3" ry="3" fill="#f8fafc" stroke="#0369a1" stroke-width="1.0"/>
+<text x="377.00" y="165.00" font-family="Helvetica, Arial, sans-serif" font-size="6.40" font-weight="bold" fill="#0c4a6e" text-anchor="middle">HARNESS W2 (J105 &lt;-&gt; J201)</text>
+<text x="377.00" y="175.00" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#475569" text-anchor="middle">Molex Micro-Fit 3.0 (2x6)</text>
+<polyline points="284.00,192.00 304.00,192.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450.00,192.00 470.00,192.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312.00" y="195.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="bold" fill="#111827" text-anchor="start">Pin 1, 2:</text>
+<text x="355.00" y="195.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="normal" fill="#1e293b" text-anchor="start">+5V_CTRL (3A)</text>
+<polyline points="284.00,209.00 304.00,209.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450.00,209.00 470.00,209.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312.00" y="212.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="bold" fill="#111827" text-anchor="start">Pin 3, 4:</text>
+<text x="355.00" y="212.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="normal" fill="#1e293b" text-anchor="start">GND (22 AWG)</text>
+<polyline points="284.00,226.00 304.00,226.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450.00,226.00 470.00,226.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312.00" y="229.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="bold" fill="#111827" text-anchor="start">Pin 5:</text>
+<text x="355.00" y="229.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="normal" fill="#1e293b" text-anchor="start">I2C_SDA (3.3V)</text>
+<polyline points="284.00,243.00 304.00,243.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450.00,243.00 470.00,243.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312.00" y="246.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="bold" fill="#111827" text-anchor="start">Pin 6:</text>
+<text x="355.00" y="246.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="normal" fill="#1e293b" text-anchor="start">I2C_SCL (3.3V)</text>
+<polyline points="284.00,260.00 304.00,260.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450.00,260.00 470.00,260.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312.00" y="263.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="bold" fill="#111827" text-anchor="start">Pin 7:</text>
+<text x="355.00" y="263.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="normal" fill="#1e293b" text-anchor="start">GND (Signal)</text>
+<polyline points="284.00,277.00 304.00,277.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450.00,277.00 470.00,277.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312.00" y="280.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="bold" fill="#111827" text-anchor="start">Pin 8:</text>
+<text x="355.00" y="280.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="normal" fill="#1e293b" text-anchor="start">+3V3_P (Monitor)</text>
+<polyline points="284.00,294.00 304.00,294.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450.00,294.00 470.00,294.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312.00" y="297.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="bold" fill="#111827" text-anchor="start">Pin 9:</text>
+<text x="355.00" y="297.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="normal" fill="#1e293b" text-anchor="start">INA_ALERT_N</text>
+<polyline points="284.00,311.00 304.00,311.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450.00,311.00 470.00,311.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312.00" y="314.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="bold" fill="#111827" text-anchor="start">Pin 10:</text>
+<text x="355.00" y="314.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="normal" fill="#1e293b" text-anchor="start">ACT_PWR_EN (Low)</text>
+<polyline points="284.00,328.00 304.00,328.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450.00,328.00 470.00,328.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312.00" y="331.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="bold" fill="#111827" text-anchor="start">Pin 11:</text>
+<text x="355.00" y="331.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="normal" fill="#1e293b" text-anchor="start">ACT_IMON (DNP)</text>
+<polyline points="284.00,345.00 304.00,345.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450.00,345.00 470.00,345.00" fill="none" stroke="#0284c7" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312.00" y="348.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="bold" fill="#111827" text-anchor="start">Pin 12:</text>
+<text x="355.00" y="348.00" font-family="DejaVu Sans Mono, Menlo, monospace" font-size="5.40" font-weight="normal" fill="#1e293b" text-anchor="start">EFUSE_FLT_N</text>
+<rect x="460.00" y="96.00" width="264.00" height="346.00" rx="4" ry="4" fill="#ffffff" stroke="#0369a1" stroke-width="1.3"/>
+<text x="592.00" y="112.00" font-family="Helvetica, Arial, sans-serif" font-size="8.00" font-weight="bold" fill="#0c4a6e" text-anchor="middle">PCB-02: CIB (95 x 110 mm, 1/1/1/1 oz)</text>
+<rect x="470.00" y="124.00" width="244.00" height="34.00" rx="2" ry="2" fill="#fee2e2" stroke="#dc2626" stroke-width="0.8"/>
+<text x="476.00" y="137.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">A201: Teensy 4.1 (2x24 Samtec SSW-124)</text>
+<text x="476.00" y="149.00" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#374151" text-anchor="start">CRITICAL: Cut VUSB-VIN trace! 3.3V GPIO ONLY!</text>
+<rect x="470.00" y="164.00" width="244.00" height="34.00" rx="2" ry="2" fill="#faf5ff" stroke="#7e22ce" stroke-width="0.8"/>
+<text x="476.00" y="177.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">U201: TLV75533 (3.3V / 500mA LDO)</text>
+<text x="476.00" y="189.00" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#374151" text-anchor="start">Generates +3V3_P for Pull-ups, BME280, &amp; Reference</text>
+<rect x="470.00" y="204.00" width="244.00" height="34.00" rx="2" ry="2" fill="#fff7ed" stroke="#ea580c" stroke-width="0.8"/>
+<text x="476.00" y="217.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">D202/D205/D206 (BAT54S) + PESD5V0S1BB</text>
+<text x="476.00" y="229.00" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#374151" text-anchor="start">Schottky Clamps + 5V ESD on External GPIO/Probes</text>
+<rect x="470.00" y="244.00" width="244.00" height="34.00" rx="2" ry="2" fill="#f0fdf4" stroke="#16a34a" stroke-width="0.8"/>
+<text x="476.00" y="257.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">J204 (JST-GH 4p) — External 3.3V I2C Bus</text>
+<text x="476.00" y="269.00" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#374151" text-anchor="start">1:+3V3_P | 2:SCL | 3:SDA | 4:GND (2.2k PU -&gt; BME280 0x77)</text>
+<rect x="470.00" y="284.00" width="244.00" height="34.00" rx="2" ry="2" fill="#eff6ff" stroke="#0284c7" stroke-width="0.8"/>
+<text x="476.00" y="297.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">J206 (2x5 Debug / Safety Header)</text>
+<text x="476.00" y="309.00" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#374151" text-anchor="start">PGM(TP211), ONOFF(TP212), DBG_TX7/RX7, DBG_GPIO1/2</text>
+<rect x="470.00" y="324.00" width="244.00" height="34.00" rx="2" ry="2" fill="#eff6ff" stroke="#0284c7" stroke-width="0.8"/>
+<text x="476.00" y="337.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">PJRC Ethernet Kit (A-05) on Teensy 2x3</text>
+<text x="476.00" y="349.00" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#374151" text-anchor="start">Off-PCB ribbon to RJ45 MagJack -&gt; GbE Switch (192.168.2.4)</text>
+<rect x="470.00" y="364.00" width="244.00" height="34.00" rx="2" ry="2" fill="#f3f4f6" stroke="#6b7280" stroke-width="0.8"/>
+<text x="476.00" y="377.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">J202 (Mast/SATCOM) &amp; J203 (VBED)</text>
+<text x="476.00" y="389.00" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#374151" text-anchor="start">DNP / Unwired in Scenario 2 (Deferred to Sc3)</text>
+<rect x="470.00" y="404.00" width="244.00" height="34.00" rx="2" ry="2" fill="#f0fdf4" stroke="#15803d" stroke-width="0.8"/>
+<text x="476.00" y="417.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">J201 (Micro-Fit 2x6) — W2 Mating Header</text>
+<text x="476.00" y="429.00" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#374151" text-anchor="start">100% Netlist Parity PASS (Interboard_Interface_Check.txt)</text>
+<rect x="748.00" y="60.00" width="424.00" height="400.00" rx="6" ry="6" fill="#f4f7fb" stroke="#476996" stroke-width="1.4"/>
+<rect x="748.00" y="60.00" width="424.00" height="20.00" rx="5" ry="5" fill="#1a365d" stroke="#476996" stroke-width="1.0"/>
+<rect x="748.00" y="74.00" width="424.00" height="6.00" fill="#1a365d" stroke="none" stroke-width="1.0"/>
+<text x="757.00" y="73.50" font-family="Helvetica, Arial, sans-serif" font-size="8.60" font-weight="bold" fill="#ffffff" text-anchor="start">B. IP NETWORK, MAVLINK &amp; MICRO-ROS TOPOLOGY</text>
+<text x="1164.00" y="73.50" font-family="Helvetica, Arial, sans-serif" font-size="6.80" font-weight="normal" fill="#cbd5e1" text-anchor="end">192.168.2.0/24 Deterministic Subnet</text>
+<rect x="764.00" y="96.00" width="392.00" height="46.00" rx="4" ry="4" fill="#1e3a8a" stroke="#334155" stroke-width="1.0"/>
+<text x="772.00" y="111.00" font-family="Helvetica, Arial, sans-serif" font-size="6.60" font-weight="bold" fill="#ffffff" text-anchor="start">TOPSIDE GCS LAPTOP — 192.168.2.1 (Static /24)</text>
+<text x="772.00" y="124.00" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#ffffff" text-anchor="start">QGroundControl 5.x (UDP 14550) + Mission Control Dashboard + Gamepad HID</text>
+<rect x="764.00" y="166.00" width="392.00" height="46.00" rx="4" ry="4" fill="#0369a1" stroke="#334155" stroke-width="1.0"/>
+<text x="772.00" y="181.00" font-family="Helvetica, Arial, sans-serif" font-size="6.60" font-weight="bold" fill="#ffffff" text-anchor="start">ONBOARD 5-PORT GbE SWITCH (B-30) — Unmanaged 10/100/1000</text>
+<text x="772.00" y="194.00" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#ffffff" text-anchor="start">30m Cat6 STP Tether (A-19) &lt;-&gt; M10 Hull Penetrator | +5V_AUX from PCB-01 J106</text>
+<rect x="764.00" y="246.00" width="188.00" height="74.00" rx="4" ry="4" fill="#dcfce7" stroke="#334155" stroke-width="1.0"/>
+<text x="772.00" y="261.00" font-family="Helvetica, Arial, sans-serif" font-size="6.60" font-weight="bold" fill="#14532d" text-anchor="start">RPi 4 (BlueOS) — 192.168.2.2</text>
+<text x="772.00" y="274.00" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#14532d" text-anchor="start">• USB-C &lt;-&gt; Pixhawk SERIAL0</text>
+<text x="772.00" y="286.00" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#14532d" text-anchor="start">• MAVLink Router to .2.1 &amp; .2.3</text>
+<text x="772.00" y="298.00" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#14532d" text-anchor="start">• Supplied 5.1V &gt;=3A via U2</text>
+<rect x="968.00" y="246.00" width="188.00" height="74.00" rx="4" ry="4" fill="#dbeafe" stroke="#334155" stroke-width="1.0"/>
+<text x="976.00" y="261.00" font-family="Helvetica, Arial, sans-serif" font-size="6.60" font-weight="bold" fill="#1e3a8a" text-anchor="start">Jetson Orin Nano — 192.168.2.3</text>
+<text x="976.00" y="274.00" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#1e3a8a" text-anchor="start">• MAVROS2 &lt;-&gt; Pixhawk via BlueOS</text>
+<text x="976.00" y="286.00" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#1e3a8a" text-anchor="start">• YOLOv8 TensorRT + SLAM + Nav2</text>
+<text x="976.00" y="298.00" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#1e3a8a" text-anchor="start">• micro-ROS Agent (UDP) &lt;-&gt; .2.4</text>
+<rect x="764.00" y="344.00" width="188.00" height="92.00" rx="4" ry="4" fill="#f1f5f9" stroke="#334155" stroke-width="1.0"/>
+<text x="772.00" y="359.00" font-family="Helvetica, Arial, sans-serif" font-size="6.60" font-weight="bold" fill="#0f172a" text-anchor="start">Holybro Pixhawk 6C (ArduSub 4.7)</text>
+<text x="772.00" y="372.00" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#0f172a" text-anchor="start">• Bar30 Depth (I2C2, 0x76)</text>
+<text x="772.00" y="384.00" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#0f172a" text-anchor="start">• 6x ESC PWM (N-01, S+GND only)</text>
+<text x="772.00" y="396.00" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#0f172a" text-anchor="start">• Leak Sensor (FS_LEAK=2)</text>
+<rect x="968.00" y="344.00" width="188.00" height="92.00" rx="4" ry="4" fill="#f3e8ff" stroke="#334155" stroke-width="1.0"/>
+<text x="976.00" y="359.00" font-family="Helvetica, Arial, sans-serif" font-size="6.60" font-weight="bold" fill="#581c87" text-anchor="start">Teensy 4.1 (PCB-02) — 192.168.2.4</text>
+<text x="976.00" y="372.00" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#581c87" text-anchor="start">• micro-ROS Client (PJRC Eth A-05)</text>
+<text x="976.00" y="384.00" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#581c87" text-anchor="start">• INA228 Pack Monitor (0x40)</text>
+<text x="976.00" y="396.00" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#581c87" text-anchor="start">• BME280 (0x77) + Safety FSM</text>
+<polyline points="960.00,142.00 960.00,166.00" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr_0284c7)" marker-start="url(#arr_0284c7)"/>
+<polyline points="858.00,212.00 858.00,246.00" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr_0284c7)" marker-start="url(#arr_0284c7)"/>
+<polyline points="1062.00,212.00 1062.00,246.00" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr_0284c7)" marker-start="url(#arr_0284c7)"/>
+<polyline points="858.00,320.00 858.00,344.00" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr_0284c7)" marker-start="url(#arr_0284c7)"/>
+<polyline points="1062.00,320.00 1062.00,344.00" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr_0284c7)" marker-start="url(#arr_0284c7)"/>
+<rect x="18.00" y="470.00" width="560.00" height="354.00" rx="6" ry="6" fill="#f4f7fb" stroke="#476996" stroke-width="1.4"/>
+<rect x="18.00" y="470.00" width="560.00" height="20.00" rx="5" ry="5" fill="#1a365d" stroke="#476996" stroke-width="1.0"/>
+<rect x="18.00" y="484.00" width="560.00" height="6.00" fill="#1a365d" stroke="none" stroke-width="1.0"/>
+<text x="27.00" y="483.50" font-family="Helvetica, Arial, sans-serif" font-size="8.60" font-weight="bold" fill="#ffffff" text-anchor="start">C. SEPARATED 3.3V I2C BUSES &amp; LOGIC-LEVEL ISOLATION</text>
+<text x="570.00" y="483.50" font-family="Helvetica, Arial, sans-serif" font-size="6.80" font-weight="normal" fill="#cbd5e1" text-anchor="end">Prevents Address Collisions (0x76) &amp; 5V Damage</text>
+<rect x="34.00" y="504.00" width="528.00" height="86.00" rx="4" ry="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.1"/>
+<text x="44.00" y="522.00" font-family="Helvetica, Arial, sans-serif" font-size="7.20" font-weight="bold" fill="#15803d" text-anchor="start">BUS 1: PIXHAWK 6C EXTERNAL I2C2 (4-Pin JST-GH)</text>
+<text x="44.00" y="539.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="normal" fill="#1f2937" text-anchor="start">Host: Pixhawk 6C (verify SN rev ARD-V-09; use GPS2 pins 4/5 if SN &lt;= 20221100)</text>
+<text x="44.00" y="555.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">Device: Blue Robotics Bar30 (MS5837-30BA) @ 0x76 (3.3V logic, 5V Vin). Wire by PIN #, NOT factory color!</text>
+<text x="44.00" y="573.00" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#991b1b" text-anchor="start">RULE: Never share one physical I2C sensor across two masters (e.g. Bar30 goes ONLY to Pixhawk; ROS2/Teensy read via MAVLink).</text>
+<rect x="34.00" y="602.00" width="528.00" height="96.00" rx="4" ry="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.1"/>
+<text x="44.00" y="620.00" font-family="Helvetica, Arial, sans-serif" font-size="7.20" font-weight="bold" fill="#0369a1" text-anchor="start">BUS 2: PCB-02 / TEENSY 4.1 I2C BUS (Wire / J204 JST-GH + W2)</text>
+<text x="44.00" y="637.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="normal" fill="#1f2937" text-anchor="start">Host: Teensy 4.1 (strictly 3.3V I/O; +3V3_P w/ 2.2 kOhm pull-ups R220/R221, rise time 186 ns)</text>
+<text x="44.00" y="653.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">Devices: (1) PCB-01 U106 INA228 @ 0x40 (via W2)  |  (2) Internal BME280 @ 0x77 (NEVER 0x76!)</text>
+<text x="44.00" y="671.00" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#991b1b" text-anchor="start">RULE: Never share one physical I2C sensor across two masters (e.g. Bar30 goes ONLY to Pixhawk; ROS2/Teensy read via MAVLink).</text>
+<rect x="34.00" y="710.00" width="528.00" height="96.00" rx="4" ry="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.1"/>
+<text x="44.00" y="728.00" font-family="Helvetica, Arial, sans-serif" font-size="7.20" font-weight="bold" fill="#b45309" text-anchor="start">BUS 3: JETSON ORIN NANO 40-PIN HEADER I2C (PROVISIONAL MH-EVR-27)</text>
+<text x="44.00" y="745.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="normal" fill="#1f2937" text-anchor="start">Host: Jetson P3768 I2C Bus 7 (3.3V logic; &lt;= 15 cm twisted shielded cable away from ESC leads)</text>
+<text x="44.00" y="761.00" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#111827" text-anchor="start">Device: Adafruit 4754 BNO085 @ 0x4A (verify onboard pull-up duplication &amp; INT/RST before powering)</text>
+<text x="44.00" y="779.00" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#991b1b" text-anchor="start">RULE: Never share one physical I2C sensor across two masters (e.g. Bar30 goes ONLY to Pixhawk; ROS2/Teensy read via MAVLink).</text>
+<rect x="588.00" y="470.00" width="584.00" height="354.00" rx="6" ry="6" fill="#f4f7fb" stroke="#476996" stroke-width="1.4"/>
+<rect x="588.00" y="470.00" width="584.00" height="20.00" rx="5" ry="5" fill="#1a365d" stroke="#476996" stroke-width="1.0"/>
+<rect x="588.00" y="484.00" width="584.00" height="6.00" fill="#1a365d" stroke="none" stroke-width="1.0"/>
+<text x="597.00" y="483.50" font-family="Helvetica, Arial, sans-serif" font-size="8.60" font-weight="bold" fill="#ffffff" text-anchor="start">D. STAR GROUNDING (PGND/DGND), PROTECTIVE THRESHOLDS &amp; THERMAL BUDGET</text>
+<text x="1164.00" y="483.50" font-family="Helvetica, Arial, sans-serif" font-size="6.80" font-weight="normal" fill="#cbd5e1" text-anchor="end">Prevents Ground Bounce &amp; Brownouts</text>
+<rect x="604.00" y="504.00" width="552.00" height="130.00" rx="4" ry="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.0"/>
+<text x="614.00" y="520.00" font-family="Helvetica, Arial, sans-serif" font-size="7.00" font-weight="bold" fill="#111827" text-anchor="start">SINGLE-POINT STAR GROUND TOPOLOGY (MERH §4.4 &amp; AUSS-PCB-PKG-001):</text>
+<text x="614.00" y="536.00" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="normal" fill="#1f2937" text-anchor="start">1. PDB Negative Busbar = Single Star Ground Reference Point inside hull.</text>
+<text x="614.00" y="551.00" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="normal" fill="#1f2937" text-anchor="start">2. PGND (High-Current Motor Return): Battery(-), BMS C-, 6x ESC(-), PM02(-), U2(-), TVS D101 return directly to PDB(-).</text>
+<text x="614.00" y="566.00" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="normal" fill="#1f2937" text-anchor="start">3. DGND (Quiet Logic Ground): Pixhawk POWER1 GND, RPi 4 GND, Jetson GND, PCB-01/02 DGND tie cleanly via 0-Ohm/net-tie.</text>
+<text x="614.00" y="581.00" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="normal" fill="#1f2937" text-anchor="start">4. ESC PWM Ground: Each ESC signal GND returns to Pixhawk I/O PWM OUT Pin 10 (N-01) — NEVER carry motor current!</text>
+<text x="614.00" y="596.00" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="normal" fill="#1f2937" text-anchor="start">5. Jetson eFuse Protection (U104 TPS16630): UVLO 10.11V / 9.45V | OVP 18.65V (&lt; 20V P3768 max) | ILIM 3.97A | Soft-start 7.7ms.</text>
+<text x="614.00" y="611.00" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="normal" fill="#1f2937" text-anchor="start">6. Battery Current Limit: 4S10P = 80A cont. (or 4S6P = 48A cont.) &gt; MOT_BAT_CURR_MAX (40-55A) + 6.6A peak hotel.</text>
+<rect x="604.00" y="646.00" width="552.00" height="160.00" rx="4" ry="4" fill="#f8fafc" stroke="#475569" stroke-width="1.0"/>
+<text x="614.00" y="664.00" font-family="Helvetica, Arial, sans-serif" font-size="7.00" font-weight="bold" fill="#111827" text-anchor="start">VERIFIED THERMAL &amp; POWER RAIL BUDGET (UPDATED SCENARIO 2 WITH JETSON):</text>
+<text x="614.00" y="682.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="bold" fill="#0f172a" text-anchor="start">VBAT Main (11.2-16.8V)</text>
+<text x="742.00" y="682.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#374151" text-anchor="start">6x ESCs + Aux</text>
+<text x="888.00" y="682.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#1d4ed8" text-anchor="start">40-55A limit (MOT_BAT_CURR_MAX)</text>
+<text x="1038.00" y="682.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="bold" fill="#15803d" text-anchor="start">60-80A Fuse F1 [BV-01]</text>
+<text x="614.00" y="699.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="bold" fill="#0f172a" text-anchor="start">VBAT_JET (J103 W5)</text>
+<text x="742.00" y="699.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#374151" text-anchor="start">Jetson Orin Nano 8GB</text>
+<text x="888.00" y="699.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#1d4ed8" text-anchor="start">1.8A avg (25W) / 3.5A pk</text>
+<text x="1038.00" y="699.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="bold" fill="#15803d" text-anchor="start">4.0A eFuse U104, 16 AWG</text>
+<text x="614.00" y="716.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="bold" fill="#0f172a" text-anchor="start">+5V_COMP (U2 Buck)</text>
+<text x="742.00" y="716.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#374151" text-anchor="start">RPi 4 BlueOS + USB-C</text>
+<text x="888.00" y="716.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#1d4ed8" text-anchor="start">1.5A avg / 3.0A max</text>
+<text x="1038.00" y="716.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="bold" fill="#15803d" text-anchor="start">Dedicated &gt;=3A Buck (A-15)</text>
+<text x="614.00" y="733.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="bold" fill="#0f172a" text-anchor="start">+5V_CTRL (U103 Buck)</text>
+<text x="742.00" y="733.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#374151" text-anchor="start">PCB-02 Teensy + BME280</text>
+<text x="888.00" y="733.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#1d4ed8" text-anchor="start">0.3A typ / 1.0A worst</text>
+<text x="1038.00" y="733.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="bold" fill="#15803d" text-anchor="start">F101 3A Fuse (PCB-01)</text>
+<text x="614.00" y="750.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="bold" fill="#0f172a" text-anchor="start">+5V_AUX (U103 J106)</text>
+<text x="742.00" y="750.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#374151" text-anchor="start">5-Port GbE Switch (B-30)</text>
+<text x="888.00" y="750.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#1d4ed8" text-anchor="start">0.4A typ / 0.8A max</text>
+<text x="1038.00" y="750.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="bold" fill="#15803d" text-anchor="start">F102 2A Fuse (PCB-01)</text>
+<text x="614.00" y="767.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="bold" fill="#0f172a" text-anchor="start">POWER1 (PM02 V3)</text>
+<text x="742.00" y="767.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#374151" text-anchor="start">Pixhawk 6C + Bar30</text>
+<text x="888.00" y="767.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#1d4ed8" text-anchor="start">0.6A typ / 1.5A max (5.2V)</text>
+<text x="1038.00" y="767.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="bold" fill="#15803d" text-anchor="start">3.0A PM02 Reg Limit</text>
+<text x="614.00" y="784.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="bold" fill="#0f172a" text-anchor="start">+3V3_P (U201 LDO)</text>
+<text x="742.00" y="784.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#374151" text-anchor="start">I2C Pull-ups, BME280, INA</text>
+<text x="888.00" y="784.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#1d4ed8" text-anchor="start">&lt; 0.15A (500mA LDO)</text>
+<text x="1038.00" y="784.00" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="bold" fill="#15803d" text-anchor="start">Delta-T ~50C SOT-23-5</text>
+</svg>

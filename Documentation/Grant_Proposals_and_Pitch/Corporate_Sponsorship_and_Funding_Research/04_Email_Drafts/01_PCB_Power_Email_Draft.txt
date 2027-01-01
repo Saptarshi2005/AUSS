@@ -1,0 +1,29 @@
+TO: sponsor@pcbpower.com
+CC: [OPTIONAL — Dr. Moumita Pal, with prior approval]
+FROM: saptarshimajumder2025@gmail.com
+SUBJECT: Student Sponsorship Application — AUSS Underwater Robot (2× Custom 4-Layer PCBs, JISCE Kalyani)
+ATTACHMENTS: 01_PCB_Power_4L_PCB_Sponsorship_Pack.docx, Rev A Gerbers (EPDB & CIB), KiCad BOM, Student ID Scan PDF
+STATUS: DRAFT — REVIEW SIGN-OFF & ATTACH GERBERS BEFORE SENDING
+
+Dear PCB Power Sponsorship Team,
+
+I am writing on behalf of our 5-member final-year B.Tech ECE hardware-development team building AUSS — Autonomous Underwater Surveillance Submarine (Faculty Supervisor: Dr. Moumita Pal, HOD ECE). Please find our valid JISCE Student ID scans attached to verify enrollment (JISCE does not issue separate @jiscollege.ac.in student mailboxes).
+
+We are transitioning from completed digital engineering (R3.1 84-part CAD, 56 analytical sizing equations, and KiCad 7 PCB layouts with 0 ERC/DRC errors) to physical prototype fabrication and experimental testing. To power and supervise our vehicle reliably inside a Ø120 mm 6061-T6 aluminium pressure hull, we have designed two custom 4-layer PCBs:
+
+1. PCB-01 (EPDB — Power Distribution & Protection Board): 95 × 110 mm, 4-layer (2/1/1/2 oz copper), 14.4 V DC 4S Li-ion bus, INA228/226 current monitoring, LM74700 ideal diode, TPS54560 buck, TVS surge protection.
+2. PCB-02 (CIB — Control & Interface Board): 95 × 110 mm, 4-layer (1 oz copper), Teensy 4.1 safety supervisor with isolated signal interfaces.
+
+We are applying under PCB Power's Sponsorship & Support Program for domestic fabrication of 5 sets of each board (approx. ₹11,000 domestic value; zero IP transfer required). We will gladly display the PCB Power logo on our PCB silkscreens, project fairing/showcase banner, progress reports, and upcoming manuscript acknowledgements, and share build/bring-up photos as our prototype enters bench and pool testing (target: Jan–Apr 2027).
+
+Attached are our customised sponsorship proposal, Student ID verification, KiCad 7 renders, and Gerber files [VERIFY Prof. Barnali Kundu GNIT review complete before sending!].
+
+Thank you for supporting hands-on Indian student hardware engineering.
+
+Warm regards,
+Saptarshi Majumder
+Project Team Leader, AUSS | B.Tech ECE (Batch 2023–2027)
+Student Ambassador, AICTE IDEA Lab JISCE
+JIS College of Engineering, Kalyani (JIS Group), West Bengal – 741235
+Phone: [INSERT PHONE] | Email: saptarshimajumder2025@gmail.com
+LinkedIn: [INSERT LINKEDIN URL] | GitHub: [INSERT GITHUB URL]

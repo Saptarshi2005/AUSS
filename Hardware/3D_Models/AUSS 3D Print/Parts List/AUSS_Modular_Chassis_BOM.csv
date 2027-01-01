@@ -1,0 +1,24 @@
+Part No,STL Filename,Qty,X×Y×Z (mm),Material,Walls,Infill,Orientation,Supports,Est g/pc,Est hr/pc,Fits 300×300
+CH-01,AUSS_Front_Support_Ring.stl,1,117.0x117.0x15.0,PETG,5,60% Gyroid,Flat face on bed (Z=0),None,63.7,4.72,True
+CH-02,AUSS_Mid_Support_Ring_1.stl,1,117.0x117.0x8.0,PETG,5,60% Gyroid,Flat face on bed (Z=0),None,49.9,3.7,True
+CH-03,AUSS_Mid_Support_Ring_2.stl,1,117.0x117.0x8.0,PETG,5,60% Gyroid,Flat face on bed (Z=0),None,49.9,3.7,True
+CH-04,AUSS_Rear_Support_Ring.stl,1,117.0x117.0x15.0,PETG,5,60% Gyroid,Flat face on bed (Z=0),None,63.7,4.72,True
+CH-05,AUSS_Left_Rail_Fwd.stl,1,8.0x226.0x8.0,PETG-CF,6,100% Solid,Flat side on bed (Z=0),None,13.1,0.97,True
+CH-06,AUSS_Left_Rail_Aft.stl,1,8.0x226.0x8.0,PETG-CF,6,100% Solid,Flat side on bed (Z=0),None,13.1,0.97,True
+CH-07,AUSS_Right_Rail_Fwd.stl,1,8.0x226.0x8.0,PETG-CF,6,100% Solid,Flat side on bed (Z=0),None,13.1,0.97,True
+CH-08,AUSS_Right_Rail_Aft.stl,1,8.0x226.0x8.0,PETG-CF,6,100% Solid,Flat side on bed (Z=0),None,13.1,0.97,True
+CH-09,AUSS_Center_Keel_Rail_Fwd.stl,1,11.0x226.0x8.0,PETG-CF,6,100% Solid,Flat side on bed (Z=0),None,18.2,1.35,True
+CH-10,AUSS_Center_Keel_Rail_Aft.stl,1,11.0x226.0x8.0,PETG-CF,6,100% Solid,Flat side on bed (Z=0),None,18.2,1.35,True
+CH-11,AUSS_Rail_Joining_Bracket.stl,3,44.0x16.0x14.0,PETG-CF,6,100% Solid,Flat base on bed (Z=0),None,5.4,0.4,True
+CH-12,AUSS_Battery_Tray.stl,1,84.5x192.0x36.0,PETG,5,60% Gyroid,Floor flat on bed (Z=0),None,93.8,6.95,True
+CH-13,AUSS_Battery_Lock_Bracket.stl,2,84.5x22.0x11.0,PETG,4,60% Gyroid,Top flat on bed (Z=0),Minimal lips,7.1,0.53,True
+CH-14,AUSS_Jetson_Mount.stl,1,92.0x106.0x9.0,PETG,4,45% Gyroid,Plate flat on bed (Z=0),None,24.5,1.81,True
+CH-15,AUSS_RPi4_Mount.stl,1,84.0x94.0x7.5,PETG,4,45% Gyroid,Plate flat on bed (Z=0),None,20.9,1.55,True
+CH-16,AUSS_GbE_Switch_Mount.stl,1,84.0x92.0x9.0,PETG,4,45% Gyroid,Plate flat on bed (Z=0),None,18.5,1.37,True
+CH-17,AUSS_Pixhawk_Mount.stl,1,90.0x182.0x4.0,PETG,4,50% Gyroid,Plate flat on bed (Z=0),None,57.1,4.23,True
+CH-18,AUSS_PDB_EPDB_Mount.stl,1,96.0x114.0x8.5,PETG,4,45% Gyroid,Flat base (Z=0),None,25.0,1.85,True
+CH-19,AUSS_Teensy_CIB_Mount.stl,1,96.0x114.0x8.5,PETG,4,45% Gyroid,Flat base (Z=0),None,23.5,1.74,True
+CH-20,AUSS_VBED_Mount.stl,1,80.0x88.0x8.5,PETG,4,45% Gyroid,Flat base (Z=0),None,18.2,1.35,True
+CH-21,AUSS_ESC_Side_Bracket.stl,2,28.0x162.0x12.0,PETG-CF,5,60% Gyroid,Flat back (Z=0),None,12.6,0.93,True
+CH-22,AUSS_Cable_Clip.stl,8,32.0x12.0x13.0,PETG,4,100% Solid,Flat side (Z=0),None,2.3,0.25,True
+CH-23,AUSS_Sensor_Aux_Bracket.stl,1,50.0x52.0x4.0,PETG,4,50% Gyroid,Flat base (Z=0),None,8.6,0.64,True

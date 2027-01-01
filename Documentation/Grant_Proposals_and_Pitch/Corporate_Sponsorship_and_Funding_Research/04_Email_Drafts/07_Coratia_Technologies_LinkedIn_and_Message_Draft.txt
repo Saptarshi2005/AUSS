@@ -1,0 +1,21 @@
+TARGET 1: Debendra Pradhan — Co-Founder & CEO, Coratia Technologies (search on LinkedIn)
+TARGET 2: Biswajit Swain — Co-Founder & CTO, Coratia Technologies (search on LinkedIn)
+BACKUP: Contact Form at https://coratia.com
+ATTACHMENTS (only AFTER they accept / reply): 08_Coratia_Technologies_Eastern_India_ROV_Proposal.docx + AUSS_External_Sponsor_Technical_Brief.pdf
+STATUS: DRAFT — SEND MANUALLY ON LINKEDIN
+
+--- PART A: CONNECTION NOTE (< 300 characters) ---
+Hi [Debendra / Biswajit], congrats on Coratia's Oct 2026 bridge round! I lead a final-year ECE team at JISCE Kalyani (WB) building AUSS, an audited 6-DOF underwater robot (6061-T6 hull, ArduSub, 4L PCBs, ₹2.29L–₹3L BOM). Would love to connect & share our R3.1 CAD brief.
+
+--- PART B: FOLLOW-UP DM (1–2 days after acceptance) ---
+Thanks for connecting, [Debendra / Biswajit]! As fellow Eastern India engineers building indigenous subsea tech, we'd genuinely value your perspective.
+
+Quick snapshot of AUSS (hardware-development stage, zero wet tests yet):
+- 6061-T6 Al hull (Ø130 OD × 5 mm wall; analytical yield SF 23.45, WT buckling SF 17.56 @ 100 m)
+- 6-DOF vectored propulsion, ArduSub + RPi 4/BlueOS + isolated Teensy 4.1 safety supervisor
+- R3.1 CAD (84 parts, 0 clashes) & KiCad 7 4L PCBs (0 ERC/DRC errors) complete; raising ₹2–2.5L core build funds
+
+Would you or your engineering lead have 15 minutes for feedback on our sealing/hydrostatic test protocol — and to see if a small ₹25,000–₹50,000 prototype micro-sponsorship or tank-testing guidance fits Coratia's academic outreach? Happy to share our 2-page Technical Brief (or even travel to NIT Rourkela FTBI if helpful).
+
+Best,
+Saptarshi Majumder | JISCE Kalyani | [PHONE] | saptarshimajumder2025@gmail.com

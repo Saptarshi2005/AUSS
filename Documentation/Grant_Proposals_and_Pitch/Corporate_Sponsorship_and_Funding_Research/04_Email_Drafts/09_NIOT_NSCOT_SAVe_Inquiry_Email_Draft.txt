@@ -1,0 +1,26 @@
+TO: postmaster@niot.res.in
+CC: [Dr. Moumita Pal — with prior approval]
+FROM: saptarshimajumder2025@gmail.com
+SUBJECT: Query: Eligibility & Next Intake — NSCOT / SAVe 2.0 (AUV Track), JIS College of Engineering, Kalyani
+ATTACHMENTS: AUSS_External_Sponsor_Technical_Brief.pdf
+STATUS: DRAFT — CONFIRM DR. MOUMITA PAL APPROVAL BEFORE CC'ING
+
+Respected Sir / Madam (NSCOT / SAVe Programme Coordinator, NIOT),
+
+Greetings from the Department of Electronics and Communication Engineering, JIS College of Engineering, Kalyani, West Bengal (Autonomous Institute, affiliated to MAKAUT).
+
+Our 5-member final-year B.Tech ECE team (matching the 5-student team format) is actively developing AUSS — an indigenous 6-DOF Autonomous Underwater Vehicle prototype (6061-T6 aluminium pressure hull Ø130 OD × 5 mm wall, ArduSub + RPi 4/BlueOS + Teensy 4.1 safety supervisor, CAD Rev R3.1 complete with 84 parts, and KiCad 7 4-layer PCBs at 0 ERC/DRC errors).
+
+We read with great interest about NIOT's revived National Student Challenge Programme in Ocean Technology (NSCOT / SAVe 2.0) under the Deep Ocean Mission. Could you kindly advise us on:
+1. Whether the current 2026–27 SAVe 2.0 cycle is closed to new institutional nominations, and when the next student cohort/cycle is expected to open.
+2. The official nomination procedure, faculty coordinator requirements, and designated programme email contact for our institute to register.
+
+We have attached a concise 2-page Technical Brief for reference and stand ready to submit an institutional nomination through our HOD, Dr. Moumita Pal.
+
+Respectfully yours,
+Saptarshi Majumder
+Project Team Leader, AUSS | B.Tech ECE (Batch 2023–2027)
+Student Ambassador, AICTE IDEA Lab JISCE
+JIS College of Engineering, Kalyani (JIS Group), West Bengal – 741235
+Phone: [INSERT PHONE] | Email: saptarshimajumder2025@gmail.com
+LinkedIn: [INSERT LINKEDIN URL] | GitHub: [INSERT GITHUB URL]

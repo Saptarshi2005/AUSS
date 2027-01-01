@@ -1,0 +1,20 @@
+TO: marketing@jlcpcb.com
+CC: support@jlcpcb.com
+FROM: saptarshimajumder2025@gmail.com
+SUBJECT: Student Hardware Sponsorship Inquiry — AUSS 6-DOF Underwater Robot (2× 4-Layer PCBs, India)
+ATTACHMENTS: KiCad 7 PCB Renders, Student ID PDF
+STATUS: BACKUP DRAFT — SEND ONLY IF PCB POWER & PCBWAY DO NOT COVER 100%
+
+Dear JLCPCB Marketing & Cooperation Team,
+
+I lead a final-year B.Tech ECE team at JIS College of Engineering, Kalyani, India, developing AUSS — an Autonomous Underwater Surveillance Submarine. We have completed KiCad 7 layouts (0 ERC/DRC errors) for two 4-layer boards (EPDB 95×110 mm 2/1/1/2 oz & CIB 95×110 mm 1 oz).
+
+Could you consider AUSS for student PCB sponsorship / prototyping coupons under JLCPCB's academic cooperation program? We will place the JLCPCB logo on our silkscreen layers, share build documentation publicly, and cover applicable shipping/customs duties to India.
+
+Thank you!
+Saptarshi Majumder
+Project Team Leader, AUSS | B.Tech ECE (Batch 2023–2027)
+Student Ambassador, AICTE IDEA Lab JISCE
+JIS College of Engineering, Kalyani (JIS Group), West Bengal – 741235
+Phone: [INSERT PHONE] | Email: saptarshimajumder2025@gmail.com
+LinkedIn: [INSERT LINKEDIN URL] | GitHub: [INSERT GITHUB URL]

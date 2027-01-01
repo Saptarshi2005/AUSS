@@ -1,0 +1,28 @@
+TO: sales@fracktal.in
+FROM: saptarshimajumder2025@gmail.com
+SUBJECT: Student Sponsorship Programme Application — AUSS Underwater Robot ASA/PETG-CF Parts (JISCE)
+ATTACHMENTS: 03_Fracktal_Works_Student_Sponsorship_Pack.docx, R3.1 Assembly Preview PNG, Student ID PDF
+STATUS: DRAFT — VERIFY MASS ESTIMATE & ATTACH PREVIEW BEFORE SENDING
+
+Dear Fracktal Works Education & Services Team,
+
+I am writing regarding Fracktal Works' Student Sponsorship Programme (beyond the standard 20% academic discount) for our final-year B.Tech ECE hardware-development project: AUSS — Autonomous Underwater Surveillance Submarine. Note: JISCE does not issue separate student @jiscollege.ac.in domain emails; valid Student ID scans are attached for verification.
+
+We have completed CAD Rev R3.1 (84-part digital assembly, 0 collisions) comprising 35 printable part families (68 pieces) engineered specifically for functional outdoor/subsea-exposed FDM printing:
+- Flooded outer fairing & access hatch (EXT01–EXT08, 900 × Ø160 mm envelope): ASA
+- Structural coupler rings, ESC carrier & thruster pylons (EXT06, INT04, THR01): PETG-CF
+- Internal electronics decks & assembly/tolerance jigs (INT01–05, BAT01–02, FIX01–04): PETG
+
+We have budgeted ₹12,100 for 3D printing/materials inside our audited ₹2,28,836.50 core build (Scenario A). Sponsorship of the ASA fairing and/or PETG-CF structural prints (or equivalent engineering filament package) would let our team redirect cash directly toward hydrostatic proof testing and thruster integration.
+
+In return, we will prominently display Fracktal Works branding on the fairing, technical reports, showcase posters, and LinkedIn/GitHub build logs, and share real-world underwater/outdoor performance feedback on the printed parts.
+
+May we share our clean STL/STEP package for review under the Student Sponsorship Programme?
+
+Warm regards,
+Saptarshi Majumder
+Project Team Leader, AUSS | B.Tech ECE (Batch 2023–2027)
+Student Ambassador, AICTE IDEA Lab JISCE
+JIS College of Engineering, Kalyani (JIS Group), West Bengal – 741235
+Phone: [INSERT PHONE] | Email: saptarshimajumder2025@gmail.com
+LinkedIn: [INSERT LINKEDIN URL] | GitHub: [INSERT GITHUB URL]

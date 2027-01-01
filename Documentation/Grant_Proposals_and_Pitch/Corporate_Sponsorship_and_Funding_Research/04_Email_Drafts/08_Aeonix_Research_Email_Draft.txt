@@ -1,0 +1,28 @@
+TO: arijit.das@aeonixinnovations.com
+CC: ayan.dey@aeonixinnovations.com
+FROM: saptarshimajumder2025@gmail.com
+SUBJECT: Sector V Hardware Meet? — AUSS Underwater Robot (4L KiCad PCBs & Teensy 4.1, JISCE Kalyani)
+ATTACHMENTS: 09_Aeonix_Research_SectorV_Collaboration_Proposal.docx, AUSS_External_Sponsor_Technical_Brief.pdf
+STATUS: DRAFT — PERSONALIZE 1 LINE ABOUT AN AEONIX PRODUCT BEFORE SENDING
+
+Hi Arijit and Ayan,
+
+I lead a 5-member final-year B.Tech ECE hardware-development team at JIS College of Engineering, Kalyani (Student Ambassador, AICTE IDEA Lab JISCE; supervised by Dr. Moumita Pal, HOD ECE). I've been following Aeonix's work in autonomous robotics, edge AI, and custom embedded electronics out of Sector V.
+
+We are building AUSS — an indigenous 6-DOF Autonomous Underwater Surveillance Submarine transitioning from verified digital design into physical fabrication. A few specs that overlap closely with Aeonix's stack:
+- Fault-isolated dual-layer electronics: ArduSub autopilot + RPi 4 (BlueOS) + Teensy 4.1 safety supervisor
+- Two custom KiCad 7 4-layer PCBs (EPDB 95×110 mm 2/1/1/2 oz & CIB 95×110 mm 1 oz; 0 ERC/DRC errors)
+- 6061-T6 pressure hull + 900 mm segmented ASA/PETG-CF fairing (CAD R3.1, 84 parts)
+- Audited build budget: ₹2,28,836.50 core (Scenario A) / ₹3,00,000 enhanced (Scenario B)
+
+Since we're ~60–90 mins from Sector V, could we drop by your office for 20 minutes next week to show our R3.1 CAD & KiCad boards? We'd love to explore either a small embedded/PCB bring-up collaboration (mentorship/bench access) or a ₹15,000–₹25,000 micro-sponsorship with full branding & showcase credit.
+
+Would Tuesday or Thursday next week work?
+
+Warm regards,
+Saptarshi Majumder
+Project Team Leader, AUSS | B.Tech ECE (Batch 2023–2027)
+Student Ambassador, AICTE IDEA Lab JISCE
+JIS College of Engineering, Kalyani (JIS Group), West Bengal – 741235
+Phone: [INSERT PHONE] | Email: saptarshimajumder2025@gmail.com
+LinkedIn: [INSERT LINKEDIN URL] | GitHub: [INSERT GITHUB URL]

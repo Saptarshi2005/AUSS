@@ -1,0 +1,21 @@
+TO: abhishek.b@oceanautics.net
+FROM: saptarshimajumder2025@gmail.com
+SUBJECT: Fellow East-Coast Marine Robotics Builders — Seeking 15-Min Technical Review (AUSS, JISCE Kalyani)
+ATTACHMENTS: AUSS_External_Sponsor_Technical_Brief.pdf
+STATUS: DRAFT — LEAD WITH TECHNICAL FEEDBACK, NOT COLD CASH ASK
+
+Hi Abhishek,
+
+I've been following Oceanautics' bootstrapped journey in Visakhapatnam building indigenous ROVs, AUVs (Biomorph), and ASVs for the Navy, DRDO, NIOT, and IITs. As a final-year ECE student team lead at JIS College of Engineering, Kalyani (WB), I admire how your team built deep-tech marine hardware sustainably without outside VC.
+
+We are building AUSS — an audited, modular 6-DOF underwater surveillance prototype (6061-T6 Ø130 OD × 5 mm hull, ArduSub + RPi 4/BlueOS + isolated Teensy 4.1 safety supervisor, CAD Rev R3.1 complete, ₹2.29L–₹3.00L build budget). We are transitioning from design into fabrication and hydrostatic proof testing.
+
+Not writing with a generic funding pitch — would you have 15 minutes for a quick call to glance at our pressure-hull/sealing approach and share any lessons learned from your early Hydrobot/Jalyaan builds? And if Oceanautics ever collaborates on student test hardware or small R&D micro-supports, we'd love to learn how.
+
+Warm regards,
+Saptarshi Majumder
+Project Team Leader, AUSS | B.Tech ECE (Batch 2023–2027)
+Student Ambassador, AICTE IDEA Lab JISCE
+JIS College of Engineering, Kalyani (JIS Group), West Bengal – 741235
+Phone: [INSERT PHONE] | Email: saptarshimajumder2025@gmail.com
+LinkedIn: [INSERT LINKEDIN URL] | GitHub: [INSERT GITHUB URL]

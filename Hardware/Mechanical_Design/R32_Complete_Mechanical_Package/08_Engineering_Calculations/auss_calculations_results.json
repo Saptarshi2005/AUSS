@@ -1,0 +1,337 @@
+{
+  "title": "AUSS Mechanical Structural & Underwater Engineering Audit (Rev R3.2)",
+  "date": "2026-12-25",
+  "t_min_yield_100m_SF3_mm": 0.656,
+  "hull_option_A_400mm": [
+    {
+      "depth_m": 50,
+      "L_clear_mm": 400.0,
+      "P_ext_MPa": 0.503,
+      "P_ext_bar": 5.03,
+      "lame_hoop_max_MPa": 6.8,
+      "axial_stress_MPa": 3.4,
+      "von_mises_MPa": 5.89,
+      "SF_yield": 46.89,
+      "radial_contraction_mm": -0.005,
+      "P_WT_MPa": 18.71,
+      "SF_WT": 37.21,
+      "P_Timoshenko_MPa": 16.39,
+      "buckle_mode_n": 2,
+      "SF_Timoshenko": 32.61,
+      "P_KD50_MPa": 8.2,
+      "SF_KD50": 16.3,
+      "P_inf_MPa": 9.9,
+      "SF_inf": 19.69
+    },
+    {
+      "depth_m": 100,
+      "L_clear_mm": 400.0,
+      "P_ext_MPa": 1.006,
+      "P_ext_bar": 10.06,
+      "lame_hoop_max_MPa": 13.59,
+      "axial_stress_MPa": 6.8,
+      "von_mises_MPa": 11.77,
+      "SF_yield": 23.44,
+      "radial_contraction_mm": -0.0101,
+      "P_WT_MPa": 18.71,
+      "SF_WT": 18.6,
+      "P_Timoshenko_MPa": 16.39,
+      "buckle_mode_n": 2,
+      "SF_Timoshenko": 16.3,
+      "P_KD50_MPa": 8.2,
+      "SF_KD50": 8.15,
+      "P_inf_MPa": 9.9,
+      "SF_inf": 9.84
+    },
+    {
+      "depth_m": 150,
+      "L_clear_mm": 400.0,
+      "P_ext_MPa": 1.508,
+      "P_ext_bar": 15.08,
+      "lame_hoop_max_MPa": 20.39,
+      "axial_stress_MPa": 10.2,
+      "von_mises_MPa": 17.66,
+      "SF_yield": 15.63,
+      "radial_contraction_mm": -0.0151,
+      "P_WT_MPa": 18.71,
+      "SF_WT": 12.4,
+      "P_Timoshenko_MPa": 16.39,
+      "buckle_mode_n": 2,
+      "SF_Timoshenko": 10.87,
+      "P_KD50_MPa": 8.2,
+      "SF_KD50": 5.43,
+      "P_inf_MPa": 9.9,
+      "SF_inf": 6.56
+    }
+  ],
+  "hull_option_B_500mm": [
+    {
+      "depth_m": 100,
+      "L_clear_mm": 500.0,
+      "P_ext_MPa": 1.006,
+      "P_ext_bar": 10.06,
+      "lame_hoop_max_MPa": 13.59,
+      "axial_stress_MPa": 6.8,
+      "von_mises_MPa": 11.77,
+      "SF_yield": 23.44,
+      "radial_contraction_mm": -0.0101,
+      "P_WT_MPa": 14.88,
+      "SF_WT": 14.8,
+      "P_Timoshenko_MPa": 12.87,
+      "buckle_mode_n": 2,
+      "SF_Timoshenko": 12.8,
+      "P_KD50_MPa": 6.44,
+      "SF_KD50": 6.4,
+      "P_inf_MPa": 9.9,
+      "SF_inf": 9.84
+    },
+    {
+      "depth_m": 150,
+      "L_clear_mm": 500.0,
+      "P_ext_MPa": 1.508,
+      "P_ext_bar": 15.08,
+      "lame_hoop_max_MPa": 20.39,
+      "axial_stress_MPa": 10.2,
+      "von_mises_MPa": 17.66,
+      "SF_yield": 15.63,
+      "radial_contraction_mm": -0.0151,
+      "P_WT_MPa": 14.88,
+      "SF_WT": 9.86,
+      "P_Timoshenko_MPa": 12.87,
+      "buckle_mode_n": 2,
+      "SF_Timoshenko": 8.54,
+      "P_KD50_MPa": 6.44,
+      "SF_KD50": 4.27,
+      "P_inf_MPa": 9.9,
+      "SF_inf": 6.56
+    }
+  ],
+  "endcap_bending_150m": [
+    {
+      "case": "Flange edge only (conservative)",
+      "t_mm": 10.0,
+      "sigma_SS_MPa": 67.33,
+      "SF_SS": 4.1,
+      "sigma_clamped_MPa": 40.72,
+      "w_max_mm": 0.1975
+    },
+    {
+      "case": "Plug thickness",
+      "t_mm": 22.0,
+      "sigma_SS_MPa": 13.91,
+      "SF_SS": 19.84,
+      "sigma_clamped_MPa": 8.41,
+      "w_max_mm": 0.0185
+    },
+    {
+      "case": "Total flange + plug center",
+      "t_mm": 32.0,
+      "sigma_SS_MPa": 6.58,
+      "SF_SS": 41.98,
+      "sigma_clamped_MPa": 3.98,
+      "w_max_mm": 0.006
+    }
+  ],
+  "grp_radome": [
+    {
+      "config": "MERH old \u00d845 (too small)",
+      "ID_mm": 45,
+      "wall_mm": 6,
+      "OD_mm": 57,
+      "hoop_150m_MPa": 5.66,
+      "lame_150m_MPa": 8.01,
+      "SF_vs_70MPa_allow": 8.74,
+      "note": "Thick short shell (L/D~1.1): material crushing governs over elastic buckling; 1.51 MPa proof mandatory."
+    },
+    {
+      "config": "Resized \u00d870, 6 mm",
+      "ID_mm": 70,
+      "wall_mm": 6,
+      "OD_mm": 82,
+      "hoop_150m_MPa": 8.8,
+      "lame_150m_MPa": 11.12,
+      "SF_vs_70MPa_allow": 6.29,
+      "note": "Thick short shell (L/D~1.1): material crushing governs over elastic buckling; 1.51 MPa proof mandatory."
+    },
+    {
+      "config": "R3.1/R3.2 \u00d870, 7 mm",
+      "ID_mm": 70,
+      "wall_mm": 7,
+      "OD_mm": 84,
+      "hoop_150m_MPa": 7.54,
+      "lame_150m_MPa": 9.87,
+      "SF_vs_70MPa_allow": 7.09,
+      "note": "Thick short shell (L/D~1.1): material crushing governs over elastic buckling; 1.51 MPa proof mandatory."
+    }
+  ],
+  "oring_gland_comparison": [
+    {
+      "code": "AS568-246",
+      "ID_mm": 113.89,
+      "CS_mm": 3.53,
+      "groove_root_mm": 114.24,
+      "stretch_pct": 0.31,
+      "squeeze_pct": 18.41,
+      "gland_fill_pct": 71.54,
+      "status": "TOO LOOSE (<1%)"
+    },
+    {
+      "code": "AS568-245",
+      "ID_mm": 110.72,
+      "CS_mm": 3.53,
+      "groove_root_mm": 114.24,
+      "stretch_pct": 3.18,
+      "squeeze_pct": 18.41,
+      "gland_fill_pct": 71.54,
+      "status": "RECOMMENDED (1-5% stretch)"
+    },
+    {
+      "code": "AS568-244",
+      "ID_mm": 107.54,
+      "CS_mm": 3.53,
+      "groove_root_mm": 114.24,
+      "stretch_pct": 6.23,
+      "squeeze_pct": 18.41,
+      "gland_fill_pct": 71.54,
+      "status": "HIGH STRETCH (>5%)"
+    }
+  ],
+  "thruster_pylon_loads": [
+    {
+      "part": "THR01 Horiz. PETG-CF (root)",
+      "arm_mm": 92.0,
+      "M_root_Nm": 4.74,
+      "sig_weak_root_MPa": 1.05,
+      "SF_Z_layer": 23.78,
+      "SF_XY": 42.8,
+      "sig_neck_MPa": 0.48,
+      "F_M4_bolt_N": 79.0,
+      "F_M3_insert_N": 33.8
+    },
+    {
+      "part": "THR01 Horiz. Al 6061 (root)",
+      "arm_mm": 92.0,
+      "M_root_Nm": 4.74,
+      "sig_weak_root_MPa": 1.05,
+      "SF_Z_layer": 262.52,
+      "SF_XY": 262.52,
+      "sig_neck_MPa": 0.48,
+      "F_M4_bolt_N": 79.0,
+      "F_M3_insert_N": 33.8
+    },
+    {
+      "part": "THR02 Vert. PETG-CF (root)",
+      "arm_mm": 65.0,
+      "M_root_Nm": 3.35,
+      "sig_weak_root_MPa": 0.71,
+      "SF_Z_layer": 35.34,
+      "SF_XY": 63.61,
+      "sig_neck_MPa": 0.5,
+      "F_M4_bolt_N": 55.8,
+      "F_M3_insert_N": 33.8
+    }
+  ],
+  "tierod_analysis": {
+    "rod_spec": "4 \u00d7 M6 316L (A4-70), L = 495 mm (upgraded from 470 mm)",
+    "flange_to_flange_mm": 464.0,
+    "recommended_length_mm": 495.0,
+    "F_inward_100m_kN": 11.37,
+    "F_inward_150m_kN": 17.06,
+    "F_out_50kPa_per_rod_N": 141.4,
+    "stress_50kPa_MPa": 7.03,
+    "F_out_200kPa_per_rod_N": 565.5,
+    "stress_200kPa_MPa": 28.13,
+    "preload_4_5Nm_N": 3750.0,
+    "preload_stress_MPa": 186.6,
+    "SF_yield_preload": 2.41
+  },
+  "buoyancy_cg_audit": {
+    "dry_mass_calc_kg": 16.27,
+    "rev3_claimed_dry_mass_kg": 16.05,
+    "CG_Z_mm": 457.5,
+    "CG_Y_mm": 9.4,
+    "hull_A_disp_L": 6.247,
+    "hull_A_buoy_SW_kgf": 6.4,
+    "hull_B_disp_L": 7.574,
+    "hull_B_buoy_SW_kgf": 7.76,
+    "est_disp_no_foam_A_kgf": 10.27,
+    "deficit_no_foam_A_kgf": -6.0,
+    "foam_500kgm3_req_for_plus05kgf_L": 12.39,
+    "EXT08_actual_bbox_both_L": 1.32,
+    "EXT08_actual_solid_mesh_both_L": 0.64,
+    "mass_items": [
+      {
+        "item": "Al 6061-T6 Pressure Hull Tube (\u00d8130/120\u00d7444)",
+        "mass_kg": 2.354,
+        "Z_mm": 450.0,
+        "Y_mm": 0.0,
+        "basis": "Calculated exact"
+      },
+      {
+        "item": "2\u00d7 Al 6061-T6 End-Caps (\u00d8150 flg, solid approx)",
+        "mass_kg": 2.296,
+        "Z_mm": 450.0,
+        "Y_mm": 0.0,
+        "basis": "Calculated exact"
+      },
+      {
+        "item": "4\u00d7 M6\u00d7495 316L Tie-Rods + Hardware",
+        "mass_kg": 0.44,
+        "Z_mm": 450.0,
+        "Y_mm": 0.0,
+        "basis": "Estimated"
+      },
+      {
+        "item": "4S10P Samsung 35E Battery Pack + BMS + Cradle",
+        "mass_kg": 2.15,
+        "Z_mm": 557.5,
+        "Y_mm": -5.0,
+        "basis": "Provisional (MH-EVR-07)"
+      },
+      {
+        "item": "6\u00d7 Blue Robotics T200 Thrusters (wet)",
+        "mass_kg": 2.06,
+        "Z_mm": 447.5,
+        "Y_mm": 0.0,
+        "basis": "OEM ~0.344 kg/ea air"
+      },
+      {
+        "item": "5-Seg. ASA Fairing + Couplers + Pylons (FDM)",
+        "mass_kg": 3.1,
+        "Z_mm": 450.0,
+        "Y_mm": 0.0,
+        "basis": "Analytical ~4.2 kg w/ jigs"
+      },
+      {
+        "item": "Electronics: Jetson, RPi4, Pixhawk, 3 PCBs, 6 ESCs",
+        "mass_kg": 1.55,
+        "Z_mm": 385.0,
+        "Y_mm": 6.0,
+        "basis": "Estimated"
+      },
+      {
+        "item": "SATCOM Mast (A-23) + GRP Radome + RockBLOCK",
+        "mass_kg": 0.72,
+        "Z_mm": 630.0,
+        "Y_mm": 260.0,
+        "basis": "Provisional (high Y!)"
+      },
+      {
+        "item": "Sensors (Cam, 2\u00d7Lumen, Ping2, Bar30, Cables)",
+        "mass_kg": 0.95,
+        "Z_mm": 310.0,
+        "Y_mm": -35.0,
+        "basis": "Provisional"
+      },
+      {
+        "item": "Internal Rails, Fasteners, Penetrators, Desiccant",
+        "mass_kg": 0.65,
+        "Z_mm": 450.0,
+        "Y_mm": 0.0,
+        "basis": "Estimated"
+      }
+    ],
+    "note": "Mast+Radome (0.72 kg @ Y=+260 mm) raises CG significantly (+14\u201316 mm)! Counter with low brass ballast + dorsal syntactic foam."
+  },
+  "thermal_note": "Total internal continuous load ~30\u201340 W (Jetson 15 W + RPi4 7 W + 6\u00d7ESCs ~8\u201315 W + PCBs ~3 W). Conductive Al 6061 thermal bridge B-32 (100\u00d780\u00d75 mm) + 6 W/mK pads mandatory to hull wall."
+}

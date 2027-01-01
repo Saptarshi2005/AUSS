@@ -1,0 +1,25 @@
+TO: banergyworld@gmail.com
+PHONE FOLLOW-UP: +91 98315 37711 (192B Sarat Bose Road, Kolkata 700029)
+SUBJECT: Kolkata Underwater Robotics Collaboration — AUSS Prototype (JISCE Kalyani) | Request for 20-Min Meeting
+ATTACHMENTS: 07_Banergy_Kolkata_Marine_Robotics_Proposal.docx, AUSS_External_Sponsor_Technical_Brief.pdf
+STATUS: DRAFT — FOLLOW UP BY PHONE 2–3 DAYS AFTER EMAILING
+
+Dear Rakhi Ma'am, Swarnab, and Rishav,
+
+I lead a 5-member final-year B.Tech ECE hardware-development team at JIS College of Engineering, Kalyani (supervised by Dr. Moumita Pal, HOD ECE). We have closely followed Banergy's work deploying BROV X and BUSV X right here on the Hooghly (Prinsep Ghat / Howrah Bridge) and your role as Blue Robotics' authorized India distributor in Kolkata.
+
+We are building AUSS — an indigenous, modular 6-DOF underwater robotic prototype (6061-T6 aluminium Ø130 OD × 5 mm hull, ArduSub + Raspberry Pi 4/BlueOS + Teensy 4.1 safety supervisor, 900 mm segmented ASA fairing, CAD Rev R3.1 complete with 84 parts). Our audited core hardware budget is ₹2,28,836.50 (Scenario A; ₹3,00,000 Scenario B with custom 4L PCBs, Blue Robotics D-01 camera, and 4× WetLink M10 penetrators — excluding ₹65,900 of borrowed college lab tools).
+
+Because Banergy is right here in Kolkata and understands Indian river/harbour constraints firsthand, we would love to request a brief 20-minute meeting at your Sarat Bose Road office (we can bring our laptop/CAD model!) to explore:
+1. Technical feedback on our 6061-T6 sealing & Hooghly/pool validation plan.
+2. Whether Banergy might consider a small subsystem support (₹15,000–₹25,000) OR in-kind/discounted local supply of Blue Robotics items (Bar30 / D-01 camera / WetLink M10 penetrators) to reduce import overhead and lead time.
+
+Would Tuesday or Thursday next week (11:00 AM or 3:30 PM IST) work for a quick visit?
+
+Warm regards,
+Saptarshi Majumder
+Project Team Leader, AUSS | B.Tech ECE (Batch 2023–2027)
+Student Ambassador, AICTE IDEA Lab JISCE
+JIS College of Engineering, Kalyani (JIS Group), West Bengal – 741235
+Phone: [INSERT PHONE] | Email: saptarshimajumder2025@gmail.com
+LinkedIn: [INSERT LINKEDIN URL] | GitHub: [INSERT GITHUB URL]

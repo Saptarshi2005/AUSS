@@ -1,0 +1,28 @@
+--- PART A: EMAIL TO IIM CALCUTTA INNOVATION PARK (IIMCIP) ---
+TO: contact@iimcip.org
+FROM: saptarshimajumder2025@gmail.com
+SUBJECT: Query: Upcoming 2027 Hardware Pre-Incubation / NIDHI-EIR Track for B.Tech Team (AUSS, JISCE)
+ATTACHMENTS: AUSS_External_Sponsor_Technical_Brief.pdf
+
+Dear IIMCIP Programme Team,
+
+Greetings from JIS College of Engineering, Kalyani (Dept. of ECE; Supervisor: Dr. Moumita Pal, HOD ECE). Our 5-member final-year hardware team is developing AUSS, an indigenous 6-DOF underwater inspection robotic platform (R3.1 CAD, KiCad 7 4L PCBs, audited ₹2.29L–₹3.00L build BOM) designed to offer an affordable alternative to ₹20–50 lakh imported ROVs.
+
+Could you please share:
+1. Which upcoming 2027 Idea-to-Prototype, NIDHI-EIR, or pre-incubation cohorts at IIMCIP accept final-year B.Tech hardware teams (pre-incorporation)?
+2. Key timelines, institutional NOC expectations, and whether we should register via contest.iimcip.com.
+
+Respectfully,
+Saptarshi Majumder
+Project Team Leader, AUSS | B.Tech ECE (Batch 2023–2027)
+Student Ambassador, AICTE IDEA Lab JISCE
+JIS College of Engineering, Kalyani (JIS Group), West Bengal – 741235
+Phone: [INSERT PHONE] | Email: saptarshimajumder2025@gmail.com
+LinkedIn: [INSERT LINKEDIN URL] | GitHub: [INSERT GITHUB URL]
+
+--- PART B: IN-PERSON TALKING NOTE FOR JIS BUSINESS INCUBATION CENTER (ON-CAMPUS, KALYANI) ---
+Contact: info@jiscollege.ac.in | +91 33 2582 2138 | Block A, Phase III, Kalyani
+1. Request to pre-register AUSS (Scenario A/B hardware prototype) for **MSME Idea Hackathon 7.0** (~mid-2027; Hackathon 6.0 closed Jul 2026).
+2. Confirm internal JISCE Host Institute screening dates and faculty endorsement requirements.
+3. Ask whether JIS Business Incubation Center can also issue a **No Objection Certificate / IP clarification** if the team later applies to **NIDHI-PRAYAS 2.0 (KIIT-TBI)**.
+(Note: Do NOT confuse this with Made in JIS — Made in JIS is already submitted!)

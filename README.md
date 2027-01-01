@@ -8,6 +8,8 @@
 [![License](https://img.shields.io/badge/License-Proprietary%20%2F%20Unpublished%20IP-lightgrey.svg)](#intellectual-property-and-licensing)
 
 > **Verified B.Tech Prototype Baseline (17 Dec 2026 Clean-Up):** This repository has been audited and cleaned to reflect **only** the verified B.Tech AUSS functional prototype (`Scenario A: ₹2,28,836.50` incl. 5% contingency; enhanced `Scenario B: ₹2,99,633.37`). Historical **AUSD** documents, corporate CSR/DPR packages, 24V/48V Arduino Mega schematics, and the inflated ₹20,08,295 Rev B procurement rollup have been archived outside the active workspace. Start with [AUSS_Authoritative_Document_Index.md](Budget%20Audit%20and%20Cost%20Optimization/AUSS_Authoritative_Document_Index.md), [AUSS_Final_Verified_Procurement_BOM.xlsx](Budget%20Audit%20and%20Cost%20Optimization/AUSS_Final_Verified_Procurement_BOM.xlsx), and [Gemini Circuit Diagram Reference/README.md](Gemini%20Circuit%20Diagram%20Reference/README.md).
+>
+> **Latest Repository Sync (01 Jan 2027 — 317 Verified New Files):** Added the **Rev R3.2 Mechanical Design & Construction Package** ([`Hardware/Mechanical_Design/R32_Complete_Mechanical_Package/`](Hardware/Mechanical_Design/R32_Complete_Mechanical_Package/)), **R3.2-KIT Modular 3D-Printable Internal Chassis** ([`Hardware/3D_Models/AUSS 3D Print/`](Hardware/3D_Models/AUSS%203D%20Print/)), **EPDB Fabrication Gerber Archive** (`Board_01_EPDB/Fabrication/Gerber.zip`), **Electrical Diagram Verification & Final Procurement Audit** ([`Hardware/Electrical_Verification_and_Procurement/`](Hardware/Electrical_Verification_and_Procurement/)), **ACMESGA 2K27 Conference Research Paper Package** ([`Documentation/Research_Papers/ACMESGA_2K27_Research_Paper/`](Documentation/Research_Papers/ACMESGA_2K27_Research_Paper/)), **Made in JIS Funding Submission** (`Scenario B`), and **Scenario A/B Corporate Sponsorship & Funding System** ([`Documentation/Grant_Proposals_and_Pitch/`](Documentation/Grant_Proposals_and_Pitch/)).
 
 ---
 
@@ -213,32 +215,43 @@ AUSS/
 ├── .gitignore                                    # Multi-stack Git ignore rules
 ├── .gitattributes                               # Line ending normalization & Git LFS tracking rules
 │
+├── Budget Audit and Cost Optimization/           # Authoritative index, verified BOM & sync audit log
+├── Gemini Circuit Diagram Reference/             # Curated prototype architecture & component index
+│
 ├── Documentation/                                # Formal technical & academic documentation
-│   ├── Master_Handbook/                          # 225-page Master Reference Handbook (Rev 8.0) & Patent spec
-│   ├── Research_Papers/                          # IEEE journal manuscript, LaTeX sources, audits & templates
-│   ├── Technical_Reports/                        # Phase 1 progress report, viva points & department files
-│   ├── Presentations/                            # Academic evaluation decks, technical briefings & pitch decks
-│   └── Grant_Proposals_and_Pitch/                # Funding proposals, pitch scripts & challenge annexures
+│   ├── Master_Handbook/                          # Master Reference Handbook (Rev 8.0) & addenda
+│   ├── Research_Papers/                          # IEEE LaTeX manuscript, templates & ACMESGA_2K27_Research_Paper/
+│   ├── Technical_Reports/                        # Phase I/II progress reports, viva points & technical docs
+│   ├── Presentations/                            # Evaluation decks, technical briefings & leadership deck
+│   ├── Grant_Proposals_and_Pitch/                # Made_in_JIS_Funding_Submission/ & Corporate_Sponsorship_and_Funding_Research/
+│   ├── Official_College_Documents/               # MoMs, institutional applications & approvals
+│   ├── Progress_Reports/                         # Official progress reports
+│   ├── Project_Consolidation/                    # Revision logs & consolidation records
+│   ├── Publication_Strategy/                     # Target venue analysis & strategy notes
+│   └── Thesis_and_Dissertation/                  # Preliminary thesis drafts & reports
 │
 ├── System_Architecture/                          # Complete architectural blueprints & integration guides
 │   ├── Block_Diagrams/                           # 176 high-resolution engineering diagrams (Ch01–Ch14 PNG/SVG)
+│   ├── Diagrams/                                 # Repaired concept derivatives & audited Gemini source diagram
 │   ├── System_Design/                            # Architecture schematics & UI concept design notes
 │   └── Integration_Documentation/                # BNO085 ROS2 guide, SATCOM handbook, ArduSub installation guide
 │
 ├── Hardware/                                     # Physical, electrical & mechanical engineering files
-│   ├── BOM_and_Procurement/                      # Final Master BOM, procurement checklists & verification reports
-│   ├── Circuit_Diagrams/                         # Pinout matrices, 24V thruster schematics & 48V electronics
-│   └── Mechanical_Design/                        # O-ring face seal design notes and hull specifications
+│   ├── 3D_Models/                                # R31/R32 CAD models, modular parts & AUSS 3D Print/ (R3.2-KIT chassis)
+│   ├── BOM_and_Procurement/                      # Historical BOM archive (kept remote-only for traceability)
+│   ├── CAD_Design/                               # Blender concept source & Rev 3 CAD review extracts
+│   ├── Electrical_Verification_and_Procurement/  # 17–19 Dec 2026 diagram audit, corrected wiring & verified procurement
+│   ├── Mechanical_Design/                        # Face seal notes & R32_Complete_Mechanical_Package/ (DWG-001..008, CAD, calcs)
+│   └── PCB_Design/                               # KiCad Rev A PCB packages & Board_01_EPDB fabrication Gerber.zip
 │
-├── Software/                                     # Source code for embedded firmware & mission applications
-│   ├── Embedded_Systems/                         # Arduino Mega / Teensy firmware sketches & bringup code
-│   └── Mission_Control_Dashboard/                # Full-stack React + FastAPI Mission Control Center web application
+├── Software/                                     # Source code for mission applications
+│   └── Mission_Control_Dashboard/                # Full-stack React + FastAPI + XAMPP PHP Mission Control Center
 │
 ├── Simulation/                                   # Simulation models & analytical calculations
 │   └── Simulation_Results/                       # Power vs. endurance curves and hydrodynamic analytical results
 │
+├── Testing_and_Validation/                       # Pre-fabrication review extracts
 ├── Images_and_Media/                             # High-resolution 3D hull renders and concept imagery
-│
 └── References/                                   # Academic literature & cited marine engineering papers
 ```
 
@@ -260,12 +273,13 @@ In adherence to scientific integrity and rigorous engineering practices, the ope
 
 | Subsystem / Capability | Engineering Status | Verification Method |
 |---|---|---|
-| **Mechanical Hull & Hydrodynamics** | Design Complete | Theoretical buoyancy/drag calculations, 3D CAD modeling, pressure hull sizing |
-| **Power Distribution & Circuit Schematics** | Design Complete | Schematic review, Bill of Materials consolidation, voltage drop calculations |
-| **Embedded Flight Control Firmware** | Implemented (Benchtop) | Unit testing on Arduino Mega / Teensy development boards, mock sensor injection |
+| **Mechanical Hull & Hydrodynamics** | Design Complete (Rev R3.2) | Engineering blueprints (DWG-001..008), R3.2-KIT manifold STL verification (23/23 watertight), analytical calculations |
+| **Power Distribution & Circuit Schematics** | Design Audited (Pre-Fab) | 17 Dec 2026 electrical diagram audit, corrected wiring & PCB grounding diagrams, Board_01_EPDB Gerber export (`Gerber.zip`) |
+| **Embedded Flight Control Firmware** | Implemented (Benchtop) | Unit testing on development boards, mock sensor injection |
 | **ROS2 Navigation & SLAM Pipeline** | Architecture Specified | Simulated node graph, mathematical EKF modeling, message definition |
-| **Mission Control Web Dashboard** | Fully Operational | Validated via FastAPI backend, synthetic WebSocket telemetry streams, and mock data |
-| **Physical Prototype Fabrication** | Awaiting Fabrication | Components specified in Master BOM Rev. B; awaiting institutional grant disbursement |
+| **Mission Control Web Dashboard** | Operational (Offline Sim) | Validated via FastAPI / PHP backends, synthetic telemetry streams, and mock data |
+| **Research Documentation** | Manuscript Packages Prepared | IEEE LaTeX manuscript + ACMESGA 2K27 conference manuscript package (analytical & CAD-based; no sea-trial claims) |
+| **Physical Prototype Fabrication** | Awaiting Fabrication | Components specified in verified Scenario A/B procurement lists; Made in JIS application submitted (awaiting outcome) |
 | **Underwater Tank / Field Testing** | Planned (Not Yet Conducted) | Requires physical vehicle assembly, pressure chamber testing, and pool trials |
 
 > **Notice:** The AUSS vehicle has **not yet completed submerged underwater sea trials**. All performance metrics (depth rating, endurance curves, acoustic range) represent analytical models, component specifications, and benchtop software simulations.

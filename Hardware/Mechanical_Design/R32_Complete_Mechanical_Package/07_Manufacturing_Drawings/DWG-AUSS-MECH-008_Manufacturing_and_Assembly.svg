@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420.0mm" height="297.0mm" viewBox="0 0 420.0 297.0">
+<title>DWG-AUSS-MECH-008 - MANUFACTURING &amp; ASSEMBLY SEQUENCE</title>
+<g id="sheet">
+<rect x="0" y="0" width="420.0" height="297.0" fill="#FAFCFF"/>
+<polygon points="2.000,295.000 418.000,295.000 418.000,2.000 2.000,2.000" fill="none" stroke="#94A3B8" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="15.000,290.000 413.000,290.000 413.000,7.000 15.000,7.000" fill="none" stroke="#0F172A" stroke-width="0.650" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="11.000,294.000 417.000,294.000 417.000,3.000 11.000,3.000" fill="none" stroke="#94A3B8" stroke-width="0.180" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="39.875" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="39.875" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="89.625" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">2</text>
+<text x="89.625" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">2</text>
+<line x1="64.750" y1="290.000" x2="64.750" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="64.750" y1="7.000" x2="64.750" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="139.375" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">3</text>
+<text x="139.375" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">3</text>
+<line x1="114.500" y1="290.000" x2="114.500" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="114.500" y1="7.000" x2="114.500" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="189.125" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">4</text>
+<text x="189.125" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">4</text>
+<line x1="164.250" y1="290.000" x2="164.250" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="164.250" y1="7.000" x2="164.250" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="238.875" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">5</text>
+<text x="238.875" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">5</text>
+<line x1="214.000" y1="290.000" x2="214.000" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="214.000" y1="7.000" x2="214.000" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="288.625" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">6</text>
+<text x="288.625" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">6</text>
+<line x1="263.750" y1="290.000" x2="263.750" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="263.750" y1="7.000" x2="263.750" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="338.375" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">7</text>
+<text x="338.375" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">7</text>
+<line x1="313.500" y1="290.000" x2="313.500" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="313.500" y1="7.000" x2="313.500" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="388.125" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">8</text>
+<text x="388.125" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">8</text>
+<line x1="363.250" y1="290.000" x2="363.250" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="363.250" y1="7.000" x2="363.250" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="13.000" y="266.417" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">F</text>
+<text x="415.000" y="266.417" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">F</text>
+<text x="13.000" y="219.250" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">E</text>
+<text x="415.000" y="219.250" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">E</text>
+<line x1="15.000" y1="242.833" x2="11.000" y2="242.833" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="413.000" y1="242.833" x2="417.000" y2="242.833" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="13.000" y="172.083" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">D</text>
+<text x="415.000" y="172.083" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">D</text>
+<line x1="15.000" y1="195.667" x2="11.000" y2="195.667" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="413.000" y1="195.667" x2="417.000" y2="195.667" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="13.000" y="124.917" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">C</text>
+<text x="415.000" y="124.917" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">C</text>
+<line x1="15.000" y1="148.500" x2="11.000" y2="148.500" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="413.000" y1="148.500" x2="417.000" y2="148.500" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="13.000" y="77.750" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">B</text>
+<text x="415.000" y="77.750" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">B</text>
+<line x1="15.000" y1="101.333" x2="11.000" y2="101.333" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="413.000" y1="101.333" x2="417.000" y2="101.333" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="13.000" y="30.583" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">A</text>
+<text x="415.000" y="30.583" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">A</text>
+<line x1="15.000" y1="54.167" x2="11.000" y2="54.167" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="413.000" y1="54.167" x2="417.000" y2="54.167" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<polygon points="15.000,12.200 413.000,12.200 413.000,7.000 15.000,7.000" fill="#FEF2F2" stroke="#B91C1C" stroke-width="0.220" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="18.000" y="9.600" font-family="Helvetica, Arial, sans-serif" font-size="1.943" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="central">DESIGN &amp; REVIEW ISSUE — NOT FOR UNVERIFIED PRESSURE-VESSEL FABRICATION</text>
+<text x="410.000" y="9.600" font-family="Helvetica, Arial, sans-serif" font-size="1.785" font-weight="bold" fill="#475569" text-anchor="end" dominant-baseline="central">THIRD ANGLE PROJECTION  |  ALL DIMENSIONS IN mm  |  TOL: ±0.2 mm (3DP) / ±0.05 mm (CNC) UNLESS NOTED</text>
+<polygon points="261.000,290.000 413.000,290.000 413.000,259.000 261.000,259.000" fill="#FFFFFF" stroke="#0F172A" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="261.000,265.200 413.000,265.200 413.000,259.000 261.000,259.000" fill="#0F172A" stroke="#0F172A" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="263.500" y="262.100" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">AUSS — Autonomous Underwater Surveillance Submarine</text>
+<text x="410.500" y="262.100" font-family="Helvetica, Arial, sans-serif" font-size="1.838" font-weight="normal" fill="#CBD5E1" text-anchor="end" dominant-baseline="central">JISCE  •  DEPT. OF ECE</text>
+<line x1="261.000" y1="274.800" x2="413.000" y2="274.800" stroke="#0F172A" stroke-width="0.250" stroke-linecap="round"/>
+<line x1="261.000" y1="282.400" x2="413.000" y2="282.400" stroke="#0F172A" stroke-width="0.250" stroke-linecap="round"/>
+<line x1="357.000" y1="290.000" x2="357.000" y2="265.200" stroke="#0F172A" stroke-width="0.250" stroke-linecap="round"/>
+<line x1="385.000" y1="290.000" x2="385.000" y2="274.800" stroke="#0F172A" stroke-width="0.250" stroke-linecap="round"/>
+<line x1="307.000" y1="290.000" x2="307.000" y2="274.800" stroke="#0F172A" stroke-width="0.220" stroke-linecap="round"/>
+<line x1="333.000" y1="290.000" x2="333.000" y2="282.400" stroke="#0F172A" stroke-width="0.220" stroke-linecap="round"/>
+<text x="263.000" y="267.000" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">DRAWING TITLE:</text>
+<text x="263.000" y="269.500" font-family="Helvetica, Arial, sans-serif" font-size="3.045" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">MANUFACTURING &amp; ASSEMBLY SEQUENCE</text>
+<text x="263.000" y="273.600" font-family="Helvetica, Arial, sans-serif" font-size="1.785" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="auto">Build Flow, Fabrication Allocation, Torque Specs &amp; Mandatory QC Hold Points</text>
+<text x="359.000" y="267.000" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">DRAWING NO.:</text>
+<text x="359.000" y="270.400" font-family="Helvetica, Arial, sans-serif" font-size="2.677" font-weight="bold" fill="#1E3A8A" text-anchor="start" dominant-baseline="hanging">DWG-AUSS-MECH-008</text>
+<text x="263.000" y="276.300" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">DRAWN BY:</text>
+<text x="263.000" y="280.600" font-family="Helvetica, Arial, sans-serif" font-size="1.943" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">Mechanical Design Eng.</text>
+<text x="309.000" y="276.300" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">CHECKED / APPROVAL:</text>
+<text x="309.000" y="280.600" font-family="Helvetica, Arial, sans-serif" font-size="1.890" font-weight="bold" fill="#92400E" text-anchor="start" dominant-baseline="auto">PENDING SIGN-OFF</text>
+<text x="359.000" y="276.300" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">REV:</text>
+<text x="359.000" y="280.600" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="bold" fill="#1E40AF" text-anchor="start" dominant-baseline="auto">R3.2-REV</text>
+<text x="387.000" y="276.300" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">SCALE:</text>
+<text x="387.000" y="280.600" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">NTS (WORKFLOW)</text>
+<text x="263.000" y="283.800" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">UNITS:</text>
+<text x="263.000" y="288.200" font-family="Helvetica, Arial, sans-serif" font-size="1.943" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">MILLIMETRES (mm)</text>
+<text x="309.000" y="283.800" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">DATE:</text>
+<text x="309.000" y="288.200" font-family="Helvetica, Arial, sans-serif" font-size="1.943" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">2026-12-25</text>
+<text x="335.000" y="283.800" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">SIZE:</text>
+<text x="335.000" y="288.200" font-family="Helvetica, Arial, sans-serif" font-size="1.943" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">ISO A3</text>
+<text x="359.000" y="283.800" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">SHEET:</text>
+<text x="359.000" y="288.200" font-family="Helvetica, Arial, sans-serif" font-size="1.995" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">8 OF 8</text>
+<circle cx="396.140" cy="286.200" r="1.092" fill="none" stroke="#0F172A" stroke-width="0.220"/>
+<circle cx="396.140" cy="286.200" r="2.210" fill="none" stroke="#0F172A" stroke-width="0.220"/>
+<line x1="393.280" y1="286.200" x2="404.460" y2="286.200" stroke="#DC2626" stroke-width="0.120" stroke-linecap="round" stroke-dasharray="5.0,1.2,0.8,1.2"/>
+<line x1="396.140" y1="289.060" x2="396.140" y2="283.340" stroke="#DC2626" stroke-width="0.120" stroke-linecap="round" stroke-dasharray="5.0,1.2,0.8,1.2"/>
+<polygon points="400.040,287.292 403.940,288.410 403.940,283.990 400.040,285.108" fill="none" stroke="#0F172A" stroke-width="0.220" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="17.500" y="288.000" font-family="Helvetica, Arial, sans-serif" font-size="1.680" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="auto">COORDINATE FRAME: +Z = AFT (NOSE Z=0 TO TAIL Z=900 mm)  |  +X = STARBOARD  |  +Y = DORSAL (UP)</text>
+<polygon points="22.000,97.000 66.000,97.000 66.000,41.000 22.000,41.000" fill="#FEF2F2" stroke="#B91C1C" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="22.000,45.600 66.000,45.600 66.000,41.000 22.000,41.000" fill="#B91C1C" stroke="#B91C1C" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24.000" y="43.300" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">STAGE 0: DESIGN FREEZE</text>
+<text x="23.800" y="48.200" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Depth: 100 vs 50 m</text>
+<text x="23.800" y="50.216" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Hull: 400 vs 500 mm</text>
+<text x="23.800" y="52.233" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Foam pod resize</text>
+<text x="23.800" y="54.249" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Fix M1–M4 X-pattern</text>
+<text x="23.800" y="56.266" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• AS568-245 &amp; L=495</text>
+<line x1="66.000" y1="69.000" x2="71.200" y2="69.000" stroke="#020617" stroke-width="0.600" stroke-linecap="round"/>
+<polygon points="71.200,69.000 69.000,68.550 69.000,69.450" fill="#020617" stroke="#020617" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="71.200,97.000 115.200,97.000 115.200,41.000 71.200,41.000" fill="#FFFBEB" stroke="#B45309" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="71.200,45.600 115.200,45.600 115.200,41.000 71.200,41.000" fill="#B45309" stroke="#B45309" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="73.200" y="43.300" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">STAGE 1: PRINT COUPONS</text>
+<text x="73.000" y="48.200" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• FIX03 tolerance</text>
+<text x="73.000" y="50.216" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• FIX04 Ø120 sleeve</text>
+<text x="73.000" y="52.233" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Caliper verify</text>
+<text x="73.000" y="54.249" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Tune slicer flow</text>
+<text x="73.000" y="56.266" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• NO G-code guess</text>
+<line x1="115.200" y1="69.000" x2="120.400" y2="69.000" stroke="#020617" stroke-width="0.600" stroke-linecap="round"/>
+<polygon points="120.400,69.000 118.200,68.550 118.200,69.450" fill="#020617" stroke="#020617" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="120.400,97.000 164.400,97.000 164.400,41.000 120.400,41.000" fill="#EFF6FF" stroke="#1E3A8A" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="120.400,45.600 164.400,45.600 164.400,41.000 120.400,41.000" fill="#1E3A8A" stroke="#1E3A8A" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122.400" y="43.300" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">STAGE 2: CNC &amp; ANODISE</text>
+<text x="122.200" y="48.200" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Al 6061-T6 tube</text>
+<text x="122.200" y="50.216" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Fwd/Aft caps R3.2</text>
+<text x="122.200" y="52.233" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Ra≤0.4µm bore hone</text>
+<text x="122.200" y="54.249" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Type III hard anod.</text>
+<text x="122.200" y="56.266" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Check M10 threads</text>
+<line x1="164.400" y1="69.000" x2="169.600" y2="69.000" stroke="#020617" stroke-width="0.600" stroke-linecap="round"/>
+<polygon points="169.600,69.000 167.400,68.550 167.400,69.450" fill="#020617" stroke="#020617" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="169.600,97.000 213.600,97.000 213.600,41.000 169.600,41.000" fill="#FEF2F2" stroke="#B91C1C" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="169.600,45.600 213.600,45.600 213.600,41.000 169.600,41.000" fill="#B91C1C" stroke="#B91C1C" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="171.600" y="43.300" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">STAGE 3: DRY HYDRO TEST</text>
+<text x="171.400" y="48.200" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Fit AS568-245</text>
+<text x="171.400" y="50.216" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Pot M10 penetrators</text>
+<text x="171.400" y="52.233" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• -50 kPa 30 min vac</text>
+<text x="171.400" y="54.249" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• 1.51 MPa proof!</text>
+<text x="171.400" y="56.266" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging">HOLD: NO ELEC YET</text>
+<line x1="191.600" y1="97.000" x2="191.600" y2="103.000" stroke="#020617" stroke-width="0.400" stroke-linecap="round"/>
+<line x1="191.600" y1="103.000" x2="44.000" y2="103.000" stroke="#020617" stroke-width="0.400" stroke-linecap="round"/>
+<line x1="44.000" y1="103.000" x2="44.000" y2="111.000" stroke="#020617" stroke-width="0.600" stroke-linecap="round"/>
+<polygon points="44.000,111.000 44.475,108.600 43.525,108.600" fill="#020617" stroke="#020617" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="22.000,167.000 66.000,167.000 66.000,111.000 22.000,111.000" fill="#F0FDFA" stroke="#0F766E" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="22.000,115.600 66.000,115.600 66.000,111.000 22.000,111.000" fill="#0F766E" stroke="#0F766E" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24.000" y="113.300" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">STAGE 4: INTERNAL RACK</text>
+<text x="23.800" y="118.200" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• INT01×4 + Ø8 rails</text>
+<text x="23.800" y="120.216" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• PCB01/02/03 carriers</text>
+<text x="23.800" y="122.233" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Jetson / RPi4 / GbE</text>
+<text x="23.800" y="124.249" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• 4S10P + Pixhawk</text>
+<text x="23.800" y="126.266" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• CBL01 EMI comb</text>
+<line x1="66.000" y1="139.000" x2="71.200" y2="139.000" stroke="#020617" stroke-width="0.600" stroke-linecap="round"/>
+<polygon points="71.200,139.000 69.000,138.550 69.000,139.450" fill="#020617" stroke="#020617" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="71.200,167.000 115.200,167.000 115.200,111.000 71.200,111.000" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="71.200,115.600 115.200,115.600 115.200,111.000 71.200,111.000" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="73.200" y="113.300" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">STAGE 5: FAIRING &amp; THR.</text>
+<text x="73.000" y="118.200" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• EXT01..05 ASA dry</text>
+<text x="73.000" y="120.216" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• EXT06 couplers</text>
+<text x="73.000" y="122.233" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• THR01/02 PETG-CF</text>
+<text x="73.000" y="124.249" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• 3 CW + 3 CCW T200</text>
+<text x="73.000" y="126.266" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• True X-pattern</text>
+<line x1="115.200" y1="139.000" x2="120.400" y2="139.000" stroke="#020617" stroke-width="0.600" stroke-linecap="round"/>
+<polygon points="120.400,139.000 118.200,138.550 118.200,139.450" fill="#020617" stroke="#020617" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="120.400,167.000 164.400,167.000 164.400,111.000 120.400,111.000" fill="#F5F3FF" stroke="#6D28D9" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="120.400,115.600 164.400,115.600 164.400,111.000 120.400,111.000" fill="#6D28D9" stroke="#6D28D9" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122.400" y="113.300" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">STAGE 6: PAYLOAD &amp; MAST</text>
+<text x="122.200" y="118.200" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• SNS01 cam + LEDs</text>
+<text x="122.200" y="120.216" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• SNS02 Ping2/Bar30</text>
+<text x="122.200" y="122.233" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• A-23 mast + A-24</text>
+<text x="122.200" y="124.249" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• NP-07 GRP radome</text>
+<text x="122.200" y="126.266" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Feedline pot test</text>
+<line x1="164.400" y1="139.000" x2="169.600" y2="139.000" stroke="#020617" stroke-width="0.600" stroke-linecap="round"/>
+<polygon points="169.600,139.000 167.400,138.550 167.400,139.450" fill="#020617" stroke="#020617" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="169.600,167.000 213.600,167.000 213.600,111.000 169.600,111.000" fill="#F0FDF4" stroke="#15803D" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="169.600,115.600 213.600,115.600 213.600,111.000 169.600,111.000" fill="#15803D" stroke="#15803D" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="171.600" y="113.300" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">STAGE 7: SEAL &amp; WET OPS</text>
+<text x="171.400" y="118.200" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Final vac -50 kPa</text>
+<text x="171.400" y="120.216" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Pool trim (BG&gt;0)</text>
+<text x="171.400" y="122.233" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Roll decay T_roll</text>
+<text x="171.400" y="124.249" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Tether QGC test</text>
+<text x="171.400" y="126.266" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">• Motor dir. check</text>
+<text x="117.800" y="37.000" font-family="Helvetica, Arial, sans-serif" font-size="3.255" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="auto">MANDATORY 8-STAGE FABRICATION &amp; INTEGRATION WORKFLOW</text>
+<line x1="68.400" y1="37.800" x2="167.200" y2="37.800" stroke="#1D4ED8" stroke-width="0.450" stroke-linecap="round"/>
+<text x="117.800" y="40.600" font-family="Helvetica, Arial, sans-serif" font-size="1.995" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="auto">RED BOXES = CRITICAL STOP / HOLD POINTS — DO NOT SKIP!</text>
+<polygon points="22.000,184.800 200.000,184.800 200.000,179.000 22.000,179.000" fill="#1E293B" stroke="#0F172A" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="37.000" y="181.900" font-family="Helvetica, Arial, sans-serif" font-size="1.596" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">METHOD</text>
+<text x="80.000" y="181.900" font-family="Helvetica, Arial, sans-serif" font-size="1.596" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">AUSS COMPONENTS</text>
+<text x="123.000" y="181.900" font-family="Helvetica, Arial, sans-serif" font-size="1.596" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">MATERIAL</text>
+<text x="169.000" y="181.900" font-family="Helvetica, Arial, sans-serif" font-size="1.596" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">CRITICAL REQUIREMENT</text>
+<polygon points="22.000,191.000 200.000,191.000 200.000,184.800 22.000,184.800" fill="#FFFFFF" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="37.000" y="187.900" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">FDM — ASA</text>
+<text x="53.000" y="187.900" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">EXT01..05, EXT07, EXT08*, CBL02</text>
+<text x="109.000" y="187.900" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">ASA (enclosed)</text>
+<text x="139.000" y="187.900" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">5 walls, 40–100% infill, UV/SW</text>
+<polygon points="22.000,197.200 200.000,197.200 200.000,191.000 22.000,191.000" fill="#F1F5F9" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="37.000" y="194.100" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">FDM — PETG</text>
+<text x="53.000" y="194.100" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">INT01..03/05, PCB01..03, BAT, SNS01</text>
+<text x="109.000" y="194.100" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PETG</text>
+<text x="139.000" y="194.100" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">4–5 walls, dry filament, no PLA wet</text>
+<polygon points="22.000,203.400 200.000,203.400 200.000,197.200 22.000,197.200" fill="#FFFFFF" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="37.000" y="200.300" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">FDM — PETG-CF</text>
+<text x="53.000" y="200.300" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">THR01/02, EXT06, MST01, SNS02/03</text>
+<text x="109.000" y="200.300" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PETG-CF</text>
+<text x="139.000" y="200.300" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Hardened steel nozzle, 8 walls</text>
+<polygon points="22.000,209.600 200.000,209.600 200.000,203.400 22.000,203.400" fill="#F1F5F9" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="37.000" y="206.500" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">FDM — PLA</text>
+<text x="53.000" y="206.500" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">FIX01..04, MST03 (mock-ups ONLY)</text>
+<text x="109.000" y="206.500" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PLA / PETG</text>
+<text x="139.000" y="206.500" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="central">NEVER SUBMERGE — BENCH ONLY</text>
+<polygon points="22.000,215.800 200.000,215.800 200.000,209.600 22.000,209.600" fill="#FFFFFF" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="37.000" y="212.700" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">CNC Lathe/Mill</text>
+<text x="53.000" y="212.700" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">NP-01 Tube, NP-02 Caps, B-32 Plate</text>
+<text x="109.000" y="212.700" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Al 6061-T6</text>
+<text x="139.000" y="212.700" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Ra≤0.4µm bore, Type III Hard Anod.</text>
+<polygon points="22.000,222.000 200.000,222.000 200.000,215.800 22.000,215.800" fill="#F1F5F9" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="37.000" y="218.900" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">Composite / COTS</text>
+<text x="53.000" y="218.900" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">NP-07 Radome, NP-10 Dome, B-21 Foam</text>
+<text x="109.000" y="218.900" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">GRP / PMMA</text>
+<text x="139.000" y="218.900" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">150 m proof cert. required</text>
+<line x1="52.000" y1="179.000" x2="52.000" y2="222.000" stroke="#64748B" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="108.000" y1="179.000" x2="108.000" y2="222.000" stroke="#64748B" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="138.000" y1="179.000" x2="138.000" y2="222.000" stroke="#64748B" stroke-width="0.140" stroke-linecap="round"/>
+<polygon points="214.000,184.800 401.000,184.800 401.000,179.000 214.000,179.000" fill="#1E293B" stroke="#0F172A" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="231.000" y="181.900" font-family="Helvetica, Arial, sans-serif" font-size="1.554" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">JOINT / FASTENER</text>
+<text x="260.000" y="181.900" font-family="Helvetica, Arial, sans-serif" font-size="1.554" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">SIZE / QTY</text>
+<text x="284.000" y="181.900" font-family="Helvetica, Arial, sans-serif" font-size="1.554" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">TORQUE</text>
+<text x="319.000" y="181.900" font-family="Helvetica, Arial, sans-serif" font-size="1.554" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">ANTI-SEIZE / ISOL.</text>
+<text x="371.500" y="181.900" font-family="Helvetica, Arial, sans-serif" font-size="1.554" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">INSPECTION / HOLD POINT</text>
+<polygon points="214.000,190.200 401.000,190.200 401.000,184.800 214.000,184.800" fill="#FFFFFF" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="231.000" y="187.500" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">Hull Tie-Rods</text>
+<text x="249.000" y="187.500" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">M6 × 495 (4)</text>
+<text x="273.000" y="187.500" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">4.5 N·m</text>
+<text x="297.000" y="187.500" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Tef-Gel + PTFE wash.</text>
+<text x="343.000" y="187.500" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Star pattern; check 0 Ω isol.</text>
+<polygon points="214.000,195.600 401.000,195.600 401.000,190.200 214.000,190.200" fill="#F1F5F9" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="231.000" y="192.900" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">T200 → Pylon</text>
+<text x="249.000" y="192.900" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">M3 × 12 (24)</text>
+<text x="273.000" y="192.900" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">0.6–0.8 N·m</text>
+<text x="297.000" y="192.900" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Loctite 243 / insert</text>
+<text x="343.000" y="192.900" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Verify X-pattern + 3 CW/3 CCW</text>
+<polygon points="214.000,201.000 401.000,201.000 401.000,195.600 214.000,195.600" fill="#FFFFFF" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="231.000" y="198.300" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">Pylon → Fairing</text>
+<text x="249.000" y="198.300" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">M4 × 16 (24)</text>
+<text x="273.000" y="198.300" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">1.5–1.8 N·m</text>
+<text x="297.000" y="198.300" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Blind brass insert</text>
+<text x="343.000" y="198.300" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Pull check; 0 cap contact</text>
+<polygon points="214.000,206.400 401.000,206.400 401.000,201.000 214.000,201.000" fill="#F1F5F9" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="231.000" y="203.700" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">Fairing Seams</text>
+<text x="249.000" y="203.700" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">M3 × 10 (24)</text>
+<text x="273.000" y="203.700" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">0.6 N·m</text>
+<text x="297.000" y="203.700" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">316 SS button head</text>
+<text x="343.000" y="203.700" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Total L = 900.0 ± 1.0 mm</text>
+<polygon points="214.000,211.800 401.000,211.800 401.000,206.400 214.000,206.400" fill="#FFFFFF" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="231.000" y="209.100" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">M10 Penetrators</text>
+<text x="249.000" y="209.100" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">M10 × 1.5 (13)</text>
+<text x="273.000" y="209.100" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">4.5–5.5 N·m</text>
+<text x="297.000" y="209.100" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Moly 111 face O-ring</text>
+<text x="343.000" y="209.100" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">10× seat inspect + vac hold</text>
+<polygon points="214.000,217.200 401.000,217.200 401.000,211.800 214.000,211.800" fill="#F1F5F9" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="231.000" y="214.500" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">Rack / PCB Mounts</text>
+<text x="249.000" y="214.500" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">M3 × 8 (28+)</text>
+<text x="273.000" y="214.500" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">0.45 N·m</text>
+<text x="297.000" y="214.500" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Nylon washer opt.</text>
+<text x="343.000" y="214.500" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Max R ≤ 58.5 mm; slide smooth</text>
+<polygon points="214.000,222.600 401.000,222.600 401.000,217.200 214.000,217.200" fill="#FFFFFF" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="231.000" y="219.900" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">MST01 Mast Clamp</text>
+<text x="249.000" y="219.900" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">M4 × 20 (6)</text>
+<text x="273.000" y="219.900" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">1.8 N·m</text>
+<text x="297.000" y="219.900" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">A-24 Nylon collar</text>
+<text x="343.000" y="219.900" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Galvanic break &gt; 1 MΩ</text>
+<line x1="248.000" y1="179.000" x2="248.000" y2="222.600" stroke="#64748B" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="272.000" y1="179.000" x2="272.000" y2="222.600" stroke="#64748B" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="296.000" y1="179.000" x2="296.000" y2="222.600" stroke="#64748B" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="342.000" y1="179.000" x2="342.000" y2="222.600" stroke="#64748B" stroke-width="0.140" stroke-linecap="round"/>
+<polygon points="22.000,253.000 200.000,253.000 200.000,225.000 22.000,225.000" fill="#F8FAFC" stroke="#1E293B" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="22.000,229.600 200.000,229.600 200.000,225.000 22.000,225.000" fill="#1E293B" stroke="#1E293B" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24.000" y="227.300" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">PRINT-FIRST PRIORITY GATE (68 PCS | ~4.2 KG NET / 4.8 KG ORDER)</text>
+<text x="23.800" y="232.200" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">P1 (DO FIRST): FIX03 coupon + FIX04 Ø120 sleeve -&gt; measure calipers before production!</text>
+<text x="23.800" y="234.216" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">P2 (VERIFIED): INT01(×4), PCB01, PCB02, CBL01(×6), CBL02(×8), SNS02.</text>
+<text x="23.800" y="236.233" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">P3 (FAIRINGS): EXT01..EXT07 ASA (check seam slip-fit = 0.20 mm diametral).</text>
+<text x="23.800" y="238.249" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging">HOLD PRINT:   THR01/02, EXT08, BAT01/02, PCB03, PWR01, SNS01/03, MST01..03, PRV01.</text>
+<polygon points="214.000,253.000 401.000,253.000 401.000,225.000 214.000,225.000" fill="#F8FAFC" stroke="#0F172A" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="214.000,229.600 401.000,229.600 401.000,225.000 214.000,225.000" fill="#0F172A" stroke="#0F172A" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="216.000" y="227.300" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">PRE-FABRICATION REVISION LOG &amp; SIGN-OFF RECORD</text>
+<text x="215.800" y="232.200" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">R3.0 (30 Nov 2026): Initial Rev 3 CAD &amp; DWG-001..010 (10 pre-fab issues logged).</text>
+<text x="215.800" y="234.188" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">R3.1 (15 Dec 2026): 35-part printable CAD rebuild (PCD 140, Ø150 flg, R=172 M1-M4).</text>
+<text x="215.800" y="236.176" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">R3.2 (25 Dec 2026): Fixed X-pattern thrusters, AS568-245 O-ring, 495 mm tie-rods,</text>
+<text x="215.800" y="238.164" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">     documented rack clashes, EXT08 deficit &amp; Option B 500 mm hull proposal.</text>
+<text x="215.800" y="240.152" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">SIGN-OFF: Faculty Guide ____________________   Lab Eng. ____________________</text>
+</g></svg>

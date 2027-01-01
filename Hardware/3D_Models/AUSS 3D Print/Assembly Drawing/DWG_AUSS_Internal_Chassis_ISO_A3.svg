@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420.0mm" height="297.0mm" viewBox="0 0 420.0 297.0">
+<title>DWG-AUSS-3DP-CHASSIS - MODULAR INTERNAL CHASSIS ASSEMBLY</title>
+<g id="sheet">
+<rect x="0" y="0" width="420.0" height="297.0" fill="#FAFCFF"/>
+<polygon points="2.000,295.000 418.000,295.000 418.000,2.000 2.000,2.000" fill="none" stroke="#94A3B8" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="15.000,290.000 413.000,290.000 413.000,7.000 15.000,7.000" fill="none" stroke="#0F172A" stroke-width="0.650" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="11.000,294.000 417.000,294.000 417.000,3.000 11.000,3.000" fill="none" stroke="#94A3B8" stroke-width="0.180" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="39.875" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="39.875" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="89.625" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">2</text>
+<text x="89.625" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">2</text>
+<line x1="64.750" y1="290.000" x2="64.750" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="64.750" y1="7.000" x2="64.750" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="139.375" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">3</text>
+<text x="139.375" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">3</text>
+<line x1="114.500" y1="290.000" x2="114.500" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="114.500" y1="7.000" x2="114.500" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="189.125" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">4</text>
+<text x="189.125" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">4</text>
+<line x1="164.250" y1="290.000" x2="164.250" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="164.250" y1="7.000" x2="164.250" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="238.875" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">5</text>
+<text x="238.875" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">5</text>
+<line x1="214.000" y1="290.000" x2="214.000" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="214.000" y1="7.000" x2="214.000" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="288.625" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">6</text>
+<text x="288.625" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">6</text>
+<line x1="263.750" y1="290.000" x2="263.750" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="263.750" y1="7.000" x2="263.750" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="338.375" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">7</text>
+<text x="338.375" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">7</text>
+<line x1="313.500" y1="290.000" x2="313.500" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="313.500" y1="7.000" x2="313.500" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="388.125" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">8</text>
+<text x="388.125" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">8</text>
+<line x1="363.250" y1="290.000" x2="363.250" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="363.250" y1="7.000" x2="363.250" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="13.000" y="266.417" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">F</text>
+<text x="415.000" y="266.417" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">F</text>
+<text x="13.000" y="219.250" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">E</text>
+<text x="415.000" y="219.250" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">E</text>
+<line x1="15.000" y1="242.833" x2="11.000" y2="242.833" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="413.000" y1="242.833" x2="417.000" y2="242.833" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="13.000" y="172.083" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">D</text>
+<text x="415.000" y="172.083" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">D</text>
+<line x1="15.000" y1="195.667" x2="11.000" y2="195.667" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="413.000" y1="195.667" x2="417.000" y2="195.667" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="13.000" y="124.917" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">C</text>
+<text x="415.000" y="124.917" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">C</text>
+<line x1="15.000" y1="148.500" x2="11.000" y2="148.500" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="413.000" y1="148.500" x2="417.000" y2="148.500" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="13.000" y="77.750" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">B</text>
+<text x="415.000" y="77.750" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">B</text>
+<line x1="15.000" y1="101.333" x2="11.000" y2="101.333" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="413.000" y1="101.333" x2="417.000" y2="101.333" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="13.000" y="30.583" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">A</text>
+<text x="415.000" y="30.583" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">A</text>
+<line x1="15.000" y1="54.167" x2="11.000" y2="54.167" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="413.000" y1="54.167" x2="417.000" y2="54.167" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<polygon points="15.000,12.200 413.000,12.200 413.000,7.000 15.000,7.000" fill="#FEF2F2" stroke="#B91C1C" stroke-width="0.220" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="18.000" y="9.600" font-family="Helvetica, Arial, sans-serif" font-size="1.943" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="central">3D-PRINT KIT RELEASE — NOTE: 464 mm 4-RING CHASSIS REQUIRES OPTION B (500 mm HULL) OR SLIM-COLLAR 400 mm MODE</text>
+<text x="410.000" y="9.600" font-family="Helvetica, Arial, sans-serif" font-size="1.785" font-weight="bold" fill="#475569" text-anchor="end" dominant-baseline="central">THIRD ANGLE PROJECTION  |  ALL DIMENSIONS IN mm  |  TOL: ±0.2 mm (3DP) / ±0.05 mm (CNC) UNLESS NOTED</text>
+<polygon points="261.000,290.000 413.000,290.000 413.000,259.000 261.000,259.000" fill="#FFFFFF" stroke="#0F172A" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="261.000,265.200 413.000,265.200 413.000,259.000 261.000,259.000" fill="#0F172A" stroke="#0F172A" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="263.500" y="262.100" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">AUSS — Autonomous Underwater Surveillance Submarine</text>
+<text x="410.500" y="262.100" font-family="Helvetica, Arial, sans-serif" font-size="1.838" font-weight="normal" fill="#CBD5E1" text-anchor="end" dominant-baseline="central">JISCE  •  DEPT. OF ECE</text>
+<line x1="261.000" y1="274.800" x2="413.000" y2="274.800" stroke="#0F172A" stroke-width="0.250" stroke-linecap="round"/>
+<line x1="261.000" y1="282.400" x2="413.000" y2="282.400" stroke="#0F172A" stroke-width="0.250" stroke-linecap="round"/>
+<line x1="357.000" y1="290.000" x2="357.000" y2="265.200" stroke="#0F172A" stroke-width="0.250" stroke-linecap="round"/>
+<line x1="385.000" y1="290.000" x2="385.000" y2="274.800" stroke="#0F172A" stroke-width="0.250" stroke-linecap="round"/>
+<line x1="307.000" y1="290.000" x2="307.000" y2="274.800" stroke="#0F172A" stroke-width="0.220" stroke-linecap="round"/>
+<line x1="333.000" y1="290.000" x2="333.000" y2="282.400" stroke="#0F172A" stroke-width="0.220" stroke-linecap="round"/>
+<text x="263.000" y="267.000" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">DRAWING TITLE:</text>
+<text x="263.000" y="269.500" font-family="Helvetica, Arial, sans-serif" font-size="3.045" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">MODULAR INTERNAL CHASSIS ASSEMBLY</text>
+<text x="263.000" y="273.600" font-family="Helvetica, Arial, sans-serif" font-size="1.785" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="auto">3D-Printable Kit (23 Unique STLs / 34 Pcs) — Fits Ø120.00 mm Bore (R≤58.5 mm)</text>
+<text x="359.000" y="267.000" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">DRAWING NO.:</text>
+<text x="359.000" y="270.400" font-family="Helvetica, Arial, sans-serif" font-size="2.677" font-weight="bold" fill="#1E3A8A" text-anchor="start" dominant-baseline="hanging">DWG-AUSS-3DP-CHASSIS</text>
+<text x="263.000" y="276.300" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">DRAWN BY:</text>
+<text x="263.000" y="280.600" font-family="Helvetica, Arial, sans-serif" font-size="1.943" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">Mechanical Design Eng.</text>
+<text x="309.000" y="276.300" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">CHECKED / APPROVAL:</text>
+<text x="309.000" y="280.600" font-family="Helvetica, Arial, sans-serif" font-size="1.890" font-weight="bold" fill="#92400E" text-anchor="start" dominant-baseline="auto">PENDING SIGN-OFF</text>
+<text x="359.000" y="276.300" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">REV:</text>
+<text x="359.000" y="280.600" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="bold" fill="#1E40AF" text-anchor="start" dominant-baseline="auto">R3.2-KIT</text>
+<text x="387.000" y="276.300" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">SCALE:</text>
+<text x="387.000" y="280.600" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">1:2.2 / 1:1.6</text>
+<text x="263.000" y="283.800" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">UNITS:</text>
+<text x="263.000" y="288.200" font-family="Helvetica, Arial, sans-serif" font-size="1.943" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">MILLIMETRES (mm)</text>
+<text x="309.000" y="283.800" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">DATE:</text>
+<text x="309.000" y="288.200" font-family="Helvetica, Arial, sans-serif" font-size="1.943" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">2026-12-25</text>
+<text x="335.000" y="283.800" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">SIZE:</text>
+<text x="335.000" y="288.200" font-family="Helvetica, Arial, sans-serif" font-size="1.943" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">ISO A3</text>
+<text x="359.000" y="283.800" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">SHEET:</text>
+<text x="359.000" y="288.200" font-family="Helvetica, Arial, sans-serif" font-size="1.995" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">1 OF 1</text>
+<circle cx="396.140" cy="286.200" r="1.092" fill="none" stroke="#0F172A" stroke-width="0.220"/>
+<circle cx="396.140" cy="286.200" r="2.210" fill="none" stroke="#0F172A" stroke-width="0.220"/>
+<line x1="393.280" y1="286.200" x2="404.460" y2="286.200" stroke="#DC2626" stroke-width="0.120" stroke-linecap="round" stroke-dasharray="5.0,1.2,0.8,1.2"/>
+<line x1="396.140" y1="289.060" x2="396.140" y2="283.340" stroke="#DC2626" stroke-width="0.120" stroke-linecap="round" stroke-dasharray="5.0,1.2,0.8,1.2"/>
+<polygon points="400.040,287.292 403.940,288.410 403.940,283.990 400.040,285.108" fill="none" stroke="#0F172A" stroke-width="0.220" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="17.500" y="288.000" font-family="Helvetica, Arial, sans-serif" font-size="1.680" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="auto">COORDINATE FRAME: +Z = AFT (NOSE Z=0 TO TAIL Z=900 mm)  |  +X = STARBOARD  |  +Y = DORSAL (UP)</text>
+<polygon points="21.818,81.727 249.091,81.727 249.091,79.455 21.818,79.455" fill="#E2E8F0" stroke="#475569" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2.0,1.2"/>
+<polygon points="21.818,138.545 249.091,138.545 249.091,136.273 21.818,136.273" fill="#E2E8F0" stroke="#475569" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2.0,1.2"/>
+<line x1="19.091" y1="109.000" x2="251.818" y2="109.000" stroke="#DC2626" stroke-width="0.160" stroke-linecap="round" stroke-dasharray="5.0,1.2,0.8,1.2"/>
+<polygon points="30.000,135.591 34.545,135.591 34.545,82.409 30.000,82.409" fill="#99F6E4" stroke="#0F766E" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32.273" y="77.636" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="auto">FWD</text>
+<polygon points="87.273,135.591 90.909,135.591 90.909,82.409 87.273,82.409" fill="#99F6E4" stroke="#0F766E" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="89.091" y="77.636" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="auto">MID1</text>
+<polygon points="139.091,135.591 142.727,135.591 142.727,82.409 139.091,82.409" fill="#99F6E4" stroke="#0F766E" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="140.909" y="77.636" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="auto">MID2</text>
+<polygon points="236.364,135.591 240.909,135.591 240.909,82.409 236.364,82.409" fill="#99F6E4" stroke="#0F766E" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="238.636" y="77.636" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="auto">REAR</text>
+<polygon points="32.727,134.000 238.182,134.000 238.182,130.364 32.727,130.364" fill="#94A3B8" stroke="#0F172A" stroke-width="0.220" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="35.909,124.455 85.909,124.455 85.909,119.000 35.909,119.000" fill="#A7F3D0" stroke="#15803D" stroke-width="0.260" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60.909" y="120.863" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">PCB-01 EPDB</text>
+<text x="60.909" y="122.591" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">95×110</text>
+<polygon points="35.909,115.364 85.909,115.364 85.909,108.091 35.909,108.091" fill="#6EE7B7" stroke="#15803D" stroke-width="0.260" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60.909" y="110.863" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">PCB-02 CIB</text>
+<text x="60.909" y="112.591" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">(TEENSY 4.1)*</text>
+<polygon points="42.727,101.727 79.091,101.727 79.091,96.273 42.727,96.273" fill="#BAE6FD" stroke="#1D4ED8" stroke-width="0.260" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60.909" y="99.000" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">PCB-03 VBED</text>
+<polygon points="94.091,125.364 135.909,125.364 135.909,119.909 94.091,119.909" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.260" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="115.000" y="122.636" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">GbE SW.</text>
+<polygon points="92.273,117.182 137.727,117.182 137.727,102.182 92.273,102.182" fill="#93C5FD" stroke="#1D4ED8" stroke-width="0.260" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="115.000" y="108.818" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">JETSON</text>
+<text x="115.000" y="110.546" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">ORIN NANO</text>
+<polygon points="95.455,99.000 134.091,99.000 134.091,89.909 95.455,89.909" fill="#86EFAC" stroke="#15803D" stroke-width="0.260" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="114.773" y="94.455" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">RPi 4</text>
+<polygon points="145.909,127.182 233.182,127.182 233.182,96.727 145.909,96.727" fill="#FDBA74" stroke="#B45309" stroke-width="0.260" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="189.545" y="111.091" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">4S10P BATTERY + TRAY</text>
+<text x="189.545" y="112.819" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">(78.5×188 POCKET)</text>
+<polygon points="147.727,91.727 186.364,91.727 186.364,84.909 147.727,84.909" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.260" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="167.045" y="88.318" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">PIXHAWK</text>
+<polygon points="189.091,91.727 203.636,91.727 203.636,87.182 189.091,87.182" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.260" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="196.364" y="89.455" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">PM02</text>
+<polygon points="205.000,91.727 231.364,91.727 231.364,86.727 205.000,86.727" fill="#BAE6FD" stroke="#1D4ED8" stroke-width="0.260" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="218.182" y="89.227" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">FATHOM-X</text>
+<line x1="30.000" y1="146.000" x2="30.000" y2="150.500" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="87.273" y1="146.000" x2="87.273" y2="150.500" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="30.000" y1="149.000" x2="87.273" y2="149.000" stroke="#1E40AF" stroke-width="0.180" stroke-linecap="round"/>
+<polygon points="87.273,149.000 85.173,148.640 85.173,149.360" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="30.000,149.000 32.100,149.360 32.100,148.640" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58.636" y="148.100" font-family="Helvetica, Arial, sans-serif" font-size="1.680" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="auto">126 (BAY 1)</text>
+<line x1="87.273" y1="146.000" x2="87.273" y2="150.500" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="142.727" y1="146.000" x2="142.727" y2="150.500" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="87.273" y1="149.000" x2="142.727" y2="149.000" stroke="#1E40AF" stroke-width="0.180" stroke-linecap="round"/>
+<polygon points="142.727,149.000 140.627,148.640 140.627,149.360" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="87.273,149.000 89.373,149.360 89.373,148.640" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="115.000" y="148.100" font-family="Helvetica, Arial, sans-serif" font-size="1.680" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="auto">122 (BAY 2)</text>
+<line x1="142.727" y1="146.000" x2="142.727" y2="150.500" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="240.909" y1="146.000" x2="240.909" y2="150.500" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="142.727" y1="149.000" x2="240.909" y2="149.000" stroke="#1E40AF" stroke-width="0.180" stroke-linecap="round"/>
+<polygon points="240.909,149.000 238.809,148.640 238.809,149.360" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="142.727,149.000 144.827,149.360 144.827,148.640" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="191.818" y="148.100" font-family="Helvetica, Arial, sans-serif" font-size="1.680" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="auto">216 (BAY 3)</text>
+<line x1="30.000" y1="146.000" x2="30.000" y2="159.500" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="240.909" y1="146.000" x2="240.909" y2="159.500" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="30.000" y1="158.000" x2="240.909" y2="158.000" stroke="#1E40AF" stroke-width="0.180" stroke-linecap="round"/>
+<polygon points="240.909,158.000 238.809,157.640 238.809,158.360" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="30.000,158.000 32.100,158.360 32.100,157.640" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="135.455" y="157.100" font-family="Helvetica, Arial, sans-serif" font-size="1.890" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="auto">464.0 mm TOTAL CHASSIS LENGTH (INSIDE 500 mm OPT-B BORE)</text>
+<line x1="20.818" y1="135.591" x2="12.500" y2="135.591" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="20.818" y1="82.409" x2="12.500" y2="82.409" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="14.000" y1="135.591" x2="14.000" y2="82.409" stroke="#1E40AF" stroke-width="0.180" stroke-linecap="round"/>
+<polygon points="14.000,82.409 13.640,84.509 14.360,84.509" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="14.000,135.591 14.360,133.491 13.640,133.491" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="13.100" y="109.000" font-family="Helvetica, Arial, sans-serif" font-size="1.785" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="auto" transform="rotate(-90.00 13.100 109.000)">Ø117.0 RACK</text>
+<text x="135.455" y="67.000" font-family="Helvetica, Arial, sans-serif" font-size="3.255" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="auto">LONGITUDINAL SECTION — MODULAR INTERNAL CHASSIS KIT</text>
+<line x1="87.005" y1="67.800" x2="183.905" y2="67.800" stroke="#1D4ED8" stroke-width="0.450" stroke-linecap="round"/>
+<text x="135.455" y="70.600" font-family="Helvetica, Arial, sans-serif" font-size="1.995" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="auto">SCALE 1:2.2  |  1.5 mm RADIAL INSERTION CLEARANCE INSIDE Ø120.00 mm BORE</text>
+<circle cx="72.000" cy="209.000" r="40.625" fill="#E2E8F0" stroke="#475569" stroke-width="0.250" stroke-dasharray="2.0,1.2"/>
+<circle cx="72.000" cy="209.000" r="37.500" fill="#FFFFFF" stroke="#020617" stroke-width="0.350"/>
+<circle cx="72.000" cy="209.000" r="36.562" fill="none" stroke="#0F766E" stroke-width="0.350"/>
+<line x1="29.375" y1="209.000" x2="114.625" y2="209.000" stroke="#DC2626" stroke-width="0.160" stroke-linecap="round" stroke-dasharray="5.0,1.2,0.8,1.2"/>
+<line x1="72.000" y1="251.625" x2="72.000" y2="166.375" stroke="#DC2626" stroke-width="0.160" stroke-linecap="round" stroke-dasharray="5.0,1.2,0.8,1.2"/>
+<circle cx="40.125" cy="209.000" r="2.625" fill="#94A3B8" stroke="#0F172A" stroke-width="0.250"/>
+<text x="40.125" y="213.375" font-family="Helvetica, Arial, sans-serif" font-size="1.208" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="hanging">L-RAIL</text>
+<circle cx="103.875" cy="209.000" r="2.625" fill="#94A3B8" stroke="#0F172A" stroke-width="0.250"/>
+<text x="103.875" y="213.375" font-family="Helvetica, Arial, sans-serif" font-size="1.208" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="hanging">R-RAIL</text>
+<circle cx="72.000" cy="240.875" r="2.625" fill="#94A3B8" stroke="#0F172A" stroke-width="0.250"/>
+<text x="72.000" y="245.875" font-family="Helvetica, Arial, sans-serif" font-size="1.208" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="hanging">KEEL</text>
+<polygon points="48.562,232.125 95.438,232.125 95.438,192.125 48.562,192.125" fill="#FED7AA" stroke="#B45309" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="58.250,185.250 85.750,185.250 85.750,175.875 58.250,175.875" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.240" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="40.750,217.750 47.000,217.750 47.000,200.250 40.750,200.250" fill="#64748B" fill-opacity="0.50" stroke="#0F172A" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="97.000,217.750 103.250,217.750 103.250,200.250 97.000,200.250" fill="#64748B" fill-opacity="0.50" stroke="#0F172A" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72.000" y="212.125" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">4S10P BATT.</text>
+<text x="72.000" y="180.562" font-family="Helvetica, Arial, sans-serif" font-size="1.208" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">PIXHAWK</text>
+<text x="72.000" y="257.000" font-family="Helvetica, Arial, sans-serif" font-size="3.255" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="auto">FRONT RING &amp; 3-RAIL TRUSS</text>
+<line x1="48.250" y1="257.800" x2="95.750" y2="257.800" stroke="#1D4ED8" stroke-width="0.450" stroke-linecap="round"/>
+<text x="72.000" y="260.600" font-family="Helvetica, Arial, sans-serif" font-size="1.995" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="auto">SCALE 1:1.6  |  BORE Ø120.00 ID / RACK Ø117.0</text>
+<polygon points="256.000,42.600 400.000,42.600 400.000,37.000 256.000,37.000" fill="#1E293B" stroke="#0F172A" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262.500" y="39.800" font-family="Helvetica, Arial, sans-serif" font-size="1.575" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">NO.</text>
+<text x="296.500" y="39.800" font-family="Helvetica, Arial, sans-serif" font-size="1.575" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">STL PART NAME</text>
+<text x="329.000" y="39.800" font-family="Helvetica, Arial, sans-serif" font-size="1.575" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">QTY</text>
+<text x="352.000" y="39.800" font-family="Helvetica, Arial, sans-serif" font-size="1.575" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">SIZE (mm)</text>
+<text x="385.000" y="39.800" font-family="Helvetica, Arial, sans-serif" font-size="1.575" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">MAT.</text>
+<polygon points="256.000,47.800 400.000,47.800 400.000,42.600 256.000,42.600" fill="#FFFFFF" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262.500" y="45.200" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">CH-01</text>
+<text x="270.000" y="45.200" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Front_Support_Ring</text>
+<text x="325.000" y="45.200" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">1</text>
+<text x="335.000" y="45.200" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">117×117×15</text>
+<text x="371.000" y="45.200" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PETG</text>
+<polygon points="256.000,53.000 400.000,53.000 400.000,47.800 256.000,47.800" fill="#F1F5F9" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262.500" y="50.400" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">CH-02</text>
+<text x="270.000" y="50.400" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Mid_Support_Ring_1</text>
+<text x="325.000" y="50.400" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">1</text>
+<text x="335.000" y="50.400" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">117×117×8</text>
+<text x="371.000" y="50.400" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PETG</text>
+<polygon points="256.000,58.200 400.000,58.200 400.000,53.000 256.000,53.000" fill="#FFFFFF" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262.500" y="55.600" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">CH-03</text>
+<text x="270.000" y="55.600" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Mid_Support_Ring_2</text>
+<text x="325.000" y="55.600" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">1</text>
+<text x="335.000" y="55.600" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">117×117×8</text>
+<text x="371.000" y="55.600" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PETG</text>
+<polygon points="256.000,63.400 400.000,63.400 400.000,58.200 256.000,58.200" fill="#F1F5F9" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262.500" y="60.800" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">CH-04</text>
+<text x="270.000" y="60.800" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Rear_Support_Ring</text>
+<text x="325.000" y="60.800" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">1</text>
+<text x="335.000" y="60.800" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">117×117×15</text>
+<text x="371.000" y="60.800" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PETG</text>
+<polygon points="256.000,68.600 400.000,68.600 400.000,63.400 256.000,63.400" fill="#FFFFFF" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262.500" y="66.000" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">CH-05</text>
+<text x="270.000" y="66.000" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Left_Rail_Fwd</text>
+<text x="325.000" y="66.000" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">1</text>
+<text x="335.000" y="66.000" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">8×226×8</text>
+<text x="371.000" y="66.000" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PETG-CF</text>
+<polygon points="256.000,73.800 400.000,73.800 400.000,68.600 256.000,68.600" fill="#F1F5F9" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262.500" y="71.200" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">CH-06</text>
+<text x="270.000" y="71.200" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Left_Rail_Aft</text>
+<text x="325.000" y="71.200" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">1</text>
+<text x="335.000" y="71.200" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">8×226×8</text>
+<text x="371.000" y="71.200" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PETG-CF</text>
+<polygon points="256.000,79.000 400.000,79.000 400.000,73.800 256.000,73.800" fill="#FFFFFF" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262.500" y="76.400" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">CH-07</text>
+<text x="270.000" y="76.400" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Right_Rail_Fwd</text>
+<text x="325.000" y="76.400" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">1</text>
+<text x="335.000" y="76.400" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">8×226×8</text>
+<text x="371.000" y="76.400" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PETG-CF</text>
+<polygon points="256.000,84.200 400.000,84.200 400.000,79.000 256.000,79.000" fill="#F1F5F9" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262.500" y="81.600" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">CH-08</text>
+<text x="270.000" y="81.600" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Right_Rail_Aft</text>
+<text x="325.000" y="81.600" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">1</text>
+<text x="335.000" y="81.600" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">8×226×8</text>
+<text x="371.000" y="81.600" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PETG-CF</text>
+<polygon points="256.000,89.400 400.000,89.400 400.000,84.200 256.000,84.200" fill="#FFFFFF" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262.500" y="86.800" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">CH-09</text>
+<text x="270.000" y="86.800" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Center_Keel_Rail_Fwd</text>
+<text x="325.000" y="86.800" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">1</text>
+<text x="335.000" y="86.800" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">11×226×8</text>
+<text x="371.000" y="86.800" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PETG-CF</text>
+<polygon points="256.000,94.600 400.000,94.600 400.000,89.400 256.000,89.400" fill="#F1F5F9" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262.500" y="92.000" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">CH-10</text>
+<text x="270.000" y="92.000" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Center_Keel_Rail_Aft</text>
+<text x="325.000" y="92.000" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">1</text>
+<text x="335.000" y="92.000" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">11×226×8</text>
+<text x="371.000" y="92.000" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PETG-CF</text>
+<polygon points="256.000,99.800 400.000,99.800 400.000,94.600 256.000,94.600" fill="#FFFFFF" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262.500" y="97.200" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">CH-11</text>
+<text x="270.000" y="97.200" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Rail_Joining_Bracket</text>
+<text x="325.000" y="97.200" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">3</text>
+<text x="335.000" y="97.200" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">44×16×14</text>
+<text x="371.000" y="97.200" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PETG-CF</text>
+<polygon points="256.000,105.000 400.000,105.000 400.000,99.800 256.000,99.800" fill="#F1F5F9" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262.500" y="102.400" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">CH-12</text>
+<text x="270.000" y="102.400" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Battery_Tray</text>
+<text x="325.000" y="102.400" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">1</text>
+<text x="335.000" y="102.400" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">84×192×36</text>
+<text x="371.000" y="102.400" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PETG</text>
+<polygon points="256.000,110.200 400.000,110.200 400.000,105.000 256.000,105.000" fill="#FFFFFF" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262.500" y="107.600" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">CH-13</text>
+<text x="270.000" y="107.600" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Battery_Lock_Bracket</text>
+<text x="325.000" y="107.600" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">2</text>
+<text x="335.000" y="107.600" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">84×22×11</text>
+<text x="371.000" y="107.600" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PETG</text>
+<polygon points="256.000,115.400 400.000,115.400 400.000,110.200 256.000,110.200" fill="#F1F5F9" stroke="#64748B" stroke-width="0.160" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262.500" y="112.800" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">CH-14</text>
+<text x="270.000" y="112.800" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">Jetson_Mount</text>
+<text x="325.000" y="112.800" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">1</text>
+<text x="335.000" y="112.800" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">92×106×9</text>
+<text x="371.000" y="112.800" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">PETG</text>
+<line x1="269.000" y1="37.000" x2="269.000" y2="115.400" stroke="#64748B" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="324.000" y1="37.000" x2="324.000" y2="115.400" stroke="#64748B" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="334.000" y1="37.000" x2="334.000" y2="115.400" stroke="#64748B" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="370.000" y1="37.000" x2="370.000" y2="115.400" stroke="#64748B" stroke-width="0.140" stroke-linecap="round"/>
+<polygon points="130.000,253.000 248.000,253.000 248.000,169.000 130.000,169.000" fill="#F8FAFC" stroke="#B91C1C" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="130.000,173.600 248.000,173.600 248.000,169.000 130.000,169.000" fill="#B91C1C" stroke="#B91C1C" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="132.000" y="171.300" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">CRITICAL ENGINEERING CONFLICTS &amp; NOTES</text>
+<text x="131.800" y="176.200" font-family="Helvetica, Arial, sans-serif" font-size="1.554" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging">*1. ESP32 NOT IN AUSS BASELINE:</text>
+<text x="131.800" y="178.302" font-family="Helvetica, Arial, sans-serif" font-size="1.554" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging">  Authoritative MERH Rev 8.0 / BOM Rev B use</text>
+<text x="131.800" y="180.403" font-family="Helvetica, Arial, sans-serif" font-size="1.554" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging">  PJRC TEENSY 4.1 on PCB-02 CIB (95×110 mm).</text>
+<text x="131.800" y="182.505" font-family="Helvetica, Arial, sans-serif" font-size="1.554" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging">  Zero ESP32 references exist in AUSS docs!</text>
+<text x="131.800" y="184.606" font-family="Helvetica, Arial, sans-serif" font-size="1.554" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">   CH-23 is a blank slotted aux bracket if needed.</text>
+<text x="131.800" y="188.810" font-family="Helvetica, Arial, sans-serif" font-size="1.554" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging">*2. 400 mm vs 500 mm HULL LENGTH:</text>
+<text x="131.800" y="190.911" font-family="Helvetica, Arial, sans-serif" font-size="1.554" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging">  110 (PCB) + 100 (Jetson) + 185 (4S10P) = 395 mm</text>
+<text x="131.800" y="193.013" font-family="Helvetica, Arial, sans-serif" font-size="1.554" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging">  leaves only 5 mm inside a 400 mm hull! Full</text>
+<text x="131.800" y="195.114" font-family="Helvetica, Arial, sans-serif" font-size="1.554" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging">  4-ring 464 mm chassis fits OPTION B (500 mm).</text>
+<text x="131.800" y="199.318" font-family="Helvetica, Arial, sans-serif" font-size="1.554" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">3. PRINT CHECK: 23/23 watertight (0 errors),</text>
+<text x="131.800" y="201.419" font-family="Helvetica, Arial, sans-serif" font-size="1.554" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">   max dim 226 mm (fits 300×300 mm easily!).</text>
+<polygon points="256.000,253.000 401.000,253.000 401.000,119.000 256.000,119.000" fill="#F8FAFC" stroke="#0F766E" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="256.000,123.600 401.000,123.600 401.000,119.000 256.000,119.000" fill="#0F766E" stroke="#0F766E" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="258.000" y="121.300" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">REMAINING PARTS (CH-15..CH-23) &amp; FASTENERS</text>
+<text x="257.800" y="126.200" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">CH-15  RPi4_Mount          (1)  84×94×7.5   PETG  (M2.5!)</text>
+<text x="257.800" y="128.259" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">CH-16  GbE_Switch_Mount    (1)  84×92×9.0   PETG</text>
+<text x="257.800" y="130.318" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">CH-17  Pixhawk_Mount       (1)  90×182×4.0  PETG</text>
+<text x="257.800" y="132.377" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">CH-18  PDB_EPDB_Mount      (1)  96×114×8.5  PETG  (85×100)</text>
+<text x="257.800" y="134.436" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">CH-19  Teensy_CIB_Mount    (1)  96×114×8.5  PETG  (85×100)</text>
+<text x="257.800" y="136.495" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">CH-20  VBED_Mount          (1)  80×88×8.5   PETG  (50×70)</text>
+<text x="257.800" y="138.554" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">CH-21  ESC_Side_Bracket    (2)  28×162×12   PETG-CF</text>
+<text x="257.800" y="140.613" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">CH-22  Cable_Clip          (8)  32×12×13    PETG</text>
+<text x="257.800" y="142.672" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">CH-23  Sensor_Aux_Bracket  (1)  50×52×4.0   PETG  (TBD)</text>
+<text x="257.800" y="146.790" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">KEY FASTENERS REQUIRED:</text>
+<text x="257.800" y="148.849" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging"> • M3 × 8 / 10 / 12 SHCS 316 SS:  ~56 pcs</text>
+<text x="257.800" y="150.908" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging"> • M3 × 5.7 brass heat-set inserts: ~44 pcs</text>
+<text x="257.800" y="152.967" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging"> • M2.5 × 6 + nuts (Raspberry Pi 4): 4 sets</text>
+<text x="257.800" y="155.026" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging"> • M3 nyloc nuts (rail splices):     12 pcs</text>
+<text x="257.800" y="157.085" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging"> • Optional 3× Ø8×460 mm Al 6061 rods (stiffer!)</text>
+<text x="257.800" y="159.144" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging"> • 20 mm Velcro battery straps:      2 pcs</text>
+<text x="257.800" y="163.262" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">ZERO GLUE ASSEMBLY — 100% bolted &amp; removable!</text>
+</g></svg>

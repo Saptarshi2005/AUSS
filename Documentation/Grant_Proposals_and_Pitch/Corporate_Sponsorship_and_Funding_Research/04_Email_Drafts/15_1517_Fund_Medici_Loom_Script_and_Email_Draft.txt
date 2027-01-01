@@ -1,0 +1,23 @@
+TO: info@1517fund.com
+SUBJECT: Medici Project Query — Direct India Disbursement Eligibility for Hardware Builder (AUSS)
+STATUS: DRAFT — SEND ELIGIBILITY CHECK FIRST BEFORE FILMING LOOM!
+
+Hi 1517 Fund Team,
+
+I'm a final-year ECE student in West Bengal, India leading a small hardware team building AUSS — an indigenous 6-DOF Autonomous Underwater Surveillance Submarine designed to cut inspection-ROV costs from ₹20–50L (~$22k–$55k+) down to ~₹2.3L (~$2,500) using a CNC 6061-T6 pressure hull, ArduSub, and custom 4-layer PCBs (CAD & KiCad 7 complete; entering physical build).
+
+Before I record and submit a 3-minute Medici Project Loom video, could you quickly confirm whether India-based student teams are currently eligible to receive Medici micro-grant disbursements given cross-border compliance?
+
+Thanks for backing young builders!
+Saptarshi Majumder
+Project Team Leader, AUSS | B.Tech ECE (Batch 2023–2027)
+Student Ambassador, AICTE IDEA Lab JISCE
+JIS College of Engineering, Kalyani (JIS Group), West Bengal – 741235
+Phone: [INSERT PHONE] | Email: saptarshimajumder2025@gmail.com
+LinkedIn: [INSERT LINKEDIN URL] | GitHub: [INSERT GITHUB URL]
+
+--- OPTIONAL 2.5-MIN LOOM SCRIPT (ONLY IF ELIGIBLE) ---
+1. (0:00–0:25) Who I am & what obsessed me: underwater physics in India (535–864 dB/m RF loss, imports cost ₹20–50L).
+2. (0:25–1:15) Screen-share CAD Rev R3.1 (84 parts) + KiCad 7 EPDB/CIB + Mission Control sim — show real hardware work, NOT fluff.
+3. (1:15–2:00) Honest status: ₹0 wet-tested yet; exactly what $1,000 (~₹85k–₹95k) unlocks RIGHT NOW (6-DOF thrusters + 6061-T6 hull CNC + hydrostatic proof test!).
+4. (2:00–2:30) Why we'll ship fast & open engineering notes so Indian students can build real subsea hardware.

@@ -1,0 +1,31 @@
+ID,Component Name,Dimensions (mm),Material,Thickness (mm),Manufacturing Method,Qty,Mounting / Interface,Verification Status,Audit Notes (R3.2)
+NP-01,Main Pressure Hull Tube (Opt A),Ø130.0 OD × Ø120.00 ID × 444 L,"Al 6061-T6, Hard Anod.",5.0 wall,CNC Lathe + Bore Hone,1,Dual radial O-ring caps,VERIFIED (SPEC),400 clear int.; Opt B=544 L (500 clr) rec.
+NP-02,Forward & Aft End-Caps (R3.2),Flange Ø150 × 10; Plug Ø119.92 × 22,"Al 6061-T6, Hard Anod.",10.0 flg / 22 plug,CNC Lathe + 4-Axis Mill,2,4×M6 PCD140 + M10 ports,VERIFIED (R3.2),DO NOT machine old Ø136 / PCD131 caps!
+NP-03,Longitudinal Tie-Rods,M6 × 495 mm (threaded),316L SS (A4-70),M6 nominal,Cut / Commercial,4,End-cap flanges PCD 140,CONFLICT FIXED,Upgraded from R3.1 470 mm (too short!)
+NP-04,Radial End-Cap O-Rings,ID 110.72 × CS 3.53 (AS568-245),NBR 80–90 Shore A,3.53 CS,Commercial (Parker),4,Dual grooves 4.75×2.83,CONFLICT FIXED,Replaces AS568-246 (only 0.31% stretch!)
+NP-05,Potted / WetLink M10 Penetrators,"M10×1.5 thread, Ø14.5 seat",Anod. 6061 + E-30CL/80A,Hollow M10,COTS / CNC + Epoxy,13,4 fwd + 8 aft + spares,PROVISIONAL,Check WetLink 100 m @ 40°C vs 150 m proof
+NP-06,M10 Vacuum Purge & Blank Plugs,M10×1.5 dual O-ring,Anod. Al 6061 + NBR,M10,Blue Robotics COTS,5,Center aft cap + spares,VERIFIED (COTS),Mandatory -50 kPa 30 min test port
+NP-07,GRP SATCOM Radome (Resized),Ø84.0 OD × Ø70.0 ID × 85 H,E-Glass / Epoxy GRP,7.0 wall,Hand-Laid / Qualified COTS,1,Top of A-23 mast via A-24,PROVISIONAL,150 m proof + DoT hold (MH-EVR-33)
+NP-08,SATCOM Mast Tube & Nylon Collar,Ø25.0 OD × Ø19.0 ID × 320 L,Al 6061-T6 + PA66,3.0 wall,Extruded Tube + CNC Collar,1,MST01 dorsal clamp,PRELIMINARY,Wave-slam bending check pending
+NP-10,Forward Optical Camera Dome,Ø55.0 mm viewport,Cast PMMA / exploreHD 3.0,≥ 6.0 PMMA,Commercial Pressure-Rated,1,EXT01 nose ring / SNS01,NEEDS MEASUREMENT,Camera MPN open (MH-EVR-32)
+NP-11,Syntactic Buoyancy Foam,TBD (~12 L @ 500 kg/m³?)*,Microsphere Epoxy Foam,Modular blocks,Commercial Deep-Sea,1 set,Internal voids + dorsal pod,CRITICAL HOLD,EXT08 (0.32 L solid) severely undersized!
+NP-12,Internal Rack Guide Rails,Ø8.0 × 396.0 mm (Opt A),Al 6061-T6 Rod,8.0 dia,Cut Rod Stock,2,"X=±52 mm, Y=0 in INT01",VERIFIED (R3.1),Opt B (500 clr) needs L=496 mm
+NP-12b,Jetson Thermal Spreader Plate,100 × 80 × 5.0 mm + 6 W/mK pad,Al 6061-T6 Plate,5.0,Waterjet / Mill,1,Jetson -> hull bore,PRELIMINARY,Verify thermal soak < 85°C
+EXT01,Fairing Nose Cone,160 × 160 × 128–140 mm,ASA (FDM),4.0 wall,3D Print (5 walls),1,Stepped lap + EXT06,PRELIMINARY,Non-pressure flooded shell
+EXT02..04,Fairing Fwd / Mid / Aft Body,176 × 160 × 205 mm each,ASA (FDM),4.0 wall,3D Print (5 walls),3,Coupler + 6×M3 inserts,PRELIMINARY,Fits 250×220 & 300×300 mm beds
+EXT05,Fairing Tail Cone,160 × 160 × 145 mm,ASA (FDM),4.0 wall,3D Print (100% infill),1,Tie-rod wrench cutouts,PRELIMINARY,Non-pressure flooded shell
+EXT06,Fairing Coupler Rings,Ø151.6 OD × 20 W,PETG-CF (FDM),3.8 wall,3D Print (100% infill),4,Internal joint backing,PRELIMINARY,0.20 mm diam. slip fit
+EXT07,Mid Service Access Hatch,71.2 × 11.6 × 114.0 mm,ASA (FDM),4.0,3D Print (100% infill),1,Dorsal EXT03 window,CONFLICT,Overlaps R3.1 EXT08 edge by ~3 mm!
+EXT08,Buoyancy Saddle Pods (R3.1),57.9 × 57.7 × 198 mm (bbox),ASA + Foam,4.0 shell,3D Print (ON HOLD),2,Upper flanks EXT03,CRITICAL UNDERSIZED,Actual vol 0.32 L solid / 0.66 L bbox (not 2 L!)
+THR01,T200 Horiz. Pylon Bracket,"44 × 52 base, 92 mm arm (R=172)",PETG-CF / Al 6061 Opt.,6.0 flg,3D Print (8w) or CNC,4,4×M4 base + 4×M3 T200,CONFLICT FIXED,"True X-pattern (M1||M4, M2||M3) in R3.2!"
+THR02,T200 Vert. Pylon Bracket,"44 × 52 base, 65 mm arm (R=145)",PETG-CF / Al 6061 Opt.,6.0 flg,3D Print (8w) or CNC,2,4×M4 base + 4×M3 T200,VERIFIED (R3.1),15.0 mm inflow gap off Ø160
+PCB01..03,Custom PCB Carriers (EPDB/CIB/VBED),96×114 / 96×114 / 86×118,PETG (FDM),3.5–8.5,3D Print (4 walls),3,KiCad 85×100 / 50×70,VERIFIED (KiCad),Shift Z_hull inside 10..112 mm (no plug clash!)
+BAT01/02,4S10P Battery Cradle & Retainer,84.5×194×38 / 82×186×10,PETG (FDM),4.0+,3D Print (ON HOLD),1 ea,Bay 3 rails,NEEDS MEASUREMENT,Measure real pack; fix Y clash vs INT03!
+INT01,Rack End Bulkhead Rings,Ø117.0 OD × 15.0 mm,PETG (FDM),10.0 plate,3D Print (5 walls),4,Ø8.2 rail bores X=±52,VERIFIED (R3.1),1.5 mm radial bore clearance
+INT02/05,Jetson & RPi 4 Trays,92×104×10 / 84×96×7.5,PETG (FDM),4.0,3D Print (4 walls),1 ea,Bay 2 rails,NEEDS MEASUREMENT,Verify Jetson P3768 slots; RPi4 58×49 OK
+INT03,Autopilot Upper Deck,92 × 182 × 10 mm,PETG (FDM),4.0,3D Print (4 walls),1,Bay 3 top above batt.,CONFLICT,Overlaps BAT02 by 6 mm in R3.1!
+INT04,ESC Thermal Side Carriers,30 × 162 × 11.5 mm,PETG-CF (FDM),3.5,3D Print (5 walls),2,Bay 3 flanks X=±43,PROVISIONAL,Verify ESC model & heat sink (MH-EVR-25)
+SNS01,Camera & Dual Lumen Light Rig,114 × 42 × 22 mm,PETG (FDM),8.0 plate,3D Print (ON HOLD),1,Inside EXT01 nose,NEEDS MEASUREMENT,88 mm LED spacing; camera MPN TBD
+SNS02,Ventral Ping2/Bar30/PMW3901 Shoe,60 × 96 × 24 mm,PETG-CF (FDM),6.0 base,3D Print (5 walls),1,EXT03 ventral keel,VERIFIED (R3.1),25° clear cone + skid rails
+SNS03,FLS / SSS Modular Bracket,72 × 52 × 34 mm,PETG-CF (FDM),6.0 base,3D Print (ON HOLD),1,Slotted adapter,PROVISIONAL (TBD),Pending C-01/C-02/C-03 sonar
+MST01/02,Mast Saddle & Radome Carrier,54×48×46 / Ø66×36,PETG-CF / PETG,5–8,3D Print (6 walls),1 ea,EXT04 dorsal / NP-07,PRELIMINARY,RockBLOCK 45×45 mm carrier OK

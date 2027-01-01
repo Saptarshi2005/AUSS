@@ -1,0 +1,27 @@
+TO: fusion@seeed.io
+FROM: saptarshimajumder2025@gmail.com
+SUBJECT: Educational PCB/PCBA Sponsorship Request — AUSS Autonomous Underwater Robot (JISCE India)
+ATTACHMENTS: 05_Seeed_Studio_Fusion_Application_Pack.docx, KiCad 7 PCB Renders, Student ID PDF
+STATUS: DRAFT — SEND AS COMPLEMENTARY/BACKUP PCB SOURCE
+
+Dear Seeed Fusion Sponsorship Team,
+
+I am writing on behalf of our 5-member final-year B.Tech ECE team developing AUSS — Autonomous Underwater Surveillance Submarine (Supervisor: Dr. Moumita Pal, HOD ECE). Note: JISCE uses registered Gmail IDs for students (no separate @jiscollege.ac.in student mailbox), so our valid Student ID scans are attached for verification.
+
+Project Objective & Hardware Architecture:
+AUSS is an indigenous 6-DOF underwater inspection robot built around an ArduSub autopilot, Raspberry Pi 4 (BlueOS), Teensy 4.1 safety supervisor, and two custom KiCad 7 4-layer PCBs (0 ERC/DRC errors):
+- PCB-01 (EPDB): 95 × 110 mm, 4-layer power distribution & protection (INA228/226, LM74700, TPS54560, TVS).
+- PCB-02 (CIB): 95 × 110 mm, 4-layer control & isolated sensor interface board.
+
+Request:
+We apply for Seeed Fusion's Educational Sponsorship ($100 USD PCB/PCBA prototyping coupon) to support fabrication/SMD prototyping of secondary sensor-adapter boards or Rev B spins (timeline: Jan–Mar 2027). We understand shipping/customs/GST remain our responsibility, and we will feature Seeed Fusion branding in our build documentation, GitHub repository, and project showcase.
+
+Thank you for supporting hands-on student robotics globally!
+
+Best regards,
+Saptarshi Majumder
+Project Team Leader, AUSS | B.Tech ECE (Batch 2023–2027)
+Student Ambassador, AICTE IDEA Lab JISCE
+JIS College of Engineering, Kalyani (JIS Group), West Bengal – 741235
+Phone: [INSERT PHONE] | Email: saptarshimajumder2025@gmail.com
+LinkedIn: [INSERT LINKEDIN URL] | GitHub: [INSERT GITHUB URL]

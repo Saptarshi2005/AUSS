@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420.0mm" height="297.0mm" viewBox="0 0 420.0 297.0">
+<title>DWG-AUSS-MECH-003 - INTERNAL MECHANICAL ARRANGEMENT</title>
+<g id="sheet">
+<rect x="0" y="0" width="420.0" height="297.0" fill="#FAFCFF"/>
+<polygon points="2.000,295.000 418.000,295.000 418.000,2.000 2.000,2.000" fill="none" stroke="#94A3B8" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="15.000,290.000 413.000,290.000 413.000,7.000 15.000,7.000" fill="none" stroke="#0F172A" stroke-width="0.650" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="11.000,294.000 417.000,294.000 417.000,3.000 11.000,3.000" fill="none" stroke="#94A3B8" stroke-width="0.180" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="39.875" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="39.875" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="89.625" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">2</text>
+<text x="89.625" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">2</text>
+<line x1="64.750" y1="290.000" x2="64.750" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="64.750" y1="7.000" x2="64.750" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="139.375" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">3</text>
+<text x="139.375" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">3</text>
+<line x1="114.500" y1="290.000" x2="114.500" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="114.500" y1="7.000" x2="114.500" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="189.125" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">4</text>
+<text x="189.125" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">4</text>
+<line x1="164.250" y1="290.000" x2="164.250" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="164.250" y1="7.000" x2="164.250" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="238.875" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">5</text>
+<text x="238.875" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">5</text>
+<line x1="214.000" y1="290.000" x2="214.000" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="214.000" y1="7.000" x2="214.000" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="288.625" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">6</text>
+<text x="288.625" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">6</text>
+<line x1="263.750" y1="290.000" x2="263.750" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="263.750" y1="7.000" x2="263.750" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="338.375" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">7</text>
+<text x="338.375" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">7</text>
+<line x1="313.500" y1="290.000" x2="313.500" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="313.500" y1="7.000" x2="313.500" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="388.125" y="292.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">8</text>
+<text x="388.125" y="5.000" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">8</text>
+<line x1="363.250" y1="290.000" x2="363.250" y2="294.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="363.250" y1="7.000" x2="363.250" y2="3.000" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="13.000" y="266.417" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">F</text>
+<text x="415.000" y="266.417" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">F</text>
+<text x="13.000" y="219.250" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">E</text>
+<text x="415.000" y="219.250" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">E</text>
+<line x1="15.000" y1="242.833" x2="11.000" y2="242.833" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="413.000" y1="242.833" x2="417.000" y2="242.833" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="13.000" y="172.083" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">D</text>
+<text x="415.000" y="172.083" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">D</text>
+<line x1="15.000" y1="195.667" x2="11.000" y2="195.667" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="413.000" y1="195.667" x2="417.000" y2="195.667" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="13.000" y="124.917" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">C</text>
+<text x="415.000" y="124.917" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">C</text>
+<line x1="15.000" y1="148.500" x2="11.000" y2="148.500" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="413.000" y1="148.500" x2="417.000" y2="148.500" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="13.000" y="77.750" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">B</text>
+<text x="415.000" y="77.750" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">B</text>
+<line x1="15.000" y1="101.333" x2="11.000" y2="101.333" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="413.000" y1="101.333" x2="417.000" y2="101.333" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<text x="13.000" y="30.583" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">A</text>
+<text x="415.000" y="30.583" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">A</text>
+<line x1="15.000" y1="54.167" x2="11.000" y2="54.167" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<line x1="413.000" y1="54.167" x2="417.000" y2="54.167" stroke="#94A3B8" stroke-width="0.180" stroke-linecap="round"/>
+<polygon points="15.000,12.200 413.000,12.200 413.000,7.000 15.000,7.000" fill="#FEF2F2" stroke="#B91C1C" stroke-width="0.220" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="18.000" y="9.600" font-family="Helvetica, Arial, sans-serif" font-size="1.943" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="central">DESIGN &amp; REVIEW ISSUE — NOT FOR UNVERIFIED PRESSURE-VESSEL FABRICATION</text>
+<text x="410.000" y="9.600" font-family="Helvetica, Arial, sans-serif" font-size="1.785" font-weight="bold" fill="#475569" text-anchor="end" dominant-baseline="central">THIRD ANGLE PROJECTION  |  ALL DIMENSIONS IN mm  |  TOL: ±0.2 mm (3DP) / ±0.05 mm (CNC) UNLESS NOTED</text>
+<polygon points="261.000,290.000 413.000,290.000 413.000,259.000 261.000,259.000" fill="#FFFFFF" stroke="#0F172A" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="261.000,265.200 413.000,265.200 413.000,259.000 261.000,259.000" fill="#0F172A" stroke="#0F172A" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="263.500" y="262.100" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">AUSS — Autonomous Underwater Surveillance Submarine</text>
+<text x="410.500" y="262.100" font-family="Helvetica, Arial, sans-serif" font-size="1.838" font-weight="normal" fill="#CBD5E1" text-anchor="end" dominant-baseline="central">JISCE  •  DEPT. OF ECE</text>
+<line x1="261.000" y1="274.800" x2="413.000" y2="274.800" stroke="#0F172A" stroke-width="0.250" stroke-linecap="round"/>
+<line x1="261.000" y1="282.400" x2="413.000" y2="282.400" stroke="#0F172A" stroke-width="0.250" stroke-linecap="round"/>
+<line x1="357.000" y1="290.000" x2="357.000" y2="265.200" stroke="#0F172A" stroke-width="0.250" stroke-linecap="round"/>
+<line x1="385.000" y1="290.000" x2="385.000" y2="274.800" stroke="#0F172A" stroke-width="0.250" stroke-linecap="round"/>
+<line x1="307.000" y1="290.000" x2="307.000" y2="274.800" stroke="#0F172A" stroke-width="0.220" stroke-linecap="round"/>
+<line x1="333.000" y1="290.000" x2="333.000" y2="282.400" stroke="#0F172A" stroke-width="0.220" stroke-linecap="round"/>
+<text x="263.000" y="267.000" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">DRAWING TITLE:</text>
+<text x="263.000" y="269.500" font-family="Helvetica, Arial, sans-serif" font-size="3.045" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">INTERNAL MECHANICAL ARRANGEMENT</text>
+<text x="263.000" y="273.600" font-family="Helvetica, Arial, sans-serif" font-size="1.785" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="auto">Longitudinal Cutaway (Outer Fairing Removed), Bay Sections &amp; Volume Saturation Audit</text>
+<text x="359.000" y="267.000" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">DRAWING NO.:</text>
+<text x="359.000" y="270.400" font-family="Helvetica, Arial, sans-serif" font-size="2.677" font-weight="bold" fill="#1E3A8A" text-anchor="start" dominant-baseline="hanging">DWG-AUSS-MECH-003</text>
+<text x="263.000" y="276.300" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">DRAWN BY:</text>
+<text x="263.000" y="280.600" font-family="Helvetica, Arial, sans-serif" font-size="1.943" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">Mechanical Design Eng.</text>
+<text x="309.000" y="276.300" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">CHECKED / APPROVAL:</text>
+<text x="309.000" y="280.600" font-family="Helvetica, Arial, sans-serif" font-size="1.890" font-weight="bold" fill="#92400E" text-anchor="start" dominant-baseline="auto">PENDING SIGN-OFF</text>
+<text x="359.000" y="276.300" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">REV:</text>
+<text x="359.000" y="280.600" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="bold" fill="#1E40AF" text-anchor="start" dominant-baseline="auto">R3.2-REV</text>
+<text x="387.000" y="276.300" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">SCALE:</text>
+<text x="387.000" y="280.600" font-family="Helvetica, Arial, sans-serif" font-size="2.100" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">1:2.0 / 1:1.6</text>
+<text x="263.000" y="283.800" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">UNITS:</text>
+<text x="263.000" y="288.200" font-family="Helvetica, Arial, sans-serif" font-size="1.943" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">MILLIMETRES (mm)</text>
+<text x="309.000" y="283.800" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">DATE:</text>
+<text x="309.000" y="288.200" font-family="Helvetica, Arial, sans-serif" font-size="1.943" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">2026-12-25</text>
+<text x="335.000" y="283.800" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">SIZE:</text>
+<text x="335.000" y="288.200" font-family="Helvetica, Arial, sans-serif" font-size="1.943" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">ISO A3</text>
+<text x="359.000" y="283.800" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="hanging">SHEET:</text>
+<text x="359.000" y="288.200" font-family="Helvetica, Arial, sans-serif" font-size="1.995" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="auto">3 OF 8</text>
+<circle cx="396.140" cy="286.200" r="1.092" fill="none" stroke="#0F172A" stroke-width="0.220"/>
+<circle cx="396.140" cy="286.200" r="2.210" fill="none" stroke="#0F172A" stroke-width="0.220"/>
+<line x1="393.280" y1="286.200" x2="404.460" y2="286.200" stroke="#DC2626" stroke-width="0.120" stroke-linecap="round" stroke-dasharray="5.0,1.2,0.8,1.2"/>
+<line x1="396.140" y1="289.060" x2="396.140" y2="283.340" stroke="#DC2626" stroke-width="0.120" stroke-linecap="round" stroke-dasharray="5.0,1.2,0.8,1.2"/>
+<polygon points="400.040,287.292 403.940,288.410 403.940,283.990 400.040,285.108" fill="none" stroke="#0F172A" stroke-width="0.220" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="17.500" y="288.000" font-family="Helvetica, Arial, sans-serif" font-size="1.680" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="auto">COORDINATE FRAME: +Z = AFT (NOSE Z=0 TO TAIL Z=900 mm)  |  +X = STARBOARD  |  +Y = DORSAL (UP)</text>
+<polygon points="21.000,69.000 243.000,69.000 243.000,66.500 21.000,66.500" fill="#CBD5E1" stroke="#020617" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="21.000,131.500 243.000,131.500 243.000,129.000 21.000,129.000" fill="#CBD5E1" stroke="#020617" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="241.586" y1="69.000" x2="243.000" y2="67.586" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="238.757" y1="69.000" x2="241.257" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="235.929" y1="69.000" x2="238.429" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="233.101" y1="69.000" x2="235.601" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="230.272" y1="69.000" x2="232.772" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="227.444" y1="69.000" x2="229.944" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="224.615" y1="69.000" x2="227.115" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="221.787" y1="69.000" x2="224.287" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="218.958" y1="69.000" x2="221.458" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="216.130" y1="69.000" x2="218.630" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="213.302" y1="69.000" x2="215.802" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="210.473" y1="69.000" x2="212.973" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="207.645" y1="69.000" x2="210.145" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="204.816" y1="69.000" x2="207.316" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="201.988" y1="69.000" x2="204.488" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="199.159" y1="69.000" x2="201.659" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="196.331" y1="69.000" x2="198.831" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="193.503" y1="69.000" x2="196.003" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="190.674" y1="69.000" x2="193.174" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="187.846" y1="69.000" x2="190.346" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="185.017" y1="69.000" x2="187.517" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="182.189" y1="69.000" x2="184.689" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="179.360" y1="69.000" x2="181.860" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="176.532" y1="69.000" x2="179.032" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="173.704" y1="69.000" x2="176.204" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="170.875" y1="69.000" x2="173.375" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="168.047" y1="69.000" x2="170.547" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="165.218" y1="69.000" x2="167.718" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="162.390" y1="69.000" x2="164.890" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="159.561" y1="69.000" x2="162.061" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="156.733" y1="69.000" x2="159.233" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="153.905" y1="69.000" x2="156.405" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="151.076" y1="69.000" x2="153.576" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="148.248" y1="69.000" x2="150.748" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="145.419" y1="69.000" x2="147.919" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="142.591" y1="69.000" x2="145.091" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="139.762" y1="69.000" x2="142.262" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="136.934" y1="69.000" x2="139.434" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="134.106" y1="69.000" x2="136.606" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="131.277" y1="69.000" x2="133.777" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="128.449" y1="69.000" x2="130.949" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="125.620" y1="69.000" x2="128.120" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="122.792" y1="69.000" x2="125.292" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="119.963" y1="69.000" x2="122.463" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="117.135" y1="69.000" x2="119.635" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="114.307" y1="69.000" x2="116.807" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="111.478" y1="69.000" x2="113.978" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="108.650" y1="69.000" x2="111.150" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="105.821" y1="69.000" x2="108.321" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="102.993" y1="69.000" x2="105.493" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="100.164" y1="69.000" x2="102.664" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="97.336" y1="69.000" x2="99.836" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="94.508" y1="69.000" x2="97.008" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="91.679" y1="69.000" x2="94.179" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="88.851" y1="69.000" x2="91.351" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="86.022" y1="69.000" x2="88.522" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="83.194" y1="69.000" x2="85.694" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="80.365" y1="69.000" x2="82.865" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="77.537" y1="69.000" x2="80.037" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="74.709" y1="69.000" x2="77.209" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="71.880" y1="69.000" x2="74.380" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="69.052" y1="69.000" x2="71.552" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="66.223" y1="69.000" x2="68.723" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="63.395" y1="69.000" x2="65.895" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="60.566" y1="69.000" x2="63.066" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="57.738" y1="69.000" x2="60.238" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="54.910" y1="69.000" x2="57.410" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="52.081" y1="69.000" x2="54.581" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="49.253" y1="69.000" x2="51.753" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="46.424" y1="69.000" x2="48.924" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="43.596" y1="69.000" x2="46.096" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="40.767" y1="69.000" x2="43.267" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="37.939" y1="69.000" x2="40.439" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="35.111" y1="69.000" x2="37.611" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="32.282" y1="69.000" x2="34.782" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="29.454" y1="69.000" x2="31.954" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="26.625" y1="69.000" x2="29.125" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="23.797" y1="69.000" x2="26.297" y2="66.500" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="23.468" y1="66.500" x2="21.000" y2="68.968" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="241.586" y1="131.500" x2="243.000" y2="130.086" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="238.757" y1="131.500" x2="241.257" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="235.929" y1="131.500" x2="238.429" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="233.101" y1="131.500" x2="235.601" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="230.272" y1="131.500" x2="232.772" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="227.444" y1="131.500" x2="229.944" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="224.615" y1="131.500" x2="227.115" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="221.787" y1="131.500" x2="224.287" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="218.958" y1="131.500" x2="221.458" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="216.130" y1="131.500" x2="218.630" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="213.302" y1="131.500" x2="215.802" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="210.473" y1="131.500" x2="212.973" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="207.645" y1="131.500" x2="210.145" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="204.816" y1="131.500" x2="207.316" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="201.988" y1="131.500" x2="204.488" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="199.159" y1="131.500" x2="201.659" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="196.331" y1="131.500" x2="198.831" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="193.503" y1="131.500" x2="196.003" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="190.674" y1="131.500" x2="193.174" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="187.846" y1="131.500" x2="190.346" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="185.017" y1="131.500" x2="187.517" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="182.189" y1="131.500" x2="184.689" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="179.360" y1="131.500" x2="181.860" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="176.532" y1="131.500" x2="179.032" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="173.704" y1="131.500" x2="176.204" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="170.875" y1="131.500" x2="173.375" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="168.047" y1="131.500" x2="170.547" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="165.218" y1="131.500" x2="167.718" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="162.390" y1="131.500" x2="164.890" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="159.561" y1="131.500" x2="162.061" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="156.733" y1="131.500" x2="159.233" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="153.905" y1="131.500" x2="156.405" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="151.076" y1="131.500" x2="153.576" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="148.248" y1="131.500" x2="150.748" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="145.419" y1="131.500" x2="147.919" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="142.591" y1="131.500" x2="145.091" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="139.762" y1="131.500" x2="142.262" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="136.934" y1="131.500" x2="139.434" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="134.106" y1="131.500" x2="136.606" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="131.277" y1="131.500" x2="133.777" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="128.449" y1="131.500" x2="130.949" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="125.620" y1="131.500" x2="128.120" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="122.792" y1="131.500" x2="125.292" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="119.963" y1="131.500" x2="122.463" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="117.135" y1="131.500" x2="119.635" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="114.307" y1="131.500" x2="116.807" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="111.478" y1="131.500" x2="113.978" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="108.650" y1="131.500" x2="111.150" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="105.821" y1="131.500" x2="108.321" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="102.993" y1="131.500" x2="105.493" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="100.164" y1="131.500" x2="102.664" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="97.336" y1="131.500" x2="99.836" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="94.508" y1="131.500" x2="97.008" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="91.679" y1="131.500" x2="94.179" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="88.851" y1="131.500" x2="91.351" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="86.022" y1="131.500" x2="88.522" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="83.194" y1="131.500" x2="85.694" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="80.365" y1="131.500" x2="82.865" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="77.537" y1="131.500" x2="80.037" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="74.709" y1="131.500" x2="77.209" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="71.880" y1="131.500" x2="74.380" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="69.052" y1="131.500" x2="71.552" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="66.223" y1="131.500" x2="68.723" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="63.395" y1="131.500" x2="65.895" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="60.566" y1="131.500" x2="63.066" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="57.738" y1="131.500" x2="60.238" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="54.910" y1="131.500" x2="57.410" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="52.081" y1="131.500" x2="54.581" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="49.253" y1="131.500" x2="51.753" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="46.424" y1="131.500" x2="48.924" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="43.596" y1="131.500" x2="46.096" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="40.767" y1="131.500" x2="43.267" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="37.939" y1="131.500" x2="40.439" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="35.111" y1="131.500" x2="37.611" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="32.282" y1="131.500" x2="34.782" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="29.454" y1="131.500" x2="31.954" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="26.625" y1="131.500" x2="29.125" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="23.797" y1="131.500" x2="26.297" y2="129.000" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<line x1="23.468" y1="129.000" x2="21.000" y2="131.468" stroke="#64748B" stroke-width="0.130" stroke-linecap="round"/>
+<polygon points="21.000,128.950 32.000,128.950 32.000,69.050 21.000,69.050" fill="#94A3B8" stroke="#0F172A" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="232.000,128.950 243.000,128.950 243.000,69.050 232.000,69.050" fill="#94A3B8" stroke="#0F172A" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="18.000" y1="99.000" x2="246.000" y2="99.000" stroke="#DC2626" stroke-width="0.160" stroke-linecap="round" stroke-dasharray="5.0,1.2,0.8,1.2"/>
+<polygon points="32.000,128.250 37.000,128.250 37.000,69.750 32.000,69.750" fill="#CCFBF1" fill-opacity="0.60" stroke="#0F766E" stroke-width="0.220" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="89.000,128.250 94.000,128.250 94.000,69.750 89.000,69.750" fill="#CCFBF1" fill-opacity="0.60" stroke="#0F766E" stroke-width="0.220" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="139.000,128.250 144.000,128.250 144.000,69.750 139.000,69.750" fill="#CCFBF1" fill-opacity="0.60" stroke="#0F766E" stroke-width="0.220" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="226.000,128.250 231.000,128.250 231.000,69.750 226.000,69.750" fill="#CCFBF1" fill-opacity="0.60" stroke="#0F766E" stroke-width="0.220" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="33.000,101.000 231.000,101.000 231.000,97.000 33.000,97.000" fill="#E2E8F0" fill-opacity="0.40" stroke="#475569" stroke-width="0.140" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2.0,1.0"/>
+<polygon points="37.000,116.000 88.000,116.000 88.000,110.000 37.000,110.000" fill="#A7F3D0" stroke="#15803D" stroke-width="0.320" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.500" y="112.101" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">PCB-01 EPDB</text>
+<text x="62.500" y="113.899" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">(95×110×10.5)</text>
+<polygon points="37.000,105.500 88.000,105.500 88.000,98.000 37.000,98.000" fill="#6EE7B7" stroke="#15803D" stroke-width="0.320" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.500" y="100.851" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">PCB-02 CIB</text>
+<text x="62.500" y="102.649" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">(95×110×15)</text>
+<polygon points="39.000,91.500 79.000,91.500 79.000,84.000 39.000,84.000" fill="#BAE6FD" stroke="#1D4ED8" stroke-width="0.320" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="59.000" y="86.851" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">PCB-03 VBED</text>
+<text x="59.000" y="88.649" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">(60×80×10.5)</text>
+<polygon points="94.000,118.000 136.500,118.000 136.500,111.000 94.000,111.000" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.320" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="115.250" y="113.644" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">GbE SWITCH (B-30)</text>
+<text x="115.250" y="115.356" font-family="Helvetica, Arial, sans-serif" font-size="1.449" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">75×85×14</text>
+<polygon points="94.000,106.000 138.000,106.000 138.000,91.000 94.000,91.000" fill="#93C5FD" stroke="#1D4ED8" stroke-width="0.320" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="116.000" y="97.539" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">JETSON ORIN NANO</text>
+<text x="116.000" y="99.461" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">(79×100×30)</text>
+<polygon points="94.000,87.000 136.500,87.000 136.500,77.500 94.000,77.500" fill="#86EFAC" stroke="#15803D" stroke-width="0.320" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="115.250" y="81.351" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">RASPBERRY PI 4</text>
+<text x="115.250" y="83.149" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">(56×85×19)</text>
+<polygon points="139.500,117.500 232.000,117.500 232.000,85.500 139.500,85.500" fill="#FDBA74" stroke="#B45309" stroke-width="0.320" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="185.750" y="99.454" font-family="Helvetica, Arial, sans-serif" font-size="1.732" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">4S10P SAMSUNG 35E</text>
+<text x="185.750" y="101.500" font-family="Helvetica, Arial, sans-serif" font-size="1.732" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">(75×64..68 H × 185 L)</text>
+<text x="185.750" y="103.546" font-family="Helvetica, Arial, sans-serif" font-size="1.732" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">+ BAT01 CRADLE</text>
+<polygon points="139.500,85.500 232.000,85.500 232.000,83.500 139.500,83.500" fill="#FEE2E2" fill-opacity="0.80" stroke="#DC2626" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3.0,1.5"/>
+<polygon points="141.000,83.500 183.500,83.500 183.500,74.500 141.000,74.500" fill="#475569" fill-opacity="0.22" stroke="#0F172A" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="162.250" y="78.072" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">PIXHAWK 6C</text>
+<text x="162.250" y="79.928" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">44×85×18</text>
+<polygon points="185.500,81.500 201.500,81.500 201.500,75.500 185.500,75.500" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.320" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="193.500" y="77.725" font-family="Helvetica, Arial, sans-serif" font-size="1.312" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">PM02</text>
+<text x="193.500" y="79.275" font-family="Helvetica, Arial, sans-serif" font-size="1.312" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">V3</text>
+<polygon points="203.000,81.500 230.000,81.500 230.000,75.000 203.000,75.000" fill="#7DD3FC" stroke="#1D4ED8" stroke-width="0.320" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="216.500" y="77.444" font-family="Helvetica, Arial, sans-serif" font-size="1.365" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">FATHOM-X</text>
+<text x="216.500" y="79.056" font-family="Helvetica, Arial, sans-serif" font-size="1.365" font-weight="normal" fill="#0F172A" text-anchor="middle" dominant-baseline="central">36×58</text>
+<text x="60.500" y="74.000" font-family="Helvetica, Arial, sans-serif" font-size="1.680" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="auto">BAY 1: POWER / PCBs</text>
+<text x="116.000" y="74.000" font-family="Helvetica, Arial, sans-serif" font-size="1.680" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="auto">BAY 2: COMPUTE</text>
+<text x="185.500" y="72.000" font-family="Helvetica, Arial, sans-serif" font-size="1.680" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="auto">BAY 3: BATTERY / AUTOPILOT / ESCs</text>
+<line x1="60.500" y1="134.000" x2="60.500" y2="64.000" stroke="#1E3A8A" stroke-width="0.550" stroke-linecap="round" stroke-dasharray="7.0,1.5,1.2,1.5"/>
+<line x1="60.500" y1="134.000" x2="60.500" y2="138.500" stroke="#1E3A8A" stroke-width="0.550" stroke-linecap="round" stroke-dasharray="7.0,1.5,1.2,1.5"/>
+<polygon points="60.500,138.500 61.000,135.900 60.000,135.900" fill="#1E3A8A" stroke="#1E3A8A" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7.0,1.5,1.2,1.5"/>
+<text x="60.500" y="140.700" font-family="Helvetica, Arial, sans-serif" font-size="3.570" font-weight="bold" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">C</text>
+<line x1="60.500" y1="64.000" x2="60.500" y2="68.500" stroke="#1E3A8A" stroke-width="0.550" stroke-linecap="round" stroke-dasharray="7.0,1.5,1.2,1.5"/>
+<polygon points="60.500,68.500 61.000,65.900 60.000,65.900" fill="#1E3A8A" stroke="#1E3A8A" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7.0,1.5,1.2,1.5"/>
+<text x="60.500" y="70.700" font-family="Helvetica, Arial, sans-serif" font-size="3.570" font-weight="bold" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">C</text>
+<line x1="116.000" y1="134.000" x2="116.000" y2="64.000" stroke="#1E3A8A" stroke-width="0.550" stroke-linecap="round" stroke-dasharray="7.0,1.5,1.2,1.5"/>
+<line x1="116.000" y1="134.000" x2="116.000" y2="138.500" stroke="#1E3A8A" stroke-width="0.550" stroke-linecap="round" stroke-dasharray="7.0,1.5,1.2,1.5"/>
+<polygon points="116.000,138.500 116.500,135.900 115.500,135.900" fill="#1E3A8A" stroke="#1E3A8A" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7.0,1.5,1.2,1.5"/>
+<text x="116.000" y="140.700" font-family="Helvetica, Arial, sans-serif" font-size="3.570" font-weight="bold" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">D</text>
+<line x1="116.000" y1="64.000" x2="116.000" y2="68.500" stroke="#1E3A8A" stroke-width="0.550" stroke-linecap="round" stroke-dasharray="7.0,1.5,1.2,1.5"/>
+<polygon points="116.000,68.500 116.500,65.900 115.500,65.900" fill="#1E3A8A" stroke="#1E3A8A" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7.0,1.5,1.2,1.5"/>
+<text x="116.000" y="70.700" font-family="Helvetica, Arial, sans-serif" font-size="3.570" font-weight="bold" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">D</text>
+<line x1="185.500" y1="134.000" x2="185.500" y2="64.000" stroke="#1E3A8A" stroke-width="0.550" stroke-linecap="round" stroke-dasharray="7.0,1.5,1.2,1.5"/>
+<line x1="185.500" y1="134.000" x2="185.500" y2="138.500" stroke="#1E3A8A" stroke-width="0.550" stroke-linecap="round" stroke-dasharray="7.0,1.5,1.2,1.5"/>
+<polygon points="185.500,138.500 186.000,135.900 185.000,135.900" fill="#1E3A8A" stroke="#1E3A8A" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7.0,1.5,1.2,1.5"/>
+<text x="185.500" y="140.700" font-family="Helvetica, Arial, sans-serif" font-size="3.570" font-weight="bold" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">E</text>
+<line x1="185.500" y1="64.000" x2="185.500" y2="68.500" stroke="#1E3A8A" stroke-width="0.550" stroke-linecap="round" stroke-dasharray="7.0,1.5,1.2,1.5"/>
+<polygon points="185.500,68.500 186.000,65.900 185.000,65.900" fill="#1E3A8A" stroke="#1E3A8A" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7.0,1.5,1.2,1.5"/>
+<text x="185.500" y="70.700" font-family="Helvetica, Arial, sans-serif" font-size="3.570" font-weight="bold" fill="#1E3A8A" text-anchor="middle" dominant-baseline="central">E</text>
+<line x1="32.000" y1="132.500" x2="32.000" y2="141.500" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="89.000" y1="132.500" x2="89.000" y2="141.500" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="32.000" y1="140.000" x2="89.000" y2="140.000" stroke="#1E40AF" stroke-width="0.180" stroke-linecap="round"/>
+<polygon points="89.000,140.000 86.900,139.640 86.900,140.360" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="32.000,140.000 34.100,140.360 34.100,139.640" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60.500" y="139.100" font-family="Helvetica, Arial, sans-serif" font-size="1.785" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="auto">114</text>
+<line x1="89.000" y1="132.500" x2="89.000" y2="141.500" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="139.000" y1="132.500" x2="139.000" y2="141.500" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="89.000" y1="140.000" x2="139.000" y2="140.000" stroke="#1E40AF" stroke-width="0.180" stroke-linecap="round"/>
+<polygon points="139.000,140.000 136.900,139.640 136.900,140.360" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="89.000,140.000 91.100,140.360 91.100,139.640" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="114.000" y="139.100" font-family="Helvetica, Arial, sans-serif" font-size="1.785" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="auto">100</text>
+<line x1="139.000" y1="132.500" x2="139.000" y2="141.500" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="232.000" y1="132.500" x2="232.000" y2="141.500" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="139.000" y1="140.000" x2="232.000" y2="140.000" stroke="#1E40AF" stroke-width="0.180" stroke-linecap="round"/>
+<polygon points="232.000,140.000 229.900,139.640 229.900,140.360" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="139.000,140.000 141.100,140.360 141.100,139.640" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="185.500" y="139.100" font-family="Helvetica, Arial, sans-serif" font-size="1.785" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="auto">186</text>
+<line x1="32.000" y1="132.500" x2="32.000" y2="150.500" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="232.000" y1="132.500" x2="232.000" y2="150.500" stroke="#1E40AF" stroke-width="0.140" stroke-linecap="round"/>
+<line x1="32.000" y1="149.000" x2="232.000" y2="149.000" stroke="#1E40AF" stroke-width="0.180" stroke-linecap="round"/>
+<polygon points="232.000,149.000 229.900,148.640 229.900,149.360" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="32.000,149.000 34.100,149.360 34.100,148.640" fill="#1E40AF" stroke="#1E40AF" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="132.000" y="148.100" font-family="Helvetica, Arial, sans-serif" font-size="1.995" font-weight="bold" fill="#1E40AF" text-anchor="middle" dominant-baseline="auto">400.0 mm CLEAR INTERNAL LENGTH (Z_GLOBAL 250.0 .. 650.0 mm)</text>
+<line x1="185.500" y1="84.500" x2="185.500" y2="60.000" stroke="#B91C1C" stroke-width="0.180" stroke-linecap="round"/>
+<polygon points="185.500,84.500 185.825,82.600 185.175,82.600" fill="#B91C1C" stroke="#B91C1C" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="185.500" y1="60.000" x2="182.000" y2="60.000" stroke="#B91C1C" stroke-width="0.180" stroke-linecap="round"/>
+<text x="181.200" y="57.883" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#B91C1C" text-anchor="end" dominant-baseline="central">!R3.1 CLASH: BAT02 (Y=27..37) OVERLAPS</text>
+<text x="181.200" y="59.739" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#B91C1C" text-anchor="end" dominant-baseline="central">INT03 (Y=31..41) &amp; PIXHAWK (Y=35) BY 6 mm!</text>
+<text x="181.200" y="61.595" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#B91C1C" text-anchor="end" dominant-baseline="central">BAT01 Z=654.5 &gt; 650.0 PLUG FACE!</text>
+<line x1="89.000" y1="116.000" x2="76.000" y2="127.000" stroke="#B91C1C" stroke-width="0.180" stroke-linecap="round"/>
+<polygon points="89.000,116.000 87.340,116.979 87.759,117.475" fill="#B91C1C" stroke="#B91C1C" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="76.000" y1="127.000" x2="72.500" y2="127.000" stroke="#B91C1C" stroke-width="0.180" stroke-linecap="round"/>
+<text x="71.700" y="125.963" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#B91C1C" text-anchor="end" dominant-baseline="central">!R3.1 CLASH: PCB03 Z=248 &lt; 250 &amp;</text>
+<text x="71.700" y="127.781" font-family="Helvetica, Arial, sans-serif" font-size="1.491" font-weight="normal" fill="#B91C1C" text-anchor="end" dominant-baseline="central">INT02 Z=362 OVERLAPS PCB01/02!</text>
+<line x1="232.000" y1="104.000" x2="248.000" y2="109.000" stroke="#0F172A" stroke-width="0.180" stroke-linecap="round"/>
+<polygon points="232.000,104.000 233.717,104.877 233.910,104.257" fill="#0F172A" stroke="#0F172A" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="248.000" y1="109.000" x2="251.500" y2="109.000" stroke="#0F172A" stroke-width="0.180" stroke-linecap="round"/>
+<text x="252.300" y="107.942" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">AFT END-CAP</text>
+<text x="252.300" y="109.798" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">8×M10 + PURGE</text>
+<line x1="21.000" y1="104.000" x2="18.000" y2="113.000" stroke="#0F172A" stroke-width="0.180" stroke-linecap="round"/>
+<polygon points="21.000,104.000 20.091,105.700 20.707,105.905" fill="#0F172A" stroke="#0F172A" stroke-width="0.080" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="18.000" y1="113.000" x2="20.000" y2="113.000" stroke="#0F172A" stroke-width="0.180" stroke-linecap="round"/>
+<text x="20.800" y="111.978" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">FWD CAP</text>
+<text x="20.800" y="113.770" font-family="Helvetica, Arial, sans-serif" font-size="1.470" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="central">4×M10</text>
+<text x="132.000" y="47.000" font-family="Helvetica, Arial, sans-serif" font-size="3.255" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="auto">LONGITUDINAL CUTAWAY — INTERNAL SLIDING RACK (OUTER FAIRING REMOVED)</text>
+<line x1="67.400" y1="47.800" x2="196.600" y2="47.800" stroke="#1D4ED8" stroke-width="0.450" stroke-linecap="round"/>
+<text x="132.000" y="50.600" font-family="Helvetica, Arial, sans-serif" font-size="1.995" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="auto">SCALE 1:2.0  |  ALL INTERNAL COMPONENTS MUST STAY WITHIN Ø117.0 mm (R≤58.5 mm)</text>
+<circle cx="60.000" cy="209.000" r="35.135" fill="#E2E8F0" stroke="#020617" stroke-width="0.350"/>
+<circle cx="60.000" cy="209.000" r="32.432" fill="#FFFFFF" stroke="#020617" stroke-width="0.350"/>
+<circle cx="60.000" cy="209.000" r="31.622" fill="none" stroke="#DC2626" stroke-width="0.180" stroke-dasharray="3.0,1.5"/>
+<line x1="22.865" y1="209.000" x2="97.135" y2="209.000" stroke="#DC2626" stroke-width="0.160" stroke-linecap="round" stroke-dasharray="5.0,1.2,0.8,1.2"/>
+<line x1="60.000" y1="246.135" x2="60.000" y2="171.865" stroke="#DC2626" stroke-width="0.160" stroke-linecap="round" stroke-dasharray="5.0,1.2,0.8,1.2"/>
+<circle cx="31.892" cy="209.000" r="2.162" fill="#94A3B8" stroke="#0F172A" stroke-width="0.220"/>
+<circle cx="88.108" cy="209.000" r="2.162" fill="#94A3B8" stroke="#0F172A" stroke-width="0.220"/>
+<polygon points="34.324,227.378 85.676,227.378 85.676,221.703 34.324,221.703" fill="#A7F3D0" stroke="#15803D" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60.000" y="224.405" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">PCB-01 EPDB</text>
+<polygon points="34.324,215.486 85.676,215.486 85.676,207.378 34.324,207.378" fill="#6EE7B7" stroke="#15803D" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60.000" y="211.432" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">PCB-02 CIB (TEENSY)</text>
+<polygon points="43.784,200.351 76.216,200.351 76.216,193.865 43.784,193.865" fill="#BAE6FD" stroke="#1D4ED8" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60.000" y="197.108" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">PCB-03 VBED</text>
+<text x="60.000" y="187.378" font-family="Helvetica, Arial, sans-serif" font-size="1.260" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">HARNESS / SIGNALS</text>
+<text x="60.000" y="253.000" font-family="Helvetica, Arial, sans-serif" font-size="3.255" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="auto">SECTION C-C (BAY 1)</text>
+<line x1="41.950" y1="253.800" x2="78.050" y2="253.800" stroke="#1D4ED8" stroke-width="0.450" stroke-linecap="round"/>
+<text x="60.000" y="256.600" font-family="Helvetica, Arial, sans-serif" font-size="1.995" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="auto">Z_GLOBAL = 307 mm  |  SCALE 1:1.85</text>
+<circle cx="144.000" cy="209.000" r="35.135" fill="#E2E8F0" stroke="#020617" stroke-width="0.350"/>
+<circle cx="144.000" cy="209.000" r="32.432" fill="#FFFFFF" stroke="#020617" stroke-width="0.350"/>
+<circle cx="144.000" cy="209.000" r="31.622" fill="none" stroke="#DC2626" stroke-width="0.180" stroke-dasharray="3.0,1.5"/>
+<line x1="106.865" y1="209.000" x2="181.135" y2="209.000" stroke="#DC2626" stroke-width="0.160" stroke-linecap="round" stroke-dasharray="5.0,1.2,0.8,1.2"/>
+<line x1="144.000" y1="246.135" x2="144.000" y2="171.865" stroke="#DC2626" stroke-width="0.160" stroke-linecap="round" stroke-dasharray="5.0,1.2,0.8,1.2"/>
+<circle cx="115.892" cy="209.000" r="2.162" fill="#94A3B8" stroke="#0F172A" stroke-width="0.220"/>
+<circle cx="172.108" cy="209.000" r="2.162" fill="#94A3B8" stroke="#0F172A" stroke-width="0.220"/>
+<polygon points="123.730,229.541 164.270,229.541 164.270,221.973 123.730,221.973" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="144.000" y="225.757" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">GbE SWITCH (B-30)</text>
+<polygon points="122.649,216.568 165.351,216.568 165.351,200.351 122.649,200.351" fill="#93C5FD" stroke="#1D4ED8" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="144.000" y="207.531" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">JETSON ORIN NANO</text>
+<text x="144.000" y="209.387" font-family="Helvetica, Arial, sans-serif" font-size="1.522" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">79 × 30 mm</text>
+<polygon points="128.865,194.135 159.135,194.135 159.135,183.865 128.865,183.865" fill="#86EFAC" stroke="#15803D" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="144.000" y="189.000" font-family="Helvetica, Arial, sans-serif" font-size="1.418" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">RASPBERRY PI 4</text>
+<text x="144.000" y="253.000" font-family="Helvetica, Arial, sans-serif" font-size="3.255" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="auto">SECTION D-D (BAY 2)</text>
+<line x1="125.950" y1="253.800" x2="162.050" y2="253.800" stroke="#1D4ED8" stroke-width="0.450" stroke-linecap="round"/>
+<text x="144.000" y="256.600" font-family="Helvetica, Arial, sans-serif" font-size="1.995" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="auto">Z_GLOBAL = 418 mm  |  SCALE 1:1.85</text>
+<circle cx="228.000" cy="209.000" r="35.135" fill="#E2E8F0" stroke="#020617" stroke-width="0.350"/>
+<circle cx="228.000" cy="209.000" r="32.432" fill="#FFFFFF" stroke="#020617" stroke-width="0.350"/>
+<circle cx="228.000" cy="209.000" r="31.622" fill="none" stroke="#DC2626" stroke-width="0.180" stroke-dasharray="3.0,1.5"/>
+<line x1="190.865" y1="209.000" x2="265.135" y2="209.000" stroke="#DC2626" stroke-width="0.160" stroke-linecap="round" stroke-dasharray="5.0,1.2,0.8,1.2"/>
+<line x1="228.000" y1="246.135" x2="228.000" y2="171.865" stroke="#DC2626" stroke-width="0.160" stroke-linecap="round" stroke-dasharray="5.0,1.2,0.8,1.2"/>
+<circle cx="199.892" cy="209.000" r="2.162" fill="#94A3B8" stroke="#0F172A" stroke-width="0.220"/>
+<circle cx="256.108" cy="209.000" r="2.162" fill="#94A3B8" stroke="#0F172A" stroke-width="0.220"/>
+<polygon points="207.730,229.000 248.270,229.000 248.270,194.405 207.730,194.405" fill="#FDBA74" stroke="#B45309" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="228.000" y="210.711" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">4S10P BATTERY</text>
+<text x="228.000" y="212.695" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">75 × 64 (68 MAX)</text>
+<polygon points="216.108,190.081 239.892,190.081 239.892,180.351 216.108,180.351" fill="#475569" fill-opacity="0.28" stroke="#0F172A" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="228.000" y="185.216" font-family="Helvetica, Arial, sans-serif" font-size="1.365" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="central">PIXHAWK 6C</text>
+<polygon points="199.351,214.946 204.757,214.946 204.757,204.135 199.351,204.135" fill="#334155" fill-opacity="0.45" stroke="#0F172A" stroke-width="0.220" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="251.243,214.946 256.649,214.946 256.649,204.135 251.243,204.135" fill="#334155" fill-opacity="0.45" stroke="#0F172A" stroke-width="0.220" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="228.000" y="233.865" font-family="Helvetica, Arial, sans-serif" font-size="1.208" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="central">LEAD BALLAST / FOAM VOID</text>
+<text x="228.000" y="253.000" font-family="Helvetica, Arial, sans-serif" font-size="3.255" font-weight="bold" fill="#0F172A" text-anchor="middle" dominant-baseline="auto">SECTION E-E (BAY 3)</text>
+<line x1="209.950" y1="253.800" x2="246.050" y2="253.800" stroke="#1D4ED8" stroke-width="0.450" stroke-linecap="round"/>
+<text x="228.000" y="256.600" font-family="Helvetica, Arial, sans-serif" font-size="1.995" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="auto">Z_GLOBAL = 557 mm  |  SCALE 1:1.85</text>
+<polygon points="312.000,183.000 401.000,183.000 401.000,43.000 312.000,43.000" fill="#F8FAFC" stroke="#1E3A8A" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="312.000,47.600 401.000,47.600 401.000,43.000 312.000,43.000" fill="#1E3A8A" stroke="#1E3A8A" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="314.000" y="45.300" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">INTERNAL PACKAGING &amp; AUDIT LOG</text>
+<text x="313.800" y="50.200" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">Internal Volume (Ø120×400):</text>
+<text x="313.800" y="52.401" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">  4.524 L total (cylinder)</text>
+<text x="313.800" y="54.602" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">  ~3.98 L net usable bore</text>
+<text x="313.800" y="59.004" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">UNALLOCATED IN R3.1:</text>
+<text x="313.800" y="61.205" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging"> • VBE Reservoir (0.8–1.0 L)</text>
+<text x="313.800" y="63.406" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging"> • VBE Gear Pump + Sol. Valve</text>
+<text x="313.800" y="65.607" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging"> • BNO085 Breakout (25×20)</text>
+<text x="313.800" y="67.808" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging"> • 60A BMS Board (A-13)</text>
+<text x="313.800" y="70.009" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging"> • PWR01 Switch / Fuse Block</text>
+<text x="313.800" y="72.210" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging"> • U2 5V Buck Module (A-15)</text>
+<text x="313.800" y="74.411" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging"> • M10 Wire Bend Loop (~30 mm)</text>
+<text x="313.800" y="78.813" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">R3.1 COLLISIONS FOUND:</text>
+<text x="313.800" y="81.014" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging"> 1. BAT01 Z=654.5 &gt; 650.0 plug</text>
+<text x="313.800" y="83.215" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging"> 2. BAT02 Y=27..37 vs INT03</text>
+<text x="313.800" y="85.416" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging"> 3. PCB03 Z=248 &lt; 250.0 plug</text>
+<text x="313.800" y="87.617" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#B91C1C" text-anchor="start" dominant-baseline="hanging"> 4. INT02 Z=362 vs PCB01/02</text>
+<text x="313.800" y="92.019" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">RECOMMENDED R3.2 FIX:</text>
+<text x="313.800" y="94.220" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">  OPTION B — 500 mm CLEAR</text>
+<text x="313.800" y="96.421" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">  PRESSURE HULL (544 L TUBE):</text>
+<text x="313.800" y="98.622" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">  +100 mm Bay 4 for VBE + BMS</text>
+<text x="313.800" y="100.823" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">  +PWR01 + wire bend relief!</text>
+<text x="313.800" y="103.024" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">  Adds +1.13 L int. (+1.29 kgf</text>
+<text x="313.800" y="105.225" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">  buoyancy in seawater).</text>
+<text x="313.800" y="109.627" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="bold" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">THERMAL / EMI RULE:</text>
+<text x="313.800" y="111.828" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">  Keep ESCs &amp; 4S10P power leads</text>
+<text x="313.800" y="114.029" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">  separated from I²C / UART</text>
+<text x="313.800" y="116.230" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">  using CBL01 comb clips.</text>
+<text x="313.800" y="118.431" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">  Al plate 100×80×5 (B-32) for</text>
+<text x="313.800" y="120.632" font-family="Helvetica, Arial, sans-serif" font-size="1.628" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">  Jetson (15 W) -&gt; hull wall.</text>
+<polygon points="312.000,253.000 401.000,253.000 401.000,189.000 312.000,189.000" fill="#F8FAFC" stroke="#0F766E" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="312.000,193.600 401.000,193.600 401.000,189.000 312.000,189.000" fill="#0F766E" stroke="#0F766E" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="314.000" y="191.300" font-family="Helvetica, Arial, sans-serif" font-size="2.205" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">OPTION B HULL (500 mm CLEAR)</text>
+<text x="313.800" y="196.200" font-family="Helvetica, Arial, sans-serif" font-size="1.596" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">Bay 1 (PCBs):   Z=  12..122 (110 mm)</text>
+<text x="313.800" y="198.358" font-family="Helvetica, Arial, sans-serif" font-size="1.596" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">Bay 2 (Comp):   Z= 130..230 (100 mm)</text>
+<text x="313.800" y="200.517" font-family="Helvetica, Arial, sans-serif" font-size="1.596" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">Bay 3 (Batt):   Z= 238..423 (185 mm)</text>
+<text x="313.800" y="202.675" font-family="Helvetica, Arial, sans-serif" font-size="1.596" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">Bay 4 (VBE+Sw): Z= 430..495  (65 mm)</text>
+<text x="313.800" y="204.834" font-family="Helvetica, Arial, sans-serif" font-size="1.596" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">End Clearance:  12 mm fwd / 5 mm aft</text>
+<text x="313.800" y="206.992" font-family="Helvetica, Arial, sans-serif" font-size="1.596" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">Total Clear:    500 mm (5.65 L int.)</text>
+<text x="313.800" y="209.150" font-family="Helvetica, Arial, sans-serif" font-size="1.596" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">Tube OD×L:      Ø130×544 mm (6061-T6)</text>
+<text x="313.800" y="211.309" font-family="Helvetica, Arial, sans-serif" font-size="1.596" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">WT Buckling SF: ~13.9 @ 100 m (OK!)</text>
+<text x="313.800" y="213.467" font-family="Helvetica, Arial, sans-serif" font-size="1.596" font-weight="normal" fill="#0F172A" text-anchor="start" dominant-baseline="hanging">Status: PROPOSED — AWAITS SIGN-OFF</text>
+</g></svg>

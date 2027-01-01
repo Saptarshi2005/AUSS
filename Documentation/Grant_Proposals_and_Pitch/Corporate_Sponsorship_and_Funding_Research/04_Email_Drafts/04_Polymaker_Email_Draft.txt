@@ -1,0 +1,36 @@
+TO: marketing.team@polymaker.com
+FROM: saptarshimajumder2025@gmail.com
+SUBJECT: Student Engineering Material Sponsorship — AUSS Underwater Submarine (ASA & PETG-CF, India)
+ATTACHMENTS: 04_Polymaker_Material_Sponsorship_Pack.docx, R3.1 Assembly Preview PNG
+STATUS: DRAFT — FILL EXACT SLICER GRAM COUNTS FROM AUSS_Master_3D_Printing_BOM.xlsx BEFORE SENDING
+
+Dear Polymaker Marketing & Sponsorship Team,
+
+Our 5-member final-year B.Tech ECE engineering team at JIS College of Engineering, Kalyani, India (Faculty Guide: Dr. Moumita Pal, HOD ECE) is building AUSS — a 900 mm × Ø160 mm, 6-DOF Autonomous Underwater Surveillance Submarine designed for affordable harbour, dam, and river-asset inspection.
+
+Why Polymaker fits our build directly:
+Our CAD Rev R3.1 (84 parts, 35 printable families / 68 pieces, verified zero collisions) specifically requires engineering-grade FDM polymers for flooded marine operation:
+- [INSERT EXACT GRAMS] g ASA (UV/hydrolytic stability) for EXT01–EXT08 outer fairing & hatch
+- [INSERT EXACT GRAMS] g Fiberon / PETG-CF for EXT06 coupler rings, INT04 ESC carriers & THR01 thruster pylons
+- [INSERT EXACT GRAMS] g PETG for internal electronics racks & fit-check jigs
+
+Sponsorship Request (Non-Resale Academic Hardware Use Only):
+- 3 spools ASA (1.75 mm) + 2 spools PETG-CF / Fiberon (1.75 mm) — approx. ₹10,000–₹12,000 value.
+
+What We Offer in Return:
+- Prominent Polymaker logo placement on the 900 mm ASA fairing & college showcase banner.
+- Detailed LinkedIn/GitHub build logs tagging Polymaker (print settings, strength/fit & water-immersion observations).
+- Acknowledgement in our final-year thesis, technical reports, and upcoming manuscript submission.
+
+Timeline: Printing planned Jan–Feb 2027; controlled pool trials Mar–Apr 2027.
+Portfolio Links: LinkedIn [INSERT] | GitHub [INSERT]
+
+Thank you for supporting student engineering teams!
+
+Best regards,
+Saptarshi Majumder
+Project Team Leader, AUSS | B.Tech ECE (Batch 2023–2027)
+Student Ambassador, AICTE IDEA Lab JISCE
+JIS College of Engineering, Kalyani (JIS Group), West Bengal – 741235
+Phone: [INSERT PHONE] | Email: saptarshimajumder2025@gmail.com
+LinkedIn: [INSERT LINKEDIN URL] | GitHub: [INSERT GITHUB URL]
